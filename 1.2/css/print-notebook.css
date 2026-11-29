@@ -1,0 +1,47 @@
+/* print-notebook.css — 错题本 A4 打印（v1.10 E11）
+   供 content-hub.js 的 printNotebook() 在弹窗中引用；不含内联样式依赖。 */
+@page {
+    size: A4;
+    margin: 16mm 14mm;
+}
+
+body {
+    font-family: "Songti SC", "SimSun", serif;
+    color: #111;
+    font-size: 12pt;
+    line-height: 1.7;
+    margin: 0;
+}
+
+h1 {
+    font-size: 20pt;
+    margin: 0 0 4mm;
+    text-align: center;
+}
+
+.pn-meta {
+    color: #555;
+    font-size: 10pt;
+    margin: 0 0 6mm;
+    text-align: center;
+}
+
+.pn-item {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    border-bottom: 1px dashed #bbb;
+    padding: 0 0 4mm;
+    margin: 0 0 4mm;
+}
+
+.pn-item h2 {
+    font-size: 12.5pt;
+    margin: 0 0 2mm;
+    font-weight: 600;
+}
+
+.pn-analysis {
+    background: #f6f6f6;
+    border-left: 3px solid #888;
+    padding: 2mm 3mm;
+}

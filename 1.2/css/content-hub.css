@@ -1,0 +1,86 @@
+/* content-hub.css — 学习内容中心与专注阅读模式（v1.10 E3-E11）
+   独立成文件，避免再动 style.css；样式全部走类，模板里的布局仍用 data-style。 */
+
+/* ---------- E10 专注阅读模式（R 键 / 按钮切换） ---------- */
+body.focus-mode .main-header,
+body.focus-mode .subject-nav,
+body.focus-mode .main-footer,
+body.focus-mode .skip-link {
+    display: none !important;
+}
+
+body.focus-mode .container {
+    max-width: 900px;
+}
+
+body.focus-mode main {
+    padding-top: 24px;
+}
+
+@media print {
+    body.focus-mode .main-header,
+    body.focus-mode .subject-nav,
+    body.focus-mode .main-footer {
+        display: none !important;
+    }
+}
+
+/* ---------- 内容中心通用 ---------- */
+.hub-chip {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #eef2ff;
+    color: #4338ca;
+    font-size: 12px;
+}
+
+.hub-empty {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.hub-leaf.active {
+    font-weight: 600;
+}
+
+.hub-note-input:focus {
+    outline: 2px solid var(--primary-light, #93a5fb);
+    outline-offset: 1px;
+}
+
+.hub-tree summary {
+    list-style: none;
+}
+
+.hub-tree summary::-webkit-details-marker {
+    display: none;
+}
+
+.hub-tree summary::before {
+    content: "▸ ";
+    color: #94a3b8;
+}
+
+.hub-chapter[open] > summary::before {
+    content: "▾ ";
+}
+
+.hub-lecture mark {
+    background: #fef08a;
+    color: inherit;
+    padding: 0 1px;
+    border-radius: 2px;
+}
+
+.hub-conf-table th {
+    background: #f8fafc;
+    font-weight: 600;
+}
+
+@media (max-width: 720px) {
+    .hub-tree {
+        flex: 1 1 100% !important;
+        max-height: none !important;
+    }
+}

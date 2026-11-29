@@ -26,6 +26,7 @@ var CORE_ASSETS = [
     'css/craft.css',
     'css/icons.css',
     'css/global-search.css',
+    'css/content-hub.css',
     'css/tokens.css',
     'css/style.css',
     'css/theme-dark.css',
@@ -71,6 +72,7 @@ var CORE_ASSETS = [
     'js/main-views.js',
     'js/main-nav.js',
     'js/main-tools.js',
+    'js/content-hub.js',
     'js/home-collapse.js',
     'js/theme-toggle.js',
     'js/sw-register.js',
@@ -86,6 +88,8 @@ var DEFERRED_ASSETS = [
     'css/print-report.css',
     'css/study-plan-print.css',
     'css/knowledge-card-print.css',
+    'css/print-notebook.css',
+    'css/print-exam-paper.css',
     'js/app-chemistry.js',
     'js/app-physics.js',
     'js/app-biology.js',
@@ -153,6 +157,11 @@ var DATA_ASSETS = [
     'data/math/knowledge.json',
     'data/chinese/knowledge.json',
     'data/english/knowledge.json',
+    'data/english/vocab.json',
+    'data/math/formulas.json',
+    'data/shared/model-cards.json',
+    'data/shared/confusions.json',
+    'data/chinese/virtual-words.json',
     'data/schedules/study-example.json'
 ];
 

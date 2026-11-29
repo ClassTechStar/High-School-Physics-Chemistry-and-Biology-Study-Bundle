@@ -187,6 +187,10 @@
                 case 'secondary-conclusions':
                     M.views.renderSecondaryConclusions(opts && opts.tab);
                     break;
+                case 'content-hub':
+                    if (window.HSPCBContentHub) window.HSPCBContentHub.render(opts && opts.tab);
+                    else if (appEl) appEl.innerHTML = '<div class="knowledge-section"><p>学习内容中心加载中…</p></div>';
+                    break;
                 case 'valence-atlas':
                     M.views.renderValenceAtlas();
                     break;

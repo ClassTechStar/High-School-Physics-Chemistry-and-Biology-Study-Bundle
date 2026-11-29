@@ -1,0 +1,52 @@
+/* print-exam-paper.css — 组卷 A4 打印（v1.10 E11）
+   题目与答案分页；供 content-hub.js 的 printPaper() 在弹窗中引用。 */
+@page {
+    size: A4;
+    margin: 16mm 14mm;
+}
+
+body {
+    font-family: "Songti SC", "SimSun", serif;
+    color: #111;
+    font-size: 11.5pt;
+    line-height: 1.7;
+    margin: 0;
+}
+
+h1 {
+    font-size: 19pt;
+    text-align: center;
+    margin: 0 0 4mm;
+}
+
+.pn-meta {
+    text-align: center;
+    color: #555;
+    font-size: 10pt;
+    margin: 0 0 6mm;
+}
+
+.pn-item {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 4mm;
+}
+
+.pn-item h2 {
+    font-size: 12pt;
+    font-weight: 600;
+    margin: 0 0 1.5mm;
+}
+
+.pn-option {
+    margin: 0 0 1mm 6mm;
+}
+
+.pn-answer-page {
+    page-break-before: always;
+    break-before: page;
+}
+
+.pn-answer-page p {
+    margin: 0 0 2mm;
+}

@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="css/craft.css">
 <link rel="stylesheet" href="css/icons.css">
 <link rel="stylesheet" href="css/global-search.css" id="gs-styles">
+<link rel="stylesheet" href="css/content-hub.css">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -165,6 +166,7 @@
 <button class="tool-card" data-tool="platform-overview"><div class="tool-icon" aria-hidden="true">平</div><h4>平台结构总览</h4><p>三层结构、各模块权重、题库构成</p><span class="tool-tag platform">平台</span></button>
 <button class="tool-card" data-tool="chinese-knowledge"><div class="tool-icon" aria-hidden="true">语</div><h4>语文知识点合集</h4><p>现代文、文言文、诗词、作文全解</p><span class="tool-tag chinese">语文</span></button>
 <button class="tool-card" data-tool="secondary-conclusions"><div class="tool-icon" aria-hidden="true">结</div><h4>物化生二级结论</h4><p>物化生快捷公式、核心结论与考法易错速查</p><span class="tool-tag physics">必备</span></button>
+<button class="tool-card" data-tool="content-hub"><div class="tool-icon" aria-hidden="true">库</div><h4>学习内容中心</h4><p>知识目录树、讲义与关联真题、遮罩闪卡、模型卡、六科图谱</p><span class="tool-tag chemistry">新增</span></button>
 <button class="tool-card" data-tool="valence-atlas"><div class="tool-icon" aria-hidden="true">元</div><h4>元素价态图谱</h4><p>Na、Fe、S、N 价态二维图、反应网络</p><span class="tool-tag chemistry">化学</span></button>
 <button class="tool-card" data-tool="english-grammar-quiz"><div class="tool-icon" aria-hidden="true">英</div><h4>英语语法闯关</h4><p>30道语法题、三级难度、即时解析</p><span class="tool-tag english">英语</span></button>
 <button class="tool-card" data-tool="english-reading-trainer"><div class="tool-icon" aria-hidden="true">阅</div><h4>阅读理解训练</h4><p>8篇文章、32题、计时练习</p><span class="tool-tag english">英语</span></button>
@@ -517,6 +519,7 @@
     <section id="biology-biotech-section" class="section"><div class="tool-header"><button class="back-btn" data-back="biology">← 返回生物</button><h2>🔬 微生物·发酵·细胞工程</h2></div><div id="biology-biotech-app" class="biology-app"></div></section>
 <section id="chemistry-process-analyzer-section" class="section"><div class="tool-header"><button class="back-btn" data-back="chemistry">← 返回化学</button><h2>📊 化工流程分析器</h2></div><div id="process-analyzer-app" class="chemistry-app"></div></section>
 <section id="secondary-conclusions-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📋 物化生二级结论速查</h2></div><div id="secondary-conclusions-app"></div></section>
+<section id="content-hub-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📚 学习内容中心</h2></div><div id="content-hub-app"></div></section>
 <section id="valence-atlas-section" class="section"><div class="tool-header"><button class="back-btn" data-back="chemistry">← 返回化学</button><h2>⚗️ 元素价态图谱</h2></div><div id="valence-atlas-app"></div></section>
 
 <section id="formula-handbook-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📐 公式手册与速查卡</h2></div><div id="formula-handbook-app"></div></section>
@@ -1655,6 +1658,7 @@
 <script defer src="js/data-sync.js"></script>
 <script defer src="js/dashboard-widgets.js"></script>
 <script defer src="js/mastery-tracker.js"></script>
+<script defer src="js/content-hub.js"></script>
 <script defer src="js/settings-center.js"></script>
 <script defer src="js/automation.js"></script>
 <script defer src="js/plugin-loader.js"></script>

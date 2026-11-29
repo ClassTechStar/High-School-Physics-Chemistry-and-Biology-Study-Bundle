@@ -1,0 +1,879 @@
+// content-hub.js — 学习内容中心（v1.10 §5.1/5.2/5.3/5.5/5.6/5.7/5.4/5.8）
+//
+// 一个工具页承载六件事：
+//   tree  三级目录树（科目→章节→知识点）+ 讲义 + 关联真题 + 收藏 + 笔记 + 高亮
+//   mask  遮罩引擎（填空/答案切换）+ 统一闪卡（SM-2 到期队列）
+//   cards 题型模型卡（正反面）+ 易混概念对照表
+//   map   六科知识图谱（薄弱节点红标，点击打开讲义）
+//   print 错题本 / 组卷 A4 打印
+//
+// 数据全部来自 data/ 下的静态 JSON（knowledge / vocab / formulas / model-cards /
+// confusions / virtual-words），零后端、可离线（SW DATA_ASSETS）。
+// 约束：无内联事件、无 style 属性；模板用 data-style，事件一律 addEventListener。
+window.HSPCBContentHub = (function () {
+    'use strict';
+
+    var STATE_KEY = 'content.hub.state';
+    var FAV_KEY = 'content.favorites';
+    var HL_KEY = 'content.highlights';
+    var FLASH_KEY = 'content.flash';
+    var CONF_KEY = 'content.confusions.done';
+
+    var SUBJECTS = [
+        { key: 'physics', zh: '物理' }, { key: 'chemistry', zh: '化学' },
+        { key: 'biology', zh: '生物' }, { key: 'math', zh: '数学' },
+        { key: 'chinese', zh: '语文' }, { key: 'english', zh: '英语' }
+    ];
+    var SUBJECT_ZH = {};
+    SUBJECTS.forEach(function (s) { SUBJECT_ZH[s.key] = s.zh; });
+
+    var TABS = [
+        { key: 'tree', name: '📖 知识目录' },
+        { key: 'mask', name: '🃏 遮罩闪卡' },
+        { key: 'cards', name: '🗂 模型卡 · 易混' },
+        { key: 'map', name: '🕸 知识图谱' },
+        { key: 'print', name: '🖨 打印' }
+    ];
+
+    var knowledgeCache = {};
+    var auxCache = null;
+    var state = {
+        tab: 'tree', subject: 'physics', chapterId: null, topicId: null,
+        expanded: {}, maskDeck: 'vocab', maskMode: 'blank',
+        cardSubject: 'all', flashKey: null, flashFlipped: false
+    };
+
+    /* ---------------- 基础工具 ---------------- */
+
+    function storeGet(key, fallback) {
+        try {
+            var raw = window.HSPCBStore && HSPCBStore.get(key);
+            return raw ? JSON.parse(raw) : fallback;
+        } catch (e) { return fallback; }
+    }
+
+    function storeSet(key, value) {
+        try { if (window.HSPCBStore) HSPCBStore.set(key, JSON.stringify(value)); } catch (e) { /* ignore */ }
+    }
+
+    function esc(s) {
+        var v = String(s == null ? '' : s);
+        if (window.CommonUtils && CommonUtils.escapeHtml) return CommonUtils.escapeHtml(v);
+        return v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function loadState() {
+        var saved = storeGet(STATE_KEY, null);
+        if (saved && typeof saved === 'object') {
+            for (var k in saved) {
+                if (Object.prototype.hasOwnProperty.call(saved, k) && saved[k] !== undefined) state[k] = saved[k];
+            }
+        }
+    }
+
+    function saveState() { storeSet(STATE_KEY, state); }
+
+    function getKnowledge(subject) {
+        if (knowledgeCache[subject]) return Promise.resolve(knowledgeCache[subject]);
+        return fetch('data/' + subject + '/knowledge.json')
+            .then(function (r) { return r.json(); })
+            .then(function (data) { knowledgeCache[subject] = data; return data; })
+            .catch(function () { return null; });
+    }
+
+    function getAux() {
+        if (auxCache) return Promise.resolve(auxCache);
+        var files = {
+            vocab: 'data/english/vocab.json',
+            formulas: 'data/math/formulas.json',
+            cards: 'data/shared/model-cards.json',
+            confusions: 'data/shared/confusions.json',
+            virtual: 'data/chinese/virtual-words.json'
+        };
+        var keys = Object.keys(files);
+        return Promise.all(keys.map(function (k) {
+            return fetch(files[k]).then(function (r) { return r.json(); }).catch(function () { return null; });
+        })).then(function (list) {
+            auxCache = {};
+            keys.forEach(function (k, i) { auxCache[k] = list[i]; });
+            return auxCache;
+        });
+    }
+
+    function topicList(data, chapterId) {
+        var out = [];
+        ((data && data.chapters) || []).forEach(function (ch) {
+            if (chapterId && ch.id !== chapterId) return;
+            (ch.topics || []).forEach(function (t) {
+                out.push({ chapter: ch, topic: t });
+            });
+        });
+        return out;
+    }
+
+    function findTopic(data, topicId) {
+        var found = null;
+        ((data && data.chapters) || []).some(function (ch) {
+            return (ch.topics || []).some(function (t) {
+                if (t.id === topicId) { found = { chapter: ch, topic: t }; return true; }
+                return false;
+            });
+        });
+        return found;
+    }
+
+    /* ---------------- 收藏 / 高亮 / 笔记 ---------------- */
+
+    function favorites() { return storeGet(FAV_KEY, []); }
+
+    function isFavorite(id) {
+        return favorites().some(function (f) { return f && f.id === id; });
+    }
+
+    function toggleFavorite(item) {
+        var list = favorites().filter(function (f) { return f && f.id !== item.id; });
+        if (!isFavorite(item.id)) list.push(item);
+        storeSet(FAV_KEY, list);
+        return isFavorite(item.id);
+    }
+
+    function highlightsFor(topicKey) {
+        var all = storeGet(HL_KEY, []);
+        return all.filter(function (h) { return h && h.topicKey === topicKey; }).map(function (h) { return h.text; });
+    }
+
+    function addHighlight(topicKey, text) {
+        var t = String(text || '').trim();
+        if (t.length < 2) return false;
+        var all = storeGet(HL_KEY, []);
+        if (all.some(function (h) { return h && h.topicKey === topicKey && h.text === t; })) return true;
+        all.push({ topicKey: topicKey, text: t, at: new Date().toISOString() });
+        if (all.length > 200) all = all.slice(-200);
+        storeSet(HL_KEY, all);
+        return true;
+    }
+
+    function notesFor(targetId) {
+        try {
+            var arr = (window.HSPCBProgress && HSPCBProgress.get('notes', [])) || [];
+            return arr.filter(function (n) { return n && n.targetId === targetId; });
+        } catch (e) { return []; }
+    }
+
+    function addNote(targetId, text) {
+        var content = String(text || '').trim();
+        if (!content) return false;
+        var note = {
+            id: 'note_' + Date.now(), targetId: targetId, subject: state.subject,
+            content: content.slice(0, 500), at: new Date().toISOString()
+        };
+        try {
+            if (window.HSPCBProgress && HSPCBProgress.append) HSPCBProgress.append('notes', note);
+            else if (window.HSPCBProgress) {
+                var arr = HSPCBProgress.get('notes', []);
+                arr.push(note);
+                HSPCBProgress.set('notes', arr);
+            } else return false;
+            return true;
+        } catch (e) { return false; }
+    }
+
+    /** 把命中的高亮片段包成 <mark>；输入输出都是已转义文本。 */
+    function markify(text, hlTexts) {
+        var out = esc(text);
+        (hlTexts || []).forEach(function (raw) {
+            var h = esc(raw);
+            if (!h) return;
+            out = out.split(h).join('<mark>' + h + '</mark>');
+        });
+        return out;
+    }
+
+    /* ---------------- 通用小组件 ---------------- */
+
+    function tabBar(active, dataAttr, items) {
+        var html = '<div data-style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;">';
+        items.forEach(function (it) {
+            html += '<button class="btn ' + (it.key === active ? 'btn-primary' : 'btn-secondary') + '" '
+                + dataAttr + '="' + esc(it.key) + '">' + esc(it.name) + '</button>';
+        });
+        return html + '</div>';
+    }
+
+    function openQuestion(id) {
+        if (!id) return;
+        var nav = document.querySelector('.nav-btn[data-subject="exam"]');
+        if (nav) nav.click();
+        else { try { showSection('exam-section'); } catch (e) { /* ignore */ } }
+        var go = function () {
+            setTimeout(function () {
+                try {
+                    if (window.examPracticeSystem && examPracticeSystem.showExamDetail) {
+                        examPracticeSystem.showExamDetail(id);
+                    }
+                } catch (e) { /* ignore */ }
+            }, 300);
+        };
+        if (window.HSPCBLazy && !HSPCBLazy.allDone()) HSPCBLazy.ensureAll().then(go);
+        else go();
+    }
+
+    function openPrint(title, bodyHtml, cssFile) {
+        var w = window.open('', '_blank');
+        if (!w) { alert('请允许弹出窗口后再打印'); return; }
+        var BASE = location.href.replace(/[^/]*$/, '');
+        w.document.write('<html><head><meta charset="utf-8"><title>' + esc(title) + '</title>'
+            + '<link rel="stylesheet" href="' + BASE + cssFile + '"></head><body>'
+            + bodyHtml + '</body></html>');
+        w.document.close();
+        setTimeout(function () { try { w.focus(); w.print(); } catch (e) { /* ignore */ } }, 300);
+    }
+
+    /* ---------------- 目录树 + 讲义 ---------------- */
+
+    function renderTree(root) {
+        getKnowledge(state.subject).then(function (data) {
+            if (!data) {
+                root.innerHTML = '<p class="hub-empty">知识库加载失败，请用本地服务器打开（npm run serve）。</p>';
+                return;
+            }
+            var chapters = data.chapters || [];
+            if (!state.chapterId && chapters.length) state.chapterId = chapters[0].id;
+            if (!state.topicId && chapters.length && chapters[0].topics && chapters[0].topics.length) {
+                state.topicId = chapters[0].topics[0].id;
+            }
+            var picked = findTopic(data, state.topicId);
+            var favList = favorites();
+
+            var html = '<div data-style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap;">';
+            html += '<aside class="hub-tree" data-style="flex:0 0 290px;min-width:250px;max-height:70vh;overflow:auto;padding-right:6px;">';
+            html += tabBar(state.subject, 'data-hub-subject', SUBJECTS.map(function (s) { return { key: s.key, name: s.zh }; }));
+            html += '<div class="hub-tree-list">';
+            chapters.forEach(function (ch) {
+                var open = state.expanded[ch.id] !== false && (state.chapterId === ch.id || state.expanded[ch.id] === true);
+                html += '<details class="hub-chapter" data-chapter="' + esc(ch.id) + '"' + (open ? ' open' : '') + '>';
+                html += '<summary data-style="cursor:pointer;font-weight:600;padding:4px 0;">' + esc(ch.name)
+                    + ' <span data-style="font-size:11px;color:#94a3b8;">(' + (ch.topics || []).length + ')</span></summary>';
+                (ch.topics || []).forEach(function (t) {
+                    var active = t.id === state.topicId;
+                    html += '<button class="hub-leaf' + (active ? ' active' : '') + '" data-topic="' + esc(t.id)
+                        + '" data-chapter="' + esc(ch.id) + '" data-style="display:block;width:100%;text-align:left;padding:5px 8px;margin:2px 0;border:none;border-radius:6px;background:' + (active ? 'var(--primary-lighter,#e0f2fe)' : 'transparent') + ';color:inherit;cursor:pointer;font-size:13px;">'
+                        + esc(t.name) + '</button>';
+                });
+                html += '</details>';
+            });
+            html += '</div>';
+            if (favList.length) {
+                html += '<div data-style="margin-top:14px;border-top:1px solid #e2e8f0;padding-top:10px;">'
+                    + '<div data-style="font-size:12px;font-weight:600;color:#475569;margin-bottom:6px;">⭐ 我的收藏（' + favList.length + '）</div>';
+                favList.slice(-8).reverse().forEach(function (f) {
+                    html += '<button class="hub-fav-jump" data-fav-subject="' + esc(f.subject || '') + '" data-fav-topic="' + esc(f.topicId || '') + '" data-style="display:block;width:100%;text-align:left;background:none;border:none;color:#2563eb;cursor:pointer;font-size:12px;padding:3px 0;">'
+                        + esc(f.title || f.id) + '</button>';
+                });
+                html += '</div>';
+            }
+            html += '</aside>';
+
+            html += '<div class="hub-lecture" data-style="flex:1;min-width:300px;">';
+            html += renderLecture(picked);
+            html += '</div></div>';
+            root.innerHTML = html;
+
+            root.querySelectorAll('[data-hub-subject]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.subject = b.getAttribute('data-hub-subject');
+                    state.chapterId = null; state.topicId = null;
+                    saveState(); renderTab();
+                });
+            });
+            root.querySelectorAll('details[data-chapter]').forEach(function (d) {
+                d.addEventListener('toggle', function () {
+                    state.expanded[d.getAttribute('data-chapter')] = d.open;
+                    saveState();
+                });
+            });
+            root.querySelectorAll('[data-topic]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.topicId = b.getAttribute('data-topic');
+                    state.chapterId = b.getAttribute('data-chapter');
+                    saveState(); renderTab();
+                });
+            });
+            root.querySelectorAll('[data-fav-jump]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.subject = b.getAttribute('data-fav-subject') || state.subject;
+                    state.topicId = b.getAttribute('data-fav-topic');
+                    state.chapterId = null;
+                    saveState(); renderTab();
+                });
+            });
+            bindLectureActions(root, picked);
+        });
+    }
+
+    function renderLecture(picked) {
+        if (!picked) return '<p class="hub-empty">请选择左侧知识点。</p>';
+        var ch = picked.chapter, t = picked.topic;
+        var key = 'kp:' + state.subject + ':' + t.id;
+        var hl = highlightsFor(key);
+        var html = '<div data-style="font-size:12px;color:#64748b;margin-bottom:8px;">'
+            + esc(SUBJECT_ZH[state.subject]) + ' / ' + esc(ch.name) + ' / <b data-style="color:#0f172a;">' + esc(t.name) + '</b></div>';
+        html += '<div data-style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px;">';
+        html += '<h3 data-style="margin:0;font-size:20px;">' + esc(t.name) + '</h3>';
+        if (t.grade) html += '<span class="hub-chip">' + esc(t.grade) + '</span>';
+        (t.tags || []).forEach(function (tg) { html += '<span class="hub-chip">' + esc(tg) + '</span>'; });
+        html += '<button class="btn ' + (isFavorite(key) ? 'btn-primary' : 'btn-secondary') + '" data-fav="' + esc(key) + '">'
+            + (isFavorite(key) ? '★ 已收藏' : '☆ 收藏') + '</button>';
+        html += '<button class="btn btn-secondary" data-hl-add="1" title="先选中正文再点此按钮">🖍 高亮选中</button>';
+        html += '</div>';
+
+        function block(title, list, kind) {
+            if (!list || !list.length) return '';
+            var s = '<div class="hub-block"><h4 data-style="margin:8px 0 6px;font-size:15px;color:#334155;">' + title + '</h4><ul data-style="margin:0;padding-left:20px;">';
+            list.forEach(function (item) {
+                s += '<li data-style="margin:4px 0;line-height:1.7;">' + markify(item, hl)
+                    + (kind === 'formula' ? '' : '') + '</li>';
+            });
+            return s + '</ul></div>';
+        }
+
+        html += block('核心要点', t.keyPoints);
+        html += block('关键公式', t.formulas, 'formula');
+        html += block('常见错误', t.commonMistakes);
+        html += block('应试提示', t.examTips);
+
+        var rel = t.relatedQuestions || [];
+        html += '<div class="hub-block"><h4 data-style="margin:10px 0 6px;font-size:15px;color:#334155;">关联真题 ×' + rel.length + '</h4>';
+        if (rel.length) {
+            html += '<div data-style="display:flex;gap:8px;flex-wrap:wrap;">';
+            rel.forEach(function (id) {
+                html += '<button class="btn btn-secondary" data-qid="' + esc(id) + '">' + esc(id) + '</button>';
+            });
+            html += '</div>';
+        } else {
+            html += '<p data-style="color:#94a3b8;font-size:13px;margin:0;">该知识点暂无自动关联题目，可在题库中按关键词检索。</p>';
+        }
+        html += '</div>';
+
+        var notes = notesFor(key);
+        html += '<div class="hub-block"><h4 data-style="margin:12px 0 6px;font-size:15px;color:#334155;">我的笔记 ×' + notes.length + '</h4>';
+        html += '<div class="hub-notes" data-style="margin-bottom:6px;">';
+        notes.forEach(function (n) {
+            html += '<div data-style="font-size:13px;color:#334155;padding:4px 0;border-bottom:1px dashed #e2e8f0;">' + esc(n.content) + '</div>';
+        });
+        html += '</div><div data-style="display:flex;gap:8px;flex-wrap:wrap;">'
+            + '<input class="hub-note-input" type="text" maxlength="200" placeholder="给这个知识点写一条笔记…" data-style="flex:1;min-width:180px;padding:6px 10px;border:1px solid #cbd5e1;border-radius:6px;">'
+            + '<button class="btn btn-secondary" data-note-add="' + esc(key) + '">保存笔记</button></div></div>';
+
+        if (hl.length) {
+            html += '<div data-style="font-size:12px;color:#64748b;margin-top:8px;">已高亮 ' + hl.length + ' 处：'
+                + hl.slice(-3).map(function (x) { return '「' + esc(x.slice(0, 12)) + '…」'; }).join(' ') + '</div>';
+        }
+        return html;
+    }
+
+    function bindLectureActions(root, picked) {
+        if (!picked) return;
+        var key = 'kp:' + state.subject + ':' + picked.topic.id;
+        var favBtn = root.querySelector('[data-fav]');
+        if (favBtn) favBtn.addEventListener('click', function () {
+            toggleFavorite({ id: key, type: 'knowledge', title: picked.topic.name, subject: state.subject, topicId: picked.topic.id, at: new Date().toISOString() });
+            renderTab();
+        });
+        var hlBtn = root.querySelector('[data-hl-add]');
+        if (hlBtn) hlBtn.addEventListener('click', function () {
+            var sel = window.getSelection ? String(window.getSelection()) : '';
+            if (!sel || sel.length < 2) { alert('请先在讲义正文中选中要记住的文字（至少 2 个字）'); return; }
+            addHighlight(key, sel);
+            renderTab();
+        });
+        root.querySelectorAll('[data-qid]').forEach(function (b) {
+            b.addEventListener('click', function () { openQuestion(b.getAttribute('data-qid')); });
+        });
+        var noteBtn = root.querySelector('[data-note-add]');
+        if (noteBtn) noteBtn.addEventListener('click', function () {
+            var input = root.querySelector('.hub-note-input');
+            if (addNote(noteBtn.getAttribute('data-note-add'), input && input.value)) {
+                if (input) input.value = '';
+                renderTab();
+            } else alert('笔记为空或保存失败');
+        });
+    }
+
+    /* ---------------- 遮罩引擎 + 闪卡 ---------------- */
+
+    function maskText(text) {
+        return String(text == null ? '' : text).replace(/[\u4e00-\u9fa5A-Za-z0-9]/g, '＿');
+    }
+
+    function deckItems(deck, data, aux) {
+        var items = [];
+        if (!aux) return items;
+        if (deck === 'vocab' && aux.vocab) {
+            (aux.vocab.words || []).forEach(function (w) {
+                items.push({
+                    key: 'vocab:' + w.word, title: w.word + ' ' + (w.phonetic || ''),
+                    body: [w.pos, w.zh].filter(Boolean).join(' '),
+                    extra: (w.example || '') + (w.exampleZh ? ' / ' + w.exampleZh : '')
+                });
+            });
+        } else if (deck === 'formulas' && aux.formulas) {
+            (aux.formulas.formulas || []).forEach(function (f) {
+                items.push({ key: 'formula:' + f.id, title: f.name, body: f.formula, extra: (f.applies || []).join('；') });
+            });
+        } else if (deck === 'virtual' && aux.virtual) {
+            (aux.virtual.words || []).forEach(function (w) {
+                items.push({
+                    key: 'vw:' + w.word, title: '虚词「' + w.word + '」',
+                    body: (w.uses || []).slice(0, 2).map(function (u) { return u.type + '：' + u.meaning; }).join('；'),
+                    extra: (w.uses || [])[0] ? (w.uses[0].example + '（' + w.uses[0].source + '）') : ''
+                });
+            });
+        } else if (deck === 'knowledge' && data) {
+            topicList(data).forEach(function (x) {
+                var r = x.topic.recite;
+                if (!r || !r.fields || !r.fields.length) return;
+                var lines = [];
+                r.fields.forEach(function (path) {
+                    var m = /^(\w+)\[(\d+)\]$/.exec(path);
+                    if (!m) return;
+                    var arr = x.topic[m[1]];
+                    if (Array.isArray(arr) && arr[Number(m[2])] != null) lines.push(arr[Number(m[2])]);
+                });
+                if (lines.length) {
+                    items.push({
+                        key: 'kp:' + state.subject + ':' + x.topic.id,
+                        title: x.topic.name + '（' + x.chapter.name + '）',
+                        body: lines.join('\n'), extra: ''
+                    });
+                }
+            });
+        }
+        return items;
+    }
+
+    function renderMask(root) {
+        Promise.all([getKnowledge(state.subject), getAux()]).then(function (res) {
+            var data = res[0], aux = res[1];
+            var decks = [
+                { key: 'knowledge', name: '知识点填空' }, { key: 'vocab', name: '英语词汇' },
+                { key: 'formulas', name: '数学公式' }, { key: 'virtual', name: '文言虚词' }
+            ];
+            var items = deckItems(state.maskDeck, data, aux);
+            var html = '<div data-style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;">';
+            html += tabBar(state.maskDeck, 'data-mask-deck', decks);
+            html += '</div>';
+            html += '<div data-style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">'
+                + '<button class="btn ' + (state.maskMode === 'blank' ? 'btn-primary' : 'btn-secondary') + '" data-mask-mode="blank">填空版</button>'
+                + '<button class="btn ' + (state.maskMode === 'answer' ? 'btn-primary' : 'btn-secondary') + '" data-mask-mode="answer">答案版</button>'
+                + '<button class="btn btn-secondary" data-flash-start="1">🃏 开始闪卡</button>'
+                + '<span data-style="font-size:12px;color:#64748b;">共 ' + items.length + ' 条 · 到期 '
+                + flashDue(items) + ' 张</span></div>';
+
+            if (state.flashKey) {
+                html += renderFlashcard(items);
+            } else if (!items.length) {
+                html += '<p class="hub-empty">当前学科暂无可遮罩条目：知识点填空仅生物学科已声明 recite 字段，'
+                    + '可切到「生物」或改用英语词汇 / 数学公式 / 文言虚词。</p>';
+            } else {
+                html += '<div class="hub-mask-grid" data-style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;">';
+                items.forEach(function (it) {
+                    html += '<div class="knowledge-card" data-style="margin:0;">';
+                    html += '<div data-style="font-weight:600;margin-bottom:6px;">' + esc(it.title) + '</div>';
+                    html += '<div data-style="font-size:14px;line-height:1.7;color:#334155;white-space:pre-wrap;">'
+                        + esc(state.maskMode === 'blank' ? maskText(it.body) : it.body) + '</div>';
+                    if (it.extra) {
+                        html += '<div data-style="font-size:12px;color:#94a3b8;margin-top:6px;">'
+                            + esc(state.maskMode === 'blank' ? maskText(it.extra) : it.extra) + '</div>';
+                    }
+                    html += '</div>';
+                });
+                html += '</div>';
+            }
+            root.innerHTML = html;
+            root.querySelectorAll('[data-mask-deck]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.maskDeck = b.getAttribute('data-mask-deck');
+                    state.flashKey = null; state.flashFlipped = false;
+                    saveState(); renderTab();
+                });
+            });
+            root.querySelectorAll('[data-mask-mode]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.maskMode = b.getAttribute('data-mask-mode');
+                    saveState(); renderTab();
+                });
+            });
+            var start = root.querySelector('[data-flash-start]');
+            if (start) start.addEventListener('click', function () {
+                var next = items.filter(function (it) { return isFlashDue(it.key); })[0] || items[0];
+                if (!next) { alert('当前没有可闪卡的条目'); return; }
+                state.flashKey = next.key; state.flashFlipped = false;
+                saveState(); renderTab();
+            });
+            bindFlash(root, items);
+        });
+    }
+
+    function flashStore() { return storeGet(FLASH_KEY, {}); }
+
+    function isFlashDue(key) {
+        var c = flashStore()[key];
+        if (!c) return true;
+        return (Number(c.due) || 0) <= Date.now();
+    }
+
+    function flashDue(items) {
+        return (items || []).filter(function (it) { return isFlashDue(it.key); }).length;
+    }
+
+    function renderFlashcard(items) {
+        var cur = null;
+        (items || []).some(function (it) { if (it.key === state.flashKey) { cur = it; return true; } return false; });
+        if (!cur) cur = (items || [])[0];
+        if (!cur) return '<p class="hub-empty">没有可闪卡条目。</p>';
+        var flipped = !!state.flashFlipped;
+        var html = '<div class="knowledge-card" data-style="max-width:620px;margin:0 auto;">';
+        html += '<div data-style="font-size:12px;color:#64748b;">闪卡 · 剩余到期 ' + flashDue(items) + ' 张</div>';
+        html += '<div data-style="font-size:18px;font-weight:600;margin:10px 0;">' + esc(cur.title) + '</div>';
+        html += '<div data-style="font-size:15px;line-height:1.8;color:#0f172a;white-space:pre-wrap;min-height:72px;">'
+            + esc(flipped ? cur.body : maskText(cur.body)) + '</div>';
+        if (flipped && cur.extra) {
+            html += '<div data-style="font-size:12px;color:#64748b;margin-top:8px;white-space:pre-wrap;">' + esc(cur.extra) + '</div>';
+        }
+        html += '<div data-style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">';
+        if (!flipped) html += '<button class="btn btn-primary" data-flash-flip="1">翻面看答案</button>';
+        if (flipped) {
+            html += '<button class="btn btn-primary" data-flash-grade="1">✓ 记住了</button>'
+                + '<button class="btn btn-secondary" data-flash-grade="0">✗ 忘了</button>';
+        }
+        html += '<button class="btn btn-secondary" data-flash-exit="1">退出闪卡</button>';
+        html += '</div></div>';
+        return html;
+    }
+
+    function bindFlash(root, items) {
+        var flip = root.querySelector('[data-flash-flip]');
+        if (flip) flip.addEventListener('click', function () { state.flashFlipped = true; saveState(); renderTab(); });
+        root.querySelectorAll('[data-flash-grade]').forEach(function (b) {
+            b.addEventListener('click', function () { gradeFlash(items, b.getAttribute('data-flash-grade') === '1'); });
+        });
+        var exit = root.querySelector('[data-flash-exit]');
+        if (exit) exit.addEventListener('click', function () { state.flashKey = null; saveState(); renderTab(); });
+    }
+
+    function gradeFlash(items, remembered) {
+        var key = state.flashKey;
+        var store = flashStore();
+        var card = store[key] || { ease: 2.5, interval: 0, due: Date.now(), reps: 0 };
+        var SR = window.HSPCBSpacedRepetition;
+        if (SR && SR.schedule) card = SR.schedule(card, remembered, Date.now());
+        else {
+            card.reps = remembered ? (card.reps || 0) + 1 : 0;
+            card.due = Date.now() + (remembered ? 86400000 : 600000);
+        }
+        store[key] = card;
+        storeSet(FLASH_KEY, store);
+        var next = items.filter(function (it) { return it.key !== key && isFlashDue(it.key); })[0]
+            || items.filter(function (it) { return it.key !== key; })[0];
+        state.flashKey = next ? next.key : null;
+        state.flashFlipped = false;
+        saveState(); renderTab();
+    }
+
+    /* ---------------- 模型卡 + 易混对照 ---------------- */
+
+    function renderCards(root) {
+        getAux().then(function (aux) {
+            var cards = (aux && aux.cards && aux.cards.cards) || [];
+            var groups = (aux && aux.confusions && aux.confusions.groups) || [];
+            var filtered = state.cardSubject === 'all' ? cards : cards.filter(function (c) { return c.subject === state.cardSubject; });
+            var html = '<div data-style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">';
+            var subs = [{ key: 'all', name: '全部' }].concat(SUBJECTS);
+            html += tabBar(state.cardSubject, 'data-card-subject', subs);
+            html += '</div>';
+            html += '<h4 data-style="margin:6px 0 8px;">题型模型卡 ×' + filtered.length + '</h4>';
+            html += '<div data-style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;">';
+            filtered.forEach(function (c) {
+                html += '<div class="knowledge-card" data-style="margin:0;">';
+                html += '<div data-style="font-size:12px;color:#64748b;">' + esc(SUBJECT_ZH[c.subject] || c.subject) + ' · 模型卡</div>';
+                html += '<div data-style="font-weight:600;font-size:16px;margin:4px 0 8px;">' + esc(c.modelName) + '</div>';
+                html += '<div data-style="font-size:13px;color:#334155;"><b>识别特征</b><ul data-style="margin:4px 0 0;padding-left:18px;">'
+                    + (c.features || []).map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul></div>';
+                html += '<button class="btn btn-secondary hub-flip" data-flip="' + esc(c.id) + '">翻面：解题套路</button>';
+                html += '<div class="hub-back" data-back="' + esc(c.id) + '" hidden>';
+                html += '<div data-style="font-size:13px;color:#334155;margin-top:8px;"><b>步骤</b><ol data-style="margin:4px 0 0;padding-left:18px;">'
+                    + (c.steps || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></div>';
+                html += '<div data-style="font-size:13px;color:#92400e;margin-top:6px;"><b>陷阱</b><ul data-style="margin:4px 0 0;padding-left:18px;">'
+                    + (c.traps || []).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></div>';
+                html += '<div data-style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">'
+                    + (c.examples || []).map(function (id) { return '<button class="btn btn-secondary" data-qid="' + esc(id) + '">' + esc(id) + '</button>'; }).join('')
+                    + '</div></div></div>';
+            });
+            html += '</div>';
+
+            html += '<h4 data-style="margin:20px 0 8px;">易混概念对照 ×' + groups.length + '</h4>';
+            var done = storeGet(CONF_KEY, {});
+            groups.forEach(function (g) {
+                html += '<details class="knowledge-card" data-style="margin-bottom:10px;">';
+                html += '<summary data-style="cursor:pointer;font-weight:600;">'
+                    + esc(g.pair[0]) + ' <span data-style="color:#94a3b8;">vs</span> ' + esc(g.pair[1])
+                    + (done[g.id] ? ' <span data-style="color:#10b981;font-size:12px;">✓ 已分清</span>' : '') + '</summary>';
+                html += '<table class="hub-conf-table" data-style="width:100%;border-collapse:collapse;margin-top:8px;font-size:13px;">';
+                html += '<thead><tr><th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">维度</th>'
+                    + '<th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">' + esc(g.pair[0]) + '</th>'
+                    + '<th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">' + esc(g.pair[1]) + '</th></tr></thead><tbody>';
+                (g.table || []).forEach(function (r) {
+                    html += '<tr><td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;color:#64748b;">' + esc(r.dim) + '</td>'
+                        + '<td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;">' + esc(r.a) + '</td>'
+                        + '<td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;">' + esc(r.b) + '</td></tr>';
+                });
+                html += '</tbody></table>';
+                html += '<div data-style="font-size:13px;color:#92400e;margin-top:6px;">💡 ' + esc(g.tip) + '</div>';
+                html += '<div data-style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">'
+                    + '<button class="btn btn-secondary" data-qid="' + esc(g.exampleQuestionId) + '">例题 ' + esc(g.exampleQuestionId) + '</button>'
+                    + '<button class="btn ' + (done[g.id] ? 'btn-primary' : 'btn-secondary') + '" data-conf-done="' + esc(g.id) + '">'
+                    + (done[g.id] ? '✓ 我分清过' : '标记「我分清过」') + '</button></div>';
+                html += '</details>';
+            });
+            root.innerHTML = html;
+
+            root.querySelectorAll('[data-card-subject]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.cardSubject = b.getAttribute('data-card-subject');
+                    saveState(); renderTab();
+                });
+            });
+            root.querySelectorAll('[data-flip]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    var back = root.querySelector('[data-back="' + b.getAttribute('data-flip') + '"]');
+                    if (!back) return;
+                    back.hidden = !back.hidden;
+                    b.textContent = back.hidden ? '翻面：解题套路' : '收起';
+                });
+            });
+            root.querySelectorAll('[data-qid]').forEach(function (b) {
+                b.addEventListener('click', function () { openQuestion(b.getAttribute('data-qid')); });
+            });
+            root.querySelectorAll('[data-conf-done]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    var id = b.getAttribute('data-conf-done');
+                    var map = storeGet(CONF_KEY, {});
+                    map[id] = !map[id];
+                    storeSet(CONF_KEY, map);
+                    renderTab();
+                });
+            });
+        });
+    }
+
+    /* ---------------- 知识图谱 ---------------- */
+
+    function masteryMap() {
+        var map = {};
+        try {
+            if (!window.HSPCBMastery) return map;
+            var sum = HSPCBMastery.summary();
+            (sum.points || []).forEach(function (p) {
+                var parts = String(p.key).split('::');
+                map[parts[1] || p.key] = p.score;
+            });
+        } catch (e) { /* ignore */ }
+        return map;
+    }
+
+    function renderMap(root) {
+        getKnowledge(state.subject).then(function (data) {
+            if (!data) { root.innerHTML = '<p class="hub-empty">知识库加载失败。</p>'; return; }
+            var chapters = data.chapters || [];
+            var scores = masteryMap();
+            var W = 640, H = 440, CX = 320, CY = 220;
+            var innerR = 92, outerR = 168;
+            var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(SUBJECT_ZH[state.subject]) + '知识图谱" data-style="width:100%;height:auto;max-height:460px;background:linear-gradient(180deg,#f8fafc,#eef6ff);border-radius:12px;">';
+            svg += '<line x1="' + CX + '" y1="' + CY + '" x2="' + CX + '" y2="' + CY + '" stroke="none"></line>';
+            var n = chapters.length || 1;
+            chapters.forEach(function (ch, i) {
+                var ang = (-Math.PI / 2) + (i * 2 * Math.PI / n);
+                var cx = CX + Math.cos(ang) * innerR;
+                var cy = CY + Math.sin(ang) * innerR;
+                svg += '<line x1="' + CX + '" y1="' + CY + '" x2="' + cx.toFixed(1) + '" y2="' + cy.toFixed(1) + '" stroke="#cbd5e1" stroke-width="1"></line>';
+                svg += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="13" fill="#e0f2fe" stroke="#7dd3fc"></circle>';
+                var lx = CX + Math.cos(ang) * (innerR + 26);
+                var ly = CY + Math.sin(ang) * (innerR + 26);
+                svg += '<text x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) + '" text-anchor="middle" font-size="10" fill="#475569">' + esc(ch.name) + '</text>';
+                var topics = ch.topics || [];
+                topics.forEach(function (t, j) {
+                    var spread = Math.min(0.42, 1.5 / Math.max(1, topics.length));
+                    var ta = ang + (j - (topics.length - 1) / 2) * spread;
+                    var tx = CX + Math.cos(ta) * outerR;
+                    var ty = CY + Math.sin(ta) * outerR;
+                    var sc = scores[t.name];
+                    var color = (sc > 0 && sc < 0.4) ? '#ef4444' : (sc >= 0.6 ? '#10b981' : '#2d5a63');
+                    svg += '<line x1="' + cx.toFixed(1) + '" y1="' + cy.toFixed(1) + '" x2="' + tx.toFixed(1) + '" y2="' + ty.toFixed(1) + '" stroke="#e2e8f0" stroke-width="0.8"></line>';
+                    svg += '<circle class="hub-node" data-map-topic="' + esc(t.id) + '" cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="4" fill="' + color + '" data-style="cursor:pointer;"><title>' + esc(t.name) + (sc ? '（掌握度 ' + Math.round(sc * 100) + '%）' : '') + '</title></circle>';
+                });
+            });
+            svg += '<circle cx="' + CX + '" cy="' + CY + '" r="28" fill="#2d5a63"></circle>';
+            svg += '<text x="' + CX + '" y="' + (CY + 4) + '" text-anchor="middle" font-size="13" fill="#fff">' + esc(SUBJECT_ZH[state.subject]) + '</text>';
+            svg += '</svg>';
+
+            var html = tabBar(state.subject, 'data-map-subject', SUBJECTS.map(function (s) { return { key: s.key, name: s.zh }; }));
+            html += svg;
+            html += '<div data-style="font-size:12px;color:#64748b;margin:8px 0 4px;">'
+                + '● 薄弱(<40%) <span data-style="color:#ef4444;">红</span> · ● 已掌握(≥60%) <span data-style="color:#10b981;">绿</span> · ● 未练/一般 <span data-style="color:#2d5a63;">蓝</span>'
+                + ' · 点击节点打开讲义</div>';
+            root.innerHTML = html;
+            root.querySelectorAll('[data-map-subject]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.subject = b.getAttribute('data-map-subject');
+                    state.topicId = null; state.chapterId = null;
+                    saveState(); renderTab();
+                });
+            });
+            root.querySelectorAll('[data-map-topic]').forEach(function (c) {
+                c.addEventListener('click', function () {
+                    state.tab = 'tree';
+                    state.topicId = c.getAttribute('data-map-topic');
+                    state.chapterId = null;
+                    saveState(); renderTab();
+                });
+            });
+        });
+    }
+
+    /* ---------------- 打印 ---------------- */
+
+    function renderPrint(root) {
+        root.innerHTML = '<div data-style="display:flex;gap:10px;flex-wrap:wrap;">'
+            + '<button class="btn btn-primary" data-print="notebook">🖨 打印错题本</button>'
+            + '<button class="btn btn-secondary" data-print="paper">🖨 打印组卷（当前学科 20 题）</button>'
+            + '</div>'
+            + '<p data-style="color:#64748b;font-size:13px;margin-top:12px;">打印样式为 A4 分页：错题本按「题目 / 我的答案 / 正确答案 / 解析」排列；'
+            + '组卷题目与答案分页，适合直接下发。</p>';
+        root.querySelector('[data-print="notebook"]').addEventListener('click', function () { printNotebook(); });
+        root.querySelector('[data-print="paper"]').addEventListener('click', function () { printPaper(state.subject); });
+    }
+
+    function printNotebook() {
+        var raw = null;
+        try { raw = (window.HSPCBStore && HSPCBStore.get('hspcb_error_notebook')) || null; } catch (e) { raw = null; }
+        var data = null;
+        try { data = raw ? JSON.parse(raw) : null; } catch (e) { data = null; }
+        var errs = (data && data.errors) || [];
+        if (!errs.length) { alert('错题本暂无内容，先去题库练习并加入错题本吧'); return; }
+        var html = '<h1>错题本</h1><p class="pn-meta">共 ' + errs.length + ' 题 · 导出时间 ' + esc(new Date().toLocaleString()) + '</p>';
+        errs.forEach(function (e, i) {
+            html += '<div class="pn-item">';
+            html += '<h2>' + (i + 1) + '. ' + esc(e.question || '') + '</h2>';
+            html += '<p class="pn-meta">学科：' + esc(SUBJECT_ZH[e.subject] || e.subject || '') + ' · 难度：' + esc(e.difficulty || '') + '</p>';
+            html += '<p>我的答案：' + esc(e.userAnswer || '（未作答）') + '</p>';
+            html += '<p>正确答案：' + esc(e.correctAnswer || '') + '</p>';
+            if (e.explanation) html += '<p class="pn-analysis">解析：' + esc(e.explanation) + '</p>';
+            html += '</div>';
+        });
+        openPrint('错题本', html, 'css/print-notebook.css');
+    }
+
+    function printPaper(subject) {
+        fetch('data/exam/' + subject + '.json').then(function (r) { return r.json(); }).then(function (bank) {
+            var qs = (bank.questions || []).slice(0, 20);
+            if (!qs.length) { alert('该学科题库为空'); return; }
+            var html = '<h1>' + esc(SUBJECT_ZH[subject]) + '练习卷</h1><p class="pn-meta">共 ' + qs.length + ' 题 · 满分 100 分 · 建议用时 45 分钟</p>';
+            qs.forEach(function (q, i) {
+                html += '<div class="pn-item"><h2>' + (i + 1) + '. ' + esc(q.question || '') + '</h2>';
+                (q.options || []).forEach(function (o, oi) {
+                    html += '<p class="pn-option">' + String.fromCharCode(65 + oi) + '. ' + esc(o) + '</p>';
+                });
+                html += '</div>';
+            });
+            html += '<div class="pn-answer-page"><h1>参考答案</h1>';
+            qs.forEach(function (q, i) {
+                html += '<p>' + (i + 1) + '. ' + esc(q.answer || '') + (q.analysis ? ' —— ' + esc(q.analysis) : '') + '</p>';
+            });
+            html += '</div>';
+            openPrint(SUBJECT_ZH[subject] + '练习卷', html, 'css/print-exam-paper.css');
+        }).catch(function () { alert('题库加载失败，请确认用本地服务器打开'); });
+    }
+
+    /* ---------------- 外壳与渲染 ---------------- */
+
+    function renderTab() {
+        var host = document.getElementById('content-hub-app');
+        if (!host) return;
+        var body = host.querySelector('[data-hub-body]');
+        if (!body) return;
+        var tab = state.tab || 'tree';
+        if (tab === 'tree') renderTree(body);
+        else if (tab === 'mask') renderMask(body);
+        else if (tab === 'cards') renderCards(body);
+        else if (tab === 'map') renderMap(body);
+        else renderPrint(body);
+        host.querySelectorAll('[data-hub-tab]').forEach(function (b) {
+            b.className = 'btn ' + (b.getAttribute('data-hub-tab') === tab ? 'btn-primary' : 'btn-secondary');
+        });
+    }
+
+    function render(initialTab) {
+        loadState();
+        if (initialTab && TABS.some(function (t) { return t.key === initialTab; })) state.tab = initialTab;
+        var host = document.getElementById('content-hub-app');
+        if (!host) return;
+        var html = '<div data-style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px;">';
+        TABS.forEach(function (t) {
+            html += '<button class="btn ' + (t.key === state.tab ? 'btn-primary' : 'btn-secondary') + '" data-hub-tab="' + t.key + '">' + t.name + '</button>';
+        });
+        html += '<button class="btn btn-secondary" data-focus-toggle="1" title="快捷键 R">🎯 专注模式</button>';
+        html += '</div>';
+        html += '<div data-hub-body="1"></div>';
+        host.innerHTML = html;
+        host.querySelectorAll('[data-hub-tab]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                state.tab = b.getAttribute('data-hub-tab');
+                state.flashKey = null; state.flashFlipped = false;
+                saveState(); renderTab();
+            });
+        });
+        var focusBtn = host.querySelector('[data-focus-toggle]');
+        if (focusBtn) focusBtn.addEventListener('click', function () { toggleFocus(); });
+        renderTab();
+    }
+
+    /* ---------------- 专注模式 ---------------- */
+
+    function toggleFocus() {
+        document.body.classList.toggle('focus-mode');
+        var on = document.body.classList.contains('focus-mode');
+        try { HSPCBStore.set('content.focusMode', on ? '1' : '0'); } catch (e) { /* ignore */ }
+        return on;
+    }
+
+    function restoreFocus() {
+        try {
+            if (HSPCBStore.get('content.focusMode') === '1') document.body.classList.add('focus-mode');
+        } catch (e) { /* ignore */ }
+    }
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key !== 'r' && e.key !== 'R') return;
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        var tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable)) return;
+        e.preventDefault();
+        toggleFocus();
+    });
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', restoreFocus);
+    } else {
+        restoreFocus();
+    }
+
+    return {
+        render: render,
+        renderTab: renderTab,
+        toggleFocus: toggleFocus,
+        printNotebook: printNotebook,
+        printPaper: printPaper
+    };
+})();
