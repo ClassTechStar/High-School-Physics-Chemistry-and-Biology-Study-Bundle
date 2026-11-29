@@ -62,3 +62,28 @@
 
 方案中工程侧 E1–E12 全部落地并通过上述验证；内容侧完成首批（C1–C6-B1）且管线、Schema、
 门禁可支撑后续批次。项目可构建（pages + APK）、可启动（npm run serve）、无阻塞性报错。
+
+## 六、v1.10.1 复测（内容批次 2）
+
+> 版本：1.10.1 · 日期：2026-11-30 · 环境同前（Windows 11 / Node 26 / Chromium / Android SDK 34）
+
+| 项 | 命令 | 结果 |
+|---|---|---|
+| 全量门禁 | `npm run verify` | ✅ 通过（19 道门禁 + 12 组单测 + 冒烟 77 项） |
+| 端到端 | `npx playwright test` | ✅ **35 passed**（58.6s，无回归） |
+| 发布期压缩 | `npm run build:pages` | ✅ JS 3,993,806 → 2,763,912 B（−30.8%）；CSS −28.2%；151 文件 |
+| 安卓打包 | `android/build-apk.sh` | ✅ HSPCB-v1.10.1-debug.apk（3.0M / versionCode 14 / minSdk 24，签名校验通过） |
+| 版本一致性 | `npm run check:version` | ✅ v1.10.1 五处一致；CACHE_NAME=hspcb-v34 |
+| 数据校验 | `npm run check:data` | ✅ PASS（0 warnings，1218 题交叉一致；知识点 210） |
+| 词汇门禁 | `npm run check:vocab` | ✅ 500 词 / 重复 0 / 4003 断言 / 0 失败 |
+| 公式门禁 | `npm run check:formulas` | ✅ 60 条 / 422 断言 / 0 失败 |
+| 卡片门禁 | `npm run check:cards` | ✅ 38 卡 + 35 组 / 589 断言 / 0 失败（109 处真题引用全命中） |
+| 覆盖扫描 | `npm run check:coverage-scan` | ✅ 1337 断言 / 0 失败（tags、grade 210/210） |
+| 内容数据单测 | `node scripts/test-content-data.mjs` | ✅ 20 passed / 0 failed |
+| 内容体检 | `npm run check:content` | ✅ 13 passed / 4 项基线内技术债 / 0 failed |
+
+- **回归**：既有 26 个 E2E 用例与内容中心 9 个用例全部保持通过；题库 1218 题未改动。
+- **边界**：`check:coverage --strict` 仍报告 81 个主题未覆盖、54 个薄弱，属内容存量基线
+  （非 verify 门禁项，方案要求逐批补题而非一次性清零）。
+- **结论**：批次 2 五项内容扩容全部达标，门禁阈值同步上调后无一回退；项目可构建、
+  可打包、可启动，无阻塞性问题。
