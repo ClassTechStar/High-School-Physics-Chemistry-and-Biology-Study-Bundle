@@ -34,7 +34,7 @@ if (!existsSync(CARDS_FILE)) {
   process.exit(1);
 }
 const cards = (JSON.parse(readFileSync(CARDS_FILE, 'utf8')).cards) || [];
-ok(cards.length >= 10, `模型卡 ${cards.length} 张 < 下限 10`);
+ok(cards.length >= 38, `模型卡 ${cards.length} 张 < 下限 38`);
 const cardIds = new Set();
 for (const c of cards) {
   const tag = c.id || '(缺 id)';
@@ -57,7 +57,7 @@ if (!existsSync(CONF_FILE)) {
   process.exit(1);
 }
 const groups = (JSON.parse(readFileSync(CONF_FILE, 'utf8')).groups) || [];
-ok(groups.length >= 10, `易混组 ${groups.length} 组 < 下限 10`);
+ok(groups.length >= 35, `易混组 ${groups.length} 组 < 下限 35`);
 const groupIds = new Set();
 for (const g of groups) {
   const tag = g.id || '(缺 id)';

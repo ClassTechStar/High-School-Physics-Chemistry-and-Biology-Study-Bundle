@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FILE = join(ROOT, '1.2', 'data', 'english', 'vocab.json');
 const SCENES = new Set(['写作', '阅读', '完形', '听力', '语法']);
-const MIN_WORDS = 50;
+const MIN_WORDS = 500;
 
 let pass = 0, fail = 0;
 const ok = (cond, msg) => { if (cond) { pass++; } else { fail++; console.error('  ✗ ' + msg); } };
