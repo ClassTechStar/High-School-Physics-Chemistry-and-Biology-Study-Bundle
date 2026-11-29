@@ -9,7 +9,16 @@
 | --- | --- | --- |
 | `1.2/data/exam/index.json` | 题库清单：总题数、六科分类、年份范围 | ~1.7 KB |
 | `1.2/data/exam/{subject}.json` | 六科分文件题库（按科懒加载） | 单科 180–220 题 |
-| `1.2/data/{subject}/knowledge.json` | 知识点树：章节 → 专题 | 单科 40–60 专题 |
+| `1.2/data/{subject}/knowledge.json` | 知识点树：章节 → 专题 | 单科 160–200 专题 |
+| `1.2/data/english/vocab.json` | 高考 3500 词汇（音标/词性/短语/例句/场景） | 3500 词 |
+| `1.2/data/math/formulas.json` | 高中数学公式（推导/适用/易错） | 120 条 |
+| `1.2/data/shared/model-cards.json` | 题型模型卡（特征/步骤/陷阱/真题） | 60 张 |
+| `1.2/data/shared/confusions.json` | 易混概念对照（维度表/提示/例题） | 60 组 |
+| `1.2/data/chinese/virtual-words.json` | 文言虚词与用法 | 18 词 / 108 用法 |
+| `1.2/data/chinese/topics.json` | 语文专题（成语/仿写/压缩/95 实词） | 4 板块 / 165 条 |
+| `1.2/data/english/sentence-patterns.json` | 英语高分句型（用法/双例句/场景） | 60 条 |
+| `1.2/data/english/listening-scenes.json` | 听力高频场景词（音标/短语/陷阱） | 8 场景 / 121 词 |
+| `1.2/data/chemistry/equations.json` | 化学方程式大全（类型/条件/现象） | 186 条 |
 | `1.2/data/cross-subject.json` | 跨学科关联 | — |
 | `1.2/data/knowledgePoints-thesaurus.json` | 考点同义词表（搜索/归因用） | — |
 | `1.2/data/schedules/*.json` | 作息表（受 `check:schedule` 校验） | — |

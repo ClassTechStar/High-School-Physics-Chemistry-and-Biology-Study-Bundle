@@ -31,6 +31,7 @@ window.HSPCBContentHub = (function () {
         { key: 'tree', name: '📖 知识目录' },
         { key: 'mask', name: '🃏 遮罩闪卡' },
         { key: 'cards', name: '🗂 模型卡 · 易混' },
+        { key: 'library', name: '📚 专题库' },
         { key: 'map', name: '🕸 知识图谱' },
         { key: 'print', name: '🖨 打印' }
     ];
@@ -40,7 +41,8 @@ window.HSPCBContentHub = (function () {
     var state = {
         tab: 'tree', subject: 'physics', chapterId: null, topicId: null,
         expanded: {}, maskDeck: 'vocab', maskMode: 'blank',
-        cardSubject: 'all', flashKey: null, flashFlipped: false
+        cardSubject: 'all', flashKey: null, flashFlipped: false,
+        libraryTab: 'chinese'
     };
 
     /* ---------------- 基础工具 ---------------- */
@@ -89,7 +91,11 @@ window.HSPCBContentHub = (function () {
             formulas: 'data/math/formulas.json',
             cards: 'data/shared/model-cards.json',
             confusions: 'data/shared/confusions.json',
-            virtual: 'data/chinese/virtual-words.json'
+            virtual: 'data/chinese/virtual-words.json',
+            chineseTopics: 'data/chinese/topics.json',
+            patterns: 'data/english/sentence-patterns.json',
+            listening: 'data/english/listening-scenes.json',
+            equations: 'data/chemistry/equations.json'
         };
         var keys = Object.keys(files);
         return Promise.all(keys.map(function (k) {
@@ -796,6 +802,152 @@ window.HSPCBContentHub = (function () {
         }).catch(function () { alert('题库加载失败，请确认用本地服务器打开'); });
     }
 
+    /* ---------------- 专题库（语文专题 / 高分句型 / 听力场景 / 化学方程式） ---------------- */
+
+    function libEmpty(name) { return '<p class="hub-empty">' + esc(name) + '数据未加载，请确认用本地服务器打开。</p>'; }
+
+    function libBind(root) {
+        root.querySelectorAll('[data-lib-tab]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                state.libraryTab = b.getAttribute('data-lib-tab');
+                saveState(); renderTab();
+            });
+        });
+    }
+
+    function renderChineseTopics(aux) {
+        var data = aux && aux.chineseTopics;
+        if (!data) return libEmpty('语文专题');
+        var html = '';
+        (data.sections || []).forEach(function (sec) {
+            html += '<h4 data-style="margin:16px 0 6px;">' + esc(sec.name) + ' ×' + ((sec.items || []).length) + '</h4>';
+            if (sec.intro) html += '<p data-style="font-size:13px;color:#64748b;margin:0 0 8px;">' + esc(sec.intro) + '</p>';
+            html += '<div data-style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;">';
+            (sec.items || []).forEach(function (it) {
+                if (it.word) {
+                    html += '<div class="knowledge-card" data-style="margin:0;">';
+                    html += '<div data-style="font-weight:600;font-size:16px;">' + esc(it.word) + '</div>';
+                    (it.meanings || []).forEach(function (m) {
+                        html += '<div data-style="font-size:13px;margin-top:6px;color:#334155;"><b>' + esc(m.zh) + '</b>';
+                        if (m.example) html += '<div data-style="color:#64748b;">例：' + esc(m.example) + (m.source ? '（' + esc(m.source) + '）' : '') + '</div>';
+                        html += '</div>';
+                    });
+                    html += '</div>';
+                } else {
+                    html += '<details class="knowledge-card" data-style="margin:0;">';
+                    html += '<summary data-style="cursor:pointer;font-weight:600;">' + esc(it.title) + '</summary>';
+                    if (it.meaning) html += '<div data-style="font-size:13px;margin-top:6px;"><b>释义</b> ' + esc(it.meaning) + '</div>';
+                    if (it.prompt) html += '<div data-style="font-size:13px;margin-top:6px;"><b>题干</b> ' + esc(it.prompt) + '</div>';
+                    if (it.wrong) html += '<div data-style="font-size:13px;margin-top:6px;color:#b91c1c;"><b>误用</b> ' + esc(it.wrong) + '</div>';
+                    if (it.right) html += '<div data-style="font-size:13px;margin-top:6px;color:#047857;"><b>正确</b> ' + esc(it.right) + '</div>';
+                    if (it.answer) html += '<div data-style="font-size:13px;margin-top:6px;"><b>参考</b> ' + esc(it.answer) + '</div>';
+                    if (it.tip) html += '<div data-style="font-size:13px;margin-top:6px;color:#92400e;">💡 ' + esc(it.tip) + '</div>';
+                    html += '</details>';
+                }
+            });
+            html += '</div>';
+        });
+        return html;
+    }
+
+    function renderPatterns(aux) {
+        var data = aux && aux.patterns;
+        if (!data) return libEmpty('高分句型');
+        var list = data.patterns || [];
+        var html = '<h4 data-style="margin:6px 0 8px;">英语高分句型 ×' + list.length + '</h4>';
+        html += '<div data-style="display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;">';
+        list.forEach(function (p) {
+            html += '<div class="knowledge-card" data-style="margin:0;">';
+            html += '<div data-style="font-size:12px;color:#64748b;">' + esc(p.scene || '写作') + '</div>';
+            html += '<div data-style="font-weight:600;font-size:15px;margin:4px 0;">' + esc(p.pattern) + '</div>';
+            html += '<div data-style="font-size:13px;color:#334155;">' + esc(p.zh) + '</div>';
+            if ((p.usage || []).length) {
+                html += '<ul data-style="margin:6px 0 0;padding-left:18px;font-size:13px;color:#475569;">'
+                    + p.usage.map(function (u) { return '<li>' + esc(u) + '</li>'; }).join('') + '</ul>';
+            }
+            (p.examples || []).forEach(function (ex) {
+                html += '<div data-style="font-size:13px;margin-top:8px;padding:8px;background:#f8fafc;border-radius:8px;">'
+                    + '<div>' + esc(ex.en) + '</div><div data-style="color:#64748b;">' + esc(ex.zh) + '</div></div>';
+            });
+            html += '</div>';
+        });
+        return html + '</div>';
+    }
+
+    function renderListening(aux) {
+        var data = aux && aux.listening;
+        if (!data) return libEmpty('听力场景');
+        var scenes = data.scenes || [];
+        var html = '<h4 data-style="margin:6px 0 8px;">听力高频场景 ×' + scenes.length + '</h4>';
+        scenes.forEach(function (sc) {
+            html += '<details class="knowledge-card" data-style="margin-bottom:10px;">';
+            html += '<summary data-style="cursor:pointer;font-weight:600;">' + esc(sc.name) + '</summary>';
+            html += '<table class="hub-conf-table" data-style="width:100%;border-collapse:collapse;margin-top:8px;font-size:13px;">';
+            html += '<thead><tr><th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">单词</th>'
+                + '<th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">音标</th>'
+                + '<th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">释义</th></tr></thead><tbody>';
+            (sc.words || []).forEach(function (w) {
+                html += '<tr><td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;">' + esc(w.word) + '</td>'
+                    + '<td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;color:#64748b;">' + esc(w.phonetic || '') + '</td>'
+                    + '<td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;">' + esc(w.zh) + '</td></tr>';
+            });
+            html += '</tbody></table>';
+            if ((sc.phrases || []).length) {
+                html += '<div data-style="font-size:13px;margin-top:8px;"><b>高频短语</b> ' + sc.phrases.map(esc).join('；') + '</div>';
+            }
+            if ((sc.traps || []).length) {
+                html += '<div data-style="font-size:13px;color:#92400e;margin-top:6px;"><b>听力陷阱</b><ul data-style="margin:4px 0 0;padding-left:18px;">'
+                    + sc.traps.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>';
+            }
+            html += '</details>';
+        });
+        return html;
+    }
+
+    function renderEquations(aux) {
+        var data = aux && aux.equations;
+        if (!data) return libEmpty('化学方程式');
+        var groups = data.groups || [];
+        var total = groups.reduce(function (a, g) { return a + ((g.equations || []).length); }, 0);
+        var html = '<h4 data-style="margin:6px 0 8px;">化学方程式 ×' + total + '</h4>';
+        groups.forEach(function (g) {
+            html += '<details class="knowledge-card" data-style="margin-bottom:10px;">';
+            html += '<summary data-style="cursor:pointer;font-weight:600;">' + esc(g.name) + '（' + ((g.equations || []).length) + '）</summary>';
+            html += '<table class="hub-conf-table" data-style="width:100%;border-collapse:collapse;margin-top:8px;font-size:13px;">';
+            html += '<thead><tr><th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">方程式</th>'
+                + '<th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">类型</th>'
+                + '<th data-style="text-align:left;padding:6px;border-bottom:1px solid #e2e8f0;">条件 / 现象</th></tr></thead><tbody>';
+            (g.equations || []).forEach(function (eq) {
+                html += '<tr><td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;">' + esc(eq.equation) + '</td>'
+                    + '<td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;">' + esc(eq.type || '') + '</td>'
+                    + '<td data-style="padding:6px;border-bottom:1px dashed #e2e8f0;color:#475569;">' + esc(eq.conditions || '')
+                    + (eq.phenomenon ? ' · ' + esc(eq.phenomenon) : '') + '</td></tr>';
+            });
+            html += '</tbody></table>';
+            html += '</details>';
+        });
+        return html;
+    }
+
+    function renderLibrary(root) {
+        getAux().then(function (aux) {
+            var libs = [
+                { key: 'chinese', name: '语文专题' },
+                { key: 'patterns', name: '高分句型' },
+                { key: 'listening', name: '听力场景' },
+                { key: 'equations', name: '化学方程式' }
+            ];
+            var tab = libs.some(function (x) { return x.key === state.libraryTab; }) ? state.libraryTab : 'chinese';
+            var html = tabBar(tab, 'data-lib-tab', libs);
+            if (tab === 'chinese') html += renderChineseTopics(aux);
+            else if (tab === 'patterns') html += renderPatterns(aux);
+            else if (tab === 'listening') html += renderListening(aux);
+            else html += renderEquations(aux);
+            root.innerHTML = html;
+            libBind(root);
+        });
+    }
+
     /* ---------------- 外壳与渲染 ---------------- */
 
     function renderTab() {
@@ -807,6 +959,7 @@ window.HSPCBContentHub = (function () {
         if (tab === 'tree') renderTree(body);
         else if (tab === 'mask') renderMask(body);
         else if (tab === 'cards') renderCards(body);
+        else if (tab === 'library') renderLibrary(body);
         else if (tab === 'map') renderMap(body);
         else renderPrint(body);
         host.querySelectorAll('[data-hub-tab]').forEach(function (b) {

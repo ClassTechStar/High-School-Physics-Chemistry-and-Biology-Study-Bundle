@@ -124,6 +124,7 @@ e2e/                      Playwright 端到端测试
 | `check:formulas` | 公式推导 ≥2 步 / id 唯一 / applies/cautions 非空 |
 | `check:cards` | 模型卡 examples 与易混例题必须命中真题 id |
 | `check:coverage-scan` | 知识点字段完整率 + 四类内容条数下限 + 三维覆盖摘要 |
+| `check:library` | 专题库四类数据 Schema 与条数（语文专题/句型/听力/方程式） |
 | `coverage`（手动） | 题库 × 知识点 × 内容条目三维报告（未覆盖/薄弱主题清单） |
 | `check:schedule` / `check:content` / `check:lint` | 作息数据 / 内容完整性 / 编码约定 |
 | `check:anchors` | 页面锚点与 manifest 消费方 |
