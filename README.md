@@ -3,8 +3,9 @@
 一个网页版的高中学习工具，覆盖物理、化学、生物、数学、语文、英语六科。
 知识点、题库、错题本、模拟考试都在一个页面里，纯静态实现，不依赖后端。
 
-> v1.9：首屏脚本约 0.45MB（工具按需加载）、字体 0.87MB；安卓更新包强制 SHA-256 校验；
-> 支持快照文件 / WebDAV 数据同步（实验）。完整发布记录见 [GitHub Releases](https://github.com/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle/releases)。
+> v1.10：新增「学习内容中心」——三级知识目录、讲义与关联真题、遮罩闪卡、题型模型卡、易混对照、六科图谱、
+> 专注阅读与 A4 打印；内容工程首批入库（词汇 100 / 公式 30 / 模型卡 18 / 易混 15 / 文言虚词 18）。
+> 完整发布记录见 [GitHub Releases](https://github.com/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle/releases)。
 
 在线版：<https://classtechstar.github.io/High-School-Physics-Chemistry-and-Biology-Study-Bundle/>
 
@@ -42,6 +43,10 @@ python -m http.server 8000     # 然后打开 http://localhost:8000
 学习仪表盘和全局搜索。做错的题会按知识点归类，方便回头补漏。
 
 ### 平台能力（右下角 ⚙️ 设置中心）
+
+- **学习内容中心**：六科三级目录树（科目→章节→知识点）+ 面包屑与位置记忆；讲义四段式、
+  关联真题直达、收藏/笔记/选中高亮；遮罩闪卡（填空/答案 + SM-2 队列）；18 张题型模型卡与
+  15 组易混对照；六科知识图谱（薄弱红标）；专注阅读模式（`R`）；错题本/组卷 A4 打印。
 
 - **通知中心**：应用内提醒（打卡、错题积压、作息时段），可按类型开关，PWA 装好后可申请系统通知。
 - **作息表**：定义每天的学习时段（支持单双周、假期覆写），驱动「当前时段」卡片和到点提醒；可在设置里可视化编辑。

@@ -44,7 +44,7 @@ e2e/                      Playwright 端到端测试
 | 层 | 数量 | 位置 | 内容 |
 |---|---|---|---|
 | 解析期（无 defer） | 4 + 8 | head 4 个；body 中部 8 个 | 样式桥、错误兜底、主题引导、图标；`common-utils`/`progress`/`csp-delegation`/`main-*`/`lazy-loader` |
-| `defer` | 21 | body 尾部 | 应用壳：存储、通知、作息、设置、更新、演示、PWA、SW 注册、掌握度统计等 |
+| `defer` | 22 | body 尾部 | 应用壳：存储、通知、作息、设置、更新、演示、PWA、SW 注册、掌握度统计、内容中心等 |
 | 按需加载 | 42 | `js/lazy-loader.js` 的 `LIST` | 各学科/工具脚本，空闲分片或首次点击时按原序注入 |
 
 规则：
@@ -64,6 +64,7 @@ e2e/                      Playwright 端到端测试
 | `HSPCBSchedule` | schedule-engine.js | 作息时段、单双周、假期覆写 |
 | `HSPCBSpacedRepetition` | spaced-repetition.js | SM-2：`initCard/schedule/isDue/dueLabel`（实现单一来源在 `modules/sm2.js`） |
 | `HSPCBMastery` | mastery-tracker.js | 掌握度与统一复习队列：`summary/queue/onReady`（公式在 `modules/mastery.js`） |
+| `HSPCBContentHub` | content-hub.js | 学习内容中心：目录树/讲义/收藏/遮罩闪卡/模型卡/易混/图谱/打印/专注模式 |
 | `HSPCBUpdate` | update-check.js | 更新链：GitHub → raw → jsDelivr（Gitee 默认关闭）、SHA-256 透传 |
 | `HSPCBNotify` | notification-center.js | 应用内通知 |
 | `HSPCBSettingsUI` | settings-center.js | 设置中心（含数据同步卡） |
@@ -84,6 +85,10 @@ e2e/                      Playwright 端到端测试
 - **存储**：所有学习数据走 `HSPCBStore`（默认 localStorage 后端），不要直接 `localStorage.setItem`（历史例外在 `check-lint` 登记白名单）。
 - **快照**：bundle 结构 `{app:'hspcb-datasync',version:1,exportedAt,store}`；`applyBundle` 支持 `merge` / `replace`。
 - **投稿**：`contrib/submissions/*.json` 经 `check:contrib` 校验后由 `scripts/merge-contrib.mjs` 合入，投稿移入 `contrib/merged/`。
+- **内容条目（v1.10）**：`data/{subject}/knowledge.json` 的 topics 扩展 `tags/grade/relatedQuestions/recite`；
+  新增 `data/english/vocab.json`、`data/math/formulas.json`、`data/shared/model-cards.json`、
+  `data/shared/confusions.json`、`data/chinese/virtual-words.json`，由 `js/content-hub.js` 按需 fetch 并渲染。
+  内容来源纪律见 `data/DATA-LICENSE` 附录（音标/推导/答案三红线）。
 
 ## 6. 事件与样式契约（CSP 决定）
 
@@ -115,7 +120,11 @@ e2e/                      Playwright 端到端测试
 | `check:theme` / `check:md3` | 令牌一致性 / MD3 迁移页 |
 | `check:csp` | 内联事件/脚本/样式清零 |
 | `check:render-safety` | 用户数据拼接 innerHTML 清零（`render-safety:ok` 可审计豁免） |
-| `coverage`（手动） | 题库 × 知识点覆盖度报告（未覆盖/薄弱主题清单） |
+| `check:vocab` | 词汇音标格式 / 例句长度 / 去重 / scene 枚举 |
+| `check:formulas` | 公式推导 ≥2 步 / id 唯一 / applies/cautions 非空 |
+| `check:cards` | 模型卡 examples 与易混例题必须命中真题 id |
+| `check:coverage-scan` | 知识点字段完整率 + 四类内容条数下限 + 三维覆盖摘要 |
+| `coverage`（手动） | 题库 × 知识点 × 内容条目三维报告（未覆盖/薄弱主题清单） |
 | `check:schedule` / `check:content` / `check:lint` | 作息数据 / 内容完整性 / 编码约定 |
 | `check:anchors` | 页面锚点与 manifest 消费方 |
 | `check:update-security` | 更新链 17 项断言（校验、常量时间、Gitee 默认关闭等） |
