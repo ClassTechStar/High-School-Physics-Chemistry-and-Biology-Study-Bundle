@@ -20,7 +20,7 @@ function ok(cond, msg) {
 
 // ---------- 英语词汇 ----------
 const vocab = read('english/vocab.json').words;
-ok(vocab.length === 1000, `词汇批次3 1000 词（实际 ${vocab.length}）`);
+ok(vocab.length === 3500, `词汇 3500 词（实际 ${vocab.length}）`);
 const words = new Set(vocab.map((w) => w.word));
 ok(words.size === vocab.length, '词汇无重复');
 ok(vocab.filter((w) => !/^\/.+\/$/.test(w.phonetic)).length === 0, '音标全部为 /.../ 形式');
@@ -28,7 +28,7 @@ ok(vocab.filter((w) => w.phrases.length < 1).length === 0, '每词至少 1 条�
 
 // ---------- 数学公式 ----------
 const formulas = read('math/formulas.json').formulas;
-ok(formulas.length === 90, `公式批次3 90 条（实际 ${formulas.length}）`);
+ok(formulas.length === 120, `公式 120 条（实际 ${formulas.length}）`);
 ok(new Set(formulas.map((f) => f.id)).size === formulas.length, '公式 id 唯一');
 ok(formulas.every((f) => f.derivation.length >= 2), '每条公式推导 ≥2 步');
 
@@ -72,10 +72,27 @@ for (const s of SUBJECTS) {
     }
   }
 }
-ok(topics === 240, `知识点 240 条（实际 ${topics}）`);
+ok(topics === 1000, `知识点 1000 条（实际 ${topics}）`);
 ok(tagged === topics && graded === topics, `tags/grade 全覆盖（${tagged}/${graded}）`);
-ok(related > 140, `关联真题覆盖 ${related} 条`);
-ok(recite >= 38, `生物遮罩声明 ${recite} 条`);
+ok(related > 800, `关联真题覆盖 ${related} 条`);
+ok(recite >= 190, `遮罩声明 ${recite} 条`);
+
+// ---------- 专题库（C6-C9） ----------
+const chineseTopics = read('chinese/topics.json');
+ok(chineseTopics.sections.length === 4, `语文专题 4 个板块（实际 ${chineseTopics.sections.length}）`);
+const chineseWords = chineseTopics.sections.reduce((a, s) => a + (s.items || []).filter((i) => i.word).length, 0);
+ok(chineseWords === 95, `文言实词 95 个（实际 ${chineseWords}）`);
+
+const patterns = read('english/sentence-patterns.json').patterns;
+ok(patterns.length === 60, `高分句型 60 条（实际 ${patterns.length}）`);
+ok(patterns.every((p) => p.examples.length >= 2), '每条句型至少 2 个例句');
+
+const scenes = read('english/listening-scenes.json').scenes;
+ok(scenes.length === 8, `听力场景 8 个（实际 ${scenes.length}）`);
+ok(scenes.every((s) => s.words.length >= 12), '每个听力场景至少 12 词');
+
+const eqs = read('chemistry/equations.json').groups.reduce((a, g) => a + g.equations.length, 0);
+ok(eqs >= 150, `化学方程式 ≥150 条（实际 ${eqs}）`);
 
 console.log(`\n内容数据单测: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

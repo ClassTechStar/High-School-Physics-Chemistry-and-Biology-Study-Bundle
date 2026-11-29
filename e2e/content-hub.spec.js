@@ -175,3 +175,28 @@ test('打印：错题本与组卷生成 A4 文档', async ({ page }) => {
   expect(paper).toContain('参考答案');
   expect(paper).toContain('print-exam-paper.css');
 });
+
+test('专题库：语文专题 / 高分句型 / 听力场景 / 化学方程式', async ({ page }) => {
+  await openHub(page);
+  await page.locator('#content-hub-app [data-hub-tab="library"]').click();
+
+  // 语文专题：四板块 + 95 实词
+  await expect(page.locator('#content-hub-app [data-lib-tab="chinese"]')).toBeVisible();
+  await expect(page.locator('#content-hub-app')).toContainText('成语');
+  await expect(page.locator('#content-hub-app')).toContainText('×95');
+
+  // 高分句型
+  await page.locator('#content-hub-app [data-lib-tab="patterns"]').click();
+  await expect(page.locator('#content-hub-app')).toContainText(/英语高分句型 ×\d+/);
+  await expect(page.locator('#content-hub-app .knowledge-card').first()).toBeVisible();
+
+  // 听力场景
+  await page.locator('#content-hub-app [data-lib-tab="listening"]').click();
+  await expect(page.locator('#content-hub-app')).toContainText('听力高频场景 ×8');
+  await expect(page.locator('#content-hub-app details.knowledge-card').first()).toBeVisible();
+
+  // 化学方程式
+  await page.locator('#content-hub-app [data-lib-tab="equations"]').click();
+  await expect(page.locator('#content-hub-app')).toContainText(/化学方程式 ×\d+/);
+  await expect(page.locator('#content-hub-app details.knowledge-card').first()).toBeVisible();
+});
