@@ -97,6 +97,27 @@ for (const subject of SUBJECTS) {
   report.totals.weak += weak.length;
 }
 
+// ---------- 内容条目（v1.10 三维覆盖：知识点 × 内容条目 × 题量） ----------
+const content = { vocab: 0, formulas: 0, cards: {}, confusions: {}, virtualWords: 0 };
+{
+  const readOpt = (p) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null);
+  const v = readOpt(join(APP, 'data', 'english', 'vocab.json'));
+  if (v && Array.isArray(v.words)) content.vocab = v.words.length;
+  const f = readOpt(join(APP, 'data', 'math', 'formulas.json'));
+  if (f && Array.isArray(f.formulas)) content.formulas = f.formulas.length;
+  const c = readOpt(join(APP, 'data', 'shared', 'model-cards.json'));
+  if (c && Array.isArray(c.cards)) {
+    c.cards.forEach((x) => { content.cards[x.subject] = (content.cards[x.subject] || 0) + 1; });
+  }
+  const g = readOpt(join(APP, 'data', 'shared', 'confusions.json'));
+  if (g && Array.isArray(g.groups)) {
+    g.groups.forEach((x) => { content.confusions[x.subject] = (content.confusions[x.subject] || 0) + 1; });
+  }
+  const w = readOpt(join(APP, 'data', 'chinese', 'virtual-words.json'));
+  if (w && Array.isArray(w.words)) content.virtualWords = w.words.length;
+}
+report.content = content;
+
 if (process.argv.includes('--json')) {
   console.log(JSON.stringify(report, null, 2));
 } else {
@@ -115,6 +136,9 @@ if (process.argv.includes('--json')) {
     if (!r.uncovered.length && !r.weak.length) console.log('  无缺口');
   }
   console.log(`\n合计：${report.totals.questions} 题 / ${report.totals.topics} 个主题，未覆盖 ${report.totals.uncovered}，薄弱 ${report.totals.weak}`);
+  console.log(`内容条目：词汇 ${content.vocab} · 公式 ${content.formulas} · 模型卡 `
+    + Object.values(content.cards).reduce((a, b) => a + b, 0) + ' · 易混对照 '
+    + Object.values(content.confusions).reduce((a, b) => a + b, 0) + ' · 文言虚词 ' + content.virtualWords);
 }
 
 if (process.argv.includes('--strict') && (report.totals.uncovered > 0 || report.totals.weak > 0)) {

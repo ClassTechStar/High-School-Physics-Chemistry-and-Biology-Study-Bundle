@@ -1,0 +1,81 @@
+#!/usr/bin/env node
+/**
+ * test-content-data.mjs — 内容数据交叉一致性单测（v1.10 E1/E12）
+ * 覆盖：词汇/公式/模型卡/易混/虚词/知识点六类数据的条数、唯一性、交叉引用。
+ * 与门禁的区别：门禁按 Schema 判红；本单测断言「量与关系」，防止批次退化。
+ */
+import { readFileSync } from 'node:fs';
+import { join, dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const APP = join(ROOT, '1.2', 'data');
+const read = (p) => JSON.parse(readFileSync(join(APP, p), 'utf8'));
+
+let pass = 0, fail = 0;
+function ok(cond, msg) {
+  if (cond) { pass++; console.log('  ✓ ' + msg); }
+  else { fail++; console.error('  ✗ ' + msg); }
+}
+
+// ---------- 英语词汇 ----------
+const vocab = read('english/vocab.json').words;
+ok(vocab.length === 100, `词汇首批 100 词（实际 ${vocab.length}）`);
+const words = new Set(vocab.map((w) => w.word));
+ok(words.size === vocab.length, '词汇无重复');
+ok(vocab.filter((w) => !/^\/.+\/$/.test(w.phonetic)).length === 0, '音标全部为 /.../ 形式');
+ok(vocab.filter((w) => w.phrases.length < 1).length === 0, '每词至少 1 条短语');
+
+// ---------- 数学公式 ----------
+const formulas = read('math/formulas.json').formulas;
+ok(formulas.length === 30, `公式首批 30 条（实际 ${formulas.length}）`);
+ok(new Set(formulas.map((f) => f.id)).size === formulas.length, '公式 id 唯一');
+ok(formulas.every((f) => f.derivation.length >= 2), '每条公式推导 ≥2 步');
+
+// ---------- 模型卡 / 易混 ----------
+const examIds = new Set();
+for (const s of ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english']) {
+  for (const q of read(`exam/${s}.json`).questions) examIds.add(q.id);
+}
+const cards = read('shared/model-cards.json').cards;
+ok(cards.length === 18, `模型卡 18 张（实际 ${cards.length}）`);
+ok(cards.every((c) => c.examples.every((id) => examIds.has(id))), '模型卡 examples 全部命中真题 id');
+const bySubject = {};
+cards.forEach((c) => { bySubject[c.subject] = (bySubject[c.subject] || 0) + 1; });
+ok(bySubject.physics === 5 && bySubject.chemistry === 5 && bySubject.biology === 4 && bySubject.math === 4,
+  '模型卡分科数量 5/5/4/4');
+
+const confusions = read('shared/confusions.json').groups;
+ok(confusions.length === 15, `易混对照 15 组（实际 ${confusions.length}）`);
+ok(confusions.every((g) => g.pair.length === 2 && g.pair[0] !== g.pair[1]), '易混 pair 均为两个不同概念');
+ok(confusions.every((g) => examIds.has(g.exampleQuestionId)), '易混例题全部命中真题 id');
+
+// ---------- 文言虚词 ----------
+const vw = read('chinese/virtual-words.json').words;
+const uses = vw.reduce((a, w) => a + w.uses.length, 0);
+ok(vw.length === 18, `18 个文言虚词（实际 ${vw.length}）`);
+ok(uses >= 108, `虚词用法 ≥108 条（实际 ${uses}）`);
+ok(vw.every((w) => w.uses.every((u) => u.example && u.source)), '每条用法均有例句与出处');
+
+// ---------- 知识点扩展 ----------
+const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
+let topics = 0, tagged = 0, graded = 0, related = 0, recite = 0;
+for (const s of SUBJECTS) {
+  const k = read(`${s}/knowledge.json`);
+  for (const ch of k.chapters) {
+    for (const t of ch.topics || []) {
+      topics++;
+      if (Array.isArray(t.tags) && t.tags.length) tagged++;
+      if (t.grade) graded++;
+      if (Array.isArray(t.relatedQuestions) && t.relatedQuestions.length) related++;
+      if (t.recite) recite++;
+    }
+  }
+}
+ok(topics === 180, `知识点 180 条（实际 ${topics}）`);
+ok(tagged === topics && graded === topics, `tags/grade 全覆盖（${tagged}/${graded}）`);
+ok(related > 80, `关联真题覆盖 ${related} 条`);
+ok(recite >= 28, `生物遮罩声明 ${recite} 条`);
+
+console.log(`\n内容数据单测: ${pass} passed, ${fail} failed`);
+process.exit(fail ? 1 : 0);
