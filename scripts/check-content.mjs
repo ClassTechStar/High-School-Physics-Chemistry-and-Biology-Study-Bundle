@@ -375,7 +375,7 @@ console.log('=== C9. meta.totalQuestions 与实际一致（文档漂移） ===')
   ok(!totalDrift || baseCount('C9-meta-mismatch') > 0,
     !totalDrift
       ? 'meta.totalQuestions 与实际题量一致'
-      : `[基线] meta.totalQuestions=${declared} 与实际 ${actual} 不符（差 ${declared - actual}）→ T1-2 去重后重算并同步 README/CHANGELOG/manifest`);
+      : `[基线] meta.totalQuestions=${declared} 与实际 ${actual} 不符（差 ${declared - actual}）→ T1-2 去重后重算并同步 README/manifest`);
   if (totalDrift) baseline(`meta.totalQuestions 声明 ${declared}，实际 ${actual}（差 ${declared - actual}）→ T1-2`);
   if (mismatchedSubjects.length) {
     baseline(`各科 total 字段与实际不符: ${mismatchedSubjects.map((s) => `${s}(声明 ${bank[s].total}/实际 ${(bank[s].questions || bank[s].exams || []).length})`).join(', ')}`);

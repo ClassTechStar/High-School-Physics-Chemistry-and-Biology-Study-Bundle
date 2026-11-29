@@ -8,9 +8,11 @@
  *   2. android/app/AndroidManifest.xml 的 android:versionName
  *   3. android/app/build.gradle.kts 的 versionName
  *   4. 以上三处的 versionCode / versionCode 两两一致
- *   5. CHANGELOG.md 含当前版本条目（改版本必须写日志）
- *   6. 1.2/sw.js CACHE_NAME 形如 hspcb-v<N>，且与文件头注释一致
+ *   5. 1.2/sw.js CACHE_NAME 形如 hspcb-v<N>，且与文件头注释一致
  *      （缓存版本是独立递增的整数线，不随语义化版本走，只锁格式与自洽）
+ * 注：v1.10 起仓库不再维护 CHANGELOG.md——发布说明统一放
+ *     .github/release-notes/<版本>.md 并随 GitHub Release 发布，历史可经
+ *     git log 与 Releases 页追溯，因此原先的「CHANGELOG 必含当前版本」断言移除。
  * 退出码：0 = 一致；1 = 存在不一致。
  */
 import { readFileSync } from 'node:fs';
@@ -57,13 +59,7 @@ if (xmlCode && gradleCode && xmlCode !== gradleCode) {
   fail(`versionCode 不一致: AndroidManifest ${xmlCode} vs build.gradle.kts ${gradleCode}`);
 }
 
-// ---------- 5. CHANGELOG 必须有当前版本条目 ----------
-const changelog = read('CHANGELOG.md');
-if (!changelog.includes(`v${version}`)) {
-  fail(`CHANGELOG.md 找不到 v${version} 条目 —— 改版本必须同步写更新日志`);
-}
-
-// ---------- 6. sw.js 缓存版本线 ----------
+// ---------- 5. sw.js 缓存版本线 ----------
 const sw = read('1.2/sw.js');
 const cacheName = (sw.match(/var CACHE_NAME = '([^']+)'/) || [])[1];
 const cacheComment = (sw.match(/\/\/ 版本: (hspcb-v\d+)/) || [])[1];
@@ -74,7 +70,7 @@ if (cacheComment && cacheName && cacheComment !== cacheName) {
   fail(`1.2/sw.js 头注释版本 "${cacheComment}" 与 CACHE_NAME "${cacheName}" 不一致`);
 }
 
-// ---------- 7. index.html data-app-version（update-check.js 的本地版本依据） ----------
+// ---------- 6. index.html data-app-version（update-check.js 的本地版本依据） ----------
 const html = read('1.2/index.html');
 const appVersion = (html.match(/data-app-version="([^"]+)"/) || [])[1];
 if (appVersion !== version) {
@@ -87,4 +83,4 @@ if (problems.length) {
   console.error('check-version: 以 package.json "version" 为准统一各处字面量后重试');
   process.exit(1);
 }
-console.log(`  ✓ 版本一致：v${version}（manifest / AndroidManifest / Gradle / CHANGELOG 对齐，CACHE_NAME=${cacheName}）`);
+console.log(`  ✓ 版本一致：v${version}（manifest / AndroidManifest / Gradle 对齐，CACHE_NAME=${cacheName}）`);

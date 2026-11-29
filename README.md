@@ -4,7 +4,7 @@
 知识点、题库、错题本、模拟考试都在一个页面里，纯静态实现，不依赖后端。
 
 > v1.9：首屏脚本约 0.45MB（工具按需加载）、字体 0.87MB；安卓更新包强制 SHA-256 校验；
-> 支持快照文件 / WebDAV 数据同步（实验）。详见 [CHANGELOG.md](CHANGELOG.md)。
+> 支持快照文件 / WebDAV 数据同步（实验）。完整发布记录见 [GitHub Releases](https://github.com/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle/releases)。
 
 在线版：<https://classtechstar.github.io/High-School-Physics-Chemistry-and-Biology-Study-Bundle/>
 
@@ -76,8 +76,7 @@ ARCHITECTURE.md             脚本分层、全局命名空间、数据流与迁�
 SECURITY.md                 威胁模型：更新链、签名、CSP、WebDAV、插件
 COMPETITION.md              参赛评审维度映射、演示脚本与答辩 Q&A
 DESIGN-MD3.md               MD3 设计规范（令牌来源、组件清单、校验规则）
-ITERATION-PLAN.md           历次迭代计划与验收记录
-CHANGELOG.md                更新日志
+.github/release-notes/      各版本发布说明（随 GitHub Release 发布）
 ```
 
 > `1.1/` 旧版（物化生三科）已移出主仓，需要时从 tag `v1.1` 取回。
