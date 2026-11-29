@@ -1,14 +1,17 @@
 {
   "subject": "english",
-  "source": "gaokao-3500-batch1",
-  "note": "首批 100 词；音标为英式 IPA",
+  "source": "gaokao-3500-batch2",
+  "note": "高考 3500 高频词 500 词（批次1 100 词 + 批次2 新增 400 词）；音标为英式 IPA",
   "words": [
     {
       "word": "ability",
       "phonetic": "/əˈbɪləti/",
       "pos": "n.",
       "zh": "能力；才能",
-      "phrases": ["the ability to do sth 做某事的能力", "have the ability to 有能力做"],
+      "phrases": [
+        "the ability to do sth 做某事的能力",
+        "have the ability to 有能力做"
+      ],
       "example": "She has the ability to solve difficult problems quickly.",
       "exampleZh": "她有迅速解决难题的能力。",
       "scene": "阅读"
@@ -18,7 +21,10 @@
       "phonetic": "/əˈtʃiːv/",
       "pos": "v.",
       "zh": "实现；达到",
-      "phrases": ["achieve one's goal 实现目标", "achieve success 取得成功"],
+      "phrases": [
+        "achieve one's goal 实现目标",
+        "achieve success 取得成功"
+      ],
       "example": "He worked hard every day to achieve his goal.",
       "exampleZh": "他每天努力，以实现自己的目标。",
       "scene": "写作"
@@ -28,7 +34,10 @@
       "phonetic": "/ədˈvɑːntɪdʒ/",
       "pos": "n.",
       "zh": "优势；好处",
-      "phrases": ["take advantage of 利用", "have an advantage over 比……有优势"],
+      "phrases": [
+        "take advantage of 利用",
+        "have an advantage over 比……有优势"
+      ],
       "example": "Living in a small town has many advantages for students.",
       "exampleZh": "住在小镇对学生来说有很多好处。",
       "scene": "写作"
@@ -38,7 +47,10 @@
       "phonetic": "/əˈfekt/",
       "pos": "v.",
       "zh": "影响；感动",
-      "phrases": ["be affected by 受……影响", "affect one's health 影响健康"],
+      "phrases": [
+        "be affected by 受……影响",
+        "affect one's health 影响健康"
+      ],
       "example": "Lack of sleep can seriously affect your memory and mood.",
       "exampleZh": "睡眠不足会严重影响你的记忆力和情绪。",
       "scene": "阅读"
@@ -48,7 +60,10 @@
       "phonetic": "/əˈfɔːd/",
       "pos": "v.",
       "zh": "负担得起；提供",
-      "phrases": ["can afford to do sth 负担得起做某事", "afford an opportunity 提供机会"],
+      "phrases": [
+        "can afford to do sth 负担得起做某事",
+        "afford an opportunity 提供机会"
+      ],
       "example": "Many families cannot afford to buy a house in the city.",
       "exampleZh": "许多家庭买不起城里的房子。",
       "scene": "完形"
@@ -58,7 +73,10 @@
       "phonetic": "/əˈtempt/",
       "pos": "v./n.",
       "zh": "尝试；企图",
-      "phrases": ["make an attempt to do sth 尝试做某事", "attempt to do sth 试图做某事"],
+      "phrases": [
+        "make an attempt to do sth 尝试做某事",
+        "attempt to do sth 试图做某事"
+      ],
       "example": "He made an attempt to explain the difficult theory again.",
       "exampleZh": "他再次尝试解释这个难懂的理论。",
       "scene": "阅读"
@@ -68,7 +86,10 @@
       "phonetic": "/bɪˈheɪv/",
       "pos": "v.",
       "zh": "表现；举止",
-      "phrases": ["behave well 表现良好", "behave oneself 守规矩"],
+      "phrases": [
+        "behave well 表现良好",
+        "behave oneself 守规矩"
+      ],
       "example": "The children behaved very well during the long journey.",
       "exampleZh": "孩子们在漫长的旅途中表现得很好。",
       "scene": "完形"
@@ -78,7 +99,10 @@
       "phonetic": "/bɪˈlɒŋ/",
       "pos": "v.",
       "zh": "属于",
-      "phrases": ["belong to 属于", "a sense of belonging 归属感"],
+      "phrases": [
+        "belong to 属于",
+        "a sense of belonging 归属感"
+      ],
       "example": "This old painting belongs to a famous museum in London.",
       "exampleZh": "这幅古老的画属于伦敦一家著名的博物馆。",
       "scene": "阅读"
@@ -88,7 +112,10 @@
       "phonetic": "/ˈbenɪfɪt/",
       "pos": "n./v.",
       "zh": "好处；有益于",
-      "phrases": ["benefit from 从……中受益", "for the benefit of 为了……的利益"],
+      "phrases": [
+        "benefit from 从……中受益",
+        "for the benefit of 为了……的利益"
+      ],
       "example": "Students benefit a lot from reading English newspapers every day.",
       "exampleZh": "学生每天读英文报纸会受益匪浅。",
       "scene": "写作"
@@ -98,7 +125,10 @@
       "phonetic": "/bleɪm/",
       "pos": "v./n.",
       "zh": "责备；责任",
-      "phrases": ["blame sb for sth 因某事责备某人", "be to blame 应受责备"],
+      "phrases": [
+        "blame sb for sth 因某事责备某人",
+        "be to blame 应受责备"
+      ],
       "example": "You should not blame others for your own mistakes.",
       "exampleZh": "你不应该为自己的错误而责备别人。",
       "scene": "完形"
@@ -108,7 +138,10 @@
       "phonetic": "/ˈsɜːtn/",
       "pos": "adj.",
       "zh": "确定的；某些",
-      "phrases": ["be certain about 对……有把握", "to a certain extent 在一定程度上"],
+      "phrases": [
+        "be certain about 对……有把握",
+        "to a certain extent 在一定程度上"
+      ],
       "example": "I am quite certain that he will pass the exam.",
       "exampleZh": "我相当确定他会通过这次考试。",
       "scene": "语法"
@@ -118,7 +151,10 @@
       "phonetic": "/ˈtʃælɪndʒ/",
       "pos": "n./v.",
       "zh": "挑战；向……挑战",
-      "phrases": ["face a challenge 面对挑战", "meet the challenge 迎接挑战"],
+      "phrases": [
+        "face a challenge 面对挑战",
+        "meet the challenge 迎接挑战"
+      ],
       "example": "Learning a foreign language is a real challenge for adults.",
       "exampleZh": "学一门外语对成年人来说是真正的挑战。",
       "scene": "写作"
@@ -128,7 +164,10 @@
       "phonetic": "/ˈkærəktə/",
       "pos": "n.",
       "zh": "性格；角色；字符",
-      "phrases": ["a strong character 坚强的性格", "the main character 主角"],
+      "phrases": [
+        "a strong character 坚强的性格",
+        "the main character 主角"
+      ],
       "example": "The main character in the novel is a young teacher.",
       "exampleZh": "这部小说的主人公是一位年轻的教师。",
       "scene": "阅读"
@@ -138,7 +177,10 @@
       "phonetic": "/kleɪm/",
       "pos": "v./n.",
       "zh": "声称；索赔",
-      "phrases": ["claim to do sth 声称做某事", "make a claim 提出索赔"],
+      "phrases": [
+        "claim to do sth 声称做某事",
+        "make a claim 提出索赔"
+      ],
       "example": "The company claims that its new product is completely safe.",
       "exampleZh": "这家公司声称它的新产品完全安全。",
       "scene": "阅读"
@@ -148,7 +190,10 @@
       "phonetic": "/ˈklaɪmət/",
       "pos": "n.",
       "zh": "气候",
-      "phrases": ["climate change 气候变化", "a mild climate 温和的气候"],
+      "phrases": [
+        "climate change 气候变化",
+        "a mild climate 温和的气候"
+      ],
       "example": "The climate in this area is warm and wet all year.",
       "exampleZh": "这个地区的气候常年温暖湿润。",
       "scene": "阅读"
@@ -158,7 +203,10 @@
       "phonetic": "/ˈkɒmən/",
       "pos": "adj.",
       "zh": "常见的；共同的",
-      "phrases": ["in common 共同的", "common sense 常识"],
+      "phrases": [
+        "in common 共同的",
+        "common sense 常识"
+      ],
       "example": "It is common for students to feel nervous before exams.",
       "exampleZh": "学生在考试前感到紧张是很常见的。",
       "scene": "完形"
@@ -168,7 +216,10 @@
       "phonetic": "/ˈkɒnfɪdənt/",
       "pos": "adj.",
       "zh": "自信的；确信的",
-      "phrases": ["be confident of 对……有信心", "a confident smile 自信的微笑"],
+      "phrases": [
+        "be confident of 对……有信心",
+        "a confident smile 自信的微笑"
+      ],
       "example": "She felt confident about the interview after much preparation.",
       "exampleZh": "经过充分准备，她对这次面试很有信心。",
       "scene": "写作"
@@ -178,7 +229,10 @@
       "phonetic": "/kənˈsɪdə/",
       "pos": "v.",
       "zh": "考虑；认为",
-      "phrases": ["consider doing sth 考虑做某事", "consider sb as 认为某人是"],
+      "phrases": [
+        "consider doing sth 考虑做某事",
+        "consider sb as 认为某人是"
+      ],
       "example": "We should consider the feelings of other people first.",
       "exampleZh": "我们应该首先考虑别人的感受。",
       "scene": "语法"
@@ -188,7 +242,10 @@
       "phonetic": "/kənˈteɪn/",
       "pos": "v.",
       "zh": "包含；容纳",
-      "phrases": ["contain a lot of sugar 含糖很多", "be contained in 包含在……中"],
+      "phrases": [
+        "contain a lot of sugar 含糖很多",
+        "be contained in 包含在……中"
+      ],
       "example": "This bottle contains about two litres of clean water.",
       "exampleZh": "这个瓶子里装了大约两升干净的水。",
       "scene": "阅读"
@@ -198,7 +255,10 @@
       "phonetic": "/kənˈtrɪbjuːt/",
       "pos": "v.",
       "zh": "贡献；促成；投稿",
-      "phrases": ["contribute to 有助于；捐献", "contribute money 捐钱"],
+      "phrases": [
+        "contribute to 有助于；捐献",
+        "contribute money 捐钱"
+      ],
       "example": "Regular exercise contributes to a healthy and happy life.",
       "exampleZh": "经常锻炼有助于健康快乐的生活。",
       "scene": "写作"
@@ -208,7 +268,10 @@
       "phonetic": "/ˈkʌrɪdʒ/",
       "pos": "n.",
       "zh": "勇气",
-      "phrases": ["have the courage to do sth 有勇气做某事", "lose courage 失去勇气"],
+      "phrases": [
+        "have the courage to do sth 有勇气做某事",
+        "lose courage 失去勇气"
+      ],
       "example": "It takes great courage to admit your own mistakes.",
       "exampleZh": "承认自己的错误需要很大的勇气。",
       "scene": "写作"
@@ -218,7 +281,10 @@
       "phonetic": "/ˈdæmɪdʒ/",
       "pos": "n./v.",
       "zh": "损害；破坏",
-      "phrases": ["do damage to 对……造成损害", "damage the environment 破坏环境"],
+      "phrases": [
+        "do damage to 对……造成损害",
+        "damage the environment 破坏环境"
+      ],
       "example": "The storm caused serious damage to the crops in the village.",
       "exampleZh": "这场暴风雨对村里的庄稼造成了严重损害。",
       "scene": "阅读"
@@ -228,7 +294,10 @@
       "phonetic": "/dɪˈmɑːnd/",
       "pos": "n./v.",
       "zh": "需求；要求",
-      "phrases": ["in demand 需求量大的", "demand that sb should do 要求某人做"],
+      "phrases": [
+        "in demand 需求量大的",
+        "demand that sb should do 要求某人做"
+      ],
       "example": "The workers demanded better pay and safer working conditions.",
       "exampleZh": "工人们要求更好的报酬和更安全的工作条件。",
       "scene": "阅读"
@@ -238,7 +307,10 @@
       "phonetic": "/dɪˈpend/",
       "pos": "v.",
       "zh": "依靠；取决于",
-      "phrases": ["depend on 依靠；取决于", "it depends 视情况而定"],
+      "phrases": [
+        "depend on 依靠；取决于",
+        "it depends 视情况而定"
+      ],
       "example": "Whether we go out depends on the weather tomorrow.",
       "exampleZh": "我们是否外出取决于明天的天气。",
       "scene": "语法"
@@ -248,7 +320,10 @@
       "phonetic": "/dɪˈskraɪb/",
       "pos": "v.",
       "zh": "描述；形容",
-      "phrases": ["describe sth as 把……描述为", "describe in detail 详细描述"],
+      "phrases": [
+        "describe sth as 把……描述为",
+        "describe in detail 详细描述"
+      ],
       "example": "Can you describe the man you saw last night?",
       "exampleZh": "你能描述一下昨晚你看到的那个人吗？",
       "scene": "听力"
@@ -258,7 +333,10 @@
       "phonetic": "/dɪˈveləp/",
       "pos": "v.",
       "zh": "发展；培养；开发",
-      "phrases": ["develop a habit 养成习惯", "develop rapidly 迅速发展"],
+      "phrases": [
+        "develop a habit 养成习惯",
+        "develop rapidly 迅速发展"
+      ],
       "example": "Reading good books helps children develop their imagination.",
       "exampleZh": "读好书有助于孩子培养想象力。",
       "scene": "写作"
@@ -268,7 +346,10 @@
       "phonetic": "/ɜːn/",
       "pos": "v.",
       "zh": "挣得；赢得",
-      "phrases": ["earn a living 谋生", "earn respect 赢得尊重"],
+      "phrases": [
+        "earn a living 谋生",
+        "earn respect 赢得尊重"
+      ],
       "example": "He earns enough money to support his whole family.",
       "exampleZh": "他挣的钱足够养活全家。",
       "scene": "听力"
@@ -278,7 +359,10 @@
       "phonetic": "/ˈefət/",
       "pos": "n.",
       "zh": "努力；气力",
-      "phrases": ["make an effort 努力", "spare no effort 不遗余力"],
+      "phrases": [
+        "make an effort 努力",
+        "spare no effort 不遗余力"
+      ],
       "example": "She made great efforts to improve her spoken English.",
       "exampleZh": "她为提高英语口语付出了很大努力。",
       "scene": "写作"
@@ -288,7 +372,10 @@
       "phonetic": "/ɪnˈkʌrɪdʒ/",
       "pos": "v.",
       "zh": "鼓励；激励",
-      "phrases": ["encourage sb to do sth 鼓励某人做某事", "be encouraged by 受到……鼓舞"],
+      "phrases": [
+        "encourage sb to do sth 鼓励某人做某事",
+        "be encouraged by 受到……鼓舞"
+      ],
       "example": "My parents always encourage me to try new things.",
       "exampleZh": "我的父母总是鼓励我尝试新事物。",
       "scene": "写作"
@@ -298,7 +385,10 @@
       "phonetic": "/ˈenədʒi/",
       "pos": "n.",
       "zh": "能量；精力；能源",
-      "phrases": ["save energy 节约能源", "full of energy 精力充沛"],
+      "phrases": [
+        "save energy 节约能源",
+        "full of energy 精力充沛"
+      ],
       "example": "Solar energy is clean and can be used almost everywhere.",
       "exampleZh": "太阳能很清洁，几乎在任何地方都能使用。",
       "scene": "阅读"
@@ -308,7 +398,10 @@
       "phonetic": "/ɪnˈvaɪrənmənt/",
       "pos": "n.",
       "zh": "环境",
-      "phrases": ["protect the environment 保护环境", "living environment 生活环境"],
+      "phrases": [
+        "protect the environment 保护环境",
+        "living environment 生活环境"
+      ],
       "example": "Everyone should do something to protect the environment.",
       "exampleZh": "每个人都应该为保护环境做点事情。",
       "scene": "写作"
@@ -318,7 +411,10 @@
       "phonetic": "/ɪˈsenʃl/",
       "pos": "adj.",
       "zh": "必要的；本质的",
-      "phrases": ["be essential to 对……必不可少", "essential skills 基本技能"],
+      "phrases": [
+        "be essential to 对……必不可少",
+        "essential skills 基本技能"
+      ],
       "example": "Good communication is essential to any successful team.",
       "exampleZh": "良好的沟通对任何成功的团队都必不可少。",
       "scene": "写作"
@@ -328,7 +424,10 @@
       "phonetic": "/ɪkˈspɪəriəns/",
       "pos": "n./v.",
       "zh": "经验；经历",
-      "phrases": ["work experience 工作经验", "experience difficulties 经历困难"],
+      "phrases": [
+        "work experience 工作经验",
+        "experience difficulties 经历困难"
+      ],
       "example": "Travelling abroad was a valuable experience for the young man.",
       "exampleZh": "出国旅行对这位年轻人来说是一次宝贵的经历。",
       "scene": "写作"
@@ -338,7 +437,10 @@
       "phonetic": "/ɪkˈspleɪn/",
       "pos": "v.",
       "zh": "解释；说明",
-      "phrases": ["explain sth to sb 向某人解释某事", "explain why 解释原因"],
+      "phrases": [
+        "explain sth to sb 向某人解释某事",
+        "explain why 解释原因"
+      ],
       "example": "The teacher explained the difficult rule to us patiently.",
       "exampleZh": "老师耐心地给我们解释这条难懂的规则。",
       "scene": "听力"
@@ -348,7 +450,10 @@
       "phonetic": "/ɪkˈspres/",
       "pos": "v./adj.",
       "zh": "表达；快速的",
-      "phrases": ["express oneself 表达自己的想法", "an express train 特快列车"],
+      "phrases": [
+        "express oneself 表达自己的想法",
+        "an express train 特快列车"
+      ],
       "example": "Many students find it hard to express their ideas clearly.",
       "exampleZh": "许多学生发现清楚地表达自己的想法很难。",
       "scene": "写作"
@@ -358,7 +463,10 @@
       "phonetic": "/feɪl/",
       "pos": "v.",
       "zh": "失败；不及格",
-      "phrases": ["fail to do sth 未能做某事", "fail the exam 考试不及格"],
+      "phrases": [
+        "fail to do sth 未能做某事",
+        "fail the exam 考试不及格"
+      ],
       "example": "He failed to finish the report before the deadline.",
       "exampleZh": "他未能在截止日期前完成报告。",
       "scene": "完形"
@@ -368,7 +476,10 @@
       "phonetic": "/fəˈmɪliə/",
       "pos": "adj.",
       "zh": "熟悉的",
-      "phrases": ["be familiar with 熟悉", "be familiar to sb 为某人所熟悉"],
+      "phrases": [
+        "be familiar with 熟悉",
+        "be familiar to sb 为某人所熟悉"
+      ],
       "example": "Most students are familiar with this famous story.",
       "exampleZh": "大多数学生都熟悉这个著名的故事。",
       "scene": "阅读"
@@ -378,7 +489,10 @@
       "phonetic": "/ˈfɪɡə/",
       "pos": "n./v.",
       "zh": "数字；人物；认为",
-      "phrases": ["figure out 弄明白", "a key figure 关键人物"],
+      "phrases": [
+        "figure out 弄明白",
+        "a key figure 关键人物"
+      ],
       "example": "I cannot figure out how this machine actually works.",
       "exampleZh": "我弄不明白这台机器到底是怎么运转的。",
       "scene": "完形"
@@ -388,7 +502,10 @@
       "phonetic": "/ˈfəʊkəs/",
       "pos": "n./v.",
       "zh": "焦点；集中",
-      "phrases": ["focus on 专注于", "the focus of attention 关注的焦点"],
+      "phrases": [
+        "focus on 专注于",
+        "the focus of attention 关注的焦点"
+      ],
       "example": "Please focus on your study instead of your phone.",
       "exampleZh": "请把注意力放在学习上，而不是手机上。",
       "scene": "完形"
@@ -398,7 +515,10 @@
       "phonetic": "/ˈfɒrən/",
       "pos": "adj.",
       "zh": "外国的；对外的",
-      "phrases": ["a foreign language 外语", "foreign trade 对外贸易"],
+      "phrases": [
+        "a foreign language 外语",
+        "foreign trade 对外贸易"
+      ],
       "example": "Learning a foreign language opens a window to another culture.",
       "exampleZh": "学一门外语打开了通向他国文化的一扇窗。",
       "scene": "写作"
@@ -408,7 +528,10 @@
       "phonetic": "/ɡeɪn/",
       "pos": "v./n.",
       "zh": "获得；增加",
-      "phrases": ["gain experience 获得经验", "gain weight 增重"],
+      "phrases": [
+        "gain experience 获得经验",
+        "gain weight 增重"
+      ],
       "example": "She gained a lot of confidence from the summer camp.",
       "exampleZh": "她从夏令营中获得了很大的信心。",
       "scene": "完形"
@@ -418,7 +541,10 @@
       "phonetic": "/ˈdʒenərəs/",
       "pos": "adj.",
       "zh": "慷慨的；大方的",
-      "phrases": ["be generous to sb 对某人慷慨", "be generous with 在……上大方"],
+      "phrases": [
+        "be generous to sb 对某人慷慨",
+        "be generous with 在……上大方"
+      ],
       "example": "My uncle is generous with his time and money.",
       "exampleZh": "我叔叔在时间和金钱上都很慷慨。",
       "scene": "阅读"
@@ -428,7 +554,10 @@
       "phonetic": "/ˈɡləʊbl/",
       "pos": "adj.",
       "zh": "全球的；全面的",
-      "phrases": ["global warming 全球变暖", "a global problem 全球性问题"],
+      "phrases": [
+        "global warming 全球变暖",
+        "a global problem 全球性问题"
+      ],
       "example": "Global warming is one of the biggest problems we face.",
       "exampleZh": "全球变暖是我们面临的重大问题之一。",
       "scene": "写作"
@@ -438,7 +567,10 @@
       "phonetic": "/ˈhændl/",
       "pos": "v./n.",
       "zh": "处理；把手",
-      "phrases": ["handle a problem 处理问题", "handle with care 小心轻放"],
+      "phrases": [
+        "handle a problem 处理问题",
+        "handle with care 小心轻放"
+      ],
       "example": "She knows how to handle pressure during important matches.",
       "exampleZh": "她知道如何在重要比赛中应对压力。",
       "scene": "完形"
@@ -448,7 +580,10 @@
       "phonetic": "/ˈhezɪteɪt/",
       "pos": "v.",
       "zh": "犹豫；迟疑",
-      "phrases": ["hesitate to do sth 犹豫做某事", "without hesitation 毫不犹豫"],
+      "phrases": [
+        "hesitate to do sth 犹豫做某事",
+        "without hesitation 毫不犹豫"
+      ],
       "example": "Do not hesitate to ask me if you need help.",
       "exampleZh": "如果你需要帮助，尽管来问我。",
       "scene": "听力"
@@ -458,7 +593,10 @@
       "phonetic": "/ˈɒnɪst/",
       "pos": "adj.",
       "zh": "诚实的；正直的",
-      "phrases": ["to be honest 说实话", "be honest with sb 对某人坦诚"],
+      "phrases": [
+        "to be honest 说实话",
+        "be honest with sb 对某人坦诚"
+      ],
       "example": "An honest answer is always better than a clever lie.",
       "exampleZh": "诚实的回答总比聪明的谎言好。",
       "scene": "写作"
@@ -468,7 +606,10 @@
       "phonetic": "/aɪˈdentɪfaɪ/",
       "pos": "v.",
       "zh": "识别；确认；认同",
-      "phrases": ["identify the cause 找出原因", "identify with 认同"],
+      "phrases": [
+        "identify the cause 找出原因",
+        "identify with 认同"
+      ],
       "example": "Police were able to identify the driver from the video.",
       "exampleZh": "警方能够从视频中确认司机的身份。",
       "scene": "阅读"
@@ -478,7 +619,10 @@
       "phonetic": "/ɪˈmiːdiət/",
       "pos": "adj.",
       "zh": "立即的；直接的",
-      "phrases": ["take immediate action 立即采取行动", "in the immediate future 在不久的将来"],
+      "phrases": [
+        "take immediate action 立即采取行动",
+        "in the immediate future 在不久的将来"
+      ],
       "example": "The injured man needed immediate help from the doctors.",
       "exampleZh": "那位受伤的男子需要医生立即帮助。",
       "scene": "阅读"
@@ -488,7 +632,10 @@
       "phonetic": "/ɪmˈpruːv/",
       "pos": "v.",
       "zh": "改善；提高",
-      "phrases": ["improve one's English 提高英语水平", "improve greatly 大大改善"],
+      "phrases": [
+        "improve one's English 提高英语水平",
+        "improve greatly 大大改善"
+      ],
       "example": "Reading aloud every morning can improve your pronunciation quickly.",
       "exampleZh": "每天早上大声朗读能很快提高你的发音。",
       "scene": "写作"
@@ -498,7 +645,10 @@
       "phonetic": "/ɪnˈkluːd/",
       "pos": "v.",
       "zh": "包括；包含",
-      "phrases": ["include sth in 把……包括在内", "the price includes 价格包括"],
+      "phrases": [
+        "include sth in 把……包括在内",
+        "the price includes 价格包括"
+      ],
       "example": "The price of the trip includes meals and hotel rooms.",
       "exampleZh": "这次旅行的价格包括餐费和酒店房间费用。",
       "scene": "阅读"
@@ -508,7 +658,10 @@
       "phonetic": "/ˈɪnfluəns/",
       "pos": "n./v.",
       "zh": "影响；感化",
-      "phrases": ["have an influence on 对……有影响", "under the influence of 在……影响下"],
+      "phrases": [
+        "have an influence on 对……有影响",
+        "under the influence of 在……影响下"
+      ],
       "example": "Teachers have a great influence on their students' future.",
       "exampleZh": "教师对学生们的未来有很大的影响。",
       "scene": "写作"
@@ -518,7 +671,10 @@
       "phonetic": "/ɪnˈsɪst/",
       "pos": "v.",
       "zh": "坚持；坚决要求",
-      "phrases": ["insist on doing sth 坚持做某事", "insist that 坚持认为"],
+      "phrases": [
+        "insist on doing sth 坚持做某事",
+        "insist that 坚持认为"
+      ],
       "example": "She insisted on paying for the meal herself.",
       "exampleZh": "她坚持自己付这顿饭钱。",
       "scene": "语法"
@@ -528,7 +684,10 @@
       "phonetic": "/ɪnˈvɒlv/",
       "pos": "v.",
       "zh": "涉及；包含；使参与",
-      "phrases": ["be involved in 参与", "involve doing sth 需要做某事"],
+      "phrases": [
+        "be involved in 参与",
+        "involve doing sth 需要做某事"
+      ],
       "example": "The new project involves working with students from other schools.",
       "exampleZh": "这个新项目需要与其他学校的学生一起工作。",
       "scene": "阅读"
@@ -538,7 +697,10 @@
       "phonetic": "/ˈdʒɜːni/",
       "pos": "n.",
       "zh": "旅程；行程",
-      "phrases": ["make a journey 旅行", "a long journey 漫长的旅程"],
+      "phrases": [
+        "make a journey 旅行",
+        "a long journey 漫长的旅程"
+      ],
       "example": "The journey to the mountain village took nearly five hours.",
       "exampleZh": "去那个山村的旅程花了将近五个小时。",
       "scene": "听力"
@@ -548,7 +710,10 @@
       "phonetic": "/dʒʌdʒ/",
       "pos": "n./v.",
       "zh": "法官；判断；评价",
-      "phrases": ["judge by 根据……判断", "judging from 从……判断"],
+      "phrases": [
+        "judge by 根据……判断",
+        "judging from 从……判断"
+      ],
       "example": "We should not judge a person by his appearance.",
       "exampleZh": "我们不应该以貌取人。",
       "scene": "写作"
@@ -558,7 +723,10 @@
       "phonetic": "/ˈnɒlɪdʒ/",
       "pos": "n.",
       "zh": "知识；了解",
-      "phrases": ["a wide knowledge of 广泛的……知识", "to my knowledge 据我所知"],
+      "phrases": [
+        "a wide knowledge of 广泛的……知识",
+        "to my knowledge 据我所知"
+      ],
       "example": "Reading widely helps us gain knowledge about the world.",
       "exampleZh": "广泛阅读帮助我们获得关于世界的知识。",
       "scene": "写作"
@@ -568,7 +736,10 @@
       "phonetic": "/læk/",
       "pos": "n./v.",
       "zh": "缺乏；缺少",
-      "phrases": ["lack of 缺乏", "for lack of 因缺乏"],
+      "phrases": [
+        "lack of 缺乏",
+        "for lack of 因缺乏"
+      ],
       "example": "The team lost the game because of a lack of practice.",
       "exampleZh": "由于缺乏训练，这支队伍输掉了比赛。",
       "scene": "阅读"
@@ -578,7 +749,10 @@
       "phonetic": "/ˈlæŋɡwɪdʒ/",
       "pos": "n.",
       "zh": "语言",
-      "phrases": ["body language 肢体语言", "a foreign language 外语"],
+      "phrases": [
+        "body language 肢体语言",
+        "a foreign language 外语"
+      ],
       "example": "Body language can tell us a lot about a person.",
       "exampleZh": "肢体语言能告诉我们很多关于一个人的信息。",
       "scene": "阅读"
@@ -588,7 +762,10 @@
       "phonetic": "/ˈlɪmɪt/",
       "pos": "n./v.",
       "zh": "限制；限度",
-      "phrases": ["limit sth to sth 把……限制在……", "speed limit 速度限制"],
+      "phrases": [
+        "limit sth to sth 把……限制在……",
+        "speed limit 速度限制"
+      ],
       "example": "Doctors advise us to limit the time we spend online.",
       "exampleZh": "医生建议我们限制上网的时间。",
       "scene": "写作"
@@ -598,7 +775,10 @@
       "phonetic": "/ˈmænɪdʒ/",
       "pos": "v.",
       "zh": "管理；设法完成",
-      "phrases": ["manage to do sth 设法做成某事", "manage a company 管理公司"],
+      "phrases": [
+        "manage to do sth 设法做成某事",
+        "manage a company 管理公司"
+      ],
       "example": "He managed to finish all his homework before dinner.",
       "exampleZh": "他设法在晚饭前完成了所有作业。",
       "scene": "完形"
@@ -608,7 +788,10 @@
       "phonetic": "/ˈmeməri/",
       "pos": "n.",
       "zh": "记忆；回忆",
-      "phrases": ["in memory of 为了纪念", "have a good memory 记忆力好"],
+      "phrases": [
+        "in memory of 为了纪念",
+        "have a good memory 记忆力好"
+      ],
       "example": "My grandmother still has a very good memory for names.",
       "exampleZh": "我奶奶对名字的记忆力仍然很好。",
       "scene": "听力"
@@ -618,7 +801,10 @@
       "phonetic": "/ˈneɡətɪv/",
       "pos": "adj.",
       "zh": "消极的；负面的；否定的",
-      "phrases": ["have a negative effect on 对……有负面影响", "negative attitude 消极态度"],
+      "phrases": [
+        "have a negative effect on 对……有负面影响",
+        "negative attitude 消极态度"
+      ],
       "example": "Too much screen time has a negative effect on children's eyes.",
       "exampleZh": "看屏幕时间过长对孩子的眼睛有负面影响。",
       "scene": "写作"
@@ -628,7 +814,10 @@
       "phonetic": "/ˈnɔːml/",
       "pos": "adj.",
       "zh": "正常的；普通的",
-      "phrases": ["return to normal 恢复正常", "normal temperature 正常温度"],
+      "phrases": [
+        "return to normal 恢复正常",
+        "normal temperature 正常温度"
+      ],
       "example": "It is normal to feel tired after such a long trip.",
       "exampleZh": "经过这么长的旅行感到疲倦是正常的。",
       "scene": "完形"
@@ -638,7 +827,10 @@
       "phonetic": "/ˈɒfə/",
       "pos": "v./n.",
       "zh": "提供；主动提出",
-      "phrases": ["offer to do sth 主动提出做某事", "offer help 提供帮助"],
+      "phrases": [
+        "offer to do sth 主动提出做某事",
+        "offer help 提供帮助"
+      ],
       "example": "The school offers free lessons to students who need them.",
       "exampleZh": "学校为需要的学生提供免费课程。",
       "scene": "听力"
@@ -648,7 +840,10 @@
       "phonetic": "/ˌɒpəˈtjuːnəti/",
       "pos": "n.",
       "zh": "机会；时机",
-      "phrases": ["have the opportunity to do sth 有机会做某事", "take the opportunity 抓住机会"],
+      "phrases": [
+        "have the opportunity to do sth 有机会做某事",
+        "take the opportunity 抓住机会"
+      ],
       "example": "The exchange programme gives students an opportunity to travel.",
       "exampleZh": "这个交流项目给学生提供了旅行的机会。",
       "scene": "写作"
@@ -658,7 +853,10 @@
       "phonetic": "/ˈpeɪʃnt/",
       "pos": "adj./n.",
       "zh": "有耐心的；病人",
-      "phrases": ["be patient with 对……有耐心", "a patient in hospital 住院病人"],
+      "phrases": [
+        "be patient with 对……有耐心",
+        "a patient in hospital 住院病人"
+      ],
       "example": "A good teacher is always patient with slow learners.",
       "exampleZh": "好老师对学得慢的学生总是很有耐心。",
       "scene": "写作"
@@ -668,7 +866,10 @@
       "phonetic": "/ˈpɒzətɪv/",
       "pos": "adj.",
       "zh": "积极的；肯定的",
-      "phrases": ["be positive about 对……抱积极态度", "a positive attitude 积极的态度"],
+      "phrases": [
+        "be positive about 对……抱积极态度",
+        "a positive attitude 积极的态度"
+      ],
       "example": "Keeping a positive attitude helps you deal with difficulties.",
       "exampleZh": "保持积极的态度有助于你应对困难。",
       "scene": "写作"
@@ -678,7 +879,10 @@
       "phonetic": "/ˈpreʃə/",
       "pos": "n.",
       "zh": "压力；压强",
-      "phrases": ["under pressure 在压力下", "put pressure on 对……施加压力"],
+      "phrases": [
+        "under pressure 在压力下",
+        "put pressure on 对……施加压力"
+      ],
       "example": "Many students feel great pressure before the college entrance exam.",
       "exampleZh": "许多学生在高考前感到巨大的压力。",
       "scene": "写作"
@@ -688,7 +892,10 @@
       "phonetic": "/prɪˈvent/",
       "pos": "v.",
       "zh": "防止；阻止",
-      "phrases": ["prevent sb from doing sth 阻止某人做某事", "prevent disease 预防疾病"],
+      "phrases": [
+        "prevent sb from doing sth 阻止某人做某事",
+        "prevent disease 预防疾病"
+      ],
       "example": "Washing your hands often can prevent many common diseases.",
       "exampleZh": "经常洗手可以预防许多常见疾病。",
       "scene": "阅读"
@@ -698,7 +905,10 @@
       "phonetic": "/ˈpɜːpəs/",
       "pos": "n.",
       "zh": "目的；意图",
-      "phrases": ["on purpose 故意地", "for the purpose of 为了……目的"],
+      "phrases": [
+        "on purpose 故意地",
+        "for the purpose of 为了……目的"
+      ],
       "example": "The purpose of the meeting is to discuss the new plan.",
       "exampleZh": "这次会议的目的是讨论新计划。",
       "scene": "阅读"
@@ -708,7 +918,10 @@
       "phonetic": "/ˈkwɒləti/",
       "pos": "n.",
       "zh": "质量；品质",
-      "phrases": ["improve the quality of 提高……的质量", "personal qualities 个人品质"],
+      "phrases": [
+        "improve the quality of 提高……的质量",
+        "personal qualities 个人品质"
+      ],
       "example": "The quality of the air in this city has improved greatly.",
       "exampleZh": "这座城市的空气质量已大大改善。",
       "scene": "写作"
@@ -718,7 +931,10 @@
       "phonetic": "/ˈkwɒntəti/",
       "pos": "n.",
       "zh": "数量；量",
-      "phrases": ["a large quantity of 大量的", "in quantity 大量地"],
+      "phrases": [
+        "a large quantity of 大量的",
+        "in quantity 大量地"
+      ],
       "example": "They bought a large quantity of paper for the office.",
       "exampleZh": "他们为办公室买了大量的纸。",
       "scene": "阅读"
@@ -728,7 +944,10 @@
       "phonetic": "/ˈriːzn/",
       "pos": "n.",
       "zh": "原因；理由；理智",
-      "phrases": ["the reason for sth 某事的原因", "for this reason 因为这个原因"],
+      "phrases": [
+        "the reason for sth 某事的原因",
+        "for this reason 因为这个原因"
+      ],
       "example": "The reason for his absence was never clearly explained.",
       "exampleZh": "他缺席的原因从未被清楚地说明。",
       "scene": "阅读"
@@ -738,7 +957,10 @@
       "phonetic": "/rɪˈsiːv/",
       "pos": "v.",
       "zh": "收到；接待",
-      "phrases": ["receive a letter 收到一封信", "receive education 接受教育"],
+      "phrases": [
+        "receive a letter 收到一封信",
+        "receive education 接受教育"
+      ],
       "example": "She received an invitation to speak at the ceremony.",
       "exampleZh": "她收到了在典礼上发言的邀请。",
       "scene": "听力"
@@ -748,7 +970,10 @@
       "phonetic": "/rɪˈlaɪ/",
       "pos": "v.",
       "zh": "依靠；依赖",
-      "phrases": ["rely on 依靠", "rely heavily on 严重依赖"],
+      "phrases": [
+        "rely on 依靠",
+        "rely heavily on 严重依赖"
+      ],
       "example": "Young children rely on their parents for almost everything.",
       "exampleZh": "小孩子几乎事事都依赖父母。",
       "scene": "写作"
@@ -758,7 +983,10 @@
       "phonetic": "/rɪˈmeɪn/",
       "pos": "v.",
       "zh": "保持；剩下；仍然",
-      "phrases": ["remain calm 保持冷静", "remain unchanged 保持不变"],
+      "phrases": [
+        "remain calm 保持冷静",
+        "remain unchanged 保持不变"
+      ],
       "example": "Please remain calm and wait for further instructions.",
       "exampleZh": "请保持冷静，等待进一步指示。",
       "scene": "完形"
@@ -768,7 +996,10 @@
       "phonetic": "/rɪˈkwaɪə/",
       "pos": "v.",
       "zh": "需要；要求",
-      "phrases": ["require sb to do sth 要求某人做某事", "be required to 被要求"],
+      "phrases": [
+        "require sb to do sth 要求某人做某事",
+        "be required to 被要求"
+      ],
       "example": "This job requires you to work on weekends sometimes.",
       "exampleZh": "这份工作要求你有时周末上班。",
       "scene": "阅读"
@@ -778,7 +1009,10 @@
       "phonetic": "/rɪˈspekt/",
       "pos": "n./v.",
       "zh": "尊重；方面",
-      "phrases": ["show respect for 对……表示尊重", "in this respect 在这方面"],
+      "phrases": [
+        "show respect for 对……表示尊重",
+        "in this respect 在这方面"
+      ],
       "example": "Students should show respect for their teachers and classmates.",
       "exampleZh": "学生应当尊重他们的老师和同学。",
       "scene": "写作"
@@ -788,7 +1022,10 @@
       "phonetic": "/rɪˈspɒnsəbl/",
       "pos": "adj.",
       "zh": "负责的；有责任的",
-      "phrases": ["be responsible for 对……负责", "a responsible decision 负责任的决定"],
+      "phrases": [
+        "be responsible for 对……负责",
+        "a responsible decision 负责任的决定"
+      ],
       "example": "Everyone is responsible for keeping the classroom clean.",
       "exampleZh": "每个人都有责任保持教室干净。",
       "scene": "写作"
@@ -798,7 +1035,10 @@
       "phonetic": "/ˈsɪəriəs/",
       "pos": "adj.",
       "zh": "严重的；严肃的；认真的",
-      "phrases": ["be serious about 对……认真", "a serious problem 严重的问题"],
+      "phrases": [
+        "be serious about 对……认真",
+        "a serious problem 严重的问题"
+      ],
       "example": "Air pollution has become a serious problem in many cities.",
       "exampleZh": "空气污染在许多城市已成为一个严重问题。",
       "scene": "写作"
@@ -808,7 +1048,10 @@
       "phonetic": "/ˈsɪmələ/",
       "pos": "adj.",
       "zh": "相似的；类似的",
-      "phrases": ["be similar to 与……相似", "in a similar way 以类似的方式"],
+      "phrases": [
+        "be similar to 与……相似",
+        "in a similar way 以类似的方式"
+      ],
       "example": "My opinion is similar to yours on this question.",
       "exampleZh": "在这个问题上我的看法与你的相似。",
       "scene": "阅读"
@@ -818,7 +1061,10 @@
       "phonetic": "/ˈsɪmpl/",
       "pos": "adj.",
       "zh": "简单的；朴素的",
-      "phrases": ["keep it simple 保持简单", "a simple question 简单的问题"],
+      "phrases": [
+        "keep it simple 保持简单",
+        "a simple question 简单的问题"
+      ],
       "example": "There is a simple solution to this common problem.",
       "exampleZh": "这个常见问题有一个简单的解决办法。",
       "scene": "完形"
@@ -828,7 +1074,10 @@
       "phonetic": "/skɪl/",
       "pos": "n.",
       "zh": "技能；技巧",
-      "phrases": ["develop a skill 培养技能", "communication skills 沟通技巧"],
+      "phrases": [
+        "develop a skill 培养技能",
+        "communication skills 沟通技巧"
+      ],
       "example": "Listening is one of the most important language skills.",
       "exampleZh": "听力是最重要的语言技能之一。",
       "scene": "写作"
@@ -838,7 +1087,10 @@
       "phonetic": "/ˈsəʊʃl/",
       "pos": "adj.",
       "zh": "社会的；社交的",
-      "phrases": ["social media 社交媒体", "social problems 社会问题"],
+      "phrases": [
+        "social media 社交媒体",
+        "social problems 社会问题"
+      ],
       "example": "Social media has changed the way young people communicate.",
       "exampleZh": "社交媒体改变了年轻人交流的方式。",
       "scene": "写作"
@@ -848,7 +1100,10 @@
       "phonetic": "/səˈluːʃn/",
       "pos": "n.",
       "zh": "解决办法；溶液",
-      "phrases": ["a solution to 解决……的办法", "find a solution 找到解决办法"],
+      "phrases": [
+        "a solution to 解决……的办法",
+        "find a solution 找到解决办法"
+      ],
       "example": "Scientists are still looking for a solution to this problem.",
       "exampleZh": "科学家们仍在寻找这个问题的解决办法。",
       "scene": "阅读"
@@ -858,7 +1113,10 @@
       "phonetic": "/ˈstændəd/",
       "pos": "n./adj.",
       "zh": "标准；标准的",
-      "phrases": ["living standards 生活水平", "meet the standard 达到标准"],
+      "phrases": [
+        "living standards 生活水平",
+        "meet the standard 达到标准"
+      ],
       "example": "The hotel rooms are clean and of a high standard.",
       "exampleZh": "酒店房间干净，标准很高。",
       "scene": "阅读"
@@ -868,7 +1126,10 @@
       "phonetic": "/səkˈsiːd/",
       "pos": "v.",
       "zh": "成功；接替",
-      "phrases": ["succeed in doing sth 成功做某事", "succeed sb as 接替某人"],
+      "phrases": [
+        "succeed in doing sth 成功做某事",
+        "succeed sb as 接替某人"
+      ],
       "example": "She succeeded in persuading her parents to support her plan.",
       "exampleZh": "她成功地说服父母支持她的计划。",
       "scene": "写作"
@@ -878,7 +1139,10 @@
       "phonetic": "/səˈdʒest/",
       "pos": "v.",
       "zh": "建议；表明；暗示",
-      "phrases": ["suggest doing sth 建议做某事", "suggest that 建议；表明"],
+      "phrases": [
+        "suggest doing sth 建议做某事",
+        "suggest that 建议；表明"
+      ],
       "example": "The doctor suggested taking more exercise and eating less meat.",
       "exampleZh": "医生建议多锻炼，少吃肉。",
       "scene": "语法"
@@ -888,7 +1152,10 @@
       "phonetic": "/səˈpɔːt/",
       "pos": "v./n.",
       "zh": "支持；支撑；养活",
-      "phrases": ["support sb in sth 在某事上支持某人", "in support of 支持"],
+      "phrases": [
+        "support sb in sth 在某事上支持某人",
+        "in support of 支持"
+      ],
       "example": "My parents always support me in everything I do.",
       "exampleZh": "我父母总是支持我做的每一件事。",
       "scene": "写作"
@@ -898,7 +1165,10 @@
       "phonetic": "/tɑːsk/",
       "pos": "n.",
       "zh": "任务；工作",
-      "phrases": ["complete a task 完成任务", "a difficult task 艰巨的任务"],
+      "phrases": [
+        "complete a task 完成任务",
+        "a difficult task 艰巨的任务"
+      ],
       "example": "Finishing the report in one day is a difficult task.",
       "exampleZh": "一天之内完成这份报告是一项艰巨的任务。",
       "scene": "阅读"
@@ -908,7 +1178,10 @@
       "phonetic": "/tekˈnɒlədʒi/",
       "pos": "n.",
       "zh": "技术；工艺",
-      "phrases": ["modern technology 现代技术", "information technology 信息技术"],
+      "phrases": [
+        "modern technology 现代技术",
+        "information technology 信息技术"
+      ],
       "example": "Modern technology has made our daily life much easier.",
       "exampleZh": "现代技术使我们的日常生活方便了许多。",
       "scene": "写作"
@@ -918,7 +1191,10 @@
       "phonetic": "/trəˈdɪʃn/",
       "pos": "n.",
       "zh": "传统；惯例",
-      "phrases": ["keep a tradition 保持传统", "by tradition 按照传统"],
+      "phrases": [
+        "keep a tradition 保持传统",
+        "by tradition 按照传统"
+      ],
       "example": "Eating dumplings at Spring Festival is a Chinese tradition.",
       "exampleZh": "春节吃饺子是中国的传统。",
       "scene": "阅读"
@@ -928,7 +1204,10 @@
       "phonetic": "/ˌʌndəˈstænd/",
       "pos": "v.",
       "zh": "理解；明白",
-      "phrases": ["understand each other 相互理解", "make oneself understood 使别人理解自己"],
+      "phrases": [
+        "understand each other 相互理解",
+        "make oneself understood 使别人理解自己"
+      ],
       "example": "It is not easy to understand another person's feelings.",
       "exampleZh": "理解另一个人的感受并不容易。",
       "scene": "听力"
@@ -938,7 +1217,10 @@
       "phonetic": "/juˈniːk/",
       "pos": "adj.",
       "zh": "独特的；唯一的",
-      "phrases": ["be unique to 为……所独有", "a unique style 独特的风格"],
+      "phrases": [
+        "be unique to 为……所独有",
+        "a unique style 独特的风格"
+      ],
       "example": "Every student has a unique way of learning new words.",
       "exampleZh": "每个学生都有学习新单词的独特方法。",
       "scene": "写作"
@@ -948,7 +1230,10 @@
       "phonetic": "/ˈjuːsfl/",
       "pos": "adj.",
       "zh": "有用的；有益的",
-      "phrases": ["be useful for 对……有用", "useful information 有用的信息"],
+      "phrases": [
+        "be useful for 对……有用",
+        "useful information 有用的信息"
+      ],
       "example": "The internet provides a lot of useful information for students.",
       "exampleZh": "互联网为学生提供了许多有用的信息。",
       "scene": "阅读"
@@ -958,7 +1243,10 @@
       "phonetic": "/ˈvæljuː/",
       "pos": "n./v.",
       "zh": "价值；重视",
-      "phrases": ["of great value 很有价值", "value sth highly 高度重视某物"],
+      "phrases": [
+        "of great value 很有价值",
+        "value sth highly 高度重视某物"
+      ],
       "example": "We should value the time we spend with our family.",
       "exampleZh": "我们应该珍惜与家人共度的时光。",
       "scene": "写作"
@@ -968,7 +1256,10 @@
       "phonetic": "/ˈveəriəs/",
       "pos": "adj.",
       "zh": "各种各样的",
-      "phrases": ["various kinds of 各种各样的", "for various reasons 由于各种原因"],
+      "phrases": [
+        "various kinds of 各种各样的",
+        "for various reasons 由于各种原因"
+      ],
       "example": "Students can choose from various kinds of school clubs.",
       "exampleZh": "学生们可以从各种学校社团中做选择。",
       "scene": "阅读"
@@ -978,7 +1269,10 @@
       "phonetic": "/vjuː/",
       "pos": "n./v.",
       "zh": "观点；景色；看待",
-      "phrases": ["in my view 在我看来", "view sth as 把……看作"],
+      "phrases": [
+        "in my view 在我看来",
+        "view sth as 把……看作"
+      ],
       "example": "In my view, reading is the best way to relax.",
       "exampleZh": "在我看来，阅读是最好的放松方式。",
       "scene": "写作"
@@ -988,7 +1282,10 @@
       "phonetic": "/welθ/",
       "pos": "n.",
       "zh": "财富；大量",
-      "phrases": ["a wealth of 大量的", "national wealth 国家财富"],
+      "phrases": [
+        "a wealth of 大量的",
+        "national wealth 国家财富"
+      ],
       "example": "Health is more important than any kind of wealth.",
       "exampleZh": "健康比任何形式的财富都重要。",
       "scene": "写作"
@@ -998,10 +1295,5213 @@
       "phonetic": "/waɪz/",
       "pos": "adj.",
       "zh": "明智的；聪明的",
-      "phrases": ["it is wise to do sth 做某事是明智的", "a wise decision 明智的决定"],
+      "phrases": [
+        "it is wise to do sth 做某事是明智的",
+        "a wise decision 明智的决定"
+      ],
       "example": "It is wise to save some money for the future.",
       "exampleZh": "为将来存些钱是明智的。",
       "scene": "写作"
+    },
+    {
+      "word": "abandon",
+      "phonetic": "/əˈbændən/",
+      "pos": "v.",
+      "zh": "放弃；抛弃",
+      "phrases": [
+        "abandon a plan 放弃计划",
+        "abandon oneself to 沉溺于"
+      ],
+      "example": "The villagers were forced to abandon their homes before the flood.",
+      "exampleZh": "洪水来临前，村民们被迫放弃了家园。",
+      "scene": "写作"
+    },
+    {
+      "word": "absorb",
+      "phonetic": "/əbˈzɔːb/",
+      "pos": "v.",
+      "zh": "吸收；吸引",
+      "phrases": [
+        "absorb water 吸收水分",
+        "be absorbed in 全神贯注于"
+      ],
+      "example": "Plants absorb water and minerals through their roots.",
+      "exampleZh": "植物通过根部吸收水分和矿物质。",
+      "scene": "阅读"
+    },
+    {
+      "word": "accept",
+      "phonetic": "/əkˈsept/",
+      "pos": "v.",
+      "zh": "接受；认可",
+      "phrases": [
+        "accept an offer 接受提议",
+        "accept sb as 承认某人是"
+      ],
+      "example": "She accepted the job offer without asking about the salary.",
+      "exampleZh": "她没问薪水就接受了这份工作。",
+      "scene": "完形"
+    },
+    {
+      "word": "access",
+      "phonetic": "/ˈækses/",
+      "pos": "n./v.",
+      "zh": "通道；使用权；访问",
+      "phrases": [
+        "have access to 有机会使用",
+        "access the internet 上网"
+      ],
+      "example": "Students can access the library database from any computer on campus.",
+      "exampleZh": "学生可以从校园内任何一台电脑访问图书馆数据库。",
+      "scene": "听力"
+    },
+    {
+      "word": "accident",
+      "phonetic": "/ˈæksɪdənt/",
+      "pos": "n.",
+      "zh": "事故；意外",
+      "phrases": [
+        "by accident 偶然地",
+        "a traffic accident 交通事故"
+      ],
+      "example": "The accident happened at the corner of the busy street.",
+      "exampleZh": "这起事故发生在繁忙街道的拐角处。",
+      "scene": "语法"
+    },
+    {
+      "word": "accompany",
+      "phonetic": "/əˈkʌmpəni/",
+      "pos": "v.",
+      "zh": "陪伴；伴随",
+      "phrases": [
+        "accompany sb to 陪某人去",
+        "be accompanied by 由……陪同"
+      ],
+      "example": "Her mother accompanied her to the hospital that cold morning.",
+      "exampleZh": "那个寒冷的早晨，她母亲陪她去了医院。",
+      "scene": "写作"
+    },
+    {
+      "word": "account",
+      "phonetic": "/əˈkaʊnt/",
+      "pos": "n.",
+      "zh": "描述；账户",
+      "phrases": [
+        "account for 解释；占",
+        "take sth into account 把……考虑在内"
+      ],
+      "example": "He gave a detailed account of what happened that night.",
+      "exampleZh": "他详细描述了那天晚上发生的事情。",
+      "scene": "阅读"
+    },
+    {
+      "word": "accurate",
+      "phonetic": "/ˈækjərət/",
+      "pos": "adj.",
+      "zh": "准确的；精确的",
+      "phrases": [
+        "accurate information 准确的信息",
+        "be accurate at 在……方面精确"
+      ],
+      "example": "The weather report was not accurate about the heavy rain.",
+      "exampleZh": "天气预报对这场大雨的预报并不准确。",
+      "scene": "完形"
+    },
+    {
+      "word": "active",
+      "phonetic": "/ˈæktɪv/",
+      "pos": "adj.",
+      "zh": "积极的；活跃的",
+      "phrases": [
+        "take an active part in 积极参加",
+        "be active in 活跃于"
+      ],
+      "example": "My grandfather stays active by walking five kilometres every morning.",
+      "exampleZh": "我爷爷每天早晨走五公里，保持活跃。",
+      "scene": "听力"
+    },
+    {
+      "word": "adapt",
+      "phonetic": "/əˈdæpt/",
+      "pos": "v.",
+      "zh": "适应；改编",
+      "phrases": [
+        "adapt to 适应",
+        "be adapted from 改编自"
+      ],
+      "example": "It took him a whole month to adapt to the new school.",
+      "exampleZh": "他花了整整一个月才适应新学校。",
+      "scene": "语法"
+    },
+    {
+      "word": "addition",
+      "phonetic": "/əˈdɪʃn/",
+      "pos": "n.",
+      "zh": "增加；加法",
+      "phrases": [
+        "in addition 此外",
+        "in addition to 除……之外"
+      ],
+      "example": "In addition to English, she is learning French and Japanese.",
+      "exampleZh": "除了英语，她还在学法语和日语。",
+      "scene": "写作"
+    },
+    {
+      "word": "address",
+      "phonetic": "/əˈdres/",
+      "pos": "n./v.",
+      "zh": "地址；演讲；处理",
+      "phrases": [
+        "address a meeting 在会上讲话",
+        "home address 家庭住址"
+      ],
+      "example": "The headmaster addressed the whole school at the opening ceremony.",
+      "exampleZh": "校长在开学典礼上向全校师生讲话。",
+      "scene": "阅读"
+    },
+    {
+      "word": "adjust",
+      "phonetic": "/əˈdʒʌst/",
+      "pos": "v.",
+      "zh": "调整；适应",
+      "phrases": [
+        "adjust to 适应",
+        "adjust the seat 调整座椅"
+      ],
+      "example": "You may need to adjust the seat before you start driving.",
+      "exampleZh": "开车前你可能需要调整座椅。",
+      "scene": "完形"
+    },
+    {
+      "word": "admire",
+      "phonetic": "/ədˈmaɪə/",
+      "pos": "v.",
+      "zh": "钦佩；欣赏",
+      "phrases": [
+        "admire sb for sth 因某事钦佩某人",
+        "admire the view 欣赏风景"
+      ],
+      "example": "I really admire the way she handles difficult situations calmly.",
+      "exampleZh": "我很钦佩她冷静处理困难局面的方式。",
+      "scene": "听力"
+    },
+    {
+      "word": "admit",
+      "phonetic": "/ədˈmɪt/",
+      "pos": "v.",
+      "zh": "承认；准许进入",
+      "phrases": [
+        "admit doing sth 承认做过某事",
+        "be admitted to 被录取到"
+      ],
+      "example": "He finally admitted that he had made a serious mistake.",
+      "exampleZh": "他终于承认自己犯了一个严重的错误。",
+      "scene": "语法"
+    },
+    {
+      "word": "adopt",
+      "phonetic": "/əˈdɒpt/",
+      "pos": "v.",
+      "zh": "采用；收养",
+      "phrases": [
+        "adopt a suggestion 采纳建议",
+        "adopt a child 收养孩子"
+      ],
+      "example": "The government decided to adopt stricter rules on air pollution.",
+      "exampleZh": "政府决定对空气污染采取更严格的规定。",
+      "scene": "写作"
+    },
+    {
+      "word": "advance",
+      "phonetic": "/ədˈvɑːns/",
+      "pos": "n./v.",
+      "zh": "进步；前进；预先的",
+      "phrases": [
+        "in advance 提前",
+        "make great advances 取得巨大进步"
+      ],
+      "example": "Medical science has advanced greatly over the past fifty years.",
+      "exampleZh": "过去五十年里，医学取得了巨大进步。",
+      "scene": "阅读"
+    },
+    {
+      "word": "adventure",
+      "phonetic": "/ədˈventʃə/",
+      "pos": "n.",
+      "zh": "冒险；奇遇",
+      "phrases": [
+        "a sense of adventure 冒险精神",
+        "go on an adventure 去探险"
+      ],
+      "example": "Their trip across the desert turned into a dangerous adventure.",
+      "exampleZh": "他们穿越沙漠的旅行变成了一场危险的冒险。",
+      "scene": "完形"
+    },
+    {
+      "word": "advertise",
+      "phonetic": "/ˈædvətaɪz/",
+      "pos": "v.",
+      "zh": "做广告；宣传",
+      "phrases": [
+        "advertise for 登广告招聘",
+        "advertise a product 为产品做广告"
+      ],
+      "example": "The company advertises its new phones on television every evening.",
+      "exampleZh": "这家公司每天晚上在电视上为新手机做广告。",
+      "scene": "听力"
+    },
+    {
+      "word": "advise",
+      "phonetic": "/ədˈvaɪz/",
+      "pos": "v.",
+      "zh": "建议；劝告",
+      "phrases": [
+        "advise sb to do sth 建议某人做某事",
+        "advise doing sth 建议做某事"
+      ],
+      "example": "The doctor advised him to give up smoking immediately.",
+      "exampleZh": "医生建议他立即戒烟。",
+      "scene": "语法"
+    },
+    {
+      "word": "agree",
+      "phonetic": "/əˈɡriː/",
+      "pos": "v.",
+      "zh": "同意；一致",
+      "phrases": [
+        "agree with sb 同意某人",
+        "agree on a plan 就计划达成一致"
+      ],
+      "example": "We all agreed that the meeting should be held next Monday.",
+      "exampleZh": "我们都同意会议应在下周一举行。",
+      "scene": "写作"
+    },
+    {
+      "word": "amount",
+      "phonetic": "/əˈmaʊnt/",
+      "pos": "n./v.",
+      "zh": "数量；总额",
+      "phrases": [
+        "a large amount of 大量的",
+        "amount to 总计达"
+      ],
+      "example": "A large amount of money was spent on repairing the old bridge.",
+      "exampleZh": "修缮这座老桥花了一大笔钱。",
+      "scene": "阅读"
+    },
+    {
+      "word": "ancient",
+      "phonetic": "/ˈeɪnʃənt/",
+      "pos": "adj.",
+      "zh": "古代的；古老的",
+      "phrases": [
+        "ancient times 古代",
+        "an ancient city 古城"
+      ],
+      "example": "Ancient Chinese buildings were often made of wood and stone.",
+      "exampleZh": "中国古代建筑常用木头和石头建造。",
+      "scene": "完形"
+    },
+    {
+      "word": "announce",
+      "phonetic": "/əˈnaʊns/",
+      "pos": "v.",
+      "zh": "宣布；公布",
+      "phrases": [
+        "announce the result 公布结果",
+        "announce that 宣布"
+      ],
+      "example": "The school announced the exam results on its official website.",
+      "exampleZh": "学校在官方网站上公布了考试成绩。",
+      "scene": "听力"
+    },
+    {
+      "word": "anxious",
+      "phonetic": "/ˈæŋkʃəs/",
+      "pos": "adj.",
+      "zh": "焦虑的；渴望的",
+      "phrases": [
+        "be anxious about 为……担忧",
+        "be anxious to do sth 急于做某事"
+      ],
+      "example": "She felt anxious about the interview and could not sleep.",
+      "exampleZh": "她对面试感到焦虑，睡不着觉。",
+      "scene": "语法"
+    },
+    {
+      "word": "apologize",
+      "phonetic": "/əˈpɒlədʒaɪz/",
+      "pos": "v.",
+      "zh": "道歉",
+      "phrases": [
+        "apologize to sb for sth 因某事向某人道歉",
+        "apologize publicly 公开道歉"
+      ],
+      "example": "You should apologize to your classmate for being so rude.",
+      "exampleZh": "你应该为如此无礼向同学道歉。",
+      "scene": "写作"
+    },
+    {
+      "word": "appear",
+      "phonetic": "/əˈpɪə/",
+      "pos": "v.",
+      "zh": "出现；似乎",
+      "phrases": [
+        "appear to be 似乎是",
+        "it appears that 看来"
+      ],
+      "example": "A strange light appeared in the sky above the quiet lake.",
+      "exampleZh": "平静的湖面上方的天空中出现了一道奇怪的光。",
+      "scene": "阅读"
+    },
+    {
+      "word": "apply",
+      "phonetic": "/əˈplaɪ/",
+      "pos": "v.",
+      "zh": "申请；应用；涂抹",
+      "phrases": [
+        "apply for 申请",
+        "apply to 适用于"
+      ],
+      "example": "More than two hundred students applied for the scholarship this year.",
+      "exampleZh": "今年有两百多名学生申请了这项奖学金。",
+      "scene": "完形"
+    },
+    {
+      "word": "appreciate",
+      "phonetic": "/əˈpriːʃieɪt/",
+      "pos": "v.",
+      "zh": "欣赏；感激",
+      "phrases": [
+        "appreciate one's help 感激某人的帮助",
+        "appreciate music 欣赏音乐"
+      ],
+      "example": "I really appreciate your help with my English composition.",
+      "exampleZh": "我非常感谢你帮我修改英语作文。",
+      "scene": "听力"
+    },
+    {
+      "word": "approach",
+      "phonetic": "/əˈprəʊtʃ/",
+      "pos": "v./n.",
+      "zh": "接近；方法",
+      "phrases": [
+        "a new approach to 做……的新方法",
+        "as winter approaches 随着冬天临近"
+      ],
+      "example": "A calm approach to solving the problem often works much better.",
+      "exampleZh": "用平和的方法解决问题往往效果好得多。",
+      "scene": "语法"
+    },
+    {
+      "word": "argue",
+      "phonetic": "/ˈɑːɡjuː/",
+      "pos": "v.",
+      "zh": "争论；主张",
+      "phrases": [
+        "argue with sb about sth 与某人争论某事",
+        "argue that 主张"
+      ],
+      "example": "The two brothers often argue about which programme to watch.",
+      "exampleZh": "两兄弟常为看哪个节目而争吵。",
+      "scene": "写作"
+    },
+    {
+      "word": "arrange",
+      "phonetic": "/əˈreɪndʒ/",
+      "pos": "v.",
+      "zh": "安排；整理",
+      "phrases": [
+        "arrange for sb to do sth 安排某人做某事",
+        "arrange a meeting 安排会议"
+      ],
+      "example": "The teacher arranged for us to visit the science museum.",
+      "exampleZh": "老师安排我们去参观科学博物馆。",
+      "scene": "阅读"
+    },
+    {
+      "word": "arrive",
+      "phonetic": "/əˈraɪv/",
+      "pos": "v.",
+      "zh": "到达；抵达",
+      "phrases": [
+        "arrive at 到达（小地方）",
+        "arrive in 到达（大地方）"
+      ],
+      "example": "The train arrived twenty minutes late because of the snow.",
+      "exampleZh": "由于下雪，火车晚到了二十分钟。",
+      "scene": "完形"
+    },
+    {
+      "word": "article",
+      "phonetic": "/ˈɑːtɪkl/",
+      "pos": "n.",
+      "zh": "文章；物品；冠词",
+      "phrases": [
+        "write an article 写文章",
+        "a news article 新闻文章"
+      ],
+      "example": "I read an interesting article about space travel last night.",
+      "exampleZh": "昨晚我读了一篇关于太空旅行的有趣文章。",
+      "scene": "听力"
+    },
+    {
+      "word": "attract",
+      "phonetic": "/əˈtrækt/",
+      "pos": "v.",
+      "zh": "吸引；引起",
+      "phrases": [
+        "attract attention 引起注意",
+        "be attracted by 被……吸引"
+      ],
+      "example": "The new museum attracts thousands of visitors every weekend.",
+      "exampleZh": "这座新博物馆每个周末吸引数千名参观者。",
+      "scene": "语法"
+    },
+    {
+      "word": "audience",
+      "phonetic": "/ˈɔːdiəns/",
+      "pos": "n.",
+      "zh": "观众；听众",
+      "phrases": [
+        "a large audience 大量观众",
+        "speak to the audience 向听众讲话"
+      ],
+      "example": "The audience stood up and clapped for a long time.",
+      "exampleZh": "观众站起来长时间鼓掌。",
+      "scene": "写作"
+    },
+    {
+      "word": "available",
+      "phonetic": "/əˈveɪləbl/",
+      "pos": "adj.",
+      "zh": "可获得的；有空的",
+      "phrases": [
+        "be available to sb 可供某人使用",
+        "available online 网上可获得的"
+      ],
+      "example": "Free tickets are available at the school gate this afternoon.",
+      "exampleZh": "今天下午在学校门口可以领到免费票。",
+      "scene": "阅读"
+    },
+    {
+      "word": "average",
+      "phonetic": "/ˈævərɪdʒ/",
+      "pos": "adj./n.",
+      "zh": "平均的；平均数",
+      "phrases": [
+        "on average 平均而言",
+        "above average 高于平均水平"
+      ],
+      "example": "The average temperature in July is about thirty degrees here.",
+      "exampleZh": "这里七月平均气温约三十度。",
+      "scene": "完形"
+    },
+    {
+      "word": "aware",
+      "phonetic": "/əˈweə/",
+      "pos": "adj.",
+      "zh": "意识到的；知道的",
+      "phrases": [
+        "be aware of 意识到",
+        "become aware that 意识到"
+      ],
+      "example": "Few people are aware of how much water they waste daily.",
+      "exampleZh": "很少有人意识到他们每天浪费多少水。",
+      "scene": "听力"
+    },
+    {
+      "word": "avoid",
+      "phonetic": "/əˈvɔɪd/",
+      "pos": "v.",
+      "zh": "避免；躲开",
+      "phrases": [
+        "avoid doing sth 避免做某事",
+        "avoid the traffic 避开交通高峰"
+      ],
+      "example": "Try to avoid using your phone while crossing the road.",
+      "exampleZh": "过马路时尽量避免使用手机。",
+      "scene": "语法"
+    },
+    {
+      "word": "award",
+      "phonetic": "/əˈwɔːd/",
+      "pos": "n./v.",
+      "zh": "奖；授予",
+      "phrases": [
+        "win an award 获奖",
+        "award sb sth 授予某人某物"
+      ],
+      "example": "She won an award for her research on clean energy.",
+      "exampleZh": "她因清洁能源方面的研究而获奖。",
+      "scene": "写作"
+    },
+    {
+      "word": "balance",
+      "phonetic": "/ˈbæləns/",
+      "pos": "n./v.",
+      "zh": "平衡；余额",
+      "phrases": [
+        "keep a balance between 在……之间保持平衡",
+        "lose one's balance 失去平衡"
+      ],
+      "example": "It is hard to keep a balance between study and rest.",
+      "exampleZh": "很难在学习和休息之间保持平衡。",
+      "scene": "阅读"
+    },
+    {
+      "word": "bargain",
+      "phonetic": "/ˈbɑːɡən/",
+      "pos": "n./v.",
+      "zh": "便宜货；讨价还价",
+      "phrases": [
+        "at a bargain price 以低价",
+        "bargain with sb 与某人讨价还价"
+      ],
+      "example": "I bought this coat at a bargain price in the winter sale.",
+      "exampleZh": "我在冬季促销时以便宜的价格买了这件外套。",
+      "scene": "完形"
+    },
+    {
+      "word": "basic",
+      "phonetic": "/ˈbeɪsɪk/",
+      "pos": "adj.",
+      "zh": "基本的；基础的",
+      "phrases": [
+        "basic skills 基本技能",
+        "basic needs 基本需求"
+      ],
+      "example": "Everyone should learn some basic first aid knowledge.",
+      "exampleZh": "每个人都应该学一些基本的急救知识。",
+      "scene": "听力"
+    },
+    {
+      "word": "bear",
+      "phonetic": "/beə/",
+      "pos": "v./n.",
+      "zh": "忍受；承担；熊",
+      "phrases": [
+        "can't bear doing sth 无法忍受做某事",
+        "bear the cost 承担费用"
+      ],
+      "example": "I cannot bear the noise from the construction site nearby.",
+      "exampleZh": "我无法忍受附近工地的噪音。",
+      "scene": "语法"
+    },
+    {
+      "word": "beauty",
+      "phonetic": "/ˈbjuːti/",
+      "pos": "n.",
+      "zh": "美；美人",
+      "phrases": [
+        "natural beauty 自然之美",
+        "beauty contest 选美比赛"
+      ],
+      "example": "The beauty of the West Lake attracts visitors from all over.",
+      "exampleZh": "西湖之美吸引着来自各地的游客。",
+      "scene": "写作"
+    },
+    {
+      "word": "belief",
+      "phonetic": "/bɪˈliːf/",
+      "pos": "n.",
+      "zh": "信念；信仰",
+      "phrases": [
+        "hold the belief that 持有……的信念",
+        "beyond belief 难以置信"
+      ],
+      "example": "It is my firm belief that hard work finally pays off.",
+      "exampleZh": "我坚信努力工作终有回报。",
+      "scene": "阅读"
+    },
+    {
+      "word": "besides",
+      "phonetic": "/bɪˈsaɪdz/",
+      "pos": "adv./prep.",
+      "zh": "此外；除……之外",
+      "phrases": [
+        "besides that 除此之外",
+        "besides doing sth 除做某事之外"
+      ],
+      "example": "Besides playing the piano, she is also good at painting.",
+      "exampleZh": "除了弹钢琴，她还擅长绘画。",
+      "scene": "完形"
+    },
+    {
+      "word": "bitter",
+      "phonetic": "/ˈbɪtə/",
+      "pos": "adj.",
+      "zh": "苦的；痛苦的",
+      "phrases": [
+        "bitter cold 严寒",
+        "a bitter lesson 惨痛的教训"
+      ],
+      "example": "The medicine tasted so bitter that the child refused it.",
+      "exampleZh": "这药苦得孩子拒绝服用。",
+      "scene": "听力"
+    },
+    {
+      "word": "board",
+      "phonetic": "/bɔːd/",
+      "pos": "n./v.",
+      "zh": "木板；董事会；登（车、船）",
+      "phrases": [
+        "on board 在船上；在飞机上",
+        "board a plane 登机"
+      ],
+      "example": "The passengers boarded the plane half an hour before take-off.",
+      "exampleZh": "乘客们提前半小时登上了飞机。",
+      "scene": "语法"
+    },
+    {
+      "word": "borrow",
+      "phonetic": "/ˈbɒrəʊ/",
+      "pos": "v.",
+      "zh": "借入；借用",
+      "phrases": [
+        "borrow sth from sb 向某人借某物",
+        "borrow money 借钱"
+      ],
+      "example": "May I borrow your dictionary for a few minutes?",
+      "exampleZh": "我可以借你的词典用几分钟吗？",
+      "scene": "写作"
+    },
+    {
+      "word": "bother",
+      "phonetic": "/ˈbɒðə/",
+      "pos": "v.",
+      "zh": "打扰；费心",
+      "phrases": [
+        "don't bother 不用麻烦",
+        "bother to do sth 费心做某事"
+      ],
+      "example": "Don't bother your sister while she is preparing for the exam.",
+      "exampleZh": "你姐姐准备考试时别打扰她。",
+      "scene": "阅读"
+    },
+    {
+      "word": "branch",
+      "phonetic": "/brɑːntʃ/",
+      "pos": "n.",
+      "zh": "树枝；分支；分行",
+      "phrases": [
+        "a branch of 一个分支",
+        "open a branch 开设分行"
+      ],
+      "example": "The bank has opened a new branch near our school.",
+      "exampleZh": "这家银行在我们学校附近开了一家新分行。",
+      "scene": "完形"
+    },
+    {
+      "word": "brave",
+      "phonetic": "/breɪv/",
+      "pos": "adj.",
+      "zh": "勇敢的",
+      "phrases": [
+        "be brave enough to 有足够的勇气",
+        "a brave decision 勇敢的决定"
+      ],
+      "example": "The brave firefighter carried the child out of the fire.",
+      "exampleZh": "勇敢的消防员把孩子从火中抱了出来。",
+      "scene": "听力"
+    },
+    {
+      "word": "breath",
+      "phonetic": "/breθ/",
+      "pos": "n.",
+      "zh": "呼吸；气息",
+      "phrases": [
+        "take a deep breath 深吸一口气",
+        "out of breath 上气不接下气"
+      ],
+      "example": "He took a deep breath before diving into the pool.",
+      "exampleZh": "他深吸一口气，然后跳入泳池。",
+      "scene": "语法"
+    },
+    {
+      "word": "brief",
+      "phonetic": "/briːf/",
+      "pos": "adj.",
+      "zh": "简短的；简要的",
+      "phrases": [
+        "in brief 简言之",
+        "a brief introduction 简短的介绍"
+      ],
+      "example": "The manager gave a brief introduction to the new project.",
+      "exampleZh": "经理对新项目作了简短的介绍。",
+      "scene": "写作"
+    },
+    {
+      "word": "brilliant",
+      "phonetic": "/ˈbrɪliənt/",
+      "pos": "adj.",
+      "zh": "绝妙的；聪颖的；明亮的",
+      "phrases": [
+        "a brilliant idea 绝妙的主意",
+        "a brilliant student 才华出众的学生"
+      ],
+      "example": "She came up with a brilliant idea to save water.",
+      "exampleZh": "她想出了一个节约用水的绝妙主意。",
+      "scene": "阅读"
+    },
+    {
+      "word": "broad",
+      "phonetic": "/brɔːd/",
+      "pos": "adj.",
+      "zh": "宽阔的；广泛的",
+      "phrases": [
+        "a broad river 宽阔的河流",
+        "in broad daylight 光天化日之下"
+      ],
+      "example": "A broad river runs through the middle of the old city.",
+      "exampleZh": "一条宽阔的河流穿过老城的中心。",
+      "scene": "完形"
+    },
+    {
+      "word": "budget",
+      "phonetic": "/ˈbʌdʒɪt/",
+      "pos": "n.",
+      "zh": "预算",
+      "phrases": [
+        "on a tight budget 预算紧张",
+        "a family budget 家庭预算"
+      ],
+      "example": "The family keeps a careful budget for food and clothes.",
+      "exampleZh": "这家人在食品和衣服上精打细算。",
+      "scene": "听力"
+    },
+    {
+      "word": "bury",
+      "phonetic": "/ˈberi/",
+      "pos": "v.",
+      "zh": "埋葬；掩埋",
+      "phrases": [
+        "bury oneself in 埋头于",
+        "be buried in thought 陷入沉思"
+      ],
+      "example": "The dog likes to bury bones in the back garden.",
+      "exampleZh": "这只狗喜欢把骨头埋在后花园里。",
+      "scene": "语法"
+    },
+    {
+      "word": "background",
+      "phonetic": "/ˈbækɡraʊnd/",
+      "pos": "n.",
+      "zh": "背景；后台",
+      "phrases": [
+        "family background 家庭背景",
+        "in the background 在背景中"
+      ],
+      "example": "Students from poor backgrounds can also enter famous universities.",
+      "exampleZh": "出身贫寒的学生也能进入名牌大学。",
+      "scene": "写作"
+    },
+    {
+      "word": "break down",
+      "phonetic": "/ˌbreɪk ˈdaʊn/",
+      "pos": "v.",
+      "zh": "出故障；分解；崩溃",
+      "phrases": [
+        "break down on the road 在路上抛锚",
+        "break down the door 破门而入"
+      ],
+      "example": "My bike broke down halfway to the railway station.",
+      "exampleZh": "我的自行车在去火车站的半路上坏了。",
+      "scene": "阅读"
+    },
+    {
+      "word": "bring up",
+      "phonetic": "/ˌbrɪŋ ˈʌp/",
+      "pos": "v.",
+      "zh": "抚养；提出",
+      "phrases": [
+        "bring up a child 抚养孩子",
+        "bring up a question 提出问题"
+      ],
+      "example": "Her grandparents brought her up in a small mountain village.",
+      "exampleZh": "她的祖父母在一个小山村把她抚养大。",
+      "scene": "完形"
+    },
+    {
+      "word": "care",
+      "phonetic": "/keə/",
+      "pos": "n./v.",
+      "zh": "关心；照料；在乎",
+      "phrases": [
+        "take care of 照顾",
+        "care about 关心"
+      ],
+      "example": "Nurses take good care of the patients in this hospital.",
+      "exampleZh": "这家医院的护士悉心照料病人。",
+      "scene": "听力"
+    },
+    {
+      "word": "career",
+      "phonetic": "/kəˈrɪə/",
+      "pos": "n.",
+      "zh": "职业；生涯",
+      "phrases": [
+        "a career in 在……方面的职业",
+        "career choice 职业选择"
+      ],
+      "example": "He gave up a successful career to start his own business.",
+      "exampleZh": "他放弃了成功的事业去自己创业。",
+      "scene": "语法"
+    },
+    {
+      "word": "carry",
+      "phonetic": "/ˈkæri/",
+      "pos": "v.",
+      "zh": "携带；运送；承担",
+      "phrases": [
+        "carry a bag 提包",
+        "carry out a plan 执行计划"
+      ],
+      "example": "She carried a heavy box of books up the stairs.",
+      "exampleZh": "她抱着一箱沉重的书上楼。",
+      "scene": "写作"
+    },
+    {
+      "word": "cause",
+      "phonetic": "/kɔːz/",
+      "pos": "n./v.",
+      "zh": "原因；导致",
+      "phrases": [
+        "the cause of ……的原因",
+        "cause trouble 惹麻烦"
+      ],
+      "example": "Heavy traffic is the main cause of the delay this morning.",
+      "exampleZh": "交通拥堵是今天早上延误的主要原因。",
+      "scene": "阅读"
+    },
+    {
+      "word": "celebrate",
+      "phonetic": "/ˈselɪbreɪt/",
+      "pos": "v.",
+      "zh": "庆祝",
+      "phrases": [
+        "celebrate a festival 庆祝节日",
+        "celebrate one's birthday 庆祝生日"
+      ],
+      "example": "The whole town celebrates the harvest festival every October.",
+      "exampleZh": "全镇每年十月庆祝丰收节。",
+      "scene": "完形"
+    },
+    {
+      "word": "central",
+      "phonetic": "/ˈsentrəl/",
+      "pos": "adj.",
+      "zh": "中心的；主要的",
+      "phrases": [
+        "central heating 集中供暖",
+        "the central idea 中心思想"
+      ],
+      "example": "The library stands in a central position, close to every classroom.",
+      "exampleZh": "图书馆位于中心位置，离每间教室都很近。",
+      "scene": "听力"
+    },
+    {
+      "word": "century",
+      "phonetic": "/ˈsentʃəri/",
+      "pos": "n.",
+      "zh": "世纪；百年",
+      "phrases": [
+        "in the 21st century 在二十一世纪",
+        "for centuries 数个世纪以来"
+      ],
+      "example": "This castle was built in the twelfth century by a king.",
+      "exampleZh": "这座城堡是十二世纪由一位国王建造的。",
+      "scene": "语法"
+    },
+    {
+      "word": "choice",
+      "phonetic": "/tʃɔɪs/",
+      "pos": "n.",
+      "zh": "选择；选择权",
+      "phrases": [
+        "make a choice 做出选择",
+        "have no choice but to 别无选择只能"
+      ],
+      "example": "You have to make a choice between the two summer camps.",
+      "exampleZh": "你必须在两个夏令营之间做出选择。",
+      "scene": "写作"
+    },
+    {
+      "word": "choose",
+      "phonetic": "/tʃuːz/",
+      "pos": "v.",
+      "zh": "选择；挑选",
+      "phrases": [
+        "choose to do sth 选择做某事",
+        "choose between 在……之间选择"
+      ],
+      "example": "She chose to study medicine instead of law at university.",
+      "exampleZh": "她在大学选择学医而不是法律。",
+      "scene": "阅读"
+    },
+    {
+      "word": "citizen",
+      "phonetic": "/ˈsɪtɪzn/",
+      "pos": "n.",
+      "zh": "公民；市民",
+      "phrases": [
+        "a senior citizen 老年人",
+        "citizens of the city 城市居民"
+      ],
+      "example": "Every citizen has a duty to follow the traffic rules.",
+      "exampleZh": "每个公民都有遵守交通规则的义务。",
+      "scene": "完形"
+    },
+    {
+      "word": "civil",
+      "phonetic": "/ˈsɪvl/",
+      "pos": "adj.",
+      "zh": "公民的；文明的",
+      "phrases": [
+        "civil rights 公民权利",
+        "civil war 内战"
+      ],
+      "example": "Civil rights have been a central topic in American history.",
+      "exampleZh": "民权一直是美国历史上的中心话题。",
+      "scene": "听力"
+    },
+    {
+      "word": "comfortable",
+      "phonetic": "/ˈkʌmftəbl/",
+      "pos": "adj.",
+      "zh": "舒适的；自在的",
+      "phrases": [
+        "feel comfortable 感到自在",
+        "a comfortable seat 舒适的座位"
+      ],
+      "example": "These new shoes are so comfortable that I wear them daily.",
+      "exampleZh": "这双新鞋非常舒适，我每天都穿。",
+      "scene": "语法"
+    },
+    {
+      "word": "comment",
+      "phonetic": "/ˈkɒment/",
+      "pos": "n./v.",
+      "zh": "评论；意见",
+      "phrases": [
+        "make a comment on 对……发表评论",
+        "comment on sth 评论某事"
+      ],
+      "example": "The teacher made helpful comments on my writing task.",
+      "exampleZh": "老师对我的写作任务作了有益的评论。",
+      "scene": "写作"
+    },
+    {
+      "word": "communicate",
+      "phonetic": "/kəˈmjuːnɪkeɪt/",
+      "pos": "v.",
+      "zh": "交流；沟通",
+      "phrases": [
+        "communicate with 与……交流",
+        "communicate ideas 交流思想"
+      ],
+      "example": "We communicate with our foreign friends mainly by email.",
+      "exampleZh": "我们主要用电子邮件与外国朋友交流。",
+      "scene": "阅读"
+    },
+    {
+      "word": "compare",
+      "phonetic": "/kəmˈpeə/",
+      "pos": "v.",
+      "zh": "比较；对比",
+      "phrases": [
+        "compare A with B 把A与B比较",
+        "compared with 与……相比"
+      ],
+      "example": "Compared with last year, the air in the city is much cleaner.",
+      "exampleZh": "与去年相比，城市的空气干净多了。",
+      "scene": "完形"
+    },
+    {
+      "word": "compete",
+      "phonetic": "/kəmˈpiːt/",
+      "pos": "v.",
+      "zh": "竞争；比赛",
+      "phrases": [
+        "compete with sb 与某人竞争",
+        "compete for 为……而竞争"
+      ],
+      "example": "Over fifty singers will compete for the first prize tonight.",
+      "exampleZh": "今晚将有五十多位歌手角逐一等奖。",
+      "scene": "听力"
+    },
+    {
+      "word": "complain",
+      "phonetic": "/kəmˈpleɪn/",
+      "pos": "v.",
+      "zh": "抱怨；投诉",
+      "phrases": [
+        "complain about 抱怨",
+        "complain to sb 向某人投诉"
+      ],
+      "example": "Several parents complained about the noise from the factory.",
+      "exampleZh": "几位家长抱怨工厂的噪音。",
+      "scene": "语法"
+    },
+    {
+      "word": "concern",
+      "phonetic": "/kənˈsɜːn/",
+      "pos": "n./v.",
+      "zh": "担忧；关心；涉及",
+      "phrases": [
+        "be concerned about 担心",
+        "as far as I am concerned 就我而言"
+      ],
+      "example": "There is growing concern about the safety of online shopping.",
+      "exampleZh": "人们对网上购物安全的担忧日益增加。",
+      "scene": "写作"
+    },
+    {
+      "word": "condition",
+      "phonetic": "/kənˈdɪʃn/",
+      "pos": "n.",
+      "zh": "状况；条件",
+      "phrases": [
+        "in good condition 状况良好",
+        "on condition that 条件是"
+      ],
+      "example": "The old library is still in good condition after the repair.",
+      "exampleZh": "经过修缮，这座老图书馆状况仍然良好。",
+      "scene": "阅读"
+    },
+    {
+      "word": "connect",
+      "phonetic": "/kəˈnekt/",
+      "pos": "v.",
+      "zh": "连接；联系",
+      "phrases": [
+        "connect A with B 把A与B连接",
+        "be connected to 与……相连"
+      ],
+      "example": "A new bridge now connects the island with the mainland.",
+      "exampleZh": "现在一座新桥把这座岛与大陆连接起来。",
+      "scene": "完形"
+    },
+    {
+      "word": "consist",
+      "phonetic": "/kənˈsɪst/",
+      "pos": "v.",
+      "zh": "组成；在于",
+      "phrases": [
+        "consist of 由……组成",
+        "consist in 在于"
+      ],
+      "example": "The team consists of eight students and two teachers.",
+      "exampleZh": "这个队伍由八名学生和两名老师组成。",
+      "scene": "听力"
+    },
+    {
+      "word": "constant",
+      "phonetic": "/ˈkɒnstənt/",
+      "pos": "adj.",
+      "zh": "不断的；恒定的",
+      "phrases": [
+        "constant practice 不断的练习",
+        "a constant temperature 恒温"
+      ],
+      "example": "Constant practice is the key to speaking English fluently.",
+      "exampleZh": "不断的练习是流利说英语的关键。",
+      "scene": "语法"
+    },
+    {
+      "word": "contact",
+      "phonetic": "/ˈkɒntækt/",
+      "pos": "n./v.",
+      "zh": "联系；接触",
+      "phrases": [
+        "keep in contact with 与……保持联系",
+        "contact sb by phone 打电话联系某人"
+      ],
+      "example": "Please contact the office if you have any further questions.",
+      "exampleZh": "如果还有问题，请联系办公室。",
+      "scene": "写作"
+    },
+    {
+      "word": "control",
+      "phonetic": "/kənˈtrəʊl/",
+      "pos": "n./v.",
+      "zh": "控制；管理",
+      "phrases": [
+        "under control 在控制之下",
+        "take control of 控制"
+      ],
+      "example": "The firemen soon got the big fire under control.",
+      "exampleZh": "消防员很快控制住了大火。",
+      "scene": "阅读"
+    },
+    {
+      "word": "convenient",
+      "phonetic": "/kənˈviːniənt/",
+      "pos": "adj.",
+      "zh": "方便的；便利的",
+      "phrases": [
+        "be convenient for 对……方便",
+        "if it is convenient 如果方便的话"
+      ],
+      "example": "Online banking is convenient for people who work late.",
+      "exampleZh": "网上银行对工作到很晚的人很方便。",
+      "scene": "完形"
+    },
+    {
+      "word": "conversation",
+      "phonetic": "/ˌkɒnvəˈseɪʃn/",
+      "pos": "n.",
+      "zh": "谈话；对话",
+      "phrases": [
+        "have a conversation with 与……交谈",
+        "in conversation 在交谈中"
+      ],
+      "example": "We had a long conversation about our future plans.",
+      "exampleZh": "我们就未来的计划进行了长时间的交谈。",
+      "scene": "听力"
+    },
+    {
+      "word": "correct",
+      "phonetic": "/kəˈrekt/",
+      "pos": "adj./v.",
+      "zh": "正确的；改正",
+      "phrases": [
+        "correct mistakes 改正错误",
+        "the correct answer 正确答案"
+      ],
+      "example": "The teacher corrected the spelling mistakes in my notebook.",
+      "exampleZh": "老师改正了我笔记本里的拼写错误。",
+      "scene": "语法"
+    },
+    {
+      "word": "cost",
+      "phonetic": "/kɒst/",
+      "pos": "n./v.",
+      "zh": "花费；成本",
+      "phrases": [
+        "at the cost of 以……为代价",
+        "the cost of living 生活费用"
+      ],
+      "example": "The repair cost me nearly half of my monthly salary.",
+      "exampleZh": "这次修理花了我近半个月的薪水。",
+      "scene": "写作"
+    },
+    {
+      "word": "count",
+      "phonetic": "/kaʊnt/",
+      "pos": "v.",
+      "zh": "数；计算；重要",
+      "phrases": [
+        "count on 依靠",
+        "count for 有价值"
+      ],
+      "example": "Every minute counts before the final examination begins.",
+      "exampleZh": "期末考试开始前的每一分钟都很重要。",
+      "scene": "阅读"
+    },
+    {
+      "word": "cover",
+      "phonetic": "/ˈkʌvə/",
+      "pos": "v./n.",
+      "zh": "覆盖；涉及；封面",
+      "phrases": [
+        "be covered with 被……覆盖",
+        "cover the cost 支付费用"
+      ],
+      "example": "Snow covered the whole village quietly during the night.",
+      "exampleZh": "夜里大雪悄然覆盖了整个村庄。",
+      "scene": "完形"
+    },
+    {
+      "word": "create",
+      "phonetic": "/kriˈeɪt/",
+      "pos": "v.",
+      "zh": "创造；造成",
+      "phrases": [
+        "create a new style 创造新风格",
+        "create jobs 创造就业机会"
+      ],
+      "example": "The students created a small garden behind their classroom.",
+      "exampleZh": "学生们在教室后面开辟了一个小花园。",
+      "scene": "听力"
+    },
+    {
+      "word": "crowd",
+      "phonetic": "/kraʊd/",
+      "pos": "n.",
+      "zh": "人群；观众",
+      "phrases": [
+        "a crowd of 一群",
+        "crowds of people 成群的人"
+      ],
+      "example": "A large crowd gathered in the square to watch the show.",
+      "exampleZh": "一大群人聚集在广场上观看表演。",
+      "scene": "语法"
+    },
+    {
+      "word": "culture",
+      "phonetic": "/ˈkʌltʃə/",
+      "pos": "n.",
+      "zh": "文化；文明",
+      "phrases": [
+        "traditional culture 传统文化",
+        "culture shock 文化冲击"
+      ],
+      "example": "Learning about another culture helps us understand the world better.",
+      "exampleZh": "了解另一种文化有助于我们更好地理解世界。",
+      "scene": "写作"
+    },
+    {
+      "word": "curious",
+      "phonetic": "/ˈkjʊəriəs/",
+      "pos": "adj.",
+      "zh": "好奇的",
+      "phrases": [
+        "be curious about 对……好奇",
+        "a curious look 好奇的表情"
+      ],
+      "example": "Children are naturally curious about how things work.",
+      "exampleZh": "孩子天生对事物如何运作感到好奇。",
+      "scene": "阅读"
+    },
+    {
+      "word": "customer",
+      "phonetic": "/ˈkʌstəmə/",
+      "pos": "n.",
+      "zh": "顾客；客户",
+      "phrases": [
+        "customer service 客户服务",
+        "a regular customer 常客"
+      ],
+      "example": "The shop assistant explained the warranty to every customer patiently.",
+      "exampleZh": "店员耐心地向每位顾客解释保修条款。",
+      "scene": "完形"
+    },
+    {
+      "word": "carry out",
+      "phonetic": "/ˌkæri ˈaʊt/",
+      "pos": "v.",
+      "zh": "执行；实施",
+      "phrases": [
+        "carry out a plan 执行计划",
+        "carry out research 开展研究"
+      ],
+      "example": "Scientists carried out a series of experiments on the new material.",
+      "exampleZh": "科学家对这种新材料进行了一系列实验。",
+      "scene": "听力"
+    },
+    {
+      "word": "come up with",
+      "phonetic": "/ˌkʌm ˈʌp wɪð/",
+      "pos": "v.",
+      "zh": "想出；提出",
+      "phrases": [
+        "come up with an idea 想出一个主意",
+        "come up with a solution 提出解决办法"
+      ],
+      "example": "We need to come up with a better title for the report.",
+      "exampleZh": "我们需要为这份报告想一个更好的标题。",
+      "scene": "语法"
+    },
+    {
+      "word": "daily",
+      "phonetic": "/ˈdeɪli/",
+      "pos": "adj./adv.",
+      "zh": "每日的；日常的",
+      "phrases": [
+        "daily life 日常生活",
+        "happen daily 每天发生"
+      ],
+      "example": "Reading English aloud should become part of your daily routine.",
+      "exampleZh": "大声朗读英语应该成为你日常习惯的一部分。",
+      "scene": "阅读"
+    },
+    {
+      "word": "danger",
+      "phonetic": "/ˈdeɪndʒə/",
+      "pos": "n.",
+      "zh": "危险",
+      "phrases": [
+        "in danger 处于危险中",
+        "a danger to 对……的危险"
+      ],
+      "example": "The old bridge is a danger to everyone who crosses it.",
+      "exampleZh": "这座老桥对每个经过它的人都是一个危险。",
+      "scene": "完形"
+    },
+    {
+      "word": "delight",
+      "phonetic": "/dɪˈlaɪt/",
+      "pos": "n./v.",
+      "zh": "高兴；使高兴",
+      "phrases": [
+        "to one's delight 令某人高兴的是",
+        "take delight in 以……为乐"
+      ],
+      "example": "To her delight, the whole class welcomed her warmly.",
+      "exampleZh": "令她高兴的是，全班同学热情地欢迎了她。",
+      "scene": "听力"
+    },
+    {
+      "word": "debate",
+      "phonetic": "/dɪˈbeɪt/",
+      "pos": "n./v.",
+      "zh": "辩论；争论",
+      "phrases": [
+        "have a debate on 就……进行辩论",
+        "debate with sb 与某人辩论"
+      ],
+      "example": "The students held a debate on whether homework should be reduced.",
+      "exampleZh": "学生们就是否应该减少作业举行了一场辩论。",
+      "scene": "语法"
+    },
+    {
+      "word": "decade",
+      "phonetic": "/ˈdekeɪd/",
+      "pos": "n.",
+      "zh": "十年",
+      "phrases": [
+        "over the past decade 在过去十年里",
+        "for decades 数十年来"
+      ],
+      "example": "The number of electric cars has doubled over the past decade.",
+      "exampleZh": "过去十年里，电动汽车的数量翻了一番。",
+      "scene": "写作"
+    },
+    {
+      "word": "decide",
+      "phonetic": "/dɪˈsaɪd/",
+      "pos": "v.",
+      "zh": "决定；决心",
+      "phrases": [
+        "decide to do sth 决定做某事",
+        "decide on 选定"
+      ],
+      "example": "They decided to hold the sports meeting next Friday afternoon.",
+      "exampleZh": "他们决定下周五下午举行运动会。",
+      "scene": "阅读"
+    },
+    {
+      "word": "declare",
+      "phonetic": "/dɪˈkleə/",
+      "pos": "v.",
+      "zh": "宣布；申报",
+      "phrases": [
+        "declare that 宣布",
+        "declare war on 向……宣战"
+      ],
+      "example": "The mayor declared the new library open to the public.",
+      "exampleZh": "市长宣布新图书馆向公众开放。",
+      "scene": "完形"
+    },
+    {
+      "word": "decrease",
+      "phonetic": "/dɪˈkriːs/",
+      "pos": "v./n.",
+      "zh": "减少；下降",
+      "phrases": [
+        "decrease by 减少了",
+        "a decrease in 在……方面的下降"
+      ],
+      "example": "The number of wild birds has decreased sharply in recent years.",
+      "exampleZh": "近年来野鸟的数量急剧下降。",
+      "scene": "听力"
+    },
+    {
+      "word": "defeat",
+      "phonetic": "/dɪˈfiːt/",
+      "pos": "v./n.",
+      "zh": "击败；失败",
+      "phrases": [
+        "defeat an opponent 击败对手",
+        "accept defeat 接受失败"
+      ],
+      "example": "Our team defeated the visitors by three goals last Sunday.",
+      "exampleZh": "上周日我们队以三个进球击败了客队。",
+      "scene": "语法"
+    },
+    {
+      "word": "defend",
+      "phonetic": "/dɪˈfend/",
+      "pos": "v.",
+      "zh": "保卫；辩护",
+      "phrases": [
+        "defend against 抵御",
+        "defend one's rights 维护自己的权利"
+      ],
+      "example": "Trees help defend the soil against strong wind and rain.",
+      "exampleZh": "树木有助于保护土壤免受大风大雨的侵蚀。",
+      "scene": "写作"
+    },
+    {
+      "word": "delay",
+      "phonetic": "/dɪˈleɪ/",
+      "pos": "v./n.",
+      "zh": "推迟；延误",
+      "phrases": [
+        "without delay 毫不拖延",
+        "delay doing sth 推迟做某事"
+      ],
+      "example": "The flight was delayed for two hours because of heavy fog.",
+      "exampleZh": "由于大雾，航班延误了两个小时。",
+      "scene": "阅读"
+    },
+    {
+      "word": "deliver",
+      "phonetic": "/dɪˈlɪvə/",
+      "pos": "v.",
+      "zh": "递送；发表；接生",
+      "phrases": [
+        "deliver a speech 发表演讲",
+        "deliver goods 送货"
+      ],
+      "example": "He delivered a short speech at the graduation ceremony.",
+      "exampleZh": "他在毕业典礼上作了简短的演讲。",
+      "scene": "完形"
+    },
+    {
+      "word": "deserve",
+      "phonetic": "/dɪˈzɜːv/",
+      "pos": "v.",
+      "zh": "值得；应得",
+      "phrases": [
+        "deserve to do sth 应该做某事",
+        "deserve attention 值得关注"
+      ],
+      "example": "After months of training, they truly deserved to win the match.",
+      "exampleZh": "经过几个月的训练，他们确实应该赢得这场比赛。",
+      "scene": "听力"
+    },
+    {
+      "word": "design",
+      "phonetic": "/dɪˈzaɪn/",
+      "pos": "n./v.",
+      "zh": "设计；图案",
+      "phrases": [
+        "be designed for 为……设计",
+        "design a poster 设计海报"
+      ],
+      "example": "The playground was designed for children under ten years old.",
+      "exampleZh": "这个游乐场是为十岁以下的儿童设计的。",
+      "scene": "语法"
+    },
+    {
+      "word": "desire",
+      "phonetic": "/dɪˈzaɪə/",
+      "pos": "n./v.",
+      "zh": "渴望；愿望",
+      "phrases": [
+        "a strong desire to do sth 做某事的强烈愿望",
+        "desire for 对……的渴望"
+      ],
+      "example": "She has a strong desire to travel around the world.",
+      "exampleZh": "她有一个环游世界的强烈愿望。",
+      "scene": "写作"
+    },
+    {
+      "word": "despite",
+      "phonetic": "/dɪˈspaɪt/",
+      "pos": "prep.",
+      "zh": "尽管；虽然",
+      "phrases": [
+        "despite the fact that 尽管",
+        "despite difficulties 尽管有困难"
+      ],
+      "example": "Despite the heavy rain, the farmers kept working in the fields.",
+      "exampleZh": "尽管下着大雨，农民们仍在地里继续干活。",
+      "scene": "阅读"
+    },
+    {
+      "word": "destroy",
+      "phonetic": "/dɪˈstrɔɪ/",
+      "pos": "v.",
+      "zh": "破坏；摧毁",
+      "phrases": [
+        "destroy the environment 破坏环境",
+        "be destroyed by fire 被火烧毁"
+      ],
+      "example": "The forest fire destroyed thousands of trees in one night.",
+      "exampleZh": "这场森林大火一夜之间烧毁了数千棵树。",
+      "scene": "完形"
+    },
+    {
+      "word": "detail",
+      "phonetic": "/ˈdiːteɪl/",
+      "pos": "n.",
+      "zh": "细节；详情",
+      "phrases": [
+        "in detail 详细地",
+        "go into detail 详细说明"
+      ],
+      "example": "The guide explained the plan in detail before we started.",
+      "exampleZh": "出发前导游详细地解释了计划。",
+      "scene": "听力"
+    },
+    {
+      "word": "determine",
+      "phonetic": "/dɪˈtɜːmɪn/",
+      "pos": "v.",
+      "zh": "决定；确定；下决心",
+      "phrases": [
+        "determine to do sth 决心做某事",
+        "be determined to 下定决心"
+      ],
+      "example": "She was determined to finish the marathon even in the rain.",
+      "exampleZh": "她下定决心即使在雨中也跑完马拉松。",
+      "scene": "语法"
+    },
+    {
+      "word": "device",
+      "phonetic": "/dɪˈvaɪs/",
+      "pos": "n.",
+      "zh": "装置；设备",
+      "phrases": [
+        "a mobile device 移动设备",
+        "electronic devices 电子设备"
+      ],
+      "example": "This small device can measure the temperature of the water.",
+      "exampleZh": "这个小装置能测量水的温度。",
+      "scene": "写作"
+    },
+    {
+      "word": "discover",
+      "phonetic": "/dɪˈskʌvə/",
+      "pos": "v.",
+      "zh": "发现；发觉",
+      "phrases": [
+        "discover the truth 发现真相",
+        "scientists discover 科学家发现"
+      ],
+      "example": "Scientists discovered a new kind of fish deep in the ocean.",
+      "exampleZh": "科学家在深海中发现了一种新鱼。",
+      "scene": "阅读"
+    },
+    {
+      "word": "discuss",
+      "phonetic": "/dɪˈskʌs/",
+      "pos": "v.",
+      "zh": "讨论；商议",
+      "phrases": [
+        "discuss sth with sb 与某人讨论某事",
+        "discuss how to 讨论如何"
+      ],
+      "example": "We discussed how to save water in our neighbourhood.",
+      "exampleZh": "我们讨论了如何在社区里节约用水。",
+      "scene": "完形"
+    },
+    {
+      "word": "distance",
+      "phonetic": "/ˈdɪstəns/",
+      "pos": "n.",
+      "zh": "距离；远处",
+      "phrases": [
+        "in the distance 在远处",
+        "at a distance of 在……的距离"
+      ],
+      "example": "The school is within walking distance of my new home.",
+      "exampleZh": "学校离我的新家步行就能到。",
+      "scene": "听力"
+    },
+    {
+      "word": "divide",
+      "phonetic": "/dɪˈvaɪd/",
+      "pos": "v.",
+      "zh": "分开；划分",
+      "phrases": [
+        "divide into 分成",
+        "divide A by B 用B除A"
+      ],
+      "example": "The teacher divided the class into four small discussion groups.",
+      "exampleZh": "老师把班级分成了四个讨论小组。",
+      "scene": "语法"
+    },
+    {
+      "word": "doubt",
+      "phonetic": "/daʊt/",
+      "pos": "n./v.",
+      "zh": "怀疑；疑问",
+      "phrases": [
+        "no doubt 无疑",
+        "without doubt 毫无疑问"
+      ],
+      "example": "There is no doubt that exercise is good for health.",
+      "exampleZh": "毫无疑问，运动有益健康。",
+      "scene": "写作"
+    },
+    {
+      "word": "drop",
+      "phonetic": "/drɒp/",
+      "pos": "v./n.",
+      "zh": "落下；下降；水滴",
+      "phrases": [
+        "drop out 退学；退出",
+        "a drop in 在……方面的下降"
+      ],
+      "example": "The temperature dropped sharply after the cold wind arrived.",
+      "exampleZh": "冷风到来后气温急剧下降。",
+      "scene": "阅读"
+    },
+    {
+      "word": "duty",
+      "phonetic": "/ˈdjuːti/",
+      "pos": "n.",
+      "zh": "职责；义务；关税",
+      "phrases": [
+        "on duty 值班",
+        "a sense of duty 责任感"
+      ],
+      "example": "The nurse on duty checked the patients every two hours.",
+      "exampleZh": "值班护士每两小时查看一次病人。",
+      "scene": "完形"
+    },
+    {
+      "word": "deal with",
+      "phonetic": "/ˈdiːl wɪð/",
+      "pos": "v.",
+      "zh": "处理；应对；涉及",
+      "phrases": [
+        "deal with a problem 处理问题",
+        "deal with customers 接待顾客"
+      ],
+      "example": "She learned to deal with stress before the important exam.",
+      "exampleZh": "她学会了在重要考试前应对压力。",
+      "scene": "听力"
+    },
+    {
+      "word": "eager",
+      "phonetic": "/ˈiːɡə/",
+      "pos": "adj.",
+      "zh": "渴望的；热切的",
+      "phrases": [
+        "be eager to do sth 渴望做某事",
+        "be eager for 渴望得到"
+      ],
+      "example": "The children were eager to open their birthday presents.",
+      "exampleZh": "孩子们急切地想打开生日礼物。",
+      "scene": "语法"
+    },
+    {
+      "word": "early",
+      "phonetic": "/ˈɜːli/",
+      "pos": "adj./adv.",
+      "zh": "早的；早期的",
+      "phrases": [
+        "in the early morning 清晨",
+        "as early as 早在"
+      ],
+      "example": "He gets up early enough to run before breakfast.",
+      "exampleZh": "他起得很早，可以在早饭前跑步。",
+      "scene": "写作"
+    },
+    {
+      "word": "economy",
+      "phonetic": "/ɪˈkɒnəmi/",
+      "pos": "n.",
+      "zh": "经济；节约",
+      "phrases": [
+        "the local economy 当地经济",
+        "develop the economy 发展经济"
+      ],
+      "example": "Tourism has become an important part of the local economy.",
+      "exampleZh": "旅游业已成为当地经济的重要组成部分。",
+      "scene": "阅读"
+    },
+    {
+      "word": "educate",
+      "phonetic": "/ˈedʒukeɪt/",
+      "pos": "v.",
+      "zh": "教育；培养",
+      "phrases": [
+        "educate sb about sth 就某事教育某人",
+        "be educated at 在……受教育"
+      ],
+      "example": "The programme educates young people about healthy eating habits.",
+      "exampleZh": "这个节目教育年轻人养成健康的饮食习惯。",
+      "scene": "完形"
+    },
+    {
+      "word": "effect",
+      "phonetic": "/ɪˈfekt/",
+      "pos": "n.",
+      "zh": "影响；效果",
+      "phrases": [
+        "have an effect on 对……有影响",
+        "in effect 实际上"
+      ],
+      "example": "Loud music at night has a bad effect on sleep.",
+      "exampleZh": "夜里大声的音乐对睡眠有不良影响。",
+      "scene": "听力"
+    },
+    {
+      "word": "efficient",
+      "phonetic": "/ɪˈfɪʃnt/",
+      "pos": "adj.",
+      "zh": "高效的；效率高的",
+      "phrases": [
+        "an efficient way 高效的方法",
+        "highly efficient 非常高效的"
+      ],
+      "example": "Taking notes in class is an efficient way to remember knowledge.",
+      "exampleZh": "课上记笔记是记住知识的有效方法。",
+      "scene": "语法"
+    },
+    {
+      "word": "either",
+      "phonetic": "/ˈaɪðə/",
+      "pos": "adv./conj.",
+      "zh": "也（用于否定）；两者之一",
+      "phrases": [
+        "either...or... 或者……或者……",
+        "not...either 也不"
+      ],
+      "example": "You can either walk to the museum or take the bus.",
+      "exampleZh": "你可以步行去博物馆，也可以乘公交车。",
+      "scene": "写作"
+    },
+    {
+      "word": "elect",
+      "phonetic": "/ɪˈlekt/",
+      "pos": "v.",
+      "zh": "选举；推选",
+      "phrases": [
+        "elect sb as 选举某人为",
+        "be elected to 被选入"
+      ],
+      "example": "The class elected her as their new monitor last week.",
+      "exampleZh": "上周全班选她当新班长。",
+      "scene": "阅读"
+    },
+    {
+      "word": "electric",
+      "phonetic": "/ɪˈlektrɪk/",
+      "pos": "adj.",
+      "zh": "电的；电动的",
+      "phrases": [
+        "electric cars 电动汽车",
+        "an electric light 电灯"
+      ],
+      "example": "More and more people choose electric cars to reduce pollution.",
+      "exampleZh": "越来越多的人选择电动汽车以减少污染。",
+      "scene": "完形"
+    },
+    {
+      "word": "emergency",
+      "phonetic": "/ɪˈmɜːdʒənsi/",
+      "pos": "n.",
+      "zh": "紧急情况；突发事件",
+      "phrases": [
+        "in an emergency 在紧急情况下",
+        "an emergency exit 紧急出口"
+      ],
+      "example": "In an emergency, stay calm and call the police at once.",
+      "exampleZh": "遇到紧急情况时，要保持冷静并立即报警。",
+      "scene": "听力"
+    },
+    {
+      "word": "emotion",
+      "phonetic": "/ɪˈməʊʃn/",
+      "pos": "n.",
+      "zh": "情感；情绪",
+      "phrases": [
+        "control one's emotions 控制情绪",
+        "with emotion 激动地"
+      ],
+      "example": "Music can express emotions that words can hardly describe.",
+      "exampleZh": "音乐能表达语言难以描述的情感。",
+      "scene": "语法"
+    },
+    {
+      "word": "employ",
+      "phonetic": "/ɪmˈplɔɪ/",
+      "pos": "v.",
+      "zh": "雇用；使用",
+      "phrases": [
+        "be employed as 被聘为",
+        "employ new methods 采用新方法"
+      ],
+      "example": "The factory employs over three hundred local workers every year.",
+      "exampleZh": "这家工厂每年雇用三百多名当地工人。",
+      "scene": "写作"
+    },
+    {
+      "word": "empty",
+      "phonetic": "/ˈempti/",
+      "pos": "adj./v.",
+      "zh": "空的；倒空",
+      "phrases": [
+        "an empty room 空房间",
+        "empty the rubbish 倒垃圾"
+      ],
+      "example": "The classroom was empty because the students were on the playground.",
+      "exampleZh": "教室里空无一人，因为学生们都在操场上。",
+      "scene": "阅读"
+    },
+    {
+      "word": "enable",
+      "phonetic": "/ɪˈneɪbl/",
+      "pos": "v.",
+      "zh": "使能够；使成为可能",
+      "phrases": [
+        "enable sb to do sth 使某人能够做某事",
+        "enable access 使可以访问"
+      ],
+      "example": "The internet enables students to learn about the world quickly.",
+      "exampleZh": "互联网使学生能够迅速了解世界。",
+      "scene": "完形"
+    },
+    {
+      "word": "enemy",
+      "phonetic": "/ˈenəmi/",
+      "pos": "n.",
+      "zh": "敌人；对手",
+      "phrases": [
+        "make enemies 树敌",
+        "a natural enemy 天敌"
+      ],
+      "example": "Laziness is the greatest enemy of a successful student.",
+      "exampleZh": "懒惰是一个成功学生最大的敌人。",
+      "scene": "听力"
+    },
+    {
+      "word": "ensure",
+      "phonetic": "/ɪnˈʃʊə/",
+      "pos": "v.",
+      "zh": "确保；保证",
+      "phrases": [
+        "ensure that 确保",
+        "ensure safety 确保安全"
+      ],
+      "example": "Please ensure that all the windows are closed before you leave.",
+      "exampleZh": "离开前请确保所有窗户都关好了。",
+      "scene": "语法"
+    },
+    {
+      "word": "enter",
+      "phonetic": "/ˈentə/",
+      "pos": "v.",
+      "zh": "进入；参加",
+      "phrases": [
+        "enter a room 进入房间",
+        "enter for a competition 报名参加比赛"
+      ],
+      "example": "She entered the speech competition and won second prize.",
+      "exampleZh": "她报名参加了演讲比赛并获得二等奖。",
+      "scene": "写作"
+    },
+    {
+      "word": "entire",
+      "phonetic": "/ɪnˈtaɪə/",
+      "pos": "adj.",
+      "zh": "整个的；全部的",
+      "phrases": [
+        "the entire day 一整天",
+        "an entire family 全家"
+      ],
+      "example": "The entire class spent the afternoon cleaning the riverside park.",
+      "exampleZh": "全班同学用一下午时间清理河滨公园。",
+      "scene": "阅读"
+    },
+    {
+      "word": "equal",
+      "phonetic": "/ˈiːkwəl/",
+      "pos": "adj./v.",
+      "zh": "平等的；相等的；等于",
+      "phrases": [
+        "be equal to 与……相等；胜任",
+        "equal rights 平等的权利"
+      ],
+      "example": "Two kilometres is roughly equal to twenty minutes of walking.",
+      "exampleZh": "两公里大约等于步行二十分钟。",
+      "scene": "完形"
+    },
+    {
+      "word": "escape",
+      "phonetic": "/ɪˈskeɪp/",
+      "pos": "v./n.",
+      "zh": "逃跑；逃脱",
+      "phrases": [
+        "escape from 从……逃走",
+        "a narrow escape 九死一生"
+      ],
+      "example": "The bird escaped from the cage when the door was opened.",
+      "exampleZh": "门打开时那只鸟从笼子里逃走了。",
+      "scene": "听力"
+    },
+    {
+      "word": "especially",
+      "phonetic": "/ɪˈspeʃəli/",
+      "pos": "adv.",
+      "zh": "尤其；特别",
+      "phrases": [
+        "especially when 尤其在……的时候",
+        "especially for 特别为"
+      ],
+      "example": "I love fresh fruit, especially watermelon in hot summer days.",
+      "exampleZh": "我喜欢新鲜水果，尤其是炎热夏日里的西瓜。",
+      "scene": "语法"
+    },
+    {
+      "word": "establish",
+      "phonetic": "/ɪˈstæblɪʃ/",
+      "pos": "v.",
+      "zh": "建立；确立",
+      "phrases": [
+        "establish a close relationship 建立密切关系",
+        "establish a company 创办公司"
+      ],
+      "example": "The club was established by a group of music lovers.",
+      "exampleZh": "这个俱乐部由一群音乐爱好者创办。",
+      "scene": "写作"
+    },
+    {
+      "word": "event",
+      "phonetic": "/ɪˈvent/",
+      "pos": "n.",
+      "zh": "事件；赛事",
+      "phrases": [
+        "in the event of 万一发生",
+        "a social event 社交活动"
+      ],
+      "example": "The school sports event was moved to Saturday because of rain.",
+      "exampleZh": "由于下雨，学校运动会改到了星期六。",
+      "scene": "阅读"
+    },
+    {
+      "word": "eventually",
+      "phonetic": "/ɪˈventʃuəli/",
+      "pos": "adv.",
+      "zh": "最终；终于",
+      "phrases": [
+        "eventually become 最终成为",
+        "eventually succeed 最终成功"
+      ],
+      "example": "After three failed attempts, he eventually passed the driving test.",
+      "exampleZh": "三次失败后，他终于通过了驾照考试。",
+      "scene": "完形"
+    },
+    {
+      "word": "faith",
+      "phonetic": "/feɪθ/",
+      "pos": "n.",
+      "zh": "信任；信仰",
+      "phrases": [
+        "have faith in 信任",
+        "lose faith in 对……失去信心"
+      ],
+      "example": "She never lost faith in her ability to become a writer.",
+      "exampleZh": "她从未对自己成为作家的能力失去信心。",
+      "scene": "听力"
+    },
+    {
+      "word": "false",
+      "phonetic": "/fɔːls/",
+      "pos": "adj.",
+      "zh": "错误的；假的",
+      "phrases": [
+        "a false idea 错误的想法",
+        "true or false 真的还是假的"
+      ],
+      "example": "Some information on the internet is completely false and misleading.",
+      "exampleZh": "互联网上有些信息完全是虚假且误导性的。",
+      "scene": "语法"
+    },
+    {
+      "word": "famous",
+      "phonetic": "/ˈfeɪməs/",
+      "pos": "adj.",
+      "zh": "著名的",
+      "phrases": [
+        "be famous for 因……而著名",
+        "be famous as 作为……而闻名"
+      ],
+      "example": "This small town is famous for its beautiful old bridges.",
+      "exampleZh": "这个小镇因其美丽的古桥而闻名。",
+      "scene": "写作"
+    },
+    {
+      "word": "fashion",
+      "phonetic": "/ˈfæʃn/",
+      "pos": "n.",
+      "zh": "时尚；方式",
+      "phrases": [
+        "in fashion 流行",
+        "out of fashion 过时"
+      ],
+      "example": "Short jackets are back in fashion among young people this winter.",
+      "exampleZh": "今年冬天短夹克在年轻人中又流行起来了。",
+      "scene": "阅读"
+    },
+    {
+      "word": "favour",
+      "phonetic": "/ˈfeɪvə/",
+      "pos": "n./v.",
+      "zh": "恩惠；赞同；偏爱",
+      "phrases": [
+        "do sb a favour 帮某人一个忙",
+        "ask a favour of 请求帮忙"
+      ],
+      "example": "Could you do me a favour and carry this box upstairs?",
+      "exampleZh": "你能帮我个忙，把这个箱子搬到楼上吗？",
+      "scene": "完形"
+    },
+    {
+      "word": "feed",
+      "phonetic": "/fiːd/",
+      "pos": "v.",
+      "zh": "喂养；供给",
+      "phrases": [
+        "feed on 以……为食",
+        "feed the animals 喂动物"
+      ],
+      "example": "The volunteers feed the homeless dogs twice every day.",
+      "exampleZh": "志愿者们每天喂两次流浪狗。",
+      "scene": "听力"
+    },
+    {
+      "word": "feeling",
+      "phonetic": "/ˈfiːlɪŋ/",
+      "pos": "n.",
+      "zh": "感觉；感情",
+      "phrases": [
+        "a feeling of 一种……的感觉",
+        "hurt one's feelings 伤害某人感情"
+      ],
+      "example": "He had a strange feeling that someone was watching him.",
+      "exampleZh": "他有一种奇怪的感觉，好像有人在看着他。",
+      "scene": "语法"
+    },
+    {
+      "word": "fight",
+      "phonetic": "/faɪt/",
+      "pos": "v./n.",
+      "zh": "战斗；打架；斗争",
+      "phrases": [
+        "fight against 与……作斗争",
+        "fight for 为……而战"
+      ],
+      "example": "Doctors fight against disease with knowledge and patience every day.",
+      "exampleZh": "医生们每天用知识和耐心与疾病作斗争。",
+      "scene": "写作"
+    },
+    {
+      "word": "fill",
+      "phonetic": "/fɪl/",
+      "pos": "v.",
+      "zh": "装满；填写",
+      "phrases": [
+        "fill in 填写",
+        "be filled with 充满"
+      ],
+      "example": "The hall was filled with the sound of happy laughter.",
+      "exampleZh": "大厅里充满了欢快的笑声。",
+      "scene": "阅读"
+    },
+    {
+      "word": "final",
+      "phonetic": "/ˈfaɪnl/",
+      "pos": "adj.",
+      "zh": "最后的；最终的",
+      "phrases": [
+        "the final exam 期末考试",
+        "a final decision 最终决定"
+      ],
+      "example": "Our final decision will be announced at the end of the month.",
+      "exampleZh": "我们的最终决定将在月底公布。",
+      "scene": "完形"
+    },
+    {
+      "word": "fit",
+      "phonetic": "/fɪt/",
+      "pos": "adj./v.",
+      "zh": "健康的；合适的；适合",
+      "phrases": [
+        "keep fit 保持健康",
+        "be fit for 适合"
+      ],
+      "example": "Swimming twice a week helps her keep fit and relaxed.",
+      "exampleZh": "每周游两次泳帮助她保持健康和放松。",
+      "scene": "听力"
+    },
+    {
+      "word": "fix",
+      "phonetic": "/fɪks/",
+      "pos": "v.",
+      "zh": "修理；固定；确定",
+      "phrases": [
+        "fix a date 确定日期",
+        "fix the bike 修自行车"
+      ],
+      "example": "My father fixed the broken lamp in the living room himself.",
+      "exampleZh": "我爸爸自己修好了客厅里坏掉的灯。",
+      "scene": "语法"
+    },
+    {
+      "word": "flow",
+      "phonetic": "/fləʊ/",
+      "pos": "v./n.",
+      "zh": "流动；流量",
+      "phrases": [
+        "flow into 流入",
+        "the flow of traffic 交通流量"
+      ],
+      "example": "The river flows slowly through the green valley to the sea.",
+      "exampleZh": "这条河缓缓流经绿色山谷，流向大海。",
+      "scene": "写作"
+    },
+    {
+      "word": "forgive",
+      "phonetic": "/fəˈɡɪv/",
+      "pos": "v.",
+      "zh": "原谅；宽恕",
+      "phrases": [
+        "forgive sb for sth 原谅某人某事",
+        "forgive and forget 不念旧恶"
+      ],
+      "example": "She forgave her friend for losing her favourite book.",
+      "exampleZh": "她原谅了朋友弄丢她最喜欢的书。",
+      "scene": "阅读"
+    },
+    {
+      "word": "fortune",
+      "phonetic": "/ˈfɔːtʃuːn/",
+      "pos": "n.",
+      "zh": "财富；运气",
+      "phrases": [
+        "make a fortune 发财",
+        "good fortune 好运"
+      ],
+      "example": "He made a fortune by selling handmade shoes online.",
+      "exampleZh": "他通过在网上卖手工鞋发了财。",
+      "scene": "完形"
+    },
+    {
+      "word": "fresh",
+      "phonetic": "/freʃ/",
+      "pos": "adj.",
+      "zh": "新鲜的；清新的",
+      "phrases": [
+        "fresh air 新鲜空气",
+        "fresh fruit 新鲜水果"
+      ],
+      "example": "Opening the windows lets fresh air into the crowded classroom.",
+      "exampleZh": "打开窗户能让新鲜空气进入拥挤的教室。",
+      "scene": "听力"
+    },
+    {
+      "word": "frighten",
+      "phonetic": "/ˈfraɪtn/",
+      "pos": "v.",
+      "zh": "使害怕；惊吓",
+      "phrases": [
+        "be frightened of 害怕",
+        "frighten sb away 把某人吓跑"
+      ],
+      "example": "The sudden noise frightened the little girl at night.",
+      "exampleZh": "突然的响声在夜里吓到了那个小女孩。",
+      "scene": "语法"
+    },
+    {
+      "word": "function",
+      "phonetic": "/ˈfʌŋkʃn/",
+      "pos": "n./v.",
+      "zh": "功能；作用；运转",
+      "phrases": [
+        "the function of ……的功能",
+        "function well 运转良好"
+      ],
+      "example": "The main function of the heart is to pump blood.",
+      "exampleZh": "心脏的主要功能是输送血液。",
+      "scene": "写作"
+    },
+    {
+      "word": "gather",
+      "phonetic": "/ˈɡæðə/",
+      "pos": "v.",
+      "zh": "聚集；收集",
+      "phrases": [
+        "gather information 收集信息",
+        "gather around 聚集在周围"
+      ],
+      "example": "The whole family gathers in the yard to admire the moon.",
+      "exampleZh": "全家人聚在院子里赏月。",
+      "scene": "阅读"
+    },
+    {
+      "word": "gentle",
+      "phonetic": "/ˈdʒentl/",
+      "pos": "adj.",
+      "zh": "温柔的；轻柔的",
+      "phrases": [
+        "a gentle voice 温柔的声音",
+        "gentle exercise 温和的运动"
+      ],
+      "example": "A gentle wind moved the leaves of the tall trees.",
+      "exampleZh": "一阵轻柔的风吹动了大树的叶子。",
+      "scene": "完形"
+    },
+    {
+      "word": "glance",
+      "phonetic": "/ɡlɑːns/",
+      "pos": "v./n.",
+      "zh": "瞥一眼；一瞥",
+      "phrases": [
+        "glance at 匆匆一看",
+        "at a glance 一眼就"
+      ],
+      "example": "He glanced at his watch and hurried to the bus stop.",
+      "exampleZh": "他瞥了一眼手表，匆忙赶往公交车站。",
+      "scene": "听力"
+    },
+    {
+      "word": "goal",
+      "phonetic": "/ɡəʊl/",
+      "pos": "n.",
+      "zh": "目标；进球",
+      "phrases": [
+        "achieve a goal 实现目标",
+        "score a goal 进一球"
+      ],
+      "example": "Her goal is to enter a good university next year.",
+      "exampleZh": "她的目标是明年考上一所好大学。",
+      "scene": "语法"
+    },
+    {
+      "word": "gradual",
+      "phonetic": "/ˈɡrædʒuəl/",
+      "pos": "adj.",
+      "zh": "逐渐的；渐进的",
+      "phrases": [
+        "a gradual change 逐渐的变化",
+        "gradual improvement 逐步的改善"
+      ],
+      "example": "There has been a gradual improvement in air quality here.",
+      "exampleZh": "这里的空气质量有了逐步改善。",
+      "scene": "写作"
+    },
+    {
+      "word": "graduate",
+      "phonetic": "/ˈɡrædʒueɪt/",
+      "pos": "v./n.",
+      "zh": "毕业；毕业生",
+      "phrases": [
+        "graduate from 从……毕业",
+        "a college graduate 大学毕业生"
+      ],
+      "example": "My sister graduated from university with a degree in history.",
+      "exampleZh": "我姐姐大学毕业，获得了历史学学位。",
+      "scene": "阅读"
+    },
+    {
+      "word": "grateful",
+      "phonetic": "/ˈɡreɪtfl/",
+      "pos": "adj.",
+      "zh": "感激的；感谢的",
+      "phrases": [
+        "be grateful to sb 感激某人",
+        "be grateful for 因……而感激"
+      ],
+      "example": "I am deeply grateful to my teacher for her patient help.",
+      "exampleZh": "我非常感激老师耐心的帮助。",
+      "scene": "完形"
+    },
+    {
+      "word": "greet",
+      "phonetic": "/ɡriːt/",
+      "pos": "v.",
+      "zh": "问候；迎接",
+      "phrases": [
+        "greet sb with a smile 微笑迎接某人",
+        "greet guests 迎接客人"
+      ],
+      "example": "The host greeted every guest warmly at the front door.",
+      "exampleZh": "主人在前门热情地迎接每一位客人。",
+      "scene": "听力"
+    },
+    {
+      "word": "growth",
+      "phonetic": "/ɡrəʊθ/",
+      "pos": "n.",
+      "zh": "增长；生长",
+      "phrases": [
+        "economic growth 经济增长",
+        "the growth of plants 植物的生长"
+      ],
+      "example": "Sunlight and water are necessary for the growth of plants.",
+      "exampleZh": "阳光和水对植物的生长是必需的。",
+      "scene": "语法"
+    },
+    {
+      "word": "guard",
+      "phonetic": "/ɡɑːd/",
+      "pos": "n./v.",
+      "zh": "守卫；看守",
+      "phrases": [
+        "on guard 在岗警戒",
+        "guard against 防范"
+      ],
+      "example": "A guard stands at the gate and checks every visitor.",
+      "exampleZh": "一名保安站在门口检查每一位来访者。",
+      "scene": "写作"
+    },
+    {
+      "word": "guess",
+      "phonetic": "/ɡes/",
+      "pos": "v./n.",
+      "zh": "猜测；猜想",
+      "phrases": [
+        "guess what 你猜怎么着",
+        "make a guess 猜测一下"
+      ],
+      "example": "Can you guess how many students joined the activity?",
+      "exampleZh": "你能猜出有多少学生参加了这次活动吗？",
+      "scene": "阅读"
+    },
+    {
+      "word": "guide",
+      "phonetic": "/ɡaɪd/",
+      "pos": "n./v.",
+      "zh": "向导；指南；引导",
+      "phrases": [
+        "a tour guide 导游",
+        "be guided by 受……指导"
+      ],
+      "example": "The guide showed us around the museum for two hours.",
+      "exampleZh": "导游带我们参观了两个小时的博物馆。",
+      "scene": "完形"
+    },
+    {
+      "word": "generation",
+      "phonetic": "/ˌdʒenəˈreɪʃn/",
+      "pos": "n.",
+      "zh": "一代人；代",
+      "phrases": [
+        "the younger generation 年轻一代",
+        "from generation to generation 代代相传"
+      ],
+      "example": "This story has been told from generation to generation in our village.",
+      "exampleZh": "这个故事在我们的村子里代代相传。",
+      "scene": "听力"
+    },
+    {
+      "word": "gift",
+      "phonetic": "/ɡɪft/",
+      "pos": "n.",
+      "zh": "礼物；天赋",
+      "phrases": [
+        "a birthday gift 生日礼物",
+        "have a gift for 有……的天赋"
+      ],
+      "example": "She has a real gift for making everyone feel welcome.",
+      "exampleZh": "她确实有一种让每个人都感到受欢迎的天赋。",
+      "scene": "语法"
+    },
+    {
+      "word": "government",
+      "phonetic": "/ˈɡʌvənmənt/",
+      "pos": "n.",
+      "zh": "政府",
+      "phrases": [
+        "the local government 当地政府",
+        "government policy 政府政策"
+      ],
+      "example": "The government has built many new schools in the countryside.",
+      "exampleZh": "政府在农村建了许多新学校。",
+      "scene": "写作"
+    },
+    {
+      "word": "habit",
+      "phonetic": "/ˈhæbɪt/",
+      "pos": "n.",
+      "zh": "习惯",
+      "phrases": [
+        "form a good habit 养成好习惯",
+        "out of habit 出于习惯"
+      ],
+      "example": "Getting up early is a habit that improves your whole day.",
+      "exampleZh": "早起是一个能改善你一整天的习惯。",
+      "scene": "阅读"
+    },
+    {
+      "word": "harm",
+      "phonetic": "/hɑːm/",
+      "pos": "n./v.",
+      "zh": "伤害；损害",
+      "phrases": [
+        "do harm to 对……有害",
+        "be harmed by 受到……的伤害"
+      ],
+      "example": "Too much sugar can do great harm to your teeth.",
+      "exampleZh": "糖分过多会对你的牙齿造成很大伤害。",
+      "scene": "完形"
+    },
+    {
+      "word": "harvest",
+      "phonetic": "/ˈhɑːvɪst/",
+      "pos": "n./v.",
+      "zh": "收获；收割",
+      "phrases": [
+        "a good harvest 丰收",
+        "harvest the crops 收割庄稼"
+      ],
+      "example": "The farmers are busy harvesting rice in the golden fields.",
+      "exampleZh": "农民们正在金黄色的田野里忙着收割水稻。",
+      "scene": "听力"
+    },
+    {
+      "word": "heal",
+      "phonetic": "/hiːl/",
+      "pos": "v.",
+      "zh": "治愈；愈合",
+      "phrases": [
+        "heal the wound 治愈伤口",
+        "heal up 愈合"
+      ],
+      "example": "The small cut on his hand healed within a week.",
+      "exampleZh": "他手上的小伤口一周内就愈合了。",
+      "scene": "语法"
+    },
+    {
+      "word": "health",
+      "phonetic": "/helθ/",
+      "pos": "n.",
+      "zh": "健康",
+      "phrases": [
+        "in good health 身体健康",
+        "mental health 心理健康"
+      ],
+      "example": "Regular sleep is important for the health of teenagers.",
+      "exampleZh": "规律的睡眠对青少年的健康很重要。",
+      "scene": "写作"
+    },
+    {
+      "word": "heat",
+      "phonetic": "/hiːt/",
+      "pos": "n./v.",
+      "zh": "热；加热",
+      "phrases": [
+        "heat up 加热",
+        "the heat of summer 夏日的炎热"
+      ],
+      "example": "Please heat the soup for five minutes before serving it.",
+      "exampleZh": "上桌前请把汤加热五分钟。",
+      "scene": "阅读"
+    },
+    {
+      "word": "height",
+      "phonetic": "/haɪt/",
+      "pos": "n.",
+      "zh": "高度；身高",
+      "phrases": [
+        "at a height of 在……的高度",
+        "average height 平均身高"
+      ],
+      "example": "The tower stands at a height of about eighty metres.",
+      "exampleZh": "这座塔高约八十米。",
+      "scene": "完形"
+    },
+    {
+      "word": "helpful",
+      "phonetic": "/ˈhelpfl/",
+      "pos": "adj.",
+      "zh": "有帮助的；有用的",
+      "phrases": [
+        "be helpful to 对……有帮助",
+        "helpful advice 有益的建议"
+      ],
+      "example": "Your suggestions were very helpful to the whole team.",
+      "exampleZh": "你的建议对整个团队都非常有帮助。",
+      "scene": "听力"
+    },
+    {
+      "word": "hero",
+      "phonetic": "/ˈhɪərəʊ/",
+      "pos": "n.",
+      "zh": "英雄；主人公",
+      "phrases": [
+        "a national hero 民族英雄",
+        "the hero of the story 故事的主人公"
+      ],
+      "example": "The young doctor became a hero in the small town.",
+      "exampleZh": "这位年轻医生成了小镇上的英雄。",
+      "scene": "语法"
+    },
+    {
+      "word": "hide",
+      "phonetic": "/haɪd/",
+      "pos": "v.",
+      "zh": "躲藏；隐藏",
+      "phrases": [
+        "hide from 躲避",
+        "hide sth from sb 对某人隐瞒某事"
+      ],
+      "example": "The cat hid under the bed when the guests arrived.",
+      "exampleZh": "客人到来时，猫躲到了床底下。",
+      "scene": "写作"
+    },
+    {
+      "word": "hobby",
+      "phonetic": "/ˈhɒbi/",
+      "pos": "n.",
+      "zh": "爱好",
+      "phrases": [
+        "take up a hobby 培养一项爱好",
+        "a hobby of mine 我的一个爱好"
+      ],
+      "example": "Photographing birds has become his favourite hobby recently.",
+      "exampleZh": "拍鸟最近成了他最喜欢的爱好。",
+      "scene": "阅读"
+    },
+    {
+      "word": "hold",
+      "phonetic": "/həʊld/",
+      "pos": "v.",
+      "zh": "拿着；举行；容纳",
+      "phrases": [
+        "hold a meeting 举行会议",
+        "hold on 稍等；坚持"
+      ],
+      "example": "The stadium can hold about thirty thousand excited fans.",
+      "exampleZh": "这个体育场能容纳约三万名热情的球迷。",
+      "scene": "完形"
+    },
+    {
+      "word": "hope",
+      "phonetic": "/həʊp/",
+      "pos": "v./n.",
+      "zh": "希望",
+      "phrases": [
+        "hope to do sth 希望做某事",
+        "in the hope of 怀着……的希望"
+      ],
+      "example": "I hope you will join us for the picnic on Sunday.",
+      "exampleZh": "我希望你能参加我们周日的野餐。",
+      "scene": "听力"
+    },
+    {
+      "word": "host",
+      "phonetic": "/həʊst/",
+      "pos": "n./v.",
+      "zh": "主人；主办；主持",
+      "phrases": [
+        "host a party 举办聚会",
+        "the host city 主办城市"
+      ],
+      "example": "Our city will host the national science competition next year.",
+      "exampleZh": "我们市将主办明年的全国科学竞赛。",
+      "scene": "语法"
+    },
+    {
+      "word": "humour",
+      "phonetic": "/ˈhjuːmə/",
+      "pos": "n.",
+      "zh": "幽默；幽默感",
+      "phrases": [
+        "a sense of humour 幽默感",
+        "with humour 幽默地"
+      ],
+      "example": "His sense of humour makes every class lively and interesting.",
+      "exampleZh": "他的幽默感让每节课都生动有趣。",
+      "scene": "写作"
+    },
+    {
+      "word": "ignore",
+      "phonetic": "/ɪɡˈnɔː/",
+      "pos": "v.",
+      "zh": "忽视；不理睬",
+      "phrases": [
+        "ignore the warning 无视警告",
+        "ignore sb completely 完全不理某人"
+      ],
+      "example": "You should not ignore the advice given by your parents.",
+      "exampleZh": "你不应该忽视父母给出的建议。",
+      "scene": "完形"
+    },
+    {
+      "word": "illness",
+      "phonetic": "/ˈɪlnəs/",
+      "pos": "n.",
+      "zh": "疾病；生病",
+      "phrases": [
+        "a serious illness 重病",
+        "recover from illness 病愈"
+      ],
+      "example": "His grandfather recovered quickly from a long illness last spring.",
+      "exampleZh": "他爷爷去年春天从一场久病中很快康复了。",
+      "scene": "听力"
+    },
+    {
+      "word": "imagine",
+      "phonetic": "/ɪˈmædʒɪn/",
+      "pos": "v.",
+      "zh": "想象；设想",
+      "phrases": [
+        "imagine doing sth 想象做某事",
+        "imagine that 设想"
+      ],
+      "example": "Can you imagine living without a mobile phone for a month?",
+      "exampleZh": "你能想象一个月不用手机的生活吗？",
+      "scene": "语法"
+    },
+    {
+      "word": "impress",
+      "phonetic": "/ɪmˈpres/",
+      "pos": "v.",
+      "zh": "给……留下深刻印象",
+      "phrases": [
+        "be impressed by 被……打动",
+        "impress sth on sb 使某人牢记某事"
+      ],
+      "example": "The young pianist impressed everyone with her confident performance.",
+      "exampleZh": "这位年轻钢琴家以自信的演奏打动了所有人。",
+      "scene": "写作"
+    },
+    {
+      "word": "importance",
+      "phonetic": "/ɪmˈpɔːtns/",
+      "pos": "n.",
+      "zh": "重要性",
+      "phrases": [
+        "the importance of ……的重要性",
+        "attach importance to 重视"
+      ],
+      "example": "The teacher stressed the importance of reading every single day.",
+      "exampleZh": "老师强调了每天阅读的重要性。",
+      "scene": "阅读"
+    },
+    {
+      "word": "increase",
+      "phonetic": "/ɪnˈkriːs/",
+      "pos": "v./n.",
+      "zh": "增加；增长",
+      "phrases": [
+        "increase by 增加了",
+        "an increase in 在……方面的增长"
+      ],
+      "example": "The number of visitors increased by thirty percent last year.",
+      "exampleZh": "去年游客数量增长了百分之三十。",
+      "scene": "完形"
+    },
+    {
+      "word": "independent",
+      "phonetic": "/ˌɪndɪˈpendənt/",
+      "pos": "adj.",
+      "zh": "独立的；自主的",
+      "phrases": [
+        "be independent of 不依赖",
+        "an independent country 独立的国家"
+      ],
+      "example": "Living alone made him much more independent than before.",
+      "exampleZh": "独自生活使他比以前独立多了。",
+      "scene": "听力"
+    },
+    {
+      "word": "indicate",
+      "phonetic": "/ˈɪndɪkeɪt/",
+      "pos": "v.",
+      "zh": "表明；指示",
+      "phrases": [
+        "indicate that 表明",
+        "indicate the direction 指示方向"
+      ],
+      "example": "The study indicates that students need more time to sleep.",
+      "exampleZh": "这项研究表明学生需要更多时间睡觉。",
+      "scene": "语法"
+    },
+    {
+      "word": "industry",
+      "phonetic": "/ˈɪndəstri/",
+      "pos": "n.",
+      "zh": "工业；行业；勤奋",
+      "phrases": [
+        "the car industry 汽车工业",
+        "heavy industry 重工业"
+      ],
+      "example": "The tourist industry provides thousands of jobs in this area.",
+      "exampleZh": "旅游业为这个地区提供了数千个工作岗位。",
+      "scene": "写作"
+    },
+    {
+      "word": "inform",
+      "phonetic": "/ɪnˈfɔːm/",
+      "pos": "v.",
+      "zh": "通知；告知",
+      "phrases": [
+        "inform sb of sth 通知某人某事",
+        "keep sb informed 让某人知情"
+      ],
+      "example": "Please inform the teacher of your absence before the class.",
+      "exampleZh": "请在上课前把你的缺席情况告知老师。",
+      "scene": "阅读"
+    },
+    {
+      "word": "injure",
+      "phonetic": "/ˈɪndʒə/",
+      "pos": "v.",
+      "zh": "使受伤；损害",
+      "phrases": [
+        "be injured in 在……中受伤",
+        "injure one's leg 伤到腿"
+      ],
+      "example": "Two players were injured during the second half of the game.",
+      "exampleZh": "两名球员在比赛下半场受伤了。",
+      "scene": "完形"
+    },
+    {
+      "word": "instant",
+      "phonetic": "/ˈɪnstənt/",
+      "pos": "adj./n.",
+      "zh": "立即的；瞬间",
+      "phrases": [
+        "in an instant 瞬间",
+        "instant noodles 方便面"
+      ],
+      "example": "The message reached him in an instant through the app.",
+      "exampleZh": "这条消息通过应用瞬间传到了他那里。",
+      "scene": "听力"
+    },
+    {
+      "word": "interview",
+      "phonetic": "/ˈɪntəvjuː/",
+      "pos": "n./v.",
+      "zh": "面试；采访",
+      "phrases": [
+        "a job interview 求职面试",
+        "interview sb 采访某人"
+      ],
+      "example": "She was quite nervous before her first job interview.",
+      "exampleZh": "第一次求职面试前她相当紧张。",
+      "scene": "语法"
+    },
+    {
+      "word": "introduce",
+      "phonetic": "/ˌɪntrəˈdjuːs/",
+      "pos": "v.",
+      "zh": "介绍；引进",
+      "phrases": [
+        "introduce sb to 把某人介绍给",
+        "introduce a new rule 引入新规定"
+      ],
+      "example": "Let me introduce my new classmate to all of you.",
+      "exampleZh": "让我把我的新同学介绍给你们大家。",
+      "scene": "写作"
+    },
+    {
+      "word": "invent",
+      "phonetic": "/ɪnˈvent/",
+      "pos": "v.",
+      "zh": "发明；编造",
+      "phrases": [
+        "invent a machine 发明机器",
+        "invent a story 编造故事"
+      ],
+      "example": "The telephone was invented more than a hundred years ago.",
+      "exampleZh": "电话是一百多年前发明的。",
+      "scene": "阅读"
+    },
+    {
+      "word": "invite",
+      "phonetic": "/ɪnˈvaɪt/",
+      "pos": "v.",
+      "zh": "邀请",
+      "phrases": [
+        "invite sb to do sth 邀请某人做某事",
+        "be invited to 被邀请参加"
+      ],
+      "example": "They invited all their neighbours to the garden party.",
+      "exampleZh": "他们邀请了所有邻居参加花园聚会。",
+      "scene": "完形"
+    },
+    {
+      "word": "join",
+      "phonetic": "/dʒɔɪn/",
+      "pos": "v.",
+      "zh": "参加；加入；连接",
+      "phrases": [
+        "join a club 加入俱乐部",
+        "join in 参加（活动）"
+      ],
+      "example": "More than fifty students joined the reading club this term.",
+      "exampleZh": "这学期有五十多名学生加入了读书俱乐部。",
+      "scene": "听力"
+    },
+    {
+      "word": "joke",
+      "phonetic": "/dʒəʊk/",
+      "pos": "n./v.",
+      "zh": "笑话；开玩笑",
+      "phrases": [
+        "tell a joke 讲笑话",
+        "play a joke on 开……的玩笑"
+      ],
+      "example": "He told a funny joke and the whole room laughed.",
+      "exampleZh": "他讲了一个有趣的笑话，整个房间的人都笑了。",
+      "scene": "语法"
+    },
+    {
+      "word": "journalist",
+      "phonetic": "/ˈdʒɜːnəlɪst/",
+      "pos": "n.",
+      "zh": "记者；新闻工作者",
+      "phrases": [
+        "a sports journalist 体育记者",
+        "work as a journalist 当记者"
+      ],
+      "example": "A young journalist interviewed the winners after the match.",
+      "exampleZh": "一位年轻记者在赛后采访了获胜者。",
+      "scene": "写作"
+    },
+    {
+      "word": "joy",
+      "phonetic": "/dʒɔɪ/",
+      "pos": "n.",
+      "zh": "欢乐；喜悦",
+      "phrases": [
+        "to one's joy 令某人高兴的是",
+        "the joy of ……的快乐"
+      ],
+      "example": "The children shouted with joy when the snow began.",
+      "exampleZh": "雪开始下时，孩子们高兴地喊叫起来。",
+      "scene": "阅读"
+    },
+    {
+      "word": "junior",
+      "phonetic": "/ˈdʒuːniə/",
+      "pos": "adj.",
+      "zh": "初级的；年少的",
+      "phrases": [
+        "junior high school 初中",
+        "be junior to 比……年轻"
+      ],
+      "example": "My brother is studying in a junior high school nearby.",
+      "exampleZh": "我弟弟在附近的一所初中读书。",
+      "scene": "完形"
+    },
+    {
+      "word": "justice",
+      "phonetic": "/ˈdʒʌstɪs/",
+      "pos": "n.",
+      "zh": "正义；公正",
+      "phrases": [
+        "social justice 社会公正",
+        "bring sb to justice 将某人绳之以法"
+      ],
+      "example": "The story is about a judge who always fights for justice.",
+      "exampleZh": "这个故事讲的是—位始终为正义而战的法官。",
+      "scene": "听力"
+    },
+    {
+      "word": "keen",
+      "phonetic": "/kiːn/",
+      "pos": "adj.",
+      "zh": "热衷的；敏锐的",
+      "phrases": [
+        "be keen on 热衷于",
+        "a keen eye 敏锐的眼光"
+      ],
+      "example": "He is keen on playing basketball after school every day.",
+      "exampleZh": "他热衷于每天放学后打篮球。",
+      "scene": "语法"
+    },
+    {
+      "word": "kick",
+      "phonetic": "/kɪk/",
+      "pos": "v./n.",
+      "zh": "踢；踢腿",
+      "phrases": [
+        "kick a ball 踢球",
+        "kick off 开始"
+      ],
+      "example": "He kicked the ball so hard that it flew over the wall.",
+      "exampleZh": "他踢球的力气太大，球飞过了墙。",
+      "scene": "写作"
+    },
+    {
+      "word": "kindness",
+      "phonetic": "/ˈkaɪndnəs/",
+      "pos": "n.",
+      "zh": "善良；好意",
+      "phrases": [
+        "show kindness to 对……表示善意",
+        "out of kindness 出于好意"
+      ],
+      "example": "She will never forget the kindness of the strangers who helped her.",
+      "exampleZh": "她永远不会忘记那些帮助她的陌生人的善意。",
+      "scene": "阅读"
+    },
+    {
+      "word": "knock",
+      "phonetic": "/nɒk/",
+      "pos": "v./n.",
+      "zh": "敲；撞击",
+      "phrases": [
+        "knock at the door 敲门",
+        "knock down 撞倒"
+      ],
+      "example": "Someone knocked at the door while we were having dinner.",
+      "exampleZh": "我们吃晚饭时有人敲门。",
+      "scene": "完形"
+    },
+    {
+      "word": "knee",
+      "phonetic": "/niː/",
+      "pos": "n.",
+      "zh": "膝盖",
+      "phrases": [
+        "on one's knees 跪着",
+        "hurt one's knee 伤到膝盖"
+      ],
+      "example": "He hurt his knee while climbing the mountain last weekend.",
+      "exampleZh": "上周末爬山时他伤到了膝盖。",
+      "scene": "听力"
+    },
+    {
+      "word": "labour",
+      "phonetic": "/ˈleɪbə/",
+      "pos": "n./v.",
+      "zh": "劳动；劳工",
+      "phrases": [
+        "labour force 劳动力",
+        "physical labour 体力劳动"
+      ],
+      "example": "Machines have saved farmers a great deal of hard labour.",
+      "exampleZh": "机器为农民节省了大量辛苦的劳动。",
+      "scene": "语法"
+    },
+    {
+      "word": "landscape",
+      "phonetic": "/ˈlændskeɪp/",
+      "pos": "n.",
+      "zh": "风景；景观",
+      "phrases": [
+        "a beautiful landscape 美丽的风景",
+        "the rural landscape 乡村景观"
+      ],
+      "example": "The train window showed a peaceful landscape of green fields.",
+      "exampleZh": "从火车车窗望出去是绿色田野的宁静风景。",
+      "scene": "写作"
+    },
+    {
+      "word": "last",
+      "phonetic": "/lɑːst/",
+      "pos": "v./adj.",
+      "zh": "持续；最后的",
+      "phrases": [
+        "last for 持续",
+        "at last 最后"
+      ],
+      "example": "The meeting lasted for nearly three hours yesterday afternoon.",
+      "exampleZh": "昨天下午的会议持续了将近三个小时。",
+      "scene": "阅读"
+    },
+    {
+      "word": "laugh",
+      "phonetic": "/lɑːf/",
+      "pos": "v./n.",
+      "zh": "笑；大笑",
+      "phrases": [
+        "laugh at 嘲笑",
+        "burst into laughter 突然大笑"
+      ],
+      "example": "Nobody should laugh at a classmate who makes a mistake.",
+      "exampleZh": "任何人都不应该嘲笑犯错误的同学。",
+      "scene": "完形"
+    },
+    {
+      "word": "layer",
+      "phonetic": "/ˈleɪə/",
+      "pos": "n.",
+      "zh": "层；层次",
+      "phrases": [
+        "a thin layer of 薄薄的一层",
+        "the ozone layer 臭氧层"
+      ],
+      "example": "A thin layer of ice covered the small pond this morning.",
+      "exampleZh": "今天早上小池塘上覆盖着一层薄冰。",
+      "scene": "听力"
+    },
+    {
+      "word": "lead",
+      "phonetic": "/liːd/",
+      "pos": "v.",
+      "zh": "带领；导致；领导",
+      "phrases": [
+        "lead to 导致",
+        "lead a team 带领团队"
+      ],
+      "example": "Careless driving may lead to serious traffic accidents.",
+      "exampleZh": "粗心驾驶可能导致严重的交通事故。",
+      "scene": "语法"
+    },
+    {
+      "word": "legal",
+      "phonetic": "/ˈliːɡl/",
+      "pos": "adj.",
+      "zh": "法律的；合法的",
+      "phrases": [
+        "legal action 法律行动",
+        "be legal to do sth 做某事是合法的"
+      ],
+      "example": "It is not legal to ride an electric bike without a helmet.",
+      "exampleZh": "不戴头盔骑电动车是不合法的。",
+      "scene": "写作"
+    },
+    {
+      "word": "lend",
+      "phonetic": "/lend/",
+      "pos": "v.",
+      "zh": "借出；借给",
+      "phrases": [
+        "lend sth to sb 把某物借给某人",
+        "lend a hand 帮忙"
+      ],
+      "example": "Could you lend your camera to me for the school trip?",
+      "exampleZh": "你能把相机借给我去学校旅行用吗？",
+      "scene": "阅读"
+    },
+    {
+      "word": "level",
+      "phonetic": "/ˈlevl/",
+      "pos": "n.",
+      "zh": "水平；层次；水平面",
+      "phrases": [
+        "at a high level 处于高水平",
+        "sea level 海平面"
+      ],
+      "example": "Her spoken English has reached a much higher level this year.",
+      "exampleZh": "今年她的英语口语达到了高得多的水平。",
+      "scene": "完形"
+    },
+    {
+      "word": "likely",
+      "phonetic": "/ˈlaɪkli/",
+      "pos": "adj.",
+      "zh": "可能的",
+      "phrases": [
+        "be likely to do sth 可能做某事",
+        "it is likely that 很可能"
+      ],
+      "example": "It is likely that the match will be put off tomorrow.",
+      "exampleZh": "比赛很可能会推迟到明天。",
+      "scene": "听力"
+    },
+    {
+      "word": "link",
+      "phonetic": "/lɪŋk/",
+      "pos": "v./n.",
+      "zh": "联系；连接；链接",
+      "phrases": [
+        "link A to B 把A与B连接",
+        "a close link 密切的联系"
+      ],
+      "example": "Research shows a close link between exercise and good mood.",
+      "exampleZh": "研究表明运动与良好情绪之间有密切的联系。",
+      "scene": "语法"
+    },
+    {
+      "word": "listen",
+      "phonetic": "/ˈlɪsn/",
+      "pos": "v.",
+      "zh": "听；倾听",
+      "phrases": [
+        "listen to 听",
+        "listen carefully 仔细听"
+      ],
+      "example": "Listen carefully to the instructions before you start the experiment.",
+      "exampleZh": "开始实验前请仔细听说明。",
+      "scene": "写作"
+    },
+    {
+      "word": "local",
+      "phonetic": "/ˈləʊkl/",
+      "pos": "adj.",
+      "zh": "当地的；本地的",
+      "phrases": [
+        "local people 当地人",
+        "the local government 当地政府"
+      ],
+      "example": "The local people warmly welcomed the volunteers from the city.",
+      "exampleZh": "当地人热情欢迎来自城市的志愿者。",
+      "scene": "阅读"
+    },
+    {
+      "word": "lonely",
+      "phonetic": "/ˈləʊnli/",
+      "pos": "adj.",
+      "zh": "孤独的；寂寞的",
+      "phrases": [
+        "feel lonely 感到孤独",
+        "a lonely island 孤岛"
+      ],
+      "example": "She felt lonely at first in the big new school.",
+      "exampleZh": "在这所新的大学校里，她起初感到孤独。",
+      "scene": "完形"
+    },
+    {
+      "word": "maintain",
+      "phonetic": "/meɪnˈteɪn/",
+      "pos": "v.",
+      "zh": "维持；保养；坚持认为",
+      "phrases": [
+        "maintain good habits 保持良好习惯",
+        "maintain that 坚持认为"
+      ],
+      "example": "It is important to maintain a healthy diet during exams.",
+      "exampleZh": "考试期间保持健康的饮食很重要。",
+      "scene": "听力"
+    },
+    {
+      "word": "major",
+      "phonetic": "/ˈmeɪdʒə/",
+      "pos": "adj./n.",
+      "zh": "主要的；专业",
+      "phrases": [
+        "a major problem 主要问题",
+        "major in 主修"
+      ],
+      "example": "Traffic jams are a major problem in almost every big city.",
+      "exampleZh": "交通堵塞几乎是每座大城市的主要问题。",
+      "scene": "语法"
+    },
+    {
+      "word": "manner",
+      "phonetic": "/ˈmænə/",
+      "pos": "n.",
+      "zh": "方式；礼貌",
+      "phrases": [
+        "in a friendly manner 以友好的方式",
+        "table manners 餐桌礼仪"
+      ],
+      "example": "She answered the question in a calm and polite manner.",
+      "exampleZh": "她以平静而礼貌的方式回答了这个问题。",
+      "scene": "写作"
+    },
+    {
+      "word": "marriage",
+      "phonetic": "/ˈmærɪdʒ/",
+      "pos": "n.",
+      "zh": "婚姻；结婚",
+      "phrases": [
+        "a happy marriage 幸福的婚姻",
+        "marriage ceremony 婚礼"
+      ],
+      "example": "Their marriage has lasted for more than forty happy years.",
+      "exampleZh": "他们的婚姻已经持续了四十多个幸福的年头。",
+      "scene": "阅读"
+    },
+    {
+      "word": "match",
+      "phonetic": "/mætʃ/",
+      "pos": "n./v.",
+      "zh": "比赛；火柴；相配",
+      "phrases": [
+        "a football match 足球比赛",
+        "match with 与……相配"
+      ],
+      "example": "Our school won the basketball match by only two points.",
+      "exampleZh": "我们学校只以两分之差赢得了篮球比赛。",
+      "scene": "完形"
+    },
+    {
+      "word": "measure",
+      "phonetic": "/ˈmeʒə/",
+      "pos": "v./n.",
+      "zh": "测量；措施",
+      "phrases": [
+        "take measures 采取措施",
+        "measure the length 测量长度"
+      ],
+      "example": "The government has taken measures to reduce air pollution.",
+      "exampleZh": "政府已采取措施减少空气污染。",
+      "scene": "听力"
+    },
+    {
+      "word": "medical",
+      "phonetic": "/ˈmedɪkl/",
+      "pos": "adj.",
+      "zh": "医疗的；医学的",
+      "phrases": [
+        "medical care 医疗护理",
+        "medical research 医学研究"
+      ],
+      "example": "She dreams of doing medical research in the future.",
+      "exampleZh": "她梦想将来从事医学研究。",
+      "scene": "语法"
+    },
+    {
+      "word": "mental",
+      "phonetic": "/ˈmentl/",
+      "pos": "adj.",
+      "zh": "精神的；智力的",
+      "phrases": [
+        "mental health 心理健康",
+        "mental pressure 心理压力"
+      ],
+      "example": "Talking with friends helps reduce mental pressure after exams.",
+      "exampleZh": "与朋友交谈有助于减轻考后的心理压力。",
+      "scene": "写作"
+    },
+    {
+      "word": "mention",
+      "phonetic": "/ˈmenʃn/",
+      "pos": "v.",
+      "zh": "提到；提及",
+      "phrases": [
+        "mention doing sth 提到做某事",
+        "not to mention 更不用说"
+      ],
+      "example": "The writer mentioned his hometown several times in the book.",
+      "exampleZh": "作者在书中好几次提到他的家乡。",
+      "scene": "阅读"
+    },
+    {
+      "word": "method",
+      "phonetic": "/ˈmeθəd/",
+      "pos": "n.",
+      "zh": "方法；办法",
+      "phrases": [
+        "a teaching method 教学方法",
+        "the best method of 做……的最佳方法"
+      ],
+      "example": "This simple method helps students remember new words longer.",
+      "exampleZh": "这个简单的方法帮助学生更长久地记住新单词。",
+      "scene": "完形"
+    },
+    {
+      "word": "mind",
+      "phonetic": "/maɪnd/",
+      "pos": "n./v.",
+      "zh": "头脑；介意",
+      "phrases": [
+        "make up one's mind 下定决心",
+        "would you mind 你介意吗"
+      ],
+      "example": "Would you mind opening the window for some fresh air?",
+      "exampleZh": "你介意打开窗户透一下新鲜空气吗？",
+      "scene": "听力"
+    },
+    {
+      "word": "miss",
+      "phonetic": "/mɪs/",
+      "pos": "v.",
+      "zh": "错过；想念",
+      "phrases": [
+        "miss the bus 错过公交车",
+        "miss doing sth 错过做某事"
+      ],
+      "example": "He got up late and missed the first train this morning.",
+      "exampleZh": "他起床晚了，错过了今天早上的第一班火车。",
+      "scene": "语法"
+    },
+    {
+      "word": "mistake",
+      "phonetic": "/mɪˈsteɪk/",
+      "pos": "n./v.",
+      "zh": "错误；误解",
+      "phrases": [
+        "make a mistake 犯错误",
+        "by mistake 错误地"
+      ],
+      "example": "Everyone makes mistakes when learning a foreign language.",
+      "exampleZh": "学外语时每个人都会犯错误。",
+      "scene": "写作"
+    },
+    {
+      "word": "modern",
+      "phonetic": "/ˈmɒdn/",
+      "pos": "adj.",
+      "zh": "现代的；时髦的",
+      "phrases": [
+        "modern technology 现代技术",
+        "in modern times 在现代"
+      ],
+      "example": "The old street is lined with modern shops and small cafes.",
+      "exampleZh": "这条老街两旁是现代化的商店和小咖啡馆。",
+      "scene": "阅读"
+    },
+    {
+      "word": "moment",
+      "phonetic": "/ˈməʊmənt/",
+      "pos": "n.",
+      "zh": "时刻；片刻",
+      "phrases": [
+        "at the moment 目前",
+        "for a moment 片刻"
+      ],
+      "example": "For a moment nobody spoke in the quiet meeting room.",
+      "exampleZh": "安静的会议室里一时没人说话。",
+      "scene": "完形"
+    },
+    {
+      "word": "movement",
+      "phonetic": "/ˈmuːvmənt/",
+      "pos": "n.",
+      "zh": "运动；移动",
+      "phrases": [
+        "social movement 社会运动",
+        "a sudden movement 突然的移动"
+      ],
+      "example": "The slow movement of the clouds told us a storm was coming.",
+      "exampleZh": "云朵缓慢的移动告诉我们暴风雨要来了。",
+      "scene": "听力"
+    },
+    {
+      "word": "music",
+      "phonetic": "/ˈmjuːzɪk/",
+      "pos": "n.",
+      "zh": "音乐",
+      "phrases": [
+        "listen to music 听音乐",
+        "classical music 古典音乐"
+      ],
+      "example": "Soft music in the background makes the reading room relaxing.",
+      "exampleZh": "背景中轻柔的音乐让阅览室令人放松。",
+      "scene": "语法"
+    },
+    {
+      "word": "mystery",
+      "phonetic": "/ˈmɪstri/",
+      "pos": "n.",
+      "zh": "谜；神秘的事物",
+      "phrases": [
+        "remain a mystery 仍是个谜",
+        "solve a mystery 解开谜团"
+      ],
+      "example": "How the ancient stones were moved remains a mystery today.",
+      "exampleZh": "这些古老的石头是如何被搬运的至今仍是个谜。",
+      "scene": "写作"
+    },
+    {
+      "word": "narrow",
+      "phonetic": "/ˈnærəʊ/",
+      "pos": "adj.",
+      "zh": "狭窄的；勉强的",
+      "phrases": [
+        "a narrow street 狭窄的街道",
+        "narrow down 缩小"
+      ],
+      "example": "A narrow path leads from the village up to the temple.",
+      "exampleZh": "一条狭窄的小路从村子通向寺庙。",
+      "scene": "阅读"
+    },
+    {
+      "word": "natural",
+      "phonetic": "/ˈnætʃrəl/",
+      "pos": "adj.",
+      "zh": "自然的；天然的",
+      "phrases": [
+        "natural resources 自然资源",
+        "natural beauty 自然之美"
+      ],
+      "example": "We should protect the natural resources of our planet.",
+      "exampleZh": "我们应该保护地球的自然资源。",
+      "scene": "完形"
+    },
+    {
+      "word": "necessary",
+      "phonetic": "/ˈnesəsəri/",
+      "pos": "adj.",
+      "zh": "必要的；必需的",
+      "phrases": [
+        "it is necessary to do sth 做某事是必要的",
+        "if necessary 如有必要"
+      ],
+      "example": "It is necessary to check your answers before handing in papers.",
+      "exampleZh": "交卷前检查答案是必要的。",
+      "scene": "听力"
+    },
+    {
+      "word": "nervous",
+      "phonetic": "/ˈnɜːvəs/",
+      "pos": "adj.",
+      "zh": "紧张的；神经的",
+      "phrases": [
+        "be nervous about 对……感到紧张",
+        "a nervous smile 紧张的微笑"
+      ],
+      "example": "He felt nervous before speaking in front of the whole school.",
+      "exampleZh": "在全校师生面前讲话前他感到紧张。",
+      "scene": "语法"
+    },
+    {
+      "word": "notice",
+      "phonetic": "/ˈnəʊtɪs/",
+      "pos": "n./v.",
+      "zh": "通知；注意",
+      "phrases": [
+        "take notice of 注意到",
+        "a notice board 布告栏"
+      ],
+      "example": "I noticed a small change in his voice that morning.",
+      "exampleZh": "那天早晨我注意到他的声音有一点变化。",
+      "scene": "写作"
+    },
+    {
+      "word": "novel",
+      "phonetic": "/ˈnɒvl/",
+      "pos": "n.",
+      "zh": "小说",
+      "phrases": [
+        "write a novel 写小说",
+        "a famous novel 一部著名的小说"
+      ],
+      "example": "She finished reading the whole novel in only three days.",
+      "exampleZh": "她仅用三天就读完了整本小说。",
+      "scene": "阅读"
+    },
+    {
+      "word": "number",
+      "phonetic": "/ˈnʌmbə/",
+      "pos": "n.",
+      "zh": "数字；数量；号码",
+      "phrases": [
+        "a number of 许多",
+        "the number of ……的数量"
+      ],
+      "example": "The number of students in our class has grown to fifty.",
+      "exampleZh": "我们班学生的人数已增加到五十人。",
+      "scene": "完形"
+    },
+    {
+      "word": "nurse",
+      "phonetic": "/nɜːs/",
+      "pos": "n.",
+      "zh": "护士",
+      "phrases": [
+        "a head nurse 护士长",
+        "work as a nurse 当护士"
+      ],
+      "example": "The nurse spoke to the old patient in a soft voice.",
+      "exampleZh": "护士用柔和的声音对那位老病人说话。",
+      "scene": "听力"
+    },
+    {
+      "word": "nutrition",
+      "phonetic": "/njuˈtrɪʃn/",
+      "pos": "n.",
+      "zh": "营养；营养学",
+      "phrases": [
+        "good nutrition 良好的营养",
+        "nutrition facts 营养成分"
+      ],
+      "example": "Good nutrition and enough sleep help children grow healthily.",
+      "exampleZh": "良好的营养和充足的睡眠帮助孩子健康成长。",
+      "scene": "语法"
+    },
+    {
+      "word": "nearly",
+      "phonetic": "/ˈnɪəli/",
+      "pos": "adv.",
+      "zh": "几乎；将近",
+      "phrases": [
+        "nearly finished 快完成了",
+        "not nearly 远非"
+      ],
+      "example": "We have nearly finished preparing for the school concert.",
+      "exampleZh": "我们几乎完成了学校音乐会的准备工作。",
+      "scene": "写作"
+    },
+    {
+      "word": "obey",
+      "phonetic": "/əˈbeɪ/",
+      "pos": "v.",
+      "zh": "遵守；服从",
+      "phrases": [
+        "obey the rules 遵守规则",
+        "obey orders 服从命令"
+      ],
+      "example": "All drivers must obey the traffic rules on this busy road.",
+      "exampleZh": "所有司机在这条繁忙的路上都必须遵守交通规则。",
+      "scene": "阅读"
+    },
+    {
+      "word": "observe",
+      "phonetic": "/əbˈzɜːv/",
+      "pos": "v.",
+      "zh": "观察；遵守",
+      "phrases": [
+        "observe the stars 观察星星",
+        "observe the law 遵守法律"
+      ],
+      "example": "The students observed how the tiny seeds grew day by day.",
+      "exampleZh": "学生们观察了这些小小的种子如何一天天长大。",
+      "scene": "完形"
+    },
+    {
+      "word": "obtain",
+      "phonetic": "/əbˈteɪn/",
+      "pos": "v.",
+      "zh": "获得；取得",
+      "phrases": [
+        "obtain information 获取信息",
+        "obtain permission 获得许可"
+      ],
+      "example": "You can obtain further information from the school website.",
+      "exampleZh": "你可以从学校网站上获取更多信息。",
+      "scene": "听力"
+    },
+    {
+      "word": "obvious",
+      "phonetic": "/ˈɒbviəs/",
+      "pos": "adj.",
+      "zh": "明显的；显而易见的",
+      "phrases": [
+        "it is obvious that 显然",
+        "for obvious reasons 出于明显的原因"
+      ],
+      "example": "It was obvious that the little boy was telling the truth.",
+      "exampleZh": "很明显这个小男孩说的是实话。",
+      "scene": "语法"
+    },
+    {
+      "word": "occur",
+      "phonetic": "/əˈkɜː/",
+      "pos": "v.",
+      "zh": "发生；出现；想到",
+      "phrases": [
+        "occur to sb 某人想到",
+        "occur frequently 频繁发生"
+      ],
+      "example": "The idea suddenly occurred to me while I was walking home.",
+      "exampleZh": "走路回家时我突然想到了这个主意。",
+      "scene": "写作"
+    },
+    {
+      "word": "official",
+      "phonetic": "/əˈfɪʃl/",
+      "pos": "adj./n.",
+      "zh": "官方的；正式的；官员",
+      "phrases": [
+        "an official website 官方网站",
+        "an official language 官方语言"
+      ],
+      "example": "The official result will be published on Friday morning.",
+      "exampleZh": "官方结果将在周五上午公布。",
+      "scene": "阅读"
+    },
+    {
+      "word": "operate",
+      "phonetic": "/ˈɒpəreɪt/",
+      "pos": "v.",
+      "zh": "操作；运转；动手术",
+      "phrases": [
+        "operate a machine 操作机器",
+        "operate on 给……动手术"
+      ],
+      "example": "Only trained workers may operate this dangerous machine.",
+      "exampleZh": "只有受过训练的工人才能操作这台危险的机器。",
+      "scene": "完形"
+    },
+    {
+      "word": "opinion",
+      "phonetic": "/əˈpɪnjən/",
+      "pos": "n.",
+      "zh": "意见；看法",
+      "phrases": [
+        "in my opinion 在我看来",
+        "have a high opinion of 对……评价很高"
+      ],
+      "example": "In my opinion, students should have more time for sports.",
+      "exampleZh": "在我看来，学生应该有更多时间进行体育运动。",
+      "scene": "听力"
+    },
+    {
+      "word": "oppose",
+      "phonetic": "/əˈpəʊz/",
+      "pos": "v.",
+      "zh": "反对；对抗",
+      "phrases": [
+        "be opposed to 反对",
+        "strongly oppose 强烈反对"
+      ],
+      "example": "Many residents opposed building a new factory near the river.",
+      "exampleZh": "许多居民反对在河边建一座新工厂。",
+      "scene": "语法"
+    },
+    {
+      "word": "organize",
+      "phonetic": "/ˈɔːɡənaɪz/",
+      "pos": "v.",
+      "zh": "组织；安排",
+      "phrases": [
+        "organize an activity 组织活动",
+        "well organized 组织良好的"
+      ],
+      "example": "Our teacher organized a visit to the science museum last month.",
+      "exampleZh": "上个月我们老师组织了一次科学博物馆参观。",
+      "scene": "写作"
+    },
+    {
+      "word": "origin",
+      "phonetic": "/ˈɒrɪdʒɪn/",
+      "pos": "n.",
+      "zh": "起源；出身",
+      "phrases": [
+        "the origin of ……的起源",
+        "of humble origin 出身卑微"
+      ],
+      "example": "The book explains the origin of many English idioms.",
+      "exampleZh": "这本书解释了许多英语习语的起源。",
+      "scene": "阅读"
+    },
+    {
+      "word": "outdoor",
+      "phonetic": "/ˈaʊtdɔː/",
+      "pos": "adj.",
+      "zh": "户外的；室外的",
+      "phrases": [
+        "outdoor activities 户外活动",
+        "an outdoor concert 露天音乐会"
+      ],
+      "example": "Outdoor activities help students relax and stay healthy.",
+      "exampleZh": "户外活动帮助学生放松并保持健康。",
+      "scene": "完形"
+    },
+    {
+      "word": "overcome",
+      "phonetic": "/ˌəʊvəˈkʌm/",
+      "pos": "v.",
+      "zh": "克服；战胜",
+      "phrases": [
+        "overcome difficulties 克服困难",
+        "overcome fear 克服恐惧"
+      ],
+      "example": "With her teacher's help, she overcame her fear of speaking.",
+      "exampleZh": "在老师的帮助下，她克服了说话的恐惧。",
+      "scene": "听力"
+    },
+    {
+      "word": "own",
+      "phonetic": "/əʊn/",
+      "pos": "adj./v.",
+      "zh": "自己的；拥有",
+      "phrases": [
+        "of one's own 自己的",
+        "own a company 拥有一家公司"
+      ],
+      "example": "He started his own small business at the age of twenty.",
+      "exampleZh": "他二十岁时创办了自己的小生意。",
+      "scene": "语法"
+    },
+    {
+      "word": "participate",
+      "phonetic": "/pɑːˈtɪsɪpeɪt/",
+      "pos": "v.",
+      "zh": "参加；参与",
+      "phrases": [
+        "participate in 参加",
+        "participate actively 积极参与"
+      ],
+      "example": "All the students were encouraged to participate in the discussion.",
+      "exampleZh": "所有学生都被鼓励参与讨论。",
+      "scene": "写作"
+    },
+    {
+      "word": "particular",
+      "phonetic": "/pəˈtɪkjələ/",
+      "pos": "adj.",
+      "zh": "特定的；特别的",
+      "phrases": [
+        "in particular 尤其",
+        "be particular about 对……讲究"
+      ],
+      "example": "She is very particular about the food she eats.",
+      "exampleZh": "她对吃的食物非常讲究。",
+      "scene": "阅读"
+    },
+    {
+      "word": "passion",
+      "phonetic": "/ˈpæʃn/",
+      "pos": "n.",
+      "zh": "热情；激情",
+      "phrases": [
+        "a passion for 对……的热爱",
+        "with passion 充满热情地"
+      ],
+      "example": "His passion for painting began when he was a child.",
+      "exampleZh": "他对绘画的热情始于童年。",
+      "scene": "完形"
+    },
+    {
+      "word": "performance",
+      "phonetic": "/pəˈfɔːməns/",
+      "pos": "n.",
+      "zh": "表演；表现；性能",
+      "phrases": [
+        "give a performance 表演",
+        "improve performance 提高表现"
+      ],
+      "example": "The whole class enjoyed her performance at the New Year party.",
+      "exampleZh": "全班同学都很喜欢她在新年晚会上的表演。",
+      "scene": "听力"
+    },
+    {
+      "word": "permit",
+      "phonetic": "/pəˈmɪt/",
+      "pos": "v./n.",
+      "zh": "允许；许可证",
+      "phrases": [
+        "permit sb to do sth 允许某人做某事",
+        "a work permit 工作许可证"
+      ],
+      "example": "Visitors are not permitted to feed the animals here.",
+      "exampleZh": "游客不允许在这里给动物喂食。",
+      "scene": "语法"
+    },
+    {
+      "word": "personal",
+      "phonetic": "/ˈpɜːsənl/",
+      "pos": "adj.",
+      "zh": "个人的；亲自的",
+      "phrases": [
+        "personal information 个人信息",
+        "personal experience 亲身经历"
+      ],
+      "example": "Please do not share your personal information with strangers online.",
+      "exampleZh": "请不要在网上与陌生人分享你的个人信息。",
+      "scene": "写作"
+    },
+    {
+      "word": "persuade",
+      "phonetic": "/pəˈsweɪd/",
+      "pos": "v.",
+      "zh": "说服；劝说",
+      "phrases": [
+        "persuade sb to do sth 说服某人做某事",
+        "persuade sb of sth 使某人相信某事"
+      ],
+      "example": "I persuaded my father to give up smoking last year.",
+      "exampleZh": "去年我说服父亲戒了烟。",
+      "scene": "阅读"
+    },
+    {
+      "word": "physical",
+      "phonetic": "/ˈfɪzɪkl/",
+      "pos": "adj.",
+      "zh": "身体的；物理的",
+      "phrases": [
+        "physical exercise 体育锻炼",
+        "physical health 身体健康"
+      ],
+      "example": "Daily physical exercise keeps both the body and mind strong.",
+      "exampleZh": "每天进行体育锻炼让身心都很强健。",
+      "scene": "完形"
+    },
+    {
+      "word": "pleasant",
+      "phonetic": "/ˈpleznt/",
+      "pos": "adj.",
+      "zh": "愉快的；宜人的",
+      "phrases": [
+        "a pleasant trip 愉快的旅行",
+        "be pleasant to sb 对某人友善"
+      ],
+      "example": "We had a pleasant evening talking about our childhood memories.",
+      "exampleZh": "我们度过了一个愉快的夜晚，谈论着童年的回忆。",
+      "scene": "听力"
+    },
+    {
+      "word": "pollution",
+      "phonetic": "/pəˈluːʃn/",
+      "pos": "n.",
+      "zh": "污染",
+      "phrases": [
+        "air pollution 空气污染",
+        "reduce pollution 减少污染"
+      ],
+      "example": "Plastic waste causes serious pollution in the ocean.",
+      "exampleZh": "塑料垃圾在海洋中造成严重污染。",
+      "scene": "语法"
+    },
+    {
+      "word": "popular",
+      "phonetic": "/ˈpɒpjələ/",
+      "pos": "adj.",
+      "zh": "流行的；受欢迎的",
+      "phrases": [
+        "be popular with 受……欢迎",
+        "popular culture 流行文化"
+      ],
+      "example": "Basketball is especially popular with students in our school.",
+      "exampleZh": "篮球尤其受我们学校学生的欢迎。",
+      "scene": "写作"
+    },
+    {
+      "word": "practical",
+      "phonetic": "/ˈpræktɪkl/",
+      "pos": "adj.",
+      "zh": "实用的；实际的",
+      "phrases": [
+        "practical skills 实用技能",
+        "a practical solution 切实可行的办法"
+      ],
+      "example": "The course teaches practical skills for daily life after graduation.",
+      "exampleZh": "这门课程教授毕业后的日常生活实用技能。",
+      "scene": "阅读"
+    },
+    {
+      "word": "prefer",
+      "phonetic": "/prɪˈfɜː/",
+      "pos": "v.",
+      "zh": "更喜欢；宁愿",
+      "phrases": [
+        "prefer A to B 更喜欢A而不是B",
+        "prefer to do sth 宁愿做某事"
+      ],
+      "example": "I prefer reading at home to going out on rainy days.",
+      "exampleZh": "下雨天我更喜欢在家读书，而不是外出。",
+      "scene": "完形"
+    },
+    {
+      "word": "prepare",
+      "phonetic": "/prɪˈpeə/",
+      "pos": "v.",
+      "zh": "准备；预备",
+      "phrases": [
+        "prepare for 为……做准备",
+        "prepare sb to do sth 使某人准备好做某事"
+      ],
+      "example": "The students prepared carefully for the oral English test.",
+      "exampleZh": "学生们为英语口语考试做了精心准备。",
+      "scene": "听力"
+    },
+    {
+      "word": "present",
+      "phonetic": "/ˈpreznt/",
+      "pos": "adj./n.",
+      "zh": "现在的；出席的；礼物",
+      "phrases": [
+        "at present 目前",
+        "be present at 出席"
+      ],
+      "example": "At present, more families are choosing to travel by train.",
+      "exampleZh": "目前，越来越多的家庭选择乘火车旅行。",
+      "scene": "语法"
+    },
+    {
+      "word": "pretend",
+      "phonetic": "/prɪˈtend/",
+      "pos": "v.",
+      "zh": "假装；装扮",
+      "phrases": [
+        "pretend to do sth 假装做某事",
+        "pretend that 假装"
+      ],
+      "example": "He pretended to be asleep when his mother came in.",
+      "exampleZh": "妈妈进来时他假装睡着了。",
+      "scene": "写作"
+    },
+    {
+      "word": "process",
+      "phonetic": "/ˈprəʊses/",
+      "pos": "n./v.",
+      "zh": "过程；加工",
+      "phrases": [
+        "in the process of 在……过程中",
+        "the learning process 学习过程"
+      ],
+      "example": "Making dumplings is a slow but enjoyable process for the family.",
+      "exampleZh": "包饺子对这家人来说是一个缓慢但愉快的过程。",
+      "scene": "阅读"
+    },
+    {
+      "word": "protect",
+      "phonetic": "/prəˈtekt/",
+      "pos": "v.",
+      "zh": "保护；防护",
+      "phrases": [
+        "protect sb from sth 保护某人免受",
+        "protect the environment 保护环境"
+      ],
+      "example": "Wearing a hat can protect your head from the strong sun.",
+      "exampleZh": "戴帽子能保护你的头免受强烈的阳光照射。",
+      "scene": "听力"
+    },
+    {
+      "word": "provide",
+      "phonetic": "/prəˈvaɪd/",
+      "pos": "v.",
+      "zh": "提供；供给",
+      "phrases": [
+        "provide sb with sth 为某人提供某物",
+        "provide for 供养"
+      ],
+      "example": "The school provides every student with a free lunch card.",
+      "exampleZh": "学校为每位学生提供一张免费午餐卡。",
+      "scene": "语法"
+    },
+    {
+      "word": "progress",
+      "phonetic": "/ˈprəʊɡres/",
+      "pos": "n./v.",
+      "zh": "进步；进展",
+      "phrases": [
+        "make progress 取得进步",
+        "in progress 在进行中"
+      ],
+      "example": "You have made great progress in writing since last term.",
+      "exampleZh": "自上学期以来，你在写作方面取得了很大进步。",
+      "scene": "写作"
+    },
+    {
+      "word": "promise",
+      "phonetic": "/ˈprɒmɪs/",
+      "pos": "n./v.",
+      "zh": "承诺；答应",
+      "phrases": [
+        "keep a promise 遵守诺言",
+        "promise to do sth 答应做某事"
+      ],
+      "example": "He promised to return the borrowed books before Friday.",
+      "exampleZh": "他答应在周五前归还借来的书。",
+      "scene": "阅读"
+    },
+    {
+      "word": "publish",
+      "phonetic": "/ˈpʌblɪʃ/",
+      "pos": "v.",
+      "zh": "出版；发表",
+      "phrases": [
+        "publish a book 出版一本书",
+        "publish the results 公布结果"
+      ],
+      "example": "Her first novel was published when she was twenty-three.",
+      "exampleZh": "她的第一部小说在她二十三岁时出版了。",
+      "scene": "完形"
+    },
+    {
+      "word": "punish",
+      "phonetic": "/ˈpʌnɪʃ/",
+      "pos": "v.",
+      "zh": "惩罚；处罚",
+      "phrases": [
+        "punish sb for sth 因某事惩罚某人",
+        "be punished by 受到……处罚"
+      ],
+      "example": "Drivers who break the rules will be punished by the police.",
+      "exampleZh": "违反规定的司机将受到警方的处罚。",
+      "scene": "听力"
+    },
+    {
+      "word": "quarrel",
+      "phonetic": "/ˈkwɒrəl/",
+      "pos": "n./v.",
+      "zh": "争吵；吵架",
+      "phrases": [
+        "quarrel with sb 与某人争吵",
+        "a family quarrel 家庭争吵"
+      ],
+      "example": "The two friends quarrelled about a small matter yesterday.",
+      "exampleZh": "这两个朋友昨天为一件小事争吵。",
+      "scene": "语法"
+    },
+    {
+      "word": "question",
+      "phonetic": "/ˈkwestʃən/",
+      "pos": "n./v.",
+      "zh": "问题；质疑",
+      "phrases": [
+        "out of the question 不可能",
+        "ask a question 提问"
+      ],
+      "example": "Nobody dared to ask the teacher such a strange question.",
+      "exampleZh": "没人敢问老师这么奇怪的问题。",
+      "scene": "写作"
+    },
+    {
+      "word": "quick",
+      "phonetic": "/kwɪk/",
+      "pos": "adj.",
+      "zh": "快的；迅速的",
+      "phrases": [
+        "a quick answer 迅速的回答",
+        "be quick at 擅长"
+      ],
+      "example": "She gave a quick answer without thinking about it carefully.",
+      "exampleZh": "她没仔细思考就迅速作出了回答。",
+      "scene": "阅读"
+    },
+    {
+      "word": "quote",
+      "phonetic": "/kwəʊt/",
+      "pos": "v.",
+      "zh": "引用；引述",
+      "phrases": [
+        "quote from 引用……的话",
+        "quote a sentence 引用一个句子"
+      ],
+      "example": "The speaker quoted a famous line from an ancient poem.",
+      "exampleZh": "演讲者引用了一句古诗中的名句。",
+      "scene": "完形"
+    },
+    {
+      "word": "reach",
+      "phonetic": "/riːtʃ/",
+      "pos": "v.",
+      "zh": "到达；伸手够到；达成",
+      "phrases": [
+        "reach an agreement 达成协议",
+        "out of reach 够不到"
+      ],
+      "example": "We reached the top of the mountain before the sun rose.",
+      "exampleZh": "我们在太阳升起前到达了山顶。",
+      "scene": "听力"
+    },
+    {
+      "word": "realize",
+      "phonetic": "/ˈriːəlaɪz/",
+      "pos": "v.",
+      "zh": "意识到；实现",
+      "phrases": [
+        "realize one's dream 实现梦想",
+        "realize that 意识到"
+      ],
+      "example": "I suddenly realized that I had left my keys at school.",
+      "exampleZh": "我突然意识到我把钥匙落在学校了。",
+      "scene": "语法"
+    },
+    {
+      "word": "recognize",
+      "phonetic": "/ˈrekəɡnaɪz/",
+      "pos": "v.",
+      "zh": "认出；承认",
+      "phrases": [
+        "recognize sb by 通过……认出某人",
+        "be recognized as 被公认为"
+      ],
+      "example": "I hardly recognized her after so many years apart.",
+      "exampleZh": "分别这么多年后，我几乎认不出她了。",
+      "scene": "写作"
+    },
+    {
+      "word": "recommend",
+      "phonetic": "/ˌrekəˈmend/",
+      "pos": "v.",
+      "zh": "推荐；建议",
+      "phrases": [
+        "recommend sth to sb 向某人推荐某物",
+        "recommend doing sth 建议做某事"
+      ],
+      "example": "My teacher recommended this dictionary to all her students.",
+      "exampleZh": "我的老师把这本词典推荐给她的所有学生。",
+      "scene": "阅读"
+    },
+    {
+      "word": "recover",
+      "phonetic": "/rɪˈkʌvə/",
+      "pos": "v.",
+      "zh": "恢复；康复；找回",
+      "phrases": [
+        "recover from 从……中恢复",
+        "recover one's strength 恢复体力"
+      ],
+      "example": "It took her two weeks to recover from the bad cold.",
+      "exampleZh": "她花了两周时间才从重感冒中恢复过来。",
+      "scene": "完形"
+    },
+    {
+      "word": "reduce",
+      "phonetic": "/rɪˈdjuːs/",
+      "pos": "v.",
+      "zh": "减少；降低",
+      "phrases": [
+        "reduce waste 减少浪费",
+        "reduce by half 减少一半"
+      ],
+      "example": "Riding a bike can greatly reduce the pollution in cities.",
+      "exampleZh": "骑自行车能大大减少城市中的污染。",
+      "scene": "听力"
+    },
+    {
+      "word": "refuse",
+      "phonetic": "/rɪˈfjuːz/",
+      "pos": "v.",
+      "zh": "拒绝",
+      "phrases": [
+        "refuse to do sth 拒绝做某事",
+        "refuse an offer 拒绝提议"
+      ],
+      "example": "He refused to answer any questions about the accident.",
+      "exampleZh": "他拒绝回答任何关于这次事故的问题。",
+      "scene": "语法"
+    },
+    {
+      "word": "regret",
+      "phonetic": "/rɪˈɡret/",
+      "pos": "v./n.",
+      "zh": "后悔；遗憾",
+      "phrases": [
+        "regret doing sth 后悔做过某事",
+        "to one's regret 令某人遗憾的是"
+      ],
+      "example": "She never regretted choosing to study art at college.",
+      "exampleZh": "她从不后悔在大学选择学习艺术。",
+      "scene": "写作"
+    },
+    {
+      "word": "regular",
+      "phonetic": "/ˈreɡjələ/",
+      "pos": "adj.",
+      "zh": "定期的；规律的",
+      "phrases": [
+        "regular exercise 规律的运动",
+        "a regular customer 常客"
+      ],
+      "example": "Regular exercise and enough sleep keep you full of energy.",
+      "exampleZh": "规律的运动和充足的睡眠让你精力充沛。",
+      "scene": "阅读"
+    },
+    {
+      "word": "relax",
+      "phonetic": "/rɪˈlæks/",
+      "pos": "v.",
+      "zh": "放松；休息",
+      "phrases": [
+        "relax oneself 放松自己",
+        "relax after work 下班后放松"
+      ],
+      "example": "Listening to soft music helps me relax after a busy day.",
+      "exampleZh": "忙碌一天后听轻音乐能帮助我放松。",
+      "scene": "完形"
+    },
+    {
+      "word": "remind",
+      "phonetic": "/rɪˈmaɪnd/",
+      "pos": "v.",
+      "zh": "提醒；使想起",
+      "phrases": [
+        "remind sb of sth 使某人想起某事",
+        "remind sb to do sth 提醒某人做某事"
+      ],
+      "example": "This old song reminds me of my happy primary school days.",
+      "exampleZh": "这首老歌让我想起快乐的小学时光。",
+      "scene": "听力"
+    },
+    {
+      "word": "remove",
+      "phonetic": "/rɪˈmuːv/",
+      "pos": "v.",
+      "zh": "移开；去除",
+      "phrases": [
+        "remove sth from 从……移走",
+        "remove doubts 消除疑虑"
+      ],
+      "example": "Please remove your shoes before entering the reading room.",
+      "exampleZh": "进入阅览室前请把鞋脱掉。",
+      "scene": "语法"
+    },
+    {
+      "word": "repair",
+      "phonetic": "/rɪˈpeə/",
+      "pos": "v./n.",
+      "zh": "修理；维修",
+      "phrases": [
+        "under repair 在修理中",
+        "repair the roof 修屋顶"
+      ],
+      "example": "The workers are repairing the road outside our school gate.",
+      "exampleZh": "工人们正在修理我们校门外的道路。",
+      "scene": "写作"
+    },
+    {
+      "word": "replace",
+      "phonetic": "/rɪˈpleɪs/",
+      "pos": "v.",
+      "zh": "替换；取代",
+      "phrases": [
+        "replace A with B 用B替换A",
+        "be replaced by 被……取代"
+      ],
+      "example": "Nobody can replace the place of books in our daily life.",
+      "exampleZh": "在我们的日常生活中，没有什么能取代书籍的地位。",
+      "scene": "阅读"
+    },
+    {
+      "word": "report",
+      "phonetic": "/rɪˈpɔːt/",
+      "pos": "n./v.",
+      "zh": "报道；报告",
+      "phrases": [
+        "report on 报道",
+        "a school report 成绩单"
+      ],
+      "example": "The newspaper reported the story of the brave firefighter.",
+      "exampleZh": "报纸报道了那位勇敢消防员的故事。",
+      "scene": "完形"
+    },
+    {
+      "word": "rescue",
+      "phonetic": "/ˈreskjuː/",
+      "pos": "v./n.",
+      "zh": "营救；救援",
+      "phrases": [
+        "rescue sb from 从……救出某人",
+        "a rescue team 救援队"
+      ],
+      "example": "The rescue team saved three children from the rising water.",
+      "exampleZh": "救援队从上涨的洪水中救出了三个孩子。",
+      "scene": "听力"
+    },
+    {
+      "word": "result",
+      "phonetic": "/rɪˈzʌlt/",
+      "pos": "n./v.",
+      "zh": "结果；导致",
+      "phrases": [
+        "as a result 结果",
+        "result in 导致"
+      ],
+      "example": "He studied hard, and as a result he passed easily.",
+      "exampleZh": "他努力学习，结果轻松通过了考试。",
+      "scene": "语法"
+    },
+    {
+      "word": "return",
+      "phonetic": "/rɪˈtɜːn/",
+      "pos": "v./n.",
+      "zh": "返回；归还",
+      "phrases": [
+        "return to 回到",
+        "in return 作为回报"
+      ],
+      "example": "She returned the library books two days before the deadline.",
+      "exampleZh": "她在截止日期前两天归还了图书馆的书。",
+      "scene": "写作"
+    },
+    {
+      "word": "safety",
+      "phonetic": "/ˈseɪfti/",
+      "pos": "n.",
+      "zh": "安全；安全性",
+      "phrases": [
+        "for safety 为了安全",
+        "traffic safety 交通安全"
+      ],
+      "example": "Traffic safety education starts in the first year of school.",
+      "exampleZh": "交通安全教育从入学第一年就开始。",
+      "scene": "阅读"
+    },
+    {
+      "word": "satisfy",
+      "phonetic": "/ˈsætɪsfaɪ/",
+      "pos": "v.",
+      "zh": "使满意；满足",
+      "phrases": [
+        "be satisfied with 对……满意",
+        "satisfy one's needs 满足需求"
+      ],
+      "example": "The teacher was satisfied with our group presentation today.",
+      "exampleZh": "老师对我们今天的小组展示很满意。",
+      "scene": "完形"
+    },
+    {
+      "word": "save",
+      "phonetic": "/seɪv/",
+      "pos": "v.",
+      "zh": "拯救；节省；储蓄",
+      "phrases": [
+        "save time 节省时间",
+        "save up 存钱"
+      ],
+      "example": "Turning off the lights can save a lot of electricity.",
+      "exampleZh": "关灯能节省大量电力。",
+      "scene": "听力"
+    },
+    {
+      "word": "search",
+      "phonetic": "/sɜːtʃ/",
+      "pos": "v./n.",
+      "zh": "搜索；寻找",
+      "phrases": [
+        "search for 寻找",
+        "in search of 寻找"
+      ],
+      "example": "The police searched the whole building for the missing child.",
+      "exampleZh": "警察搜查了整栋大楼，寻找失踪的孩子。",
+      "scene": "语法"
+    },
+    {
+      "word": "seek",
+      "phonetic": "/siːk/",
+      "pos": "v.",
+      "zh": "寻求；试图",
+      "phrases": [
+        "seek help 求助",
+        "seek to do sth 试图做某事"
+      ],
+      "example": "Do not be afraid to seek help when you feel lost.",
+      "exampleZh": "感到迷茫时不要害怕寻求帮助。",
+      "scene": "写作"
+    },
+    {
+      "word": "seldom",
+      "phonetic": "/ˈseldəm/",
+      "pos": "adv.",
+      "zh": "很少；不常",
+      "phrases": [
+        "seldom do sth 很少做某事",
+        "seldom seen 少见的"
+      ],
+      "example": "He seldom watches television because he prefers reading.",
+      "exampleZh": "他很少看电视，因为他更喜欢阅读。",
+      "scene": "阅读"
+    },
+    {
+      "word": "sense",
+      "phonetic": "/sens/",
+      "pos": "n./v.",
+      "zh": "感觉；意义；道理",
+      "phrases": [
+        "make sense 有道理",
+        "a sense of humour 幽默感"
+      ],
+      "example": "It makes sense to plan your time before the examination week.",
+      "exampleZh": "考试周之前规划好时间是有道理的。",
+      "scene": "完形"
+    },
+    {
+      "word": "separate",
+      "phonetic": "/ˈseprət/",
+      "pos": "adj./v.",
+      "zh": "分开的；分开",
+      "phrases": [
+        "separate from 与……分开",
+        "separate rooms 单独的房间"
+      ],
+      "example": "The teacher separated the class into two groups for the game.",
+      "exampleZh": "老师把班级分成两组进行游戏。",
+      "scene": "听力"
+    },
+    {
+      "word": "serve",
+      "phonetic": "/sɜːv/",
+      "pos": "v.",
+      "zh": "服务；供应",
+      "phrases": [
+        "serve as 充当",
+        "serve food 供应食物"
+      ],
+      "example": "This small room serves as both a study and a guest room.",
+      "exampleZh": "这个小房间既作书房又作客房。",
+      "scene": "语法"
+    },
+    {
+      "word": "settle",
+      "phonetic": "/ˈsetl/",
+      "pos": "v.",
+      "zh": "解决；定居；安顿",
+      "phrases": [
+        "settle down 定居；安定下来",
+        "settle a problem 解决问题"
+      ],
+      "example": "The two families settled the argument in a friendly way.",
+      "exampleZh": "这两家人以友好的方式解决了争论。",
+      "scene": "写作"
+    },
+    {
+      "word": "share",
+      "phonetic": "/ʃeə/",
+      "pos": "v./n.",
+      "zh": "分享；分担；份额",
+      "phrases": [
+        "share sth with sb 与某人分享",
+        "a share of 一份"
+      ],
+      "example": "She always shares her umbrella with classmates on rainy days.",
+      "exampleZh": "下雨天她总是和同学共用一把伞。",
+      "scene": "阅读"
+    },
+    {
+      "word": "shortage",
+      "phonetic": "/ˈʃɔːtɪdʒ/",
+      "pos": "n.",
+      "zh": "短缺；不足",
+      "phrases": [
+        "a shortage of 缺乏",
+        "water shortage 水资源短缺"
+      ],
+      "example": "The city faces a serious water shortage every hot summer.",
+      "exampleZh": "这座城市每个炎热的夏天都面临严重的缺水问题。",
+      "scene": "完形"
+    },
+    {
+      "word": "signal",
+      "phonetic": "/ˈsɪɡnəl/",
+      "pos": "n.",
+      "zh": "信号；标志",
+      "phrases": [
+        "a traffic signal 交通信号灯",
+        "send a signal 发出信号"
+      ],
+      "example": "The phone lost its signal deep in the mountain valley.",
+      "exampleZh": "手机在深山峡谷中失去了信号。",
+      "scene": "听力"
+    },
+    {
+      "word": "silent",
+      "phonetic": "/ˈsaɪlənt/",
+      "pos": "adj.",
+      "zh": "沉默的；安静的",
+      "phrases": [
+        "keep silent 保持沉默",
+        "silent reading 默读"
+      ],
+      "example": "The whole hall fell silent when the speaker walked in.",
+      "exampleZh": "演讲者走进来时，整个大厅安静下来。",
+      "scene": "语法"
+    },
+    {
+      "word": "society",
+      "phonetic": "/səˈsaɪəti/",
+      "pos": "n.",
+      "zh": "社会；社团",
+      "phrases": [
+        "in modern society 在现代社会",
+        "a member of society 社会成员"
+      ],
+      "example": "In modern society, people change jobs more often than before.",
+      "exampleZh": "在现代社会，人们换工作比以前更频繁。",
+      "scene": "写作"
+    },
+    {
+      "word": "spread",
+      "phonetic": "/spred/",
+      "pos": "v.",
+      "zh": "传播；展开；蔓延",
+      "phrases": [
+        "spread news 传播消息",
+        "spread out 展开"
+      ],
+      "example": "Good news spreads quickly among the students of our school.",
+      "exampleZh": "好消息在我们学校的学生中传播得很快。",
+      "scene": "阅读"
+    },
+    {
+      "word": "stage",
+      "phonetic": "/steɪdʒ/",
+      "pos": "n.",
+      "zh": "舞台；阶段",
+      "phrases": [
+        "on stage 在舞台上",
+        "at this stage 在这个阶段"
+      ],
+      "example": "At this stage, we should focus on basic grammar rules.",
+      "exampleZh": "在这个阶段，我们应该专注于基础语法规则。",
+      "scene": "完形"
+    },
+    {
+      "word": "struggle",
+      "phonetic": "/ˈstrʌɡl/",
+      "pos": "v./n.",
+      "zh": "奋斗；挣扎",
+      "phrases": [
+        "struggle to do sth 努力做某事",
+        "struggle against 与……抗争"
+      ],
+      "example": "Many students struggle to balance study and after-school activities.",
+      "exampleZh": "许多学生努力在学习和课外活动之间取得平衡。",
+      "scene": "听力"
+    },
+    {
+      "word": "suffer",
+      "phonetic": "/ˈsʌfə/",
+      "pos": "v.",
+      "zh": "遭受；受苦",
+      "phrases": [
+        "suffer from 受……之苦",
+        "suffer losses 遭受损失"
+      ],
+      "example": "People here suffered from a serious drought for two years.",
+      "exampleZh": "这里的人们连续两年遭受严重干旱之苦。",
+      "scene": "语法"
+    },
+    {
+      "word": "supply",
+      "phonetic": "/səˈplaɪ/",
+      "pos": "v./n.",
+      "zh": "供应；供给",
+      "phrases": [
+        "supply sb with sth 向某人提供某物",
+        "a supply of 一批"
+      ],
+      "example": "The company supplies free drinking water to every office.",
+      "exampleZh": "这家公司向每个办公室免费供应饮用水。",
+      "scene": "写作"
+    },
+    {
+      "word": "survive",
+      "phonetic": "/səˈvaɪv/",
+      "pos": "v.",
+      "zh": "幸存；比……活得长",
+      "phrases": [
+        "survive from 从……存活下来",
+        "survive the winter 熬过冬天"
+      ],
+      "example": "Few plants can survive in such a dry and cold desert.",
+      "exampleZh": "很少有植物能在这样干燥寒冷的沙漠中存活。",
+      "scene": "阅读"
+    },
+    {
+      "word": "system",
+      "phonetic": "/ˈsɪstəm/",
+      "pos": "n.",
+      "zh": "系统；制度",
+      "phrases": [
+        "a school system 学校制度",
+        "the solar system 太阳系"
+      ],
+      "example": "The new ticket system has made travelling much more convenient.",
+      "exampleZh": "新的票务系统使出行方便了许多。",
+      "scene": "完形"
+    },
+    {
+      "word": "talent",
+      "phonetic": "/ˈtælənt/",
+      "pos": "n.",
+      "zh": "天赋；人才",
+      "phrases": [
+        "have a talent for 有……的天赋",
+        "a talent show 才艺表演"
+      ],
+      "example": "She showed a talent for music at a very early age.",
+      "exampleZh": "她很小就显示出音乐方面的天赋。",
+      "scene": "听力"
+    },
+    {
+      "word": "teach",
+      "phonetic": "/tiːtʃ/",
+      "pos": "v.",
+      "zh": "教；教授",
+      "phrases": [
+        "teach sb sth 教某人某事",
+        "teach oneself 自学"
+      ],
+      "example": "Mr Li has taught chemistry in our school for twenty years.",
+      "exampleZh": "李老师在我们学校教化学已经二十年了。",
+      "scene": "语法"
+    },
+    {
+      "word": "tend",
+      "phonetic": "/tend/",
+      "pos": "v.",
+      "zh": "倾向；照料",
+      "phrases": [
+        "tend to do sth 倾向于做某事",
+        "tend the garden 照料花园"
+      ],
+      "example": "Students who read widely tend to write better articles.",
+      "exampleZh": "广泛阅读的学生往往能写出更好的文章。",
+      "scene": "写作"
+    },
+    {
+      "word": "therefore",
+      "phonetic": "/ˈðeəfɔː/",
+      "pos": "adv.",
+      "zh": "因此；所以",
+      "phrases": [
+        "and therefore 因此",
+        "therefore, we should 因此我们应该"
+      ],
+      "example": "The road was closed; therefore, we had to walk home.",
+      "exampleZh": "道路封闭了，因此我们不得不步行回家。",
+      "scene": "阅读"
+    },
+    {
+      "word": "threaten",
+      "phonetic": "/ˈθretn/",
+      "pos": "v.",
+      "zh": "威胁；恐吓",
+      "phrases": [
+        "threaten to do sth 威胁要做某事",
+        "be threatened by 受到……的威胁"
+      ],
+      "example": "Air pollution threatens the health of millions of people.",
+      "exampleZh": "空气污染威胁着数百万人的健康。",
+      "scene": "完形"
+    },
+    {
+      "word": "tight",
+      "phonetic": "/taɪt/",
+      "pos": "adj.",
+      "zh": "紧的；紧绷的；紧张的",
+      "phrases": [
+        "a tight schedule 紧凑的日程",
+        "hold tight 抓紧"
+      ],
+      "example": "We had a tight schedule during the three-day school trip.",
+      "exampleZh": "三天的学校旅行中我们的日程很紧。",
+      "scene": "听力"
+    },
+    {
+      "word": "tiny",
+      "phonetic": "/ˈtaɪni/",
+      "pos": "adj.",
+      "zh": "极小的；微小的",
+      "phrases": [
+        "a tiny amount 极少的量",
+        "a tiny village 小村庄"
+      ],
+      "example": "A tiny insect can cause serious damage to these plants.",
+      "exampleZh": "一只小昆虫就能对这些植物造成严重损害。",
+      "scene": "语法"
+    },
+    {
+      "word": "tolerate",
+      "phonetic": "/ˈtɒləreɪt/",
+      "pos": "v.",
+      "zh": "容忍；忍受",
+      "phrases": [
+        "tolerate noise 忍受噪音",
+        "cannot tolerate 无法容忍"
+      ],
+      "example": "Our neighbours cannot tolerate the loud music at midnight.",
+      "exampleZh": "我们的邻居无法容忍半夜的大声音乐。",
+      "scene": "写作"
+    },
+    {
+      "word": "tough",
+      "phonetic": "/tʌf/",
+      "pos": "adj.",
+      "zh": "艰难的；坚韧的",
+      "phrases": [
+        "a tough decision 艰难的决定",
+        "tough weather 恶劣的天气"
+      ],
+      "example": "Choosing a university was a tough decision for the girl.",
+      "exampleZh": "选择大学对这个女孩来说是个艰难的决定。",
+      "scene": "阅读"
+    },
+    {
+      "word": "track",
+      "phonetic": "/træk/",
+      "pos": "n./v.",
+      "zh": "轨道；足迹；追踪",
+      "phrases": [
+        "keep track of 掌握……的动态",
+        "on the right track 走在正确的道路上"
+      ],
+      "example": "The runners were still on the track when the rain started.",
+      "exampleZh": "下雨时赛跑者仍在跑道上。",
+      "scene": "完形"
+    },
+    {
+      "word": "trade",
+      "phonetic": "/treɪd/",
+      "pos": "n./v.",
+      "zh": "贸易；交易",
+      "phrases": [
+        "foreign trade 对外贸易",
+        "trade with 与……贸易"
+      ],
+      "example": "The two countries have traded with each other for centuries.",
+      "exampleZh": "这两个国家已经互相贸易了几个世纪。",
+      "scene": "听力"
+    },
+    {
+      "word": "traffic",
+      "phonetic": "/ˈtræfɪk/",
+      "pos": "n.",
+      "zh": "交通；流量",
+      "phrases": [
+        "traffic lights 红绿灯",
+        "heavy traffic 交通拥堵"
+      ],
+      "example": "The traffic is always heavy on Monday mornings in the city.",
+      "exampleZh": "周一早上城市的交通总是很拥挤。",
+      "scene": "语法"
+    },
+    {
+      "word": "transport",
+      "phonetic": "/ˈtrænspɔːt/",
+      "pos": "n./v.",
+      "zh": "运输；交通工具",
+      "phrases": [
+        "public transport 公共交通",
+        "transport goods 运送货物"
+      ],
+      "example": "Public transport in this city is cheap and easy to use.",
+      "exampleZh": "这座城市的公共交通便宜又方便使用。",
+      "scene": "写作"
+    },
+    {
+      "word": "treat",
+      "phonetic": "/triːt/",
+      "pos": "v./n.",
+      "zh": "对待；治疗；款待",
+      "phrases": [
+        "treat sb as 把某人当作",
+        "treat a disease 治病"
+      ],
+      "example": "The doctors treated the injured boy with great care.",
+      "exampleZh": "医生们非常细心地治疗那个受伤的男孩。",
+      "scene": "阅读"
+    },
+    {
+      "word": "trend",
+      "phonetic": "/trend/",
+      "pos": "n.",
+      "zh": "趋势；潮流",
+      "phrases": [
+        "a growing trend 日益增长的趋势",
+        "follow the trend 跟随潮流"
+      ],
+      "example": "There is a growing trend of young people learning online.",
+      "exampleZh": "年轻人网上学习呈增长趋势。",
+      "scene": "完形"
+    },
+    {
+      "word": "trust",
+      "phonetic": "/trʌst/",
+      "pos": "v./n.",
+      "zh": "信任；信赖",
+      "phrases": [
+        "trust in 信任",
+        "build trust 建立信任"
+      ],
+      "example": "A good friendship is built on trust and honest talk.",
+      "exampleZh": "良好的友谊建立在信任和坦诚交流之上。",
+      "scene": "听力"
+    },
+    {
+      "word": "truth",
+      "phonetic": "/truːθ/",
+      "pos": "n.",
+      "zh": "真相；事实",
+      "phrases": [
+        "tell the truth 说实话",
+        "in truth 事实上"
+      ],
+      "example": "He finally told his parents the truth about the broken window.",
+      "exampleZh": "他最终向父母说出了打破窗户的真相。",
+      "scene": "语法"
+    },
+    {
+      "word": "uniform",
+      "phonetic": "/ˈjuːnɪfɔːm/",
+      "pos": "n.",
+      "zh": "制服；校服",
+      "phrases": [
+        "wear a school uniform 穿校服",
+        "in uniform 穿着制服"
+      ],
+      "example": "Students must wear their school uniform on Monday mornings.",
+      "exampleZh": "学生在周一早上必须穿校服。",
+      "scene": "写作"
+    },
+    {
+      "word": "unite",
+      "phonetic": "/juˈnaɪt/",
+      "pos": "v.",
+      "zh": "联合；团结",
+      "phrases": [
+        "unite with 与……联合",
+        "unite against 联合对抗"
+      ],
+      "example": "The whole class united to clean the river after the flood.",
+      "exampleZh": "全班同学团结起来清理洪水后的河道。",
+      "scene": "阅读"
+    },
+    {
+      "word": "universal",
+      "phonetic": "/ˌjuːnɪˈvɜːsl/",
+      "pos": "adj.",
+      "zh": "普遍的；通用的",
+      "phrases": [
+        "a universal problem 普遍问题",
+        "universal language 通用语言"
+      ],
+      "example": "Music is often called a universal language of all people.",
+      "exampleZh": "音乐常被称为全人类的通用语言。",
+      "scene": "完形"
+    },
+    {
+      "word": "unless",
+      "phonetic": "/ənˈles/",
+      "pos": "conj.",
+      "zh": "除非；如果不",
+      "phrases": [
+        "unless otherwise stated 除非另有说明",
+        "unless you agree 除非你同意"
+      ],
+      "example": "You will miss the train unless you leave right now.",
+      "exampleZh": "除非你现在就走，否则你会误了火车。",
+      "scene": "听力"
+    },
+    {
+      "word": "update",
+      "phonetic": "/ˌʌpˈdeɪt/",
+      "pos": "v./n.",
+      "zh": "更新；最新消息",
+      "phrases": [
+        "update the software 更新软件",
+        "the latest update 最新消息"
+      ],
+      "example": "Remember to update the app before you use it again.",
+      "exampleZh": "再次使用前记得更新这个应用。",
+      "scene": "语法"
+    },
+    {
+      "word": "upset",
+      "phonetic": "/ʌpˈset/",
+      "pos": "adj./v.",
+      "zh": "心烦的；使不安",
+      "phrases": [
+        "be upset about 为……心烦",
+        "upset one's plan 打乱计划"
+      ],
+      "example": "She was deeply upset about the loss of her old dog.",
+      "exampleZh": "她为失去那只老狗而深感难过。",
+      "scene": "写作"
+    },
+    {
+      "word": "urge",
+      "phonetic": "/ɜːdʒ/",
+      "pos": "v./n.",
+      "zh": "催促；力劝；强烈愿望",
+      "phrases": [
+        "urge sb to do sth 力劝某人做某事",
+        "an urge to do sth 做某事的冲动"
+      ],
+      "example": "The teacher urged us to hand in the report on time.",
+      "exampleZh": "老师催促我们按时交报告。",
+      "scene": "阅读"
+    },
+    {
+      "word": "usual",
+      "phonetic": "/ˈjuːʒuəl/",
+      "pos": "adj.",
+      "zh": "通常的；平常的",
+      "phrases": [
+        "as usual 像往常一样",
+        "than usual 比平常"
+      ],
+      "example": "He got to school earlier than usual to clean the room.",
+      "exampleZh": "他比平常更早到校打扫房间。",
+      "scene": "完形"
+    },
+    {
+      "word": "victory",
+      "phonetic": "/ˈvɪktəri/",
+      "pos": "n.",
+      "zh": "胜利；成功",
+      "phrases": [
+        "win a victory 取得胜利",
+        "a narrow victory 险胜"
+      ],
+      "example": "The team celebrated their victory with a big dinner together.",
+      "exampleZh": "这支队伍一起吃了顿大餐庆祝胜利。",
+      "scene": "听力"
+    },
+    {
+      "word": "violent",
+      "phonetic": "/ˈvaɪələnt/",
+      "pos": "adj.",
+      "zh": "暴力的；猛烈的",
+      "phrases": [
+        "a violent storm 猛烈的暴风雨",
+        "violent films 暴力电影"
+      ],
+      "example": "A violent storm hit the coast and damaged many houses.",
+      "exampleZh": "一场猛烈的暴风雨袭击了海岸，毁坏了许多房屋。",
+      "scene": "语法"
+    },
+    {
+      "word": "visit",
+      "phonetic": "/ˈvɪzɪt/",
+      "pos": "v./n.",
+      "zh": "参观；拜访",
+      "phrases": [
+        "pay a visit to 拜访",
+        "visit a museum 参观博物馆"
+      ],
+      "example": "Every spring our class visits the botanical garden nearby.",
+      "exampleZh": "每年春天我们班都去参观附近的植物园。",
+      "scene": "写作"
+    },
+    {
+      "word": "vital",
+      "phonetic": "/ˈvaɪtl/",
+      "pos": "adj.",
+      "zh": "至关重要的；生命的",
+      "phrases": [
+        "be vital to 对……至关重要",
+        "vital signs 生命体征"
+      ],
+      "example": "Enough sleep is vital to the growth of young students.",
+      "exampleZh": "充足的睡眠对年轻学生的成长至关重要。",
+      "scene": "阅读"
+    },
+    {
+      "word": "volunteer",
+      "phonetic": "/ˌvɒlənˈtɪə/",
+      "pos": "n./v.",
+      "zh": "志愿者；自愿做",
+      "phrases": [
+        "work as a volunteer 做志愿者",
+        "volunteer to do sth 自愿做某事"
+      ],
+      "example": "Many college students volunteer to teach children in poor areas.",
+      "exampleZh": "许多大学生自愿到贫困地区教孩子。",
+      "scene": "完形"
+    },
+    {
+      "word": "vote",
+      "phonetic": "/vəʊt/",
+      "pos": "v./n.",
+      "zh": "投票；表决",
+      "phrases": [
+        "vote for 投票支持",
+        "vote on 就……表决"
+      ],
+      "example": "The class voted for the new monitor after a short discussion.",
+      "exampleZh": "简短讨论后，全班投票选出了新班长。",
+      "scene": "听力"
+    },
+    {
+      "word": "vacation",
+      "phonetic": "/vəˈkeɪʃn/",
+      "pos": "n.",
+      "zh": "假期；休假",
+      "phrases": [
+        "on vacation 在度假",
+        "the summer vacation 暑假"
+      ],
+      "example": "We spent the summer vacation helping on our uncle's farm.",
+      "exampleZh": "我们暑假在叔叔的农场帮忙。",
+      "scene": "语法"
+    },
+    {
+      "word": "valley",
+      "phonetic": "/ˈvæli/",
+      "pos": "n.",
+      "zh": "山谷；流域",
+      "phrases": [
+        "a deep valley 深谷",
+        "in the valley 在山谷里"
+      ],
+      "example": "A small river runs through the green valley all year.",
+      "exampleZh": "一条小河全年流过这个绿色的山谷。",
+      "scene": "写作"
+    },
+    {
+      "word": "warn",
+      "phonetic": "/wɔːn/",
+      "pos": "v.",
+      "zh": "警告；提醒",
+      "phrases": [
+        "warn sb of sth 警告某人某事",
+        "warn sb not to do sth 警告某人不要做某事"
+      ],
+      "example": "The guide warned us not to swim in the deep lake.",
+      "exampleZh": "导游警告我们不要在深湖里游泳。",
+      "scene": "阅读"
+    },
+    {
+      "word": "waste",
+      "phonetic": "/weɪst/",
+      "pos": "v./n.",
+      "zh": "浪费；废物",
+      "phrases": [
+        "a waste of time 浪费时间",
+        "waste water 浪费水"
+      ],
+      "example": "Do not waste food because many people still go hungry.",
+      "exampleZh": "不要浪费食物，因为许多人仍在挨饿。",
+      "scene": "完形"
+    },
+    {
+      "word": "weather",
+      "phonetic": "/ˈweðə/",
+      "pos": "n.",
+      "zh": "天气",
+      "phrases": [
+        "weather forecast 天气预报",
+        "bad weather 恶劣天气"
+      ],
+      "example": "The weather turned cold suddenly after the strong wind came.",
+      "exampleZh": "大风过后天气突然变冷了。",
+      "scene": "听力"
+    },
+    {
+      "word": "weigh",
+      "phonetic": "/weɪ/",
+      "pos": "v.",
+      "zh": "称重；重量为",
+      "phrases": [
+        "weigh up 权衡",
+        "weigh about 重约"
+      ],
+      "example": "The little panda weighs only about two kilograms now.",
+      "exampleZh": "这只小熊猫现在体重只有约两公斤。",
+      "scene": "语法"
+    },
+    {
+      "word": "welcome",
+      "phonetic": "/ˈwelkəm/",
+      "pos": "v./adj.",
+      "zh": "欢迎；受欢迎的",
+      "phrases": [
+        "be welcome to 欢迎……",
+        "welcome sb warmly 热情欢迎某人"
+      ],
+      "example": "The students welcomed the exchange visitors with flowers and songs.",
+      "exampleZh": "学生们用鲜花和歌声欢迎交流来访的客人。",
+      "scene": "写作"
+    },
+    {
+      "word": "whisper",
+      "phonetic": "/ˈwɪspə/",
+      "pos": "v./n.",
+      "zh": "低语；耳语",
+      "phrases": [
+        "whisper to sb 对某人低语",
+        "in a whisper 低声地"
+      ],
+      "example": "She whispered the answer to me during the quiet reading class.",
+      "exampleZh": "安静的阅读课上她低声把答案告诉我。",
+      "scene": "阅读"
+    },
+    {
+      "word": "wild",
+      "phonetic": "/waɪld/",
+      "pos": "adj.",
+      "zh": "野生的；荒凉的",
+      "phrases": [
+        "wild animals 野生动物",
+        "in the wild 在野外"
+      ],
+      "example": "Fewer wild animals can find enough food in winter now.",
+      "exampleZh": "现在冬天很少有野生动物能找到足够的食物。",
+      "scene": "完形"
+    },
+    {
+      "word": "willing",
+      "phonetic": "/ˈwɪlɪŋ/",
+      "pos": "adj.",
+      "zh": "愿意的；乐意的",
+      "phrases": [
+        "be willing to do sth 愿意做某事",
+        "willing help 自愿的帮助"
+      ],
+      "example": "She is always willing to help classmates with their maths problems.",
+      "exampleZh": "她总是愿意帮助同学解决数学问题。",
+      "scene": "听力"
+    },
+    {
+      "word": "wonder",
+      "phonetic": "/ˈwʌndə/",
+      "pos": "v./n.",
+      "zh": "想知道；惊奇；奇迹",
+      "phrases": [
+        "wonder if 想知道是否",
+        "no wonder 难怪"
+      ],
+      "example": "I wonder whether he has finished his science project yet.",
+      "exampleZh": "我想知道他是否已经完成了科学项目。",
+      "scene": "语法"
+    },
+    {
+      "word": "worth",
+      "phonetic": "/wɜːθ/",
+      "pos": "adj./n.",
+      "zh": "值得的；价值",
+      "phrases": [
+        "be worth doing 值得做",
+        "be worth the money 物有所值"
+      ],
+      "example": "This book is well worth reading twice for its clear ideas.",
+      "exampleZh": "这本书观点清晰，很值得读两遍。",
+      "scene": "写作"
+    },
+    {
+      "word": "wrong",
+      "phonetic": "/rɒŋ/",
+      "pos": "adj.",
+      "zh": "错误的；不对的",
+      "phrases": [
+        "go wrong 出错",
+        "something wrong with 有毛病"
+      ],
+      "example": "Something has gone wrong with the printer in our classroom.",
+      "exampleZh": "我们教室里的打印机出了故障。",
+      "scene": "阅读"
+    },
+    {
+      "word": "work out",
+      "phonetic": "/ˌwɜːk ˈaʊt/",
+      "pos": "v.",
+      "zh": "算出；解决；锻炼",
+      "phrases": [
+        "work out a problem 解决一个问题",
+        "work out at the gym 在健身房锻炼"
+      ],
+      "example": "It took him ten minutes to work out the final answer.",
+      "exampleZh": "他花了十分钟算出最终答案。",
+      "scene": "完形"
+    },
+    {
+      "word": "yield",
+      "phonetic": "/jiːld/",
+      "pos": "v./n.",
+      "zh": "出产；屈服；产量",
+      "phrases": [
+        "yield to 屈服于",
+        "a high yield 高产"
+      ],
+      "example": "These new rice seeds yield much more grain than before.",
+      "exampleZh": "这些新稻种比以前的产量高得多。",
+      "scene": "听力"
+    },
+    {
+      "word": "youth",
+      "phonetic": "/juːθ/",
+      "pos": "n.",
+      "zh": "青春；青年",
+      "phrases": [
+        "in one's youth 在年轻时",
+        "youth centre 青年中心"
+      ],
+      "example": "He spent his youth working in a small village school.",
+      "exampleZh": "他年轻时在一个小乡村学校工作。",
+      "scene": "语法"
+    },
+    {
+      "word": "yet",
+      "phonetic": "/jet/",
+      "pos": "adv./conj.",
+      "zh": "还；然而",
+      "phrases": [
+        "not yet 还没有",
+        "yet another 又一个"
+      ],
+      "example": "The results have not been announced yet by the school.",
+      "exampleZh": "学校还没有公布结果。",
+      "scene": "写作"
+    },
+    {
+      "word": "zero",
+      "phonetic": "/ˈzɪərəʊ/",
+      "pos": "num.",
+      "zh": "零",
+      "phrases": [
+        "zero waste 零浪费",
+        "below zero 零度以下"
+      ],
+      "example": "The temperature fell below zero during the night in the north.",
+      "exampleZh": "北方夜间气温降至零度以下。",
+      "scene": "阅读"
+    },
+    {
+      "word": "zone",
+      "phonetic": "/zəʊn/",
+      "pos": "n.",
+      "zh": "地区；区域",
+      "phrases": [
+        "a time zone 时区",
+        "a no-parking zone 禁停区"
+      ],
+      "example": "This area has become a quiet zone for studying.",
+      "exampleZh": "这个区域已成为安静的学习区。",
+      "scene": "完形"
     }
   ]
 }
