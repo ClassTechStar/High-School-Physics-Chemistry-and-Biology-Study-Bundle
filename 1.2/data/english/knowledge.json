@@ -457,6 +457,2055 @@
             "ENG_2018_27",
             "ENG_2023_10"
           ]
+        },
+        {
+          "id": "tense-simple-past",
+          "name": "一般现在时与一般过去时",
+          "keyPoints": [
+            "一般现在时表示经常性动作、习惯、客观真理和时刻表安排；主语为第三人称单数时谓语加 -s/-es",
+            "一般过去时表示过去某一时间发生的动作或存在的状态，需有过去时间状语或上下文暗示（yesterday, last week, in 2019, ago, just now）",
+            "主将从现：时间、条件状语从句中用一般现在时代替将来时（I'll call you when I arrive.）",
+            "客观真理、格言、科学事实不受主句时态影响，始终用一般现在时（The teacher told us the earth moves around the sun.）",
+            "表过去习惯用 used to do（现在不再）或 would do（反复动作，不带现在对比）",
+            "一般现在时还可用于图片说明、新闻标题、剧情介绍等特殊语境"
+          ],
+          "formulas": [
+            "主将从现：主句 will do + when/if/before/as soon as/unless + 一般现在时",
+            "used to do 过去常常（现在不再）；be used to doing 习惯于；be used to do 被用来做",
+            "客观真理：The teacher said (that) the earth moves around the sun."
+          ],
+          "commonMistakes": [
+            "主将从现中从句误用 will；原因是受汉语\"将来\"语义干扰，未掌握从句时态规则",
+            "used to do、be used to doing、be used to do 三个结构混用；原因是形式相近而未区分语义",
+            "客观真理题跟着主句改成过去时；原因是不知道真理表述不受时态呼应限制"
+          ],
+          "examTips": [
+            "语法填空中见到 when/if/unless/as soon as 引导的从句，先看主句是否将来时，若是则从句一律用现在时",
+            "先找时间标志词锁定一般过去时；无标志词时看动作链是否发生在过去，再与现在完成时区分",
+            "短文改错先通读定全文时态基调，再逐句核对叙述主线是否统一"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "CONTRIB_ENG_01",
+            "ENG_2023_137",
+            "ENG_2022_128"
+          ]
+        },
+        {
+          "id": "tense-future",
+          "name": "一般将来时与将来进行时",
+          "keyPoints": [
+            "will do 表临时决定、主观预测或承诺；be going to do 表事先计划或有迹象的推测",
+            "be to do 表按计划、安排或命令；be about to do 表即将发生，一般不与具体时间状语连用",
+            "将来进行时 will be doing 表将来某一时刻正在进行的动作，也可委婉表达已安排的事",
+            "位移动词（go, come, leave, arrive, start, fly）用现在进行时表既定安排",
+            "时刻表、日程表用一般现在时表将来（The train leaves at 8:00 tomorrow.）",
+            "时间、条件状语从句中不用 will，用一般现在时或现在完成时表将来"
+          ],
+          "formulas": [
+            "will do（临时/预测） / be going to do（计划/迹象） / be to do（安排/命令） / be about to do（即将）",
+            "将来进行时：will be + doing",
+            "主将从现：I will tell him as soon as he comes back."
+          ],
+          "commonMistakes": [
+            "be about to do 后加具体时间状语（如 at 8 tomorrow）；原因是忽略该结构\"立刻\"的语义限制",
+            "if/when 从句中误用 will；原因是把\"将来\"直接对应 will",
+            "will 与 be going to 混用，忽略\"临时决定\"与\"事先计划\"的差别；原因是只记中文\"将要\""
+          ],
+          "examTips": [
+            "看到 in + 时间段、next week、tomorrow 且无事先计划提示，优先 will；题干出现 plan、intend、be going to 语境线索则用 be going to",
+            "语法填空若空格前是时间/条件连词，先排除 will，再判断用一般现在时还是现在完成时",
+            "位移动词 + 具体时刻（leaves at 7:30）在语法填空中常考一般现在时表将来"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_172",
+            "ENG_2022_128"
+          ]
+        },
+        {
+          "id": "tense-progressive",
+          "name": "现在进行时与过去进行时",
+          "keyPoints": [
+            "现在进行时 am/is/are doing 表此刻正在进行的动作，常与 now, at present, at the moment 连用",
+            "现在进行时 + always/constantly/forever 表反复发生的动作，带赞扬或厌烦等感情色彩",
+            "过去进行时 was/were doing 表过去某一时刻正在进行的动作，常与 at that time, at eight last night, when 从句连用",
+            "过去进行时提供\"背景\"，一般过去时表示\"介入的短暂动作\"（I was reading when he came in.）",
+            "状态动词 know, believe, belong, contain, like, own 一般不用进行时",
+            "过去进行时可表过去将来，用于宾语从句中表示\"即将\"（He said he was leaving the next day.）"
+          ],
+          "formulas": [
+            "现在进行时：am/is/are + doing",
+            "过去进行时：was/were + doing",
+            "背景+动作：was/were doing + when + 一般过去时",
+            "while + 进行时（延续）/ when + 短暂动词（介入）"
+          ],
+          "commonMistakes": [
+            "状态动词误用进行时（I am knowing him）；原因是把\"正在\"机械对应进行时，未区分状态与动作动词",
+            "while 后接短暂动词；原因是未掌握 while 从句须用延续性动词或进行时",
+            "背景动作与介入动作的时态颠倒；原因是不理解过去进行时的\"铺垫\"功能"
+          ],
+          "examTips": [
+            "题干出现 when + 一般过去时，主句通常用过去进行时表示\"正在进行时被打断\"",
+            "语法填空先判断动词是状态动词还是动作动词，状态动词直接排除进行时",
+            "短文改错中进行时错误多为 be 动词遗漏或 doing 写成 do，逐句核对结构完整性"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2024_11",
+            "ENG_2022_01",
+            "ENG_2025_147"
+          ]
+        },
+        {
+          "id": "tense-perfect",
+          "name": "现在完成时与现在完成进行时",
+          "keyPoints": [
+            "现在完成时 have/has done 表示过去发生的动作对现在造成影响，或动作从过去持续到现在",
+            "标志词：already, yet, ever, never, just, so far, recently, in the past few years, since, for",
+            "现在完成进行时 have/has been doing 强调动作从过去持续到现在并可能继续，突出过程与持续性",
+            "瞬间动词（begin, buy, borrow, die, join, leave, finish）不能与 for/since 表时间段连用，须改为状态表达（have been in/on, have kept）",
+            "have been to 去过已返回；have gone to 去了尚未返回；have been in 一直待在某地",
+            "现在完成时不能与明确的过去时间状语（yesterday, last year, in 2019）连用"
+          ],
+          "formulas": [
+            "现在完成时：have/has + done",
+            "现在完成进行时：have/has been + doing",
+            "瞬间动词转换：buy → have had；join → have been in；die → have been dead",
+            "since + 时间点 / for + 时间段"
+          ],
+          "commonMistakes": [
+            "瞬间动词直接接 for/since 时间段（I have bought it for two years）；原因是未做动词状态化转换",
+            "have been to 与 have gone to 混用；原因是忽略\"是否已返回\"的语义差别",
+            "有明确过去时间仍用现在完成时；原因是把\"已经\"一律对应完成时"
+          ],
+          "examTips": [
+            "见到 for/since 先看谓语动词是否可延续，不可延续则必须改为状态动词或 be + 形容词",
+            "so far、in recent years、over the past decade 是现在完成时的强信号，可优先判定",
+            "现在完成进行时与现在完成时的区分看是否强调\"持续过程\"，题干含 all day、these days 多选进行式"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2024_11",
+            "ENG_2018_26",
+            "ENG_2022_01"
+          ]
+        },
+        {
+          "id": "tense-past-perfect",
+          "name": "过去完成时与过去将来时",
+          "keyPoints": [
+            "过去完成时 had done 表示\"过去的过去\"，即在过去某一时间或动作之前已完成",
+            "典型标志：by the time + 过去时、by the end of last year、before、when 引导的从句",
+            "said, told, knew, thought, realized 后的宾语从句中，先于主句动作发生的动作用过去完成时",
+            "固定句型：hardly/scarcely had...when...；no sooner had...than...；It was the first time that + 过去完成时",
+            "过去将来时 would do / was going to do 表示从过去看将来，多用于宾语从句",
+            "by the time + 一般现在时，主句用将来完成时；by the time + 一般过去时，主句用过去完成时"
+          ],
+          "formulas": [
+            "by the time + 过去时，主句 had done",
+            "by the time + 现在时，主句 will have done",
+            "Hardly had + S + done + when + S + did",
+            "No sooner had + S + done + than + S + did"
+          ],
+          "commonMistakes": [
+            "没有\"过去的过去\"参照却用过去完成时；原因是误以为过去的事都该用 had done",
+            "hardly...when 句型中主从句时态倒置；原因是未记住\"主句完成、从句过去\"的固定搭配",
+            "by the time 主从句时态搭配错误；原因是只记句型不看从句时态"
+          ],
+          "examTips": [
+            "题干出现两个过去动作时，先判断先后：先发生的用过去完成时，后发生的用一般过去时",
+            "见到 by + 过去时间点，主句几乎都用过去完成时；by + 现在时间点则用将来完成时",
+            "It was the first time that 后接过去完成时是高频考点，可直接套用"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_01",
+            "ENG_2022_128",
+            "ENG_2025_147"
+          ]
+        },
+        {
+          "id": "passive-forms",
+          "name": "被动语态的构成与时态对应",
+          "keyPoints": [
+            "被动语态基本结构 be + 过去分词，be 随时态变化：is/was/will be/has been/had been/is being/was being",
+            "含情态动词的被动为 情态动词 + be + done；完成时被动为 have/has been done",
+            "by 短语只在需要强调执行者时保留，否则省略使句子更自然",
+            "双宾语动词的被动：give sb sth → sb is given sth 或 sth is given to sb",
+            "短语动词变被动时介词或副词必须保留（The children were well looked after.）",
+            "不及物动词和系动词（happen, appear, occur, rise, arrive, taste, smell）没有被动语态"
+          ],
+          "formulas": [
+            "一般现在时被动：am/is/are + done",
+            "一般过去时被动：was/were + done",
+            "将来时被动：will be + done",
+            "完成时被动：have/has/had been + done",
+            "进行时被动：am/is/are/was/were being + done",
+            "情态被动：can/must/should + be + done"
+          ],
+          "commonMistakes": [
+            "被动句漏掉 be 动词或 be 的时态与主动句不一致；原因是只记过去分词而忽略助动词",
+            "短语动词变被动时丢掉介词（was looked）；原因是把短语动词当作单个动词处理",
+            "不及物动词误用被动（An accident was happened）；原因是按汉语\"被发生\"直译"
+          ],
+          "examTips": [
+            "语法填空先判断主语与谓语是主动还是被动关系，再确定 be 的时态形式",
+            "短文改错中被动错误集中在 be 缺失、be 时态错、过去分词形式错三处，逐项核对",
+            "含情态动词的被动不要写成 modal + done，必须补 be"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2019_32",
+            "ENG_2025_20",
+            "ENG_2022_03"
+          ]
+        },
+        {
+          "id": "passive-active-form",
+          "name": "主动形式表被动与特殊被动结构",
+          "keyPoints": [
+            "need/want/require/deserve + doing 等于 to be done（The room needs cleaning.）",
+            "be worth doing 用主动表被动，不能用 to be done",
+            "sell/wash/write/open/read/lock/cut 等表主语属性时用主动形式（This pen writes smoothly.）",
+            "主语 + be + adj. + to do 结构中不定式主动表被动（The problem is hard to solve.）",
+            "It is said/reported/believed/thought that... 可转换为 sb/sth is said to do/to have done",
+            "be seated, be dressed, be lost in, be engaged in, be located in 等固定被动形式表状态",
+            "感官动词与使役动词变被动后须还原 to（be made to do, be seen to do）"
+          ],
+          "formulas": [
+            "need/want/require/deserve + doing = to be done",
+            "be worth + doing",
+            "sb is said to do / to have done",
+            "be made to do；be seen to do"
+          ],
+          "commonMistakes": [
+            "写成 need to be cleaned 后再加 doing 造成重复；原因是两个结构叠加使用",
+            "be worth 后接 to do；原因是把 worth 与 worthy 的搭配混淆",
+            "be made do 丢掉 to；原因是套用主动语态 make sb do 的形式"
+          ],
+          "examTips": [
+            "看到 need/want/require + 空格且主语是物，优先考虑 doing 表被动",
+            "be worth doing、be busy doing、be used to doing 这类固定结构要整体记忆，不拆开分析",
+            "it is said that 与 sb is said to do 互换是语法填空常见改写题，注意不定式时态"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_32",
+            "ENG_2022_53",
+            "ENG_2021_125"
+          ]
+        },
+        {
+          "id": "tense-cohesion",
+          "name": "时态呼应与语篇时态一致",
+          "keyPoints": [
+            "语篇时态基调由首句和时间状语确定，记叙文以一般过去时为主线",
+            "宾语从句时态呼应：主句为过去时，从句用相应过去时态；但从句表客观真理仍用现在时",
+            "定语从句、状语从句的时态按各自逻辑时间确定，不必强行与主句一致",
+            "直接引语变间接引语时，时态、人称、时间状语和地点状语都要相应调整",
+            "语篇中出现 now, today, at present, since then 等提示词时需切换时态系统",
+            "说明文、议论文以一般现在时为主，举例涉及具体过去事件时局部用过去时"
+          ],
+          "formulas": [
+            "引语转换：now → then；today → that day；yesterday → the day before；tomorrow → the next day",
+            "宾语从句呼应：主句过去时 + 从句过去时（真理除外）",
+            "语篇基调：记叙过去时 → 说明现在时 → 议论现在时"
+          ],
+          "commonMistakes": [
+            "全篇时态忽现在忽过去；原因是没有先确定叙述基调就逐句翻译",
+            "间接引语只改时态不改时间状语；原因是记忆不完整，漏改 then/that day 等",
+            "宾语从句机械呼应，把客观真理也改成过去时；原因是不了解真理例外规则"
+          ],
+          "examTips": [
+            "做完形和语法填空前先花 20 秒判断全文时态基调，再逐空作答，可避免大面积错误",
+            "短文改错第一遍只定时态与人称，第二遍再逐句排查，效率最高",
+            "间接引语改写题按\"时态—人称—时间—地点\"四项逐条核对，不漏项"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2023_137",
+            "ENG_2025_147",
+            "ENG_2022_172"
+          ]
+        },
+        {
+          "id": "infinitive-functions",
+          "name": "不定式作主语、宾语与表语",
+          "keyPoints": [
+            "不定式可作主语，常用 it 作形式主语而后置（It is important to learn English well.）",
+            "只接不定式作宾语的动词：decide, hope, want, refuse, manage, offer, promise, plan, agree, fail, afford",
+            "不定式作表语说明主语的内容或目的（My job is to teach children.）",
+            "疑问词 + 不定式可作主语、宾语或表语（how to solve it, what to do next）",
+            "不定式的逻辑主语用 for sb，但表人物品性的形容词后用 of sb（It is kind of you to help.）",
+            "不定式的否定式为 not to do，进行式为 to be doing，完成式为 to have done"
+          ],
+          "formulas": [
+            "It is + adj. + (for/of sb) + to do",
+            "疑问词 + to do 作主语/宾语/表语",
+            "not to do / to be doing / to have done"
+          ],
+          "commonMistakes": [
+            "for sb 与 of sb 选择错误；原因是未区分形容词修饰\"事情\"还是\"人品性\"",
+            "remember/forget/stop 后 to do 与 doing 混用；原因是忽略\"未做/已做\"的语义差别",
+            "否定式写成 to not do；原因是不了解否定词应置于 to 之前"
+          ],
+          "examTips": [
+            "kind, nice, clever, foolish, polite 等评价人的形容词后用 of sb，其余用 for sb",
+            "语法填空中 it 作形式主语时，空格填 to do 的概率极高，注意是否需要被动式",
+            "接不定式的动词要成组记忆，与只接 doing 的动词分开整理"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2021_126",
+            "ENG_2024_13",
+            "ENG_2022_53"
+          ]
+        },
+        {
+          "id": "infinitive-modifier",
+          "name": "不定式作定语、状语与结果状语",
+          "keyPoints": [
+            "不定式作定语表将来，置于名词后（a chance to win, the first to arrive）",
+            "不定式作目的状语最常用，可用 in order to / so as to，但 so as to 不放句首",
+            "only to do 表出乎意料的结果；too...to 和 enough to 表结果",
+            "不定式与所修饰名词构成动宾关系时须保留必要介词（a pen to write with, a chair to sit on）",
+            "名词前有 the first/last/only/next 或最高级修饰时，用不定式作定语",
+            "不定式表意外结果，现在分词表自然结果（He hurried to the station, only to find the train gone.）"
+          ],
+          "formulas": [
+            "名词 + to do（表将来）",
+            "in order to / so as to + do（目的）",
+            "only to do（意外结果）",
+            "too + adj. + to do；adj. + enough + to do"
+          ],
+          "commonMistakes": [
+            "定语中漏掉介词（a pen to write）；原因是按汉语\"写字的笔\"直译，忽略动宾关系",
+            "only to do 与 only doing 混用；原因是不了解\"意外结果\"用不定式",
+            "so as to 置于句首；原因是与 in order to 的用法混同"
+          ],
+          "examTips": [
+            "见到 only + 空格且表示\"结果却发现\"，直接选 to do",
+            "不定式作定语题先还原为句子，检查动词后是否缺介词",
+            "目的状语题在句首时只能用 in order to 或 to，so as to 必须后置"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2021_126",
+            "ENG_2024_13",
+            "ENG_2022_03"
+          ]
+        },
+        {
+          "id": "gerund-usage",
+          "name": "动名词的用法与固定搭配",
+          "keyPoints": [
+            "动名词具名词性质，可作主语、宾语、表语和定语（a sleeping car 卧铺车厢）",
+            "只接动名词的动词：avoid, consider, enjoy, finish, mind, suggest, practise, imagine, admit, risk, keep",
+            "固定结构：be used to doing, look forward to doing, devote oneself to doing, object to doing, in addition to doing",
+            "介词后的动词一律用动名词（after finishing, by working hard）",
+            "动名词复合结构由物主代词或名词所有格 + doing 构成（his being late）",
+            "动名词的完成式 having done 表先于谓语发生，被动式 being done 表正在被"
+          ],
+          "formulas": [
+            "介词 + doing",
+            "look forward to / be used to / object to / devote...to + doing",
+            "动名词复合结构：one's + doing",
+            "having done / being done"
+          ],
+          "commonMistakes": [
+            "介词后接 to do（look forward to see you）；原因是把 to 误认为不定式符号",
+            "只接 doing 的动词后接 to do；原因是按汉语语义推测，未记固定搭配",
+            "动名词复合结构用宾格代词；原因是口语与书面语规范未区分"
+          ],
+          "examTips": [
+            "看到 to 结尾的固定短语（look forward to, be used to, object to），先判断 to 是介词，后接 doing",
+            "语法填空中介词后空格一律首先考虑 doing 形式",
+            "整理\"只接 doing\"与\"只接 to do\"两张清单，考前各读一遍"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2021_124",
+            "ENG_2024_142",
+            "ENG_2026_191"
+          ]
+        },
+        {
+          "id": "participle-attributive",
+          "name": "分词作定语",
+          "keyPoints": [
+            "现在分词 doing 表主动、进行；过去分词 done 表被动、完成",
+            "单个分词作前置定语（a moving story, a moved audience），分词短语作后置定语（the boy standing there）",
+            "现在分词短语作定语相当于 who/which 引导的主动定语从句，过去分词相当于被动定语从句",
+            "-ing 形容词描写事物特性（interesting, tiring），-ed 形容词描写人的感受（interested, tired）",
+            "不及物动词的过去分词只表完成不表被动（fallen leaves, the risen sun, a retired teacher）",
+            "分词作定语时其逻辑主语就是被修饰的名词，可据此判断主动或被动"
+          ],
+          "formulas": [
+            "n. + doing（主动/进行）",
+            "n. + done（被动/完成）",
+            "the + adj.（-ed 表人）"
+          ],
+          "commonMistakes": [
+            "主动与被动判断错误（a confusing question 与 a confused student）；原因是未回到被修饰名词判断关系",
+            "不及物动词过去分词强加被动含义；原因是不了解 done 表完成的用法",
+            "分词短语误作前置定语；原因是忽略短语作定语必须后置"
+          ],
+          "examTips": [
+            "判断分词定语只做一件事：看被修饰名词与动词是主动还是被动关系",
+            "语法填空中名词后无连词又出现动词，优先考虑分词作后置定语",
+            "短文改错常把 -ed 与 -ing 形容词互换设错，见到修饰人用 -ed、修饰物用 -ing 先核对"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2019_33",
+            "ENG_2026_79",
+            "ENG_2022_130"
+          ]
+        },
+        {
+          "id": "participle-adverbial",
+          "name": "分词作状语",
+          "keyPoints": [
+            "分词作状语可表时间、原因、条件、让步、伴随和结果",
+            "分词的逻辑主语必须与主句主语一致，否则形成悬垂分词错误",
+            "现在分词表主动或进行，过去分词表被动或完成，having done 表先于谓语发生",
+            "分词状语可还原为状语从句（Walking in the street, I met an old friend. = When I was walking...）",
+            "固定分词短语：generally speaking, judging from, considering, compared with, given that",
+            "分词完成被动式 having been done 表\"被……之后\""
+          ],
+          "formulas": [
+            "Doing/Done/Having done + , + 主句（主语一致）",
+            "Having been done + , + 主句",
+            "固定表达：judging from / compared with / considering"
+          ],
+          "commonMistakes": [
+            "悬垂分词：分词逻辑主语与主句主语不一致；原因是写句时未检查主语呼应",
+            "having done 与 doing 的时间关系混淆；原因是忽略\"先后顺序\"这一层含义",
+            "分词状语与连词同时使用（Because walking...）；原因是两种状语形式叠加"
+          ],
+          "examTips": [
+            "语法填空出现逗号 + 动词 + 逗号且句中已有谓语，先判断逻辑主语，再定 doing 或 done",
+            "短文改错见到句首分词，先找主句主语，若不一致即为错误",
+            "表\"做完某事之后\"用 having done，与主句动作有明确先后关系"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_03",
+            "ENG_2025_20",
+            "ENG_2022_53"
+          ]
+        },
+        {
+          "id": "absolute-with",
+          "name": "独立主格与 with 复合结构",
+          "keyPoints": [
+            "独立主格由名词或代词 + 分词/不定式/形容词/副词/介词短语构成，与主句无语法连接但有逻辑关系",
+            "with 复合结构：with + 宾语 + doing/done/to do/形容词/副词/介词短语",
+            "with + 宾语 + doing 表主动进行，done 表被动完成，to do 表将来",
+            "独立主格常表伴随、原因、条件或时间（Weather permitting, we'll go out.）",
+            "there being 是独立主格的固定形式（There being no bus, we had to walk home.）",
+            "with 结构在句中可作状语，也可作后置定语修饰名词"
+          ],
+          "formulas": [
+            "名词/代词 + doing/done/to do/adj./prep.（独立主格）",
+            "with + 宾语 + doing/done/to do/adj./adv./prep.",
+            "There being + n., 主句"
+          ],
+          "commonMistakes": [
+            "分词有自己主语时仍用普通分词状语；原因是未识别独立主格的适用条件",
+            "with 后 doing 与 done 判断错误；原因是只看动词不看宾语与动词的主被动关系",
+            "there be 的独立主格写成 there is；原因是不了解非谓语形式要求"
+          ],
+          "examTips": [
+            "句首出现\"名词 + 分词\"且该名词不是主句主语，就是独立主格",
+            "with 结构判断三步：找宾语 → 判主被动 → 定时态（进行/完成/将来）",
+            "语法填空中 with 后空格若为动词，先看宾语与动作关系再选 doing 或 done"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2024_13",
+            "ENG_2022_03",
+            "ENG_2025_20"
+          ]
+        },
+        {
+          "id": "nonfinite-perfect",
+          "name": "非谓语的完成式与被动式",
+          "keyPoints": [
+            "to have done 表先于谓语发生，to be done 表被动，to have been done 表先发生且被动",
+            "doing 表同时或主动，having done 表先发生，being done 表正在被，having been done 表已被",
+            "非谓语否定形式为 not/never + 非谓语（not having done, not to do）",
+            "不定式完成式常与 seem, appear, happen, be said/believed to 连用，表示\"据说已经……\"",
+            "情态动词 + have done 属于谓语形式，不要与非谓语完成式混淆",
+            "判断步骤：先定逻辑主语，再判主动被动，最后判时间先后"
+          ],
+          "formulas": [
+            "to have done / to be done / to have been done",
+            "having done / being done / having been done",
+            "not + 非谓语"
+          ],
+          "commonMistakes": [
+            "需要\"已发生且被动\"时只写 done；原因是忽略完成与被动需同时体现",
+            "非谓语否定词位置错误（to not do）；原因是按汉语语序放置否定词",
+            "完成式与一般式时间关系判断失误；原因是未比较非谓语动作与谓语动作的先后"
+          ],
+          "examTips": [
+            "题干出现\"据说/据报道\"结构，先判断不定式是否需要完成式（动作先于谓语）",
+            "非谓语题固定三步：逻辑主语 → 主被动 → 时间先后，按序判断不易失分",
+            "短文改错中非谓语错误多为形式单一化（该用 having done 却用 doing）"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_53",
+            "ENG_2021_125",
+            "ENG_2025_20"
+          ]
+        },
+        {
+          "id": "rel-clause-pronoun",
+          "name": "定语从句：关系代词的选择",
+          "keyPoints": [
+            "先行词指人用 who（主语）、whom（宾语）、whose（所属）；指物用 which 或 that",
+            "关系代词在从句中作主语不可省略，作宾语在限制性从句中可省略",
+            "只用 that 的情形：先行词为 all/everything/anything/nothing、被序数词或最高级或 the only/the very 修饰、先行词既有人又有物",
+            "只用 which 的情形：非限制性定语从句、介词之后",
+            "whose 表所属，可指人或物，相当于 of which/of whom + 名词",
+            "as 引导定语从句常与 such/the same 连用（such books as you mentioned）"
+          ],
+          "formulas": [
+            "先行词 + who/whom/whose/which/that + 从句",
+            "such/the same + n. + as + 从句",
+            "the only/the very/最高级 + n. + that"
+          ],
+          "commonMistakes": [
+            "关系代词与关系副词混淆；原因是未判断从句缺少的是主宾还是状语",
+            "非限制性定语从句用 that；原因是只记\"that 可指物\"而忽略限制条件",
+            "介词后仍用 that 或 who；原因是不知道介词后只能用 which/whom"
+          ],
+          "examTips": [
+            "定语从句解题三步：找先行词 → 看从句缺什么成分 → 选关系词",
+            "见到先行词被 all、only、最高级修饰，优先考虑 that",
+            "介词 + 关系词的空格，先看介词与先行词或从句动词的搭配，再定 which/whom"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2021_46",
+            "ENG_2023_132",
+            "ENG_2022_02"
+          ]
+        },
+        {
+          "id": "rel-clause-adverb",
+          "name": "定语从句：关系副词与介词加关系代词",
+          "keyPoints": [
+            "关系副词 where/when/why 在从句中作状语，分别对应地点、时间和原因",
+            "判断依据：从句缺主语或宾语用关系代词，缺状语用关系副词",
+            "抽象地点名词（case, point, situation, stage, activity, family）后也常用 where",
+            "介词的选择取决于从句中动词或形容词的固定搭配（the house in which he lives）",
+            "介词 + which 可用于非限制性定语从句，of which/of whom 表所属关系",
+            "the reason why... is that... 结构中表语从句用 that，不用 because"
+          ],
+          "formulas": [
+            "先行词 + where/when/why + 完整从句",
+            "介词 + which/whom + 从句",
+            "the reason why ... is that ..."
+          ],
+          "commonMistakes": [
+            "从句缺状语却用 which；原因是只按先行词词性选词而不分析成分",
+            "先行词是地点就直接用 where，忽略从句是否缺主宾；原因是机械套用规则",
+            "the reason is because 结构误用；原因是受汉语\"原因是\"影响"
+          ],
+          "examTips": [
+            "把从句还原成独立句，缺什么成分补什么词：缺状语才用 where/when/why",
+            "介词 + 关系词题先确定介词（看从句动词搭配），再确定 which 或 whom",
+            "situation, point, case 等抽象名词后的定语从句是 where 的高频考点"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_02",
+            "ENG_2023_174",
+            "ENG_2025_19"
+          ]
+        },
+        {
+          "id": "rel-clause-restrictive",
+          "name": "限制性与非限制性定语从句",
+          "keyPoints": [
+            "限制性定语从句紧贴先行词，不用逗号隔开，删除后主句意思不完整",
+            "非限制性定语从句用逗号隔开，只作补充说明，不能用 that 引导",
+            "非限制性从句中 which 可指代整个主句（He passed the exam, which surprised us.）",
+            "as 引导非限制性从句可位于句首、句中、句末，which 不能置于句首",
+            "非限制性从句的先行词可以是专有名词或独一无二的事物",
+            "非限制性从句中关系代词作宾语也不能省略"
+          ],
+          "formulas": [
+            "... , which/who/whom/whose/where/when + 从句",
+            "As is known to all, ...",
+            "... , which + 谓语（指代整句）"
+          ],
+          "commonMistakes": [
+            "非限制性从句用 that；原因是未记\"逗号后不用 that\"这条硬规则",
+            "指代整句时句首用 which；原因是混淆 as 与 which 的位置限制",
+            "非限制性从句中省略作宾语的关系代词；原因是把限制性从句的省略规则套用过来"
+          ],
+          "examTips": [
+            "看到逗号 + 空格，先排除 that，再在 which/who/as 中选择",
+            "句首空格 + 逗号结构，几乎只能填 As",
+            "which 指代整句时，从句谓语用单数，注意与先行词指代区分"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_02",
+            "ENG_2025_19",
+            "ENG_2021_123"
+          ]
+        },
+        {
+          "id": "noun-clause-subject",
+          "name": "名词性从句：主语从句与表语从句",
+          "keyPoints": [
+            "主语从句常用 it 作形式主语，真正主语后置（It is clear that he is right.）",
+            "引导词分工：that 不作成分无词义，whether 表\"是否\"（主语从句不用 if），what 在从句中作成分",
+            "what 相当于 the thing(s) that，可作从句的主语、宾语或表语",
+            "表语从句常用 that, whether, because, as if, as though 引导",
+            "The reason is that... 用 that；That's why... 表结果，That's because... 表原因",
+            "主语从句作主语时，谓语动词通常用单数"
+          ],
+          "formulas": [
+            "It is + adj./n. + that/whether/wh- 从句",
+            "What + 从句 + 谓语（单数）",
+            "The reason is that ...；That's why ...；That's because ..."
+          ],
+          "commonMistakes": [
+            "主语从句用 if；原因是把宾语从句的 if 规则扩大化",
+            "what 与 that 混用；原因是不判断引导词是否在从句中充当成分",
+            "The reason is because 结构错误；原因是按汉语\"因为\"直译"
+          ],
+          "examTips": [
+            "空格后从句缺主语或宾语选 what，不缺成分选 that",
+            "句首从句且主句谓语为 is/was 时，考虑 it 作形式主语的完整结构",
+            "whether 与 if 的区分：主语从句、介词后、句首一律用 whether"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2024_175",
+            "ENG_2021_123",
+            "ENG_2022_128"
+          ]
+        },
+        {
+          "id": "noun-clause-object",
+          "name": "宾语从句的语序与时态",
+          "keyPoints": [
+            "宾语从句一律用陈述语序，即连接词 + 主语 + 谓语",
+            "主句为过去时，从句用相应过去时态；但从句表客观真理仍用一般现在时",
+            "whether 与 if 都可引导宾语从句，但介词后、与 or not 连用、置于句首时只用 whether",
+            "宾语从句引导词包括 that（可省略）、whether/if 和 wh- 疑问词",
+            "主句为 I think/believe/suppose 时否定前移（I don't think he is right.）",
+            "否定前移后，反意疑问句的附加部分与从句主语和谓语保持一致"
+          ],
+          "formulas": [
+            "主句 + that/whether/wh- + 主语 + 谓语",
+            "I don't think + 从句（否定前移）",
+            "whether or not（不可用 if or not）"
+          ],
+          "commonMistakes": [
+            "宾语从句用疑问语序；原因是保留疑问句原有倒装",
+            "否定前移后附加疑问部分对应错；原因是未按从句主谓构造附加问句",
+            "whether 与 if 混用（介词后写 if）；原因是只记\"两者都表是否\""
+          ],
+          "examTips": [
+            "宾语从句先改语序再定时态，两步不能颠倒",
+            "见到介词后或 or not 前，直接锁定 whether",
+            "短文改错中宾语从句错误多为语序倒装和时态不呼应"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_128",
+            "ENG_2024_175",
+            "ENG_2023_61"
+          ]
+        },
+        {
+          "id": "noun-clause-appositive",
+          "name": "同位语从句与 that 的辨析",
+          "keyPoints": [
+            "同位语从句用来说明抽象名词的具体内容，常见先行名词：news, fact, idea, belief, hope, doubt, possibility, evidence, conclusion",
+            "同位语从句中 that 不作任何成分，只起连接作用；定语从句中 that 充当主语或宾语",
+            "定语从句修饰限定名词，同位语从句等于名词的内容，可用\"即……\"替换检验",
+            "常用结构：the fact that..., the news that..., there is no doubt that...",
+            "whether 可引导同位语从句，if 不可",
+            "doubt 的肯定句后用 whether，否定句和疑问句后用 that"
+          ],
+          "formulas": [
+            "抽象名词 + that + 完整从句（同位语）",
+            "抽象名词 + that/which + 缺成分从句（定语）",
+            "there is no doubt that ..."
+          ],
+          "commonMistakes": [
+            "同位语从句与定语从句混淆；原因是只看先行词不看 that 是否作成分",
+            "同位语从句用 which；原因是把从句一律当定语从句处理",
+            "doubt 后引导词选错；原因是不了解肯定用 whether、否定用 that 的规则"
+          ],
+          "examTips": [
+            "检验方法：把 that 从句单独成句，若能与前面名词画等号则为同位语从句",
+            "看到 fact/news/idea + that + 完整句，直接判定同位语从句",
+            "doubt 相关题先看句子是否定还是肯定，再定 whether 或 that"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_121",
+            "ENG_2024_175",
+            "ENG_2021_123"
+          ]
+        },
+        {
+          "id": "adv-clause-time-condition",
+          "name": "状语从句：时间与条件",
+          "keyPoints": [
+            "时间状语从句引导词：when, while, as, before, after, since, until/till, as soon as, the moment, every time, by the time",
+            "while 后接延续性动作或进行时，可表\"在……期间\"或对比\"然而\"；as 表\"随着/一边……一边\"",
+            "条件状语从句引导词：if, unless, as long as, in case, on condition that, provided that",
+            "主将从现：时间、条件状语从句用一般现在时或现在完成时表将来",
+            "since 引导时间状语从句时，主句用现在完成时（I have known him since he was a child.）",
+            "hardly/scarcely...when 与 no sooner...than 表\"一……就\"，主句用过去完成时"
+          ],
+          "formulas": [
+            "when/while/as/before/after/since/until + 从句",
+            "if/unless/as long as/in case + 从句",
+            "主句完成时 + since + 一般过去时"
+          ],
+          "commonMistakes": [
+            "时间或条件从句中用 will；原因是按汉语\"将来\"直接翻译",
+            "while 后接短暂动词（while he arrived）；原因是未区分延续与瞬间动词",
+            "since 从句时态与主句搭配错误；原因是不了解\"主句完成、从句过去\"的固定搭配"
+          ],
+          "examTips": [
+            "先判断从句是时间或条件状语，再看主句时态：主句将来则从句用现在时",
+            "until 与 not...until 语义相反，注意主句是否定还是肯定",
+            "while 与 when 的选择看动作是否延续，延续用 while，短暂用 when"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_128",
+            "ENG_2024_12",
+            "ENG_2023_133"
+          ]
+        },
+        {
+          "id": "adv-clause-cause-purpose",
+          "name": "状语从句：原因、结果与目的",
+          "keyPoints": [
+            "原因状语从句：because（直接原因，回答 why）、since（已知原因）、as（双方共知）、now that（既然）",
+            "because 与 so 不能在同一句中同时使用；for 表补充说明，一般不置于句首",
+            "结果状语从句：so...that, such...that, so that",
+            "so + 形容词/副词 + that；such + (a/an) + 形容词 + 名词 + that",
+            "目的状语从句：so that, in order that, lest, for fear that，从句常含 can/could/may/might",
+            "so that 既可表目的也可表结果，看从句是否含情态动词与语义指向"
+          ],
+          "formulas": [
+            "because/since/as/now that + 从句",
+            "so + adj./adv. + that + 从句",
+            "such + a/an + adj. + n. + that + 从句",
+            "so that + 从句（目的：含 can/could/may/might）"
+          ],
+          "commonMistakes": [
+            "because 与 so 连用；原因是按汉语\"因为……所以\"直译",
+            "so 与 such 位置错（so beautiful a girl / such a beautiful girl）；原因是未掌握两种语序",
+            "目的从句与结果从句混淆；原因是忽略从句中的情态动词这一判据"
+          ],
+          "examTips": [
+            "so...that 与 such...that 的判断：空格后是形容词或副词用 so，是名词短语用 such",
+            "见到从句含 could/might，优先考虑目的状语从句",
+            "短文改错中 because 与 so 并存是高频错误，通读时特别注意"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2021_47",
+            "ENG_2020_40",
+            "ENG_2024_143"
+          ]
+        },
+        {
+          "id": "adv-clause-concession",
+          "name": "状语从句：让步、比较与方式",
+          "keyPoints": [
+            "让步状语从句引导词：although/though, even if/even though, while, no matter wh-, wh-ever",
+            "although/though 不能与 but 连用；though 可用于倒装（Child though he is, he knows a lot.）",
+            "as 引导让步从句需倒装：形容词/副词/名词（不带冠词）+ as + 主语 + 谓语",
+            "比较状语从句：as...as, not so...as, than, the more...the more",
+            "方式状语从句引导词：as, as if, as though, the way",
+            "no matter how 与 however 都可引导让步从句，however 后直接接形容词或副词"
+          ],
+          "formulas": [
+            "although/though/even though + 从句",
+            "Adj./Adv. + as + S + V（让步倒装）",
+            "as + 原级 + as；the + 比较级, the + 比较级"
+          ],
+          "commonMistakes": [
+            "although 与 but 并用；原因是受汉语\"虽然……但是\"影响",
+            "as 引导让步从句未倒装；原因是不知道 as 表让步必须倒装",
+            "as if 后虚拟与陈述语气混用；原因是未判断假设是否符合事实"
+          ],
+          "examTips": [
+            "让步从句与主句之间不能出现 but，但可用 yet 或 still",
+            "见到\"形容词 + as + 主语 + 谓语\"结构，先判断为让步倒装，意为\"虽然……\"",
+            "as if 后与事实相反用虚拟，可能性较大用陈述语气"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_129",
+            "ENG_2024_138",
+            "ENG_2023_135"
+          ]
+        },
+        {
+          "id": "inversion-negative",
+          "name": "否定词前置的部分倒装",
+          "keyPoints": [
+            "否定或半否定词置于句首时主句部分倒装，常见词：never, seldom, hardly, scarcely, rarely, little, nowhere, by no means, in no case, at no time",
+            "部分倒装只把助动词、情态动词或 be 提到主语前，实义动词保持原形",
+            "not only...but also 置于句首时，not only 所在分句倒装，but also 分句不倒装",
+            "not until 置于句首时，not until 引导的从句不倒装，主句倒装",
+            "hardly...when 与 no sooner...than 置于句首时主句倒装，且主句用过去完成时",
+            "倒装后仍需保证主谓一致与时态正确"
+          ],
+          "formulas": [
+            "Never/Seldom/Hardly + 助动词 + S + V",
+            "Not only + 助动词 + S + V, but also + S + V",
+            "Not until + 从句 + 助动词 + S + V",
+            "Hardly had + S + done + when + S + did"
+          ],
+          "commonMistakes": [
+            "not until 引导的从句也倒装；原因是把整个句子统一处理，未区分主从",
+            "not only 后半句（but also 分句）倒装；原因是误以为并列结构都要倒装",
+            "倒装时直接把实义动词提前（Never I saw him）；原因是未意识到需要借助助动词"
+          ],
+          "examTips": [
+            "句首出现否定词且主语紧跟，先考虑部分倒装，再判断助动词形式",
+            "not until 句型按\"从句不倒、主句倒\"记忆，考场上可避免一半错误",
+            "hardly...when 结构注意主句 had done、从句一般过去时"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2024_16",
+            "ENG_2023_131",
+            "ENG_2023_173"
+          ]
+        },
+        {
+          "id": "inversion-only-so",
+          "name": "Only、So 与 Such 引起的倒装",
+          "keyPoints": [
+            "Only + 状语（副词、介词短语或状语从句）置于句首时，主句部分倒装；Only + 主语置于句首时不倒装",
+            "Only when/after/because 引导从句置于句首时，仅主句倒装",
+            "So + 形容词/副词 + 助动词 + 主语 + that...（So loudly did he speak that everyone heard.）",
+            "Such + be + 主语 + that...（Such was his anger that he could not speak.）",
+            "So do I / Neither do I / Nor do I 表\"某人也/也不是\"，助动词与前句时态一致",
+            "So it is with sb / It is the same with sb 用于前句含不同类谓语的情况"
+          ],
+          "formulas": [
+            "Only + 状语 + 助动词 + S + V",
+            "So + adj./adv. + be/助动词 + S + that 从句",
+            "Such + be + S + that 从句",
+            "So/Neither/Nor + 助动词 + S"
+          ],
+          "commonMistakes": [
+            "Only + 主语时仍倒装；原因是把\"Only 在句首\"当作唯一条件",
+            "Only 引导的从句本身倒装；原因是未区分从句与主句",
+            "So do I（我也是）与 So I do（确实如此）混淆；原因是忽略语序差异带来的语义变化"
+          ],
+          "examTips": [
+            "先判断 Only 后面跟的是状语还是主语，这是是否倒装的唯一判据",
+            "so...that 倒装题注意只说\"so + 形容词\"提前，其余部分保持陈述语序中的位置",
+            "So do I 类回答要与前句的助动词、时态保持一致"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2023_06",
+            "ENG_2024_66",
+            "ENG_2020_120"
+          ]
+        },
+        {
+          "id": "cleft-sentence",
+          "name": "强调句型与 not until 强调",
+          "keyPoints": [
+            "基本结构 It is/was + 被强调部分 + that/who + 其余部分，可强调主语、宾语和状语",
+            "强调人时可用 who，其他成分一律用 that，强调时间或地点状语也用 that",
+            "判断方法：去掉 It is/was 与 that 后，剩余部分能组成完整句子",
+            "强调句的一般疑问句为 Is/Was it ... that...?，特殊疑问句为 Wh- is it that...?",
+            "not until 的强调句：It was not until... that + 主语 + 肯定谓语",
+            "强调句要与 it 作形式主语、定语从句区分：形式主语缺真正主语，定语从句缺先行词"
+          ],
+          "formulas": [
+            "It is/was + 被强调部分 + that/who + 其余部分",
+            "It is/was not until ... that + S + 肯定谓语",
+            "Wh- is it that + 其余部分?"
+          ],
+          "commonMistakes": [
+            "强调时间或地点状语时用 when/where；原因是按定语从句思路选词",
+            "not until 强调句中谓语仍用否定；原因是把否定留在谓语上，形成双重否定",
+            "强调句与定语从句混淆；原因是未做\"去掉框架看句子是否完整\"的检验"
+          ],
+          "examTips": [
+            "遇到 It is/was ... that 结构，先做减法检验，再判断是否强调句",
+            "not until 强调句要求从句保持原形、主句用肯定式，这是固定搭配",
+            "强调句的时态由原句时态决定，与原句保持一致"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_127",
+            "ENG_2025_19",
+            "ENG_2024_66"
+          ]
+        },
+        {
+          "id": "ellipsis-substitution",
+          "name": "省略、替代与 so 的用法",
+          "keyPoints": [
+            "并列句中重复的成分可以省略（He opened the door and (he) walked in.）",
+            "不定式的省略保留 to（I asked him to go, but he didn't want to.）",
+            "so/not 可替代整个从句：I think so, I hope not, I'm afraid so",
+            "do so 替代前面提到的动宾结构；so do I 表\"也\"；I do so 表\"确实如此\"",
+            "状语从句中的省略：when/while/if/though + 分词或形容词（When asked, he kept silent.）",
+            "比较结构 than 后可省略与前文重复的成分"
+          ],
+          "formulas": [
+            "want/hope/expect/try + to（保留 to）",
+            "I think/hope/believe + so/not",
+            "when/while/if/though + doing/done/adj.",
+            "so + 助动词 + S；neither/nor + 助动词 + S"
+          ],
+          "commonMistakes": [
+            "不定式省略时漏掉 to；原因是按汉语习惯把 to 一起省去",
+            "so 与 not 的选择与前文语义相反；原因是未判断回答的肯定或否定倾向",
+            "状语从句省略后主语与主句不一致；原因是忽略省略的前提是主语相同"
+          ],
+          "examTips": [
+            "动词后单独出现 to 且前面已出现相同动词，是省略现象的典型标志",
+            "I'm afraid so/not、I hope so/not 要整体记忆，不能按字面拆解",
+            "状语从句省略只在从句主语与主句主语一致且含 be 动词时成立"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_07",
+            "ENG_2023_133",
+            "ENG_2025_74"
+          ]
+        },
+        {
+          "id": "question-tag",
+          "name": "疑问句与反意疑问句",
+          "keyPoints": [
+            "一般疑问句以助动词、情态动词或 be 开头，回答用 Yes/No 并与事实一致",
+            "特殊疑问句以 wh- 词开头，wh- 词作主语时句子用陈述语序（Who broke the window?）",
+            "反意疑问句遵循\"前肯后否、前否后肯\"，附加部分的主语用代词",
+            "含 never/hardly/little/few/nothing 等否定词的陈述句视为否定句，附加部分用肯定式",
+            "I think/believe/suppose 引导的宾语从句，附加部分与从句主谓一致",
+            "Let's 的附加问句用 shall we；Let us 的附加问句用 will you"
+          ],
+          "formulas": [
+            "陈述句 + 助动词 + 代词主语?（前肯后否）",
+            "I don't think he is right, is he?",
+            "Let's ..., shall we? / Let us ..., will you?"
+          ],
+          "commonMistakes": [
+            "含 hardly/never 的句子附加部分仍用否定式；原因是只按形式否定判断",
+            "I think 从句的附加部分与主句一致（..., don't I）；原因是未按从句主谓构造",
+            "Let's 与 Let us 的附加问句混用；原因是忽略\"是否包含对方\"的语义差别"
+          ],
+          "examTips": [
+            "反意疑问句先判断陈述部分是否含否定意义，再决定附加部分肯定或否定",
+            "宾语从句的附加问句以从句的主语和谓语为准，这是最常考的陷阱",
+            "祈使句的附加问句通常用 will you，Let's 用 shall we"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2023_61",
+            "ENG_2024_142",
+            "ENG_2021_47"
+          ]
+        },
+        {
+          "id": "exclamation",
+          "name": "感叹句与祈使句",
+          "keyPoints": [
+            "感叹句两种基本结构：What + (a/an) + 形容词 + 名词 + 主谓！；How + 形容词/副词 + 主谓！",
+            "What 修饰名词，How 修饰形容词、副词或整个句子",
+            "How 句型中形容词后可直接接 a/an + 名词（How clever a boy he is!）",
+            "祈使句以动词原形开头，否定式为 Don't + 动词原形",
+            "祈使句 + and/or + 陈述句 表示条件与结果（Work hard, and you will succeed.）",
+            "祈使句的主语 you 通常省略，强调时可用 you 开头（You be quiet!）"
+          ],
+          "formulas": [
+            "What + a/an + adj. + n. + S + V!",
+            "How + adj./adv. + S + V!",
+            "祈使句 + and/or + 主句"
+          ],
+          "commonMistakes": [
+            "What 与 How 混用（How a beautiful day）；原因是未判断中心词是名词还是形容词",
+            "感叹句中用疑问语序；原因是保留疑问句的倒装结构",
+            "祈使句 + and/or 结构中误加 if；原因是两种条件表达叠加"
+          ],
+          "examTips": [
+            "先找感叹句的中心词：名词用 What，形容词或副词用 How",
+            "祈使句 + and/or 题先判断前后是顺承还是转折，再选 and 或 or",
+            "感叹句中的主谓部分必须用陈述语序"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_07",
+            "ENG_2023_133"
+          ]
+        },
+        {
+          "id": "articles-basic",
+          "name": "冠词的基本用法",
+          "keyPoints": [
+            "不定冠词 a/an 表泛指、第一次提到、类别中的某一个，也可表\"每一\"（twice a week）",
+            "a 用于辅音音素开头的词前，an 用于元音音素开头的词前（an hour, a university, an honest boy）",
+            "定冠词 the 表特指、上文提过、独一无二的事物、序数词和最高级前",
+            "the 用于乐器前和姓氏复数前（play the piano, the Smiths）",
+            "抽象名词具体化时加 a/an（a success, a pleasure, a surprise）",
+            "固定搭配中的冠词需整体记忆：in the morning, at night, go to school, take a walk"
+          ],
+          "formulas": [
+            "a + 辅音音素；an + 元音音素",
+            "the + 最高级/序数词/独一无二事物/乐器",
+            "a/an + 抽象名词（表\"一件……的事\"）"
+          ],
+          "commonMistakes": [
+            "按字母而非音素判断 a/an（a hour, an university）；原因是只看拼写不看读音",
+            "抽象名词具体化时漏加 a/an；原因是不了解该用法",
+            "固定搭配中多写或少写 the（in morning, at the night）；原因是搭配记忆不牢"
+          ],
+          "examTips": [
+            "冠词题先判断名词是泛指还是特指，泛指用 a/an，特指用 the，无需冠词则填零冠词",
+            "a/an 的选择一定要读发音：h 不发音用 an，u 发 /juː/ 用 a",
+            "语法填空无提示词空格在名词前，冠词是首选答案之一"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2023_09",
+            "ENG_2022_129"
+          ]
+        },
+        {
+          "id": "articles-zero",
+          "name": "零冠词与固定搭配中的冠词",
+          "keyPoints": [
+            "零冠词用于专有名词、抽象名词泛指、复数名词泛指和不可数名词泛指",
+            "三餐、球类、学科、语言、星期、月份、季节前一般不用冠词",
+            "by + 交通工具用零冠词（by bus, by bike），但 on/in + 限定交通工具要加冠词（on the bus）",
+            "turn/go 后接表示身份职业的名词作表语时用零冠词（turn teacher, go to bed）",
+            "the + 形容词表一类人（the rich, the young），the + 姓氏复数表一家人",
+            "固定短语有无冠词意义不同：go to school（上学）与 go to the school（去学校）"
+          ],
+          "formulas": [
+            "by bus/bike/train（零冠词） vs on the bus/in the car",
+            "have breakfast（零冠词） vs have a quick breakfast",
+            "go to school / go to bed / go to church（零冠词）"
+          ],
+          "commonMistakes": [
+            "球类运动前加 the（play the basketball）；原因是与乐器前加 the 的规则混淆",
+            "泛指复数名词前加 the；原因是过度使用定冠词",
+            "有无冠词意义不同的短语翻译错误；原因是只记形式不记语义"
+          ],
+          "examTips": [
+            "先把冠词题分成\"名词前\"与\"固定短语\"两类，前者靠泛指特指判断，后者靠记忆",
+            "乐器加 the、球类不加 the 是最常考的一组对比，务必成对记忆",
+            "短文改错中多余冠词多出现在泛指复数名词前，可优先排查"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2023_09",
+            "ENG_2022_129"
+          ]
+        },
+        {
+          "id": "prep-time",
+          "name": "时间介词",
+          "keyPoints": [
+            "at 用于具体时刻和固定短语（at 7:00, at noon, at night, at Christmas）",
+            "on 用于具体某天、星期几、某天的上下午（on Monday, on June 1st, on the morning of May 1st）",
+            "in 用于月份、季节、年份、世纪和较长时段（in May, in winter, in 2024, in the 21st century）",
+            "in + 时间段表将来（in two days），after + 时间段表过去（after two days）",
+            "since + 时间点、for + 时间段、during + 特定期间、within + 期限内",
+            "by 表\"到……为止\"，until/till 表\"直到……\"，by 强调完成，until 强调持续"
+          ],
+          "formulas": [
+            "at + 时刻/noon/night；on + 具体天；in + 月/季/年",
+            "in + 时间段（将来）；after + 时间段（过去）",
+            "by + 时间点（完成）；until + 时间点（持续）"
+          ],
+          "commonMistakes": [
+            "on 与 in 在\"某天的上午/下午\"上混用；原因是不了解 on 用于具体某天",
+            "in two days 与 after two days 混淆；原因是只记中文\"两天后\"",
+            "by 与 until 混用；原因是忽略\"完成\"与\"持续\"的语义区别"
+          ],
+          "examTips": [
+            "时间介词先看时间单位的\"大小\"：点用 at，天用 on，段用 in",
+            "题干为完成时优先考虑 by，为延续性动词优先考虑 until",
+            "语法填空时间介词题常与具体日期搭配，注意 on the morning of 结构"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_08",
+            "ENG_2025_18",
+            "ENG_2020_111"
+          ]
+        },
+        {
+          "id": "prep-place",
+          "name": "地点与方位介词",
+          "keyPoints": [
+            "in 表在某一空间内部，on 表在某一表面，at 表在某一点",
+            "above 表\"高于\"（不一定垂直），over 表\"正上方\"或\"覆盖\"，below/under 分别对应",
+            "between 用于两者之间，among 用于三者及以上",
+            "across 表从表面横穿，through 表从内部穿过，over 表从上方越过",
+            "in front of 表在外部前方，in the front of 表在内部前部",
+            "beside/besides 区别：beside 表\"在……旁边\"，besides 表\"除……之外还有\""
+          ],
+          "formulas": [
+            "in（内部）/ on（表面）/ at（点）",
+            "over（正上方）/ above（上方）/ on（接触）",
+            "across（表面横穿）/ through（内部穿过）"
+          ],
+          "commonMistakes": [
+            "across 与 through 混用；原因是只记中文\"穿过\"",
+            "in front of 与 in the front of 混用；原因是忽略定冠词带来的内外之别",
+            "between 与 among 混用；原因是未数清对象数量"
+          ],
+          "examTips": [
+            "地点介词题先判断\"点、面、体\"，再考虑是否需要方位含义",
+            "between 常与 and 搭配，among 后直接接复数名词，形式即可判断",
+            "beside 与 besides 是高频形近词，见到 s 就要想到\"除……之外\""
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2025_18",
+            "ENG_2022_08",
+            "ENG_2024_143"
+          ]
+        },
+        {
+          "id": "prep-collocation",
+          "name": "介词固定搭配与短语介词",
+          "keyPoints": [
+            "动词 + 介词搭配：depend on, result in, result from, consist of, refer to, contribute to, adapt to",
+            "形容词 + 介词搭配：be good at, be interested in, be aware of, be responsible for, be similar to",
+            "名词 + 介词搭配：reason for, solution to, access to, effect on, attitude towards, demand for",
+            "短语介词：in spite of, because of, due to, owing to, in terms of, on behalf of, regardless of",
+            "表示\"除……之外\"：besides（还有）、except（不包括）、except for（整体肯定局部除外）",
+            "介词后接动词一律用动名词，后接代词用宾格"
+          ],
+          "formulas": [
+            "v. + prep.：depend on / result in / consist of",
+            "adj. + prep.：be aware of / be responsible for",
+            "n. + prep.：solution to / effect on / access to",
+            "except for + 名词（整体评价 + 局部例外）"
+          ],
+          "commonMistakes": [
+            "in 与 on、to 与 for 在固定搭配中混用（depend in, solution of）；原因是按汉语语义猜测",
+            "except 与 besides 混用；原因是忽略\"包含\"与\"排除\"的对立",
+            "介词后接动词原形；原因是忘记介词后须用动名词"
+          ],
+          "examTips": [
+            "把搭配按\"动词、形容词、名词\"三类整理成表，考前集中过一遍效果最好",
+            "except for 用于\"整体评价 + 局部例外\"，与 except 的用法有明显区别",
+            "语法填空无提示词空格在动词或形容词后，优先考虑固定介词"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_08",
+            "ENG_2024_143",
+            "ENG_2026_191"
+          ]
+        },
+        {
+          "id": "noun-number",
+          "name": "可数与不可数名词",
+          "keyPoints": [
+            "可数名词有单复数形式，不可数名词一般没有复数形式，也不能直接用 a/an 修饰",
+            "常见不可数名词：information, advice, furniture, equipment, luggage, progress, knowledge, news",
+            "不可数名词计量需借助单位词：a piece of advice, two items of news, a bottle of water",
+            "有些名词可数不可数意义不同：paper（纸/论文）、work（工作/作品）、glass（玻璃/杯子）",
+            "集体名词 family, team, class, government 强调整体用单数，强调成员用复数",
+            "复合名词的复数一般变中心词（passers-by, editors-in-chief）"
+          ],
+          "formulas": [
+            "a piece of / two pieces of + 不可数名词",
+            "可数 ↔ 不可数意义对比：paper, work, glass, room, chicken",
+            "复合名词：中心词变复数（daughters-in-law）"
+          ],
+          "commonMistakes": [
+            "给不可数名词加 -s（advices, informations）；原因是按汉语\"一条建议\"类推",
+            "可数与不可数意义混用（a paper 表示\"一张纸\"）；原因是只记一个义项",
+            "复合名词复数位置错误（passer-bys）；原因是未识别中心词"
+          ],
+          "examTips": [
+            "语法填空名词题先判断可数性，再看是否需要复数或冠词",
+            "短文中出现 much/many、a few/a little 是判断可数性的直接线索",
+            "记住十组高频不可数名词，可覆盖大部分考点"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_54",
+            "ENG_2023_133",
+            "ENG_2023_135"
+          ]
+        },
+        {
+          "id": "noun-possessive",
+          "name": "名词所有格与名词作定语",
+          "keyPoints": [
+            "有生命名词用 's 所有格，无生命名词一般用 of 结构",
+            "表示时间、距离、国家、城市的名词也可用 's（today's news, ten minutes' walk, China's economy）",
+            "并列名词共有同一物时只在最后一个名词后加 's，各自拥有则分别加",
+            "名词作定语修饰另一名词时一般用单数（a shoe shop, two coffee cups）",
+            "man/woman 作定语时随所修饰名词变复数（women teachers, men doctors）",
+            "双重所有格：a friend of my father's 表\"我父亲朋友中的一个\""
+          ],
+          "formulas": [
+            "n.'s + n.（有生命） / the + n. + of + n.（无生命）",
+            "ten minutes' walk / today's newspaper",
+            "a friend of mine / a friend of my father's"
+          ],
+          "commonMistakes": [
+            "名词作定语误用复数（a shoes shop）；原因是按汉语\"鞋店\"直译",
+            "并列所有格 's 位置错误；原因是未判断是共有还是各自拥有",
+            "of + 名词性物主代词与双重所有格混淆；原因是结构记忆不清"
+          ],
+          "examTips": [
+            "先判断修饰关系是\"所有\"还是\"类别\"：所有用 's 或 of，类别直接用名词作定语且用单数",
+            "时间、距离表达的所有格是语法填空常考点，注意 minutes' 的撇号位置",
+            "woman/man 作定语时单复数随中心词变化，是短文改错高频点"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_54",
+            "ENG_2023_133"
+          ]
+        },
+        {
+          "id": "pronoun-personal",
+          "name": "人称代词、物主代词与反身代词",
+          "keyPoints": [
+            "人称代词分主格（I, he, they）与宾格（me, him, them），作主语用主格，作宾语用宾格",
+            "形容词性物主代词后必须接名词，名词性物主代词可独立使用（my book / mine）",
+            "反身代词形式：myself, yourself, himself, herself, itself, ourselves, themselves",
+            "反身代词用于主语与宾语同一人、加强语气或固定搭配（by oneself, enjoy oneself, help oneself）",
+            "比较结构中 than 后的代词：正式语体用主格，口语常用宾格",
+            "let us 与 let's 的人称范围不同，影响后续代词选择"
+          ],
+          "formulas": [
+            "主格作主语 / 宾格作宾语",
+            "形容词性物主代词 + n. / 名词性物主代词独立使用",
+            "by oneself / enjoy oneself / help oneself to"
+          ],
+          "commonMistakes": [
+            "介词后用主格（between you and I）；原因是把并列结构中的代词一律当主语",
+            "形容词性物主代词与名词性物主代词混用（This is my.）；原因是忽略后续名词是否存在",
+            "反身代词与宾格混用；原因是未判断动作是否反射回主语自身"
+          ],
+          "examTips": [
+            "代词题先确定在句中作什么成分，再决定用主格、宾格还是所有格",
+            "反身代词出现时常与固定搭配同时考查，先想搭配再想形式",
+            "短文改错中代词错误多为格、数、人称不一致，逐句核对先行词"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2018_27",
+            "ENG_2023_61",
+            "ENG_2021_47"
+          ]
+        },
+        {
+          "id": "pronoun-indefinite",
+          "name": "不定代词与替代词",
+          "keyPoints": [
+            "some/any：some 多用于肯定句，any 多用于否定句和疑问句，但表\"请求或建议\"的疑问句用 some",
+            "both/either/neither 用于两者，all/none/any 用于三者及以上",
+            "each 强调个体（可接 of），every 强调整体（不接 of）",
+            "another（另一个，泛指）、the other（另一个，特指）、others（其他一些）、the others（其余的）",
+            "one 表同类泛指，it 表同一事物，that 表同类特指，those 表同类复数",
+            "none 回答 how many/how much，no one 回答 who，二者谓语单复数不同"
+          ],
+          "formulas": [
+            "both...and / either...or / neither...nor",
+            "one（同类泛指） / it（同一物） / that（同类特指）",
+            "none of + 复数名词 + 单/复数谓语"
+          ],
+          "commonMistakes": [
+            "another 与 the other 混用；原因是未判断是否特指",
+            "none 与 no one 混用；原因是未区分\"数量\"与\"人\"的问答",
+            "one/it/that 指代错误；原因是未回前文确认是同一物还是同类物"
+          ],
+          "examTips": [
+            "不定代词题先数数量（两还是三以上），再判特指还是泛指",
+            "one/it/that 的区分是完形与语法填空的高频点，务必回前文找指代对象",
+            "none 后可接 of 短语，no one 不可以，形式即可区分"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2018_27",
+            "ENG_2020_118",
+            "ENG_2023_61"
+          ]
+        },
+        {
+          "id": "adj-function",
+          "name": "形容词的句法功能与 -ed/-ing 形容词",
+          "keyPoints": [
+            "形容词可作定语、表语、宾语补足语和状语（表伴随或原因）",
+            "表语形容词（afraid, alone, asleep, awake, alive, worth）不能作前置定语",
+            "以 -ing 结尾的形容词描写事物特性（interesting, surprising），以 -ed 结尾的形容词描写人的感受（interested, surprised）",
+            "形容词作定语时的顺序：限定词 + 观点 + 大小 + 形状 + 年龄 + 颜色 + 国籍 + 材料 + 名词",
+            "形容词修饰不定代词时须后置（something important, nothing new）",
+            "the + 形容词可表一类人或抽象概念（the poor, the unknown）"
+          ],
+          "formulas": [
+            "限定词 + 评价 + 大小 + 形状 + 新旧 + 颜色 + 来源 + 材料 + n.",
+            "something/anything/nothing + adj.",
+            "the + adj.（表一类人，谓语用复数）"
+          ],
+          "commonMistakes": [
+            "-ed 与 -ing 形容词混用（I am boring）；原因是未区分\"使人……\"与\"感到……\"",
+            "表语形容词误作前置定语（an alone man）；原因是不了解该类词的句法限制",
+            "形容词修饰不定代词时前置；原因是按汉语语序排列"
+          ],
+          "examTips": [
+            "见到修饰人的语境用 -ed，修饰事物用 -ing，这是最快的判断法",
+            "多个形容词排序题记口诀\"限观形龄色国材\"即可覆盖多数考题",
+            "形容词作状语常与分词状语一起考，注意其逻辑主语仍是主句主语"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2019_33",
+            "ENG_2020_40",
+            "ENG_2020_110"
+          ]
+        },
+        {
+          "id": "adverb-usage",
+          "name": "副词的功能与形近副词辨析",
+          "keyPoints": [
+            "副词可修饰动词、形容词、其他副词或整个句子（Fortunately, he passed.）",
+            "形容词变副词一般加 -ly，但 friendly, lovely, lonely, lively 仍是形容词",
+            "hard（努力地/猛烈地）与 hardly（几乎不）、late（迟）与 lately（最近）、near 与 nearly 语义不同",
+            "high（高地）与 highly（高度地）、most（最）与 mostly（主要地）用法区分",
+            "副词位置影响语义：only 的位置不同，强调对象不同",
+            "连接副词 however, therefore, besides, otherwise 起衔接作用，需与连词区分"
+          ],
+          "formulas": [
+            "adj. + -ly → adv.（但 friendly/lovely 例外）",
+            "hard/hardly, late/lately, near/nearly, high/highly",
+            "连接副词 however/therefore/besides/otherwise + 逗号"
+          ],
+          "commonMistakes": [
+            "把 friendly 当副词（He smiled friendly）；原因是只看 -ly 后缀",
+            "hardly 误作\"努力地\"；原因是混淆 hard 与 hardly",
+            "连接副词当连词用，造成逗号连接两个句子；原因是未区分副词与连词"
+          ],
+          "examTips": [
+            "先判断修饰对象：修饰名词用形容词，修饰动词、形容词或整句用副词",
+            "形近副词以 hard/hardly、late/lately 两组为最常考，务必成对记忆",
+            "连接副词不能连接两个独立句子，需与分号或句号配合"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2020_40",
+            "ENG_2021_47",
+            "ENG_2020_110"
+          ]
+        },
+        {
+          "id": "conjunction-coordinate",
+          "name": "并列连词与关联连词",
+          "keyPoints": [
+            "并列连词 and（并列/顺承）、but（转折）、or（选择）、so（结果）、for（原因补充）、yet（转折）",
+            "关联连词 both...and, not only...but also, either...or, neither...nor 需保持结构对称",
+            "not only...but also 连接主语时谓语遵循就近原则",
+            "either...or 与 neither...nor 连接主语时谓语与最近的主语一致",
+            "并列连词连接的两个成分必须语法性质相同（词与词、句与句）",
+            "for 表原因时只作补充说明，不能回答 why，且前面通常有逗号"
+          ],
+          "formulas": [
+            "both A and B + 复数谓语",
+            "not only A but also B + 谓语与 B 一致",
+            "either A or B / neither A nor B + 谓语与 B 一致"
+          ],
+          "commonMistakes": [
+            "关联连词结构不对称（not only he sings but also dances）；原因是未保持前后同形",
+            "both...and 连接主语时谓语用单数；原因是误按就近原则",
+            "用逗号直接连接两个句子（He is tired, he is happy）；原因是缺少连词"
+          ],
+          "examTips": [
+            "关联连词题先看连接的两部分是否同形，再看谓语与哪一部分一致",
+            "逗号连接两个完整句是短文改错的经典错误，改法为加连词或改标点",
+            "both...and 永远接复数谓语，是就近原则的例外，要单独记住"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2023_135",
+            "ENG_2024_140",
+            "ENG_2021_47"
+          ]
+        },
+        {
+          "id": "modal-deduction",
+          "name": "情态动词表推测",
+          "keyPoints": [
+            "must 表肯定推测\"一定\"，只用于肯定句；can't/couldn't 表否定推测\"不可能\"",
+            "may/might 表可能性较小的推测\"也许\"，可用于肯定句和否定句",
+            "对现在的推测：must/may/can't + do 或 be doing",
+            "对过去的推测：must/may/might/can't + have done",
+            "should/ought to 表\"按理应该\"，语气弱于 must",
+            "推测语气强弱排序：must > should > may > might > could"
+          ],
+          "formulas": [
+            "must be/do（一定）",
+            "can't be/do（不可能）",
+            "may/might have done（过去可能）",
+            "must have done（过去一定）"
+          ],
+          "commonMistakes": [
+            "否定推测用 mustn't；原因是按\"must 的否定式\"机械推导",
+            "对过去推测混用 must do；原因是忽略 have done 结构",
+            "can 表推测用于肯定句；原因是把 can 的\"能力\"义与推测义混淆"
+          ],
+          "examTips": [
+            "推测题先判断句子是肯定还是否定：肯定用 must/may，否定用 can't",
+            "题干出现 yesterday、last night 等过去时间，推测结构必须用 have done",
+            "can 表推测只用于否定句和疑问句，肯定推测用 must 或 may"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2023_05",
+            "ENG_2024_15",
+            "ENG_2023_60"
+          ]
+        },
+        {
+          "id": "modal-perfect",
+          "name": "情态动词加 have done 的虚拟含义",
+          "keyPoints": [
+            "should/ought to have done 表\"本应该做而未做\"，shouldn't have done 表\"本不该做却做了\"",
+            "needn't have done 表\"本不必做却做了\"，didn't need to do 表\"当时不必做也没做\"",
+            "could have done 表\"本来能够做而未做\"，couldn't have done 也可表\"不可能做过\"",
+            "might have done 表\"本来可能做\"或对过去的推测",
+            "must have done 表对过去的肯定推测，并非虚拟",
+            "would have done 常用于虚拟条件句主句，表\"本来会做\""
+          ],
+          "formulas": [
+            "should have done（本应做未做） / shouldn't have done（本不应做却做了）",
+            "needn't have done（本不必做却做了）",
+            "could have done（本能够做未做）",
+            "would have done（本来会做）"
+          ],
+          "commonMistakes": [
+            "should have done 与 should do 混淆；原因是忽略\"对过去的评价\"这层含义",
+            "needn't have done 与 didn't need to do 混用；原因是未区分\"做了\"与\"没做\"",
+            "把 must have done 当作虚拟语气；原因是未区分推测与虚拟"
+          ],
+          "examTips": [
+            "凡涉及\"本应、本可、本不必\"的中文提示，一律用情态动词 + have done",
+            "needn't have done（已做）与 didn't need to do（未做）是高频辨析点",
+            "must have done 表推测，不表虚拟，注意与 should have done 区分"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2024_15",
+            "ENG_2023_05",
+            "ENG_2025_74"
+          ]
+        },
+        {
+          "id": "subjunctive-wish",
+          "name": "wish、if only 与 as if 的虚拟",
+          "keyPoints": [
+            "wish 后从句与现在事实相反用一般过去时，与过去相反用过去完成时，与将来相反用 would/could do",
+            "if only 意为\"要是……就好了\"，时态规则与 wish 相同，语气更强烈",
+            "as if/as though 从句表示与事实相反时用虚拟，时态向过去推一级",
+            "would rather 后从句用一般过去时（对现在或将来）或过去完成时（对过去）",
+            "It is (high) time that... 从句用一般过去时或 should do（should 不可省略）",
+            "虚拟从句中的 be 动词在正式语体中一律用 were"
+          ],
+          "formulas": [
+            "wish + 过去时（现在）/ had done（过去）/ would do（将来）",
+            "if only + 过去时 / had done",
+            "would rather + S + did / had done"
+          ],
+          "commonMistakes": [
+            "wish 从句按真实语气使用现在时；原因是未意识到 wish 表示与事实相反",
+            "would rather 后从句用 would do；原因是受 would 干扰",
+            "It is high time 后接 to do 或 should 省略；原因是句型记忆不完整"
+          ],
+          "examTips": [
+            "wish 从句时态按\"与哪段时间相反\"三选一，先定时间再定形式",
+            "if only 与 wish 同规则，可迁移记忆，节省背诵成本",
+            "It is high time that 后接过去时最稳妥，避免 should 省略的失分"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2023_04",
+            "ENG_2024_14",
+            "ENG_2024_176"
+          ]
+        },
+        {
+          "id": "subjunctive-nominal",
+          "name": "名词性从句与 It is time 的虚拟",
+          "keyPoints": [
+            "表示建议、命令、要求的动词后 that 从句用 (should) do：suggest, advise, propose, demand, require, request, insist, order, command",
+            "上述动词对应的名词（suggestion, advice, demand, requirement）后同位语从句或表语从句同样用 (should) do",
+            "It is necessary/important/essential/strange that... 从句用 (should) do",
+            "suggest 表\"暗示\"、insist 表\"坚持认为\"时用陈述语气，不虚拟",
+            "It is time that... 从句用一般过去时或 should do",
+            "虚拟从句中 should 常可省略，但 It is time 句型中 should 不能省略"
+          ],
+          "formulas": [
+            "suggest/insist/demand/require + that + S + (should) do",
+            "It is + necessary/important + that + S + (should) do",
+            "It is time that + S + did / should do"
+          ],
+          "commonMistakes": [
+            "suggest 表\"暗示\"时仍用虚拟；原因是只看动词不看词义",
+            "名词 suggestion 后的从句用陈述语气；原因是只记动词而忽略名词同规则",
+            "It is time 句型中省略 should 只留动词原形；原因是混淆两类虚拟结构"
+          ],
+          "examTips": [
+            "先判断动词是\"建议要求\"义还是其他义，再决定是否虚拟",
+            "\"一坚持二命令三建议四要求\"口诀可快速回忆需虚拟的动词",
+            "It is time 句型直接写过去时，避免 should 省略问题"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2025_73",
+            "ENG_2024_139",
+            "ENG_2025_146"
+          ]
+        },
+        {
+          "id": "gf-no-cue",
+          "name": "语法填空：无提示词的填空策略",
+          "keyPoints": [
+            "无提示词的空格只考查功能词：冠词、介词、代词、连词、关系词和情态动词",
+            "空格在名词前，先考虑冠词（a/an/the）或限定词",
+            "空格在动词或形容词后，先考虑固定介词搭配",
+            "两个句子之间缺连接，考虑连词或关系词，判断是并列、从句还是非限制性定语从句",
+            "代词空格看前文指代对象，注意人称、数、格一致",
+            "一个句子已有谓语又出现第二个谓语，需填连词或关系词使其合法"
+          ],
+          "formulas": [
+            "名词前 → 冠词/限定词",
+            "动词形容词后 → 介词",
+            "两句之间 → 连词/关系词",
+            "缺主宾 → 代词"
+          ],
+          "commonMistakes": [
+            "无提示词空格填实义词；原因是没有先判断空格所需的词类",
+            "两个谓语之间漏填连词；原因是未检查句子结构是否合法",
+            "关系词与连词混用；原因是未判断是否为定语从句"
+          ],
+          "examTips": [
+            "按\"词类判断 → 具体形式\"两步走，先定词类再定形式，命中率明显提升",
+            "填完后通读句子，检查是否出现双谓语或缺主语的病句",
+            "介词与冠词是无提示词空格的两大主力答案，考前重点复习固定搭配"
+          ],
+          "tags": [
+            "语法知识",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2021_123",
+            "ENG_2021_124",
+            "ENG_2023_132"
+          ]
+        },
+        {
+          "id": "gf-cue",
+          "name": "语法填空：有提示词的词形变化",
+          "keyPoints": [
+            "给出动词：判断填谓语还是非谓语，句中已有谓语则用非谓语形式",
+            "给出动词作谓语：确定时态、语态和主谓一致三项",
+            "给出名词：判断单复数以及是否需要变为形容词或其他词性",
+            "给出形容词或副词：判断比较等级或词性转换（变名词、变动词）",
+            "给出代词：按句中成分改为宾格、物主代词或反身代词",
+            "词性转换题先看空格在句中作什么成分，再确定目标词性"
+          ],
+          "formulas": [
+            "已有谓语 ⇒ 非谓语（doing/done/to do）",
+            "缺谓语 ⇒ 时态 + 语态 + 主谓一致",
+            "空格作主语或宾语 ⇒ 名词；作定语 ⇒ 形容词；修饰动词 ⇒ 副词"
+          ],
+          "commonMistakes": [
+            "句中已有谓语仍填谓语动词，造成双谓语；原因是未先数谓语",
+            "词性转换只看词形不看句法位置；原因是忽略空格充当的成分",
+            "形容词比较等级判断错误；原因是未找 than 或上下文比较对象"
+          ],
+          "examTips": [
+            "动笔前先圈出句中已有谓语，这是决定填谓语还是非谓语的关键",
+            "词性转换题按\"主语宾语要名词、定语要形容词、状语要副词\"三步判断",
+            "填完后检查主谓一致与单复数，这是最容易丢分的两个细节"
+          ],
+          "tags": [
+            "语法知识",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2023_133",
+            "ENG_2022_171",
+            "ENG_2021_125"
+          ]
+        },
+        {
+          "id": "ec-extra-missing",
+          "name": "短文改错：多词与缺词的判断",
+          "keyPoints": [
+            "高考短文改错通常 1 处多词、1 处缺词、8 处错词，多词与缺词各只出现一次",
+            "多词常见类型：多余的冠词、多余的介词、多余的副词（very/so）、多余的连词",
+            "缺词常见类型：缺介词、缺冠词、缺 be 动词、缺不定式符号 to、缺关系代词",
+            "判断多词的方法：删去该词后句子仍语法正确且语义完整",
+            "判断缺词的方法：句子成分残缺，如被动语态缺 be、定语从句缺关系词",
+            "多词缺词不改变原句的基本语义，只做增删，不改写句子"
+          ],
+          "formulas": [
+            "10 处 = 1 多词 + 1 缺词 + 8 错词",
+            "多词：删后仍成立；缺词：补后成分完整",
+            "高频缺词：be、to、of、the、关系代词"
+          ],
+          "commonMistakes": [
+            "把错词改成多词或反之；原因是没有先判断是替换还是增删",
+            "同一处既删又补；原因是修改符号使用混乱",
+            "缺词处补了不必要的词导致语义改变；原因是只求语法通顺而忽略原意"
+          ],
+          "examTips": [
+            "先易后难：把明显的时态、主谓一致错词改完，再回头处理多词与缺词",
+            "多词题优先检查冠词与介词冗余，缺词题优先检查 be 动词与 to",
+            "改完后通读，确认每处修改都最小化，不改变作者原意"
+          ],
+          "tags": [
+            "语法知识",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2023_135",
+            "ENG_2024_144",
+            "ENG_2025_145"
+          ]
+        },
+        {
+          "id": "ec-adj-adv",
+          "name": "短文改错：形容词、副词与比较等级",
+          "keyPoints": [
+            "修饰名词用形容词，修饰动词、形容词、副词或全句用副词",
+            "系动词（be, feel, look, sound, taste, become）后接形容词作表语，不接副词",
+            "-ed 与 -ing 形容词误用是高频错误：修饰人用 -ed，修饰物用 -ing",
+            "比较级与最高级误用：两者比较用比较级，三者及以上用最高级",
+            "比较级前不可再加 more，最高级前不可再加 most",
+            "as...as 之间用原级，than 前用比较级"
+          ],
+          "formulas": [
+            "系动词 + adj.",
+            "修饰动词/形容词/全句 → adv.",
+            "as + 原级 + as；比较级 + than"
+          ],
+          "commonMistakes": [
+            "系动词后用副词（feel happily）；原因是按\"修饰动词用副词\"机械套用",
+            "more + 比较级重复（more better）；原因是不了解双重比较的错误",
+            "-ed/-ing 形容词混用；原因是未判断修饰对象是人还是物"
+          ],
+          "examTips": [
+            "短文改错见到形容词或副词，先看它修饰谁，再看形式是否正确",
+            "比较级与最高级错误常与 than、of all 等标志词同现，可据此定位",
+            "每篇改错几乎必有一处形容词副词误用，可作为重点排查项"
+          ],
+          "tags": [
+            "语法知识",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_33",
+            "ENG_2020_40",
+            "ENG_2024_138"
+          ]
+        },
+        {
+          "id": "ec-conjunction",
+          "name": "短文改错：连词与逻辑关系",
+          "keyPoints": [
+            "并列连词错误：and/but/or/so 与上下文语义不符",
+            "从属连词错误：because/since/although/while 与句间逻辑不匹配",
+            "关联连词错误：both...and, not only...but also, either...or 搭配不全",
+            "although 与 but、because 与 so 同时出现属于典型多余连词",
+            "定语从句关系词与先行词不匹配，需改为 who/which/where 等",
+            "连接副词 however/therefore 与连词混用，需要配合标点或改词"
+          ],
+          "formulas": [
+            "转折：but/yet/however；因果：so/therefore；并列：and",
+            "although 与 but 不共存；because 与 so 不共存",
+            "关联连词必须成对出现"
+          ],
+          "commonMistakes": [
+            "段落内转折关系用 and；原因是只按句子表面顺承判断",
+            "关联连词缺一半（not only...and）；原因是搭配记忆不完整",
+            "连接副词直接连接两个句子；原因是未区分副词与连词"
+          ],
+          "examTips": [
+            "连词题必须读前后两句的语义关系，单看一句无法判断",
+            "先找成对结构（both...and 等），缺一半即为错误点",
+            "改完后通读段落，检查逻辑是否连贯，这是连词题的最后一道防线"
+          ],
+          "tags": [
+            "语法知识",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_40",
+            "ENG_2024_143",
+            "ENG_2025_145"
+          ]
+        },
+        {
+          "id": "agreement-tricky",
+          "name": "主谓一致的易错情形",
+          "keyPoints": [
+            "a number of + 复数名词用复数谓语；the number of + 复数名词用单数谓语",
+            "分数、百分数、most of、half of 作主语时，谓语与 of 后的名词一致",
+            "the + 形容词表一类人时谓语用复数（the elderly are）",
+            "表示时间、距离、金额的复数名词作整体看时谓语用单数（Ten years is a long time.）",
+            "each/every/no + 单数名词作主语用单数谓语；many a + 单数名词也用单数谓语",
+            "主语后带 with, together with, as well as, along with, rather than, except 时，谓语与前面的主语一致"
+          ],
+          "formulas": [
+            "a number of + 复数 + 复数谓语；the number of + 复数 + 单数谓语",
+            "分数/百分数 + of + n. → 谓语随 n.",
+            "A as well as B + 谓语与 A 一致",
+            "Many a + 单数名词 + 单数谓语"
+          ],
+          "commonMistakes": [
+            "a number of 与 the number of 谓语混用；原因是只记\"of 后是复数\"",
+            "带 as well as 的主语谓语与后面名词一致；原因是未识别插入成分",
+            "金额时间作主语用复数谓语；原因是按形式而非意义判断"
+          ],
+          "examTips": [
+            "先划出真正的主语，把 with/as well as 等插入成分用括号括起来再判断",
+            "a number of 与 the number of 是一组必考对比，看到冠词即可定谓语",
+            "意义一致原则题看主语表达的是整体还是个体"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2023_10",
+            "ENG_2023_136",
+            "ENG_2024_140"
+          ]
+        },
+        {
+          "id": "verb-transitive",
+          "name": "及物动词、不及物动词与系动词",
+          "keyPoints": [
+            "及物动词后必须接宾语，可用于被动语态；不及物动词不接宾语，无被动语态",
+            "有些动词兼作及物与不及物，意义不同（run a company / run fast）",
+            "系动词后接形容词、名词或介词短语作表语，不接副词",
+            "常见系动词：be, become, get, turn, grow, feel, look, sound, taste, smell, seem, remain, stay",
+            "表示变化的系动词 turn 后接名词时用零冠词（turn teacher）",
+            "不及物动词常用于 there be 句型或与介词搭配构成及物短语（listen to, arrive at）"
+          ],
+          "formulas": [
+            "及物动词 + 宾语（可被动）",
+            "系动词 + adj./n.（表语）",
+            "不及物动词 + 介词 + 宾语"
+          ],
+          "commonMistakes": [
+            "系动词后用副词（The soup tastes well）；原因是把 taste 当实义动词",
+            "不及物动词直接接宾语（arrive the station）；原因是按汉语及物理解",
+            "把 remain/stay 当实义动词接副词；原因是未识别其系动词属性"
+          ],
+          "examTips": [
+            "判断系动词只看一点：后面接的是不是表语（形容词或名词），若是则用形容词",
+            "不及物动词接宾语必须加介词，这是语法填空与改错的常见考点",
+            "turn 后接职业名词不加冠词，是零冠词的高频场景"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2020_110",
+            "ENG_2019_33",
+            "ENG_2023_09"
+          ]
+        },
+        {
+          "id": "aux-modal-syntax",
+          "name": "助动词与情态动词的句法功能",
+          "keyPoints": [
+            "助动词 do/does/did 用于构成否定句、疑问句和强调句（I do believe you.）",
+            "助动词 have/has/had 构成完成时，be 构成进行时与被动语态",
+            "情态动词后接动词原形，没有人称和数的变化",
+            "情态动词的否定式在情态动词后加 not（cannot, mustn't, needn't）",
+            "情态动词可用于构成反意疑问句的附加部分，需与前句保持一致",
+            "ought to 与 have to、used to 兼具情态与实义特征，注意其否定与疑问形式"
+          ],
+          "formulas": [
+            "do/does/did + 动词原形（否定/疑问/强调）",
+            "modal + 动词原形",
+            "have to 的否定：don't have to；ought to 的否定：ought not to"
+          ],
+          "commonMistakes": [
+            "情态动词后接 to do 或加 -s（musts, can to go）；原因是按实义动词变化",
+            "have to 的否定写成 haven't to；原因是混用两种否定形式",
+            "强调句用 do 时后接动词过去式（I did went）；原因是忘记还原原形"
+          ],
+          "examTips": [
+            "情态动词后一律用原形，这是最稳的一条硬规则",
+            "强调谓语用 do/does/did，后面动词必须还原原形",
+            "have to 与 must 的否定意义不同：don't have to（不必）与 mustn't（禁止）"
+          ],
+          "tags": [
+            "语法知识",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2023_60",
+            "ENG_2025_74",
+            "ENG_2024_15"
+          ]
+        },
+        {
+          "id": "word-order",
+          "name": "句子成分与基本语序",
+          "keyPoints": [
+            "英语基本语序为主语 + 谓语 + 宾语 + 方式状语 + 地点状语 + 时间状语（SVOMPT）",
+            "句子成分包括主语、谓语、宾语、表语、定语、状语、补语和同位语",
+            "宾语补足语与双宾语的区别：补足语说明宾语的状态，双宾语是两个独立对象",
+            "状语位置灵活，但方式状语一般在动词后、地点时间状语之前",
+            "定语单个词前置、短语和从句后置",
+            "there be 句型中主语在 be 之后，谓语与后面的主语一致"
+          ],
+          "formulas": [
+            "S + V + O + 方式 + 地点 + 时间",
+            "定语：单词前置，短语/从句后置",
+            "there be + 主语 + 地点/时间"
+          ],
+          "commonMistakes": [
+            "状语顺序按汉语排列（I go every day to school）；原因是直译中文语序",
+            "定语从句放在名词前；原因是把从句当单词处理",
+            "there be 句型中再加 have；原因是两种存在表达叠加"
+          ],
+          "examTips": [
+            "写作中出现多个状语时按\"方式—地点—时间\"排序，最符合英语习惯",
+            "判断句子是否完整，先找主语和谓语，再看宾语或表语",
+            "there be 与 have 不能同句使用，短文改错常设此错"
+          ],
+          "tags": [
+            "语法知识",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2021_47",
+            "ENG_2024_140",
+            "ENG_2023_136"
+          ]
         }
       ]
     },
@@ -632,6 +2681,821 @@
             "ENG_2019_97",
             "ENG_2026_187"
           ]
+        },
+        {
+          "id": "v-root",
+          "name": "词根记忆法",
+          "keyPoints": [
+            "词根决定单词的核心语义，掌握常见词根可批量推测生词含义",
+            "高频词根：spect（看）、port（携带）、dict（说）、duc/duct（引导）、mit/miss（送）、tract（拉）",
+            "常见词根示例：respect/inspect/spectator 同源；import/export/transport 同源；predict/dictate 同源",
+            "词根 + 前缀 + 后缀构成词族，如 struct（建造）→ construct/destruction/infrastructure",
+            "记忆方法：以词根为线索，把同族词画成树状图，一次记一串",
+            "阅读中遇到生词，先拆分词根词缀，再代入上下文验证，不要直接放弃"
+          ],
+          "formulas": [
+            "前缀（改义）+ 词根（核心义）+ 后缀（改性）",
+            "spect = 看；port = 携带；dict = 说；tract = 拉",
+            "struct = 建造 → construct / instruct / structure"
+          ],
+          "commonMistakes": [
+            "把词根相同的词强行等同语义（如 respective 与 respectable）；原因是忽略前缀后缀改变了词义",
+            "遇到生词不拆分直接跳过；原因是没有建立词根意识",
+            "只背词根不结合例句；原因是脱离语境导致记忆不牢"
+          ],
+          "examTips": [
+            "考前整理 20 个高频词根，每个配 3 个同族词，性价比极高",
+            "词义猜测题中，词根推断只是辅助，最后必须用上下文验证",
+            "写作时使用词族替换（important → significant）能提升词汇分"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2023_06",
+            "ENG_2025_17",
+            "ENG_2022_07"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[1]",
+              "keyPoints[2]",
+              "keyPoints[3]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-prefix",
+          "name": "否定前缀与反义前缀",
+          "keyPoints": [
+            "否定前缀：un-（unhappy）、dis-（disagree）、in-（incorrect）、im-（impossible）、ir-（regular→irregular）、il-（legal→illegal）、non-（non-smoker）",
+            "in- 类前缀的同化规则：以 p/b/m 开头用 im-，以 r 开头用 ir-，以 l 开头用 il-",
+            "方向或程度前缀：over-（过度）、under-（不足）、re-（再）、pre-（前）、post-（后）、sub-（下）、super-（超）",
+            "mis- 表\"错误\"（misunderstand），anti- 表\"反对\"（anti-pollution），co- 表\"共同\"（cooperate）",
+            "前缀一般不改变词性，只改变词义，这是与后缀的重要区别",
+            "语法填空给出词根要求填否定形式时，先看搭配与语义再选前缀"
+          ],
+          "formulas": [
+            "un-/dis-/in-/im-/ir-/il-/non- = 否定",
+            "over-/under- = 过度/不足",
+            "re-/pre-/post- = 再/前/后",
+            "mis- = 错误；anti- = 反对；co- = 共同"
+          ],
+          "commonMistakes": [
+            "im- 与 in- 用错（inpossible）；原因是未掌握同化规则",
+            "把前缀当后缀用来改变词性；原因是混淆二者功能",
+            "否定前缀与词义重复（ununhappy）；原因是未确认原词是否已含否定义"
+          ],
+          "examTips": [
+            "记住同化规则一句话：p/b/m 用 im-，r 用 ir-，l 用 il-，其余用 in-",
+            "语法填空需要填否定形容词时，先判断句子是否含否定语义再选前缀",
+            "阅读中见到生词带否定前缀，可直接把词义取反理解"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2025_17",
+            "ENG_2022_07",
+            "ENG_RC_2023_06"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[2]",
+              "keyPoints[3]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-suffix",
+          "name": "词性转换后缀规则",
+          "keyPoints": [
+            "名词后缀：-tion/-sion（action）、-ment（development）、-ness（happiness）、-ity（ability）、-ance/-ence（importance）、-ship（friendship）",
+            "形容词后缀：-ful（useful）、-less（careless）、-able/-ible（reliable）、-ive（creative）、-ous（famous）、-al（natural）、-ic（scientific）",
+            "动词后缀：-ize/-ise（modernize）、-ify（simplify）、-en（strengthen）",
+            "副词后缀：-ly（carefully）、-ward（forward）、-wise（otherwise）",
+            "-ent/-ant 结尾多为形容词，对应名词常为 -ence/-ance（different—difference）",
+            "语法填空词性转换题先确定目标词性，再套对应后缀"
+          ],
+          "formulas": [
+            "v. → n.：-tion/-ment/-ance；adj. → n.：-ness/-ity",
+            "n./v. → adj.：-ful/-less/-able/-ive/-ous/-al",
+            "adj. → adv.：-ly",
+            "adj. → v.：-en/-ize/-ify"
+          ],
+          "commonMistakes": [
+            "目标词性判断错误（该填名词却填形容词）；原因是未分析空格在句中的成分",
+            "后缀拼写错误（developement）；原因是只记读音不记拼写规则",
+            "-ence 与 -ance 混用；原因是未按原词词尾归类记忆"
+          ],
+          "examTips": [
+            "词性转换题按\"空格作什么成分 → 目标词性 → 对应后缀\"三步作答",
+            "整理常见 -ance/-ence、-able/-ible 高频词表，可覆盖大部分考点",
+            "填完后核对拼写，尤其是双写辅音与去 e 加后缀的情况"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2022_07",
+            "ENG_2023_133",
+            "ENG_2022_171"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[2]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-compound",
+          "name": "合成词与词性转化",
+          "keyPoints": [
+            "合成法把两个或多个词组合成新词：名词+名词（bookstore）、形容词+名词（blackboard）、动词+副词（breakdown）",
+            "合成形容词常见形式：数词+名词（five-year-old）、副词+分词（well-known）、名词+分词（man-made）",
+            "合成形容词中的名词一般用单数（a five-year plan，不是 five-years）",
+            "转化法指词形不变而词性改变：water（水→浇水）、book（书→预订）、clean（干净的→打扫）",
+            "转化后重音或搭配会变化，如 record 名词重音在前、动词重音在后",
+            "理解合成词与转化词要结合句法位置判断词性"
+          ],
+          "formulas": [
+            "n.+n. / adj.+n. / v.+adv. 合成名词",
+            "数词-名词（单数）-adj.（a ten-minute walk）",
+            "转化：n. → v.；adj. → v."
+          ],
+          "commonMistakes": [
+            "合成形容词中名词用复数（a five-years-old boy）；原因是按语义写成复数",
+            "转化词按原词性理解导致句意不通；原因是未看句法位置",
+            "合成词拼写加连字符错误；原因是未区分是否为定语位置"
+          ],
+          "examTips": [
+            "合成形容词作定语时必须用连字符，且中间名词用单数",
+            "阅读中遇到不认识的合成词，拆成两部分分别理解再合并",
+            "语法填空给出名词要求填动词时，考虑是否属于词性转化"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_07",
+            "ENG_2023_133"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[3]"
+            ],
+            "mode": "flip"
+          }
+        },
+        {
+          "id": "v-phrasal-get",
+          "name": "高频短语动词：get 与 give 系列",
+          "keyPoints": [
+            "get 系列：get up（起床）、get over（克服）、get through（接通/完成）、get along/on with（相处）、get rid of（摆脱）、get down to（开始认真做）",
+            "get down to 中 to 是介词，后接动名词（get down to working）",
+            "give 系列：give up（放弃）、give in（屈服）、give away（赠送/泄露）、give off（散发出）、give out（分发/耗尽）",
+            "get + 过去分词表被动或状态变化（get paid, get lost, get dressed）",
+            "get sb to do 与 get sth done 的区别：前者\"让某人做\"，后者\"让某事被做\"",
+            "短语动词的宾语位置：代词作宾语须放在动词与副词之间（get it over）"
+          ],
+          "formulas": [
+            "get over / get through / get along with / get rid of",
+            "give up / give in / give away / give off / give out",
+            "get sb to do sth；get sth done"
+          ],
+          "commonMistakes": [
+            "get down to 后接动词原形；原因是把 to 当不定式符号",
+            "give up 与 give in 混用；原因是都译作\"放弃\"",
+            "代词宾语放在副词后（give up it）；原因是未掌握短语动词的宾语位置规则"
+          ],
+          "examTips": [
+            "以核心动词为线索成组记忆，比逐条背效率高",
+            "完形填空遇到短语动词，先根据上下文猜义，再用搭配验证",
+            "含 to 的短语先判断 to 是介词还是不定式符号，这是关键分界"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_114",
+            "ENG_2024_189",
+            "ENG_2020_113"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[2]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-phrasal-take",
+          "name": "高频短语动词：take 与 make 系列",
+          "keyPoints": [
+            "take 系列：take up（开始从事/占据）、take over（接管）、take on（承担/呈现）、take in（吸收/理解）、take after（长得像）",
+            "take place（发生，不及物）、take the place of（取代）、take part in（参加活动）、take pride in（以……为荣）",
+            "make 系列：make up（编造/化妆/弥补）、make out（辨认出）、make up for（弥补）、make sense（讲得通）、make the most of（充分利用）",
+            "make it（成功/赶到）、make sure（确保）、make a difference（有影响）",
+            "take 与 make 的固定搭配要区分：take measures（采取措施）、make a decision（做决定）",
+            "短语动词的被动形式须保留副词或介词"
+          ],
+          "formulas": [
+            "take up / take over / take on / take in / take after",
+            "make up / make out / make up for / make sense",
+            "take measures；make a decision"
+          ],
+          "commonMistakes": [
+            "take place 用被动语态；原因是把它当及物动词",
+            "make up 与 make up for 混用；原因是漏看介词 for 带来的\"补偿\"义",
+            "take part in 与 attend 混用；原因是只记中文\"参加\""
+          ],
+          "examTips": [
+            "先按核心动词分组记忆，再按介词区分语义，两层结构最有效",
+            "遇到 take place、break out 等不及物短语，立即排除被动选项",
+            "完形填空中 take/make 类短语常以搭配形式出现，注意介词是否匹配"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_114",
+            "ENG_2024_189",
+            "ENG_2025_72"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[2]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-phrasal-put",
+          "name": "高频短语动词：put、turn 与 come 系列",
+          "keyPoints": [
+            "put 系列：put off（推迟）、put up（搭建/张贴）、put up with（忍受）、put down（放下/写下）、put out（扑灭）、put away（收起）",
+            "turn 系列：turn on/off（开/关）、turn up（出现/调高）、turn down（拒绝/调低）、turn out（结果是）、turn to（求助于）",
+            "come 系列：come up with（想出）、come across（偶然遇到）、come about（发生）、come out（出版/结果是）、come down to（归结为）",
+            "put up with 与 come up with 中的 with 不可省略",
+            "turn out 后接 to be 或 that 从句，表\"结果证明\"",
+            "同一短语在不同语境可有多义，需结合上下文确定（turn up 出现/调高音量）"
+          ],
+          "formulas": [
+            "put off / put up with / put out / put away",
+            "turn out / turn down / turn to / turn up",
+            "come up with / come across / come about"
+          ],
+          "commonMistakes": [
+            "put up with 漏写 with；原因是把短语记忆成 put up",
+            "turn down 只记\"调低\"而忽略\"拒绝\"；原因是只记一个义项",
+            "come across 用作及物被动；原因是误判其及物性"
+          ],
+          "examTips": [
+            "把同义短语归类：put off = postpone，come up with = think of，便于写作替换",
+            "完形填空遇到多义短语，先用上下文定方向，再回到搭配确认",
+            "注意 put up with 与 come up with 的介词差异，这是常见设错点"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_114",
+            "ENG_2024_189",
+            "ENG_2020_107"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[2]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-prep-phrase",
+          "name": "介词短语与固定搭配",
+          "keyPoints": [
+            "介词短语可在句中作状语、定语和表语，是完形与阅读的高频结构",
+            "时间与逻辑类短语：in addition to、in spite of、due to、owing to、regardless of、in terms of",
+            "方式与状态类短语：by means of、in favor of、in charge of、in place of、on behalf of",
+            "结果类短语：as a result of、in consequence of、thanks to",
+            "易混短语：in the way（挡路）、on the way（在路上）、in a way（在某种程度上）",
+            "介词短语中的冠词固定，不可随意增删（in charge of 无冠词，in the charge of 有冠词且意义不同）"
+          ],
+          "formulas": [
+            "in spite of / due to / regardless of / in terms of",
+            "in charge of（负责） vs in the charge of（由……负责）",
+            "in the way / on the way / in a way"
+          ],
+          "commonMistakes": [
+            "in charge of 与 in the charge of 混用；原因是忽略冠词带来的主客倒置",
+            "due to 与 because of 在句法位置上混用；原因是只记中文\"因为\"",
+            "介词短语中随意加 the；原因是未整体记忆短语"
+          ],
+          "examTips": [
+            "介词短语要整体记忆，尤其注意有无冠词的区别，这是最易失分处",
+            "完形填空中介词短语常作逻辑衔接，先判断逻辑关系再选短语",
+            "写作中使用 in terms of、regardless of 等短语可显著提升语言分"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2022_08",
+            "ENG_2025_18",
+            "ENG_2024_143"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[1]",
+              "keyPoints[2]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-noun-collocation",
+          "name": "名词搭配与量词表达",
+          "keyPoints": [
+            "动词 + 名词固定搭配：make a decision、take measures、pay attention to、draw a conclusion、play a role",
+            "形容词 + 名词搭配：heavy rain、strong wind、great importance、close attention、deep impression",
+            "不可数名词的量词表达：a piece of advice、a bit of information、an item of news、a slice of bread",
+            "抽象名词常用搭配：have an effect on、make a contribution to、show interest in、express gratitude to",
+            "名词 + 介词搭配：reason for、solution to、access to、effect on、attitude towards",
+            "量词要与名词的语义特征匹配（a flock of birds, a herd of cattle, a bunch of flowers）"
+          ],
+          "formulas": [
+            "make/take/pay/draw + 名词",
+            "a piece of / an item of / a bunch of + 名词",
+            "n. + for/to/on/towards"
+          ],
+          "commonMistakes": [
+            "动词与名词搭配错误（do a decision）；原因是按汉语\"做决定\"直译",
+            "不可数名词直接用 a/an 修饰；原因是未判断可数性",
+            "名词后介词选错（solution of）；原因是未整体记忆搭配"
+          ],
+          "examTips": [
+            "搭配题优先看动词与名词是否成对，其次看名词后的介词",
+            "把 make/take/do 三类搭配分开整理，避免\"做\"字直译错误",
+            "写作中使用地道搭配是提分的关键，比堆砌高级词更有效"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_107",
+            "ENG_2020_109",
+            "ENG_2020_113"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-adj-prep",
+          "name": "形容词加介词搭配",
+          "keyPoints": [
+            "be + adj. + about：be curious about、be concerned about、be certain about",
+            "be + adj. + of：be aware of、be capable of、be fond of、be proud of、be short of",
+            "be + adj. + to：be similar to、be senior to、be devoted to、be accustomed to、be opposed to",
+            "be + adj. + for：be responsible for、be famous for、be suitable for、be eager for",
+            "be + adj. + with：be satisfied with、be familiar with、be popular with、be content with",
+            "be + adj. + in：be interested in、be involved in、be rich in、be experienced in"
+          ],
+          "formulas": [
+            "be aware of / be capable of / be proud of",
+            "be similar to / be devoted to / be opposed to",
+            "be responsible for / be famous for",
+            "be satisfied with / be familiar with"
+          ],
+          "commonMistakes": [
+            "be interested in 写成 be interested on；原因是按汉语语义猜介词",
+            "be familiar with 与 be familiar to 混用；原因是未区分\"人熟悉物\"与\"物为人所知\"",
+            "be devoted to 后接动词原形；原因是把 to 当不定式符号"
+          ],
+          "examTips": [
+            "把形容词按介词分组记忆（of 组、to 组、for 组、with 组），比字母顺序更高效",
+            "familiar with（人作主语）与 familiar to（物作主语）是一组必考对比",
+            "以 to 结尾的形容词短语多接动名词，注意非谓语形式"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2024_143",
+            "ENG_2022_08",
+            "ENG_2021_124"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[1]",
+              "keyPoints[2]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-confusable-verb",
+          "name": "形近动词辨析",
+          "keyPoints": [
+            "adapt（适应/改编）与 adopt（采纳/收养）形近义异",
+            "affect（v. 影响）与 effect（n. 效果，作动词表\"实现\"）词性不同",
+            "expect（期待）与 inspect（检查）、respect（尊敬）词根相同但语义不同",
+            "consist of（由……组成，不用被动）与 insist on（坚持）易混",
+            "rise（不及物，上升）与 raise（及物，举起/提高）；lie（躺）与 lay（放置）",
+            "accept（接受，主动意愿）与 receive（收到，客观动作）语义侧重不同"
+          ],
+          "formulas": [
+            "adapt to / adopt a plan",
+            "affect + 宾语（动词）；have an effect on（名词）",
+            "rise（vi.） / raise（vt.）",
+            "lie-lay-lain（躺） / lay-laid-laid（放置）"
+          ],
+          "commonMistakes": [
+            "adapt 与 adopt 混用；原因是拼写相近且都含\"采\"义",
+            "raise 用作不及物（Prices raise）；原因是未区分及物与不及物",
+            "lie 与 lay 的过去式混用；原因是两个词的变形交叉"
+          ],
+          "examTips": [
+            "形近动词按\"拼写—词性—搭配\"三列做对比表，效果最好",
+            "rise/raise、lie/lay 两组必须连同过去式和过去分词一起记",
+            "完形填空中形近动词题先看是否带宾语，及物性常是决定因素"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_31",
+            "ENG_2023_59",
+            "ENG_2025_72"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[3]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-confusable-noun",
+          "name": "形近名词与形容词辨析",
+          "keyPoints": [
+            "名词辨析：accident（意外事故）与 incident（事件）、event（重大事件）",
+            "journey（长途旅行）与 trip（短途）、travel（泛指旅行）、tour（观光）、voyage（航行）",
+            "cause（原因，后接 of）与 reason（理由，后接 for）搭配不同",
+            "形容词辨析：considerable（相当大的）与 considerate（体贴的）",
+            "economic（经济的）与 economical（节约的）；historic（有历史意义的）与 historical（历史的）",
+            "sensible（明智的）与 sensitive（敏感的）；effective（有效的）与 efficient（高效的）"
+          ],
+          "formulas": [
+            "accident / incident / event",
+            "cause of / reason for",
+            "economic vs economical；historic vs historical",
+            "sensible vs sensitive"
+          ],
+          "commonMistakes": [
+            "cause 与 reason 后置介词混用；原因是只记中文\"原因\"",
+            "considerable 与 considerate 混用；原因是拼写相近",
+            "economic 与 economical 混用；原因是未区分\"经济的\"与\"节约的\""
+          ],
+          "examTips": [
+            "形近词辨析题主要靠固定搭配与语境，先看搭配是否成立",
+            "成对整理 -ic/-ical、-able/-ible 结尾的易混形容词",
+            "完形填空遇到两个近义名词，比较其搭配与语体正式程度"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_31",
+            "ENG_2023_59",
+            "ENG_2020_112"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[2]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-synonym-upgrade",
+          "name": "同义替换与写作升级词汇",
+          "keyPoints": [
+            "基础词升级：important → significant/crucial/vital；good → beneficial/favorable；bad → harmful/adverse",
+            "动词升级：get → obtain/acquire；think → hold the view that；help → contribute to/facilitate",
+            "连接词升级：and → moreover/in addition；but → nevertheless/whereas；so → therefore/consequently",
+            "数量表达升级：many → a large number of/numerous；some → a certain amount of",
+            "观点表达升级：I think → From my perspective/In my view/As far as I am concerned",
+            "同义替换是阅读理解正确选项的核心特征，也是写作提分的主要手段"
+          ],
+          "formulas": [
+            "important → significant / crucial / vital",
+            "help → contribute to / facilitate",
+            "but → nevertheless / whereas；so → therefore",
+            "I think → From my perspective"
+          ],
+          "commonMistakes": [
+            "升级词汇使用不当造成语体不符；原因是只记词义不看语域",
+            "同义替换时忽略搭配变化（contribute to 后接名词或 doing）；原因是脱离结构套用",
+            "写作中堆砌高级词导致语义重复；原因是没有先理清表达意图"
+          ],
+          "examTips": [
+            "阅读中把选项与原文做同义对应，是判断正确项最快的办法",
+            "写作升级优先替换动词与连接词，比替换形容词更能提升档次",
+            "整理一张\"基础词—升级词\"对照表，考前快速过一遍"
+          ],
+          "tags": [
+            "词汇与短语",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2022_01",
+            "ENG_RC_2024_09",
+            "ENG_2026_152"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-topic-campus",
+          "name": "话题词汇：校园与学习",
+          "keyPoints": [
+            "校园场所：campus, dormitory, library, laboratory, lecture hall, playground, canteen",
+            "学习活动：attend a lecture, take notes, hand in an assignment, review for an exam, make a presentation",
+            "课程与评价：compulsory course, optional course, credit, transcript, scholarship, academic performance",
+            "人物身份：freshman, sophomore, junior, senior, classmate, tutor, professor, headmaster",
+            "社团与活动：student union, club recruitment, volunteer work, sports meeting, graduation ceremony",
+            "常用表达：major in, sign up for, fall behind, catch up with, make progress in"
+          ],
+          "formulas": [
+            "major in + 学科；sign up for + 课程/活动",
+            "fall behind / catch up with / make progress in",
+            "take an active part in + 活动"
+          ],
+          "commonMistakes": [
+            "attend 与 join 混用；原因是只记中文\"参加\"",
+            "course 与 class 混用；原因是忽略\"课程\"与\"一节课\"的区别",
+            "拼写错误集中出现（libary, dormitary）；原因是只按读音记忆"
+          ],
+          "examTips": [
+            "听力与阅读中的校园场景题，靠场景词即可快速判断地点与关系",
+            "写作中的校园话题可直接套用这些搭配，避免中式表达",
+            "把话题词汇按\"场所—活动—人物—评价\"四类整理，便于调用"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2020_35",
+            "ENG_2026_151",
+            "ENG_2024_193"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-topic-tech",
+          "name": "话题词汇：科技与环境",
+          "keyPoints": [
+            "科技词汇：artificial intelligence, digital device, innovation, application, automation, data analysis",
+            "科技影响表达：bring convenience to, replace human labor, raise efficiency, pose a threat to privacy",
+            "环境词汇：climate change, carbon emission, renewable energy, sustainable development, biodiversity",
+            "环保行动：reduce waste, recycle resources, conserve energy, raise public awareness",
+            "常见观点句：Technology is a double-edged sword. / It is high time that we took action.",
+            "因果表达：lead to, result in, give rise to, contribute to, be attributed to"
+          ],
+          "formulas": [
+            "contribute to / lead to / result in + 结果",
+            "be attributed to + 原因",
+            "raise awareness of + 问题"
+          ],
+          "commonMistakes": [
+            "result in 与 result from 混用；原因是未区分\"导致\"与\"由……造成\"",
+            "environment 与 environmental 词性混用；原因是词性意识不足",
+            "环保话题写成口号堆砌；原因是缺少具体措施与数据支撑"
+          ],
+          "examTips": [
+            "科技与环境是阅读和写作的高频话题，成组积累可同时服务两种题型",
+            "议论文中\"利弊分析\"结构套用 double-edged sword 句式最自然",
+            "注意 result in/from、contribute to 等因果动词的搭配方向"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2023_07",
+            "ENG_2025_70",
+            "ENG_RC_2025_15"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[2]",
+              "keyPoints[5]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-topic-culture",
+          "name": "话题词汇：文化与节日",
+          "keyPoints": [
+            "传统节日：the Spring Festival, the Mid-Autumn Festival, the Dragon Boat Festival, the Lantern Festival",
+            "文化表达：cultural heritage, traditional custom, folk art, intangible cultural heritage, cultural identity",
+            "庆祝活动：hold a celebration, set off fireworks, paste couplets, make dumplings, watch a dragon boat race",
+            "文化传播：spread Chinese culture, promote cultural exchange, bridge cultural differences, gain popularity",
+            "常用句式：It is a tradition that... / The festival dates back to... / It is celebrated in honor of...",
+            "文化类写作结尾：I hope this will help you better understand Chinese culture."
+          ],
+          "formulas": [
+            "date back to + 时间（用主动语态）",
+            "in honor of / in memory of + 人或事件",
+            "It is a tradition that + 从句"
+          ],
+          "commonMistakes": [
+            "date back to 用被动语态；原因是按\"被追溯\"直译",
+            "节日名称前冠词误用；原因是未把节日名视为专有名词",
+            "文化活动描写笼统无细节；原因是缺少具体动词短语"
+          ],
+          "examTips": [
+            "文化类应用文（介绍节日）按\"时间—习俗—意义\"三段展开最稳妥",
+            "date back to 是文化类写作与阅读的高频短语，注意语态",
+            "积累 5 个具体习俗动作短语，避免通篇空泛"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2025_149",
+            "ENG_2020_37",
+            "ENG_2019_29"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[2]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-topic-health",
+          "name": "话题词汇：健康与运动",
+          "keyPoints": [
+            "健康状态：physical fitness, mental health, balanced diet, stay in shape, build up strength",
+            "疾病与症状：catch a cold, have a fever, suffer from, be diagnosed with, recover from",
+            "运动表达：take regular exercise, work out, go jogging, play team sports, keep fit",
+            "建议表达：It is advisable to... / You'd better... / Why not try...?",
+            "生活方式：stay up late, skip breakfast, eat out, lead a healthy lifestyle",
+            "因果表达：lack of sleep leads to poor concentration; regular exercise contributes to mental well-being"
+          ],
+          "formulas": [
+            "suffer from + 疾病",
+            "recover from + 疾病/困难",
+            "be beneficial to + 健康"
+          ],
+          "commonMistakes": [
+            "suffer 直接接疾病（suffer headache）；原因是漏掉介词 from",
+            "exercise 可数不可数混用；原因是未区分\"锻炼\"与\"练习题\"",
+            "建议句用 should 重复堆叠；原因是句式单一"
+          ],
+          "examTips": [
+            "健康话题写作常用\"问题—原因—建议\"结构，词汇按此三类准备",
+            "听力与阅读中的医院场景靠 symptom、prescription 等词快速定位",
+            "注意 suffer from、recover from 等固定搭配，避免漏介词"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2025_71",
+            "ENG_2024_194",
+            "ENG_2025_180"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[4]"
+            ],
+            "mode": "blank"
+          }
+        },
+        {
+          "id": "v-topic-emotion",
+          "name": "话题词汇：情感与心理",
+          "keyPoints": [
+            "积极情感：delighted, thrilled, relieved, grateful, content, enthusiastic, confident",
+            "消极情感：frustrated, anxious, embarrassed, disappointed, desperate, guilty, exhausted",
+            "情感变化动词：cheer up, calm down, lose heart, take heart, burst into tears, hold back tears",
+            "心理描写：a wave of relief washed over me; my heart sank; I was on the edge of my seat",
+            "程度修饰：extremely, absolutely, deeply, slightly, somewhat，避免与 very 重复",
+            "读后续写中情感要与动作、环境描写配合，不能只贴标签"
+          ],
+          "formulas": [
+            "be + adj. + about/at + 事",
+            "a sense of + 抽象名词（a sense of relief）",
+            "to one's + 情感名词（to my surprise/delight/relief）"
+          ],
+          "commonMistakes": [
+            "用 -ing 形容词描述人的感受（I was exciting）；原因是未区分 -ed 与 -ing",
+            "情感词堆砌而无具体动作支撑；原因是把情感当作结论而非过程",
+            "程度副词重复（very extremely）；原因是不了解程度差异"
+          ],
+          "examTips": [
+            "读后续写的情感升级路径：紧张—转折—释然，按此三档选词",
+            "to one's surprise/relief 结构是高分句式，可自然嵌入叙事",
+            "情感描写后紧跟一个具体动作，句子立刻生动"
+          ],
+          "tags": [
+            "词汇与短语",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_156",
+            "ENG_2025_197",
+            "ENG_2025_180"
+          ],
+          "recite": {
+            "fields": [
+              "keyPoints[0]",
+              "keyPoints[1]",
+              "keyPoints[3]"
+            ],
+            "mode": "flip"
+          }
         }
       ]
     },
@@ -925,6 +3789,589 @@
           ],
           "grade": "必修",
           "relatedQuestions": []
+        },
+        {
+          "id": "r-title",
+          "name": "标题归纳题",
+          "keyPoints": [
+            "标题归纳题问法：The best title for the passage is... / Which of the following can be the title?",
+            "标题要覆盖全文核心内容，通常由核心对象加核心特征或观点构成",
+            "标题应简洁，一般为名词短语，长度多为 5-10 个词",
+            "排除标准：只覆盖某一段落、范围过大或过小、含文中未出现的评价、过于笼统",
+            "先自拟标题，再与选项比对，可有效避开以偏概全的干扰项",
+            "含比喻或双关的标题要判断是否与主旨一致，不能只凭生动选它"
+          ],
+          "formulas": [
+            "标题 = 核心对象 + 核心观点/特征",
+            "排除：以偏概全、范围过大、无中生有、过度评价"
+          ],
+          "commonMistakes": [
+            "选择只描述某一段的选项；原因是未通读全文就作答",
+            "被含高级词汇或修辞的选项吸引；原因是忽略与主旨的匹配度",
+            "把文章主题词误当标题；原因是标题还需体现作者观点或角度"
+          ],
+          "examTips": [
+            "先读首末段和各段首句，自拟一个标题再比对选项，命中率最高",
+            "标题题与主旨题互通，可用主旨题思路先定中心再选标题",
+            "凡出现文中没有的评价性词语（如 best、only），直接排除"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_RC_2024_12",
+            "ENG_2019_103",
+            "ENG_RC_2022_04"
+          ]
+        },
+        {
+          "id": "r-purpose",
+          "name": "写作目的与读者对象题",
+          "keyPoints": [
+            "常见问法：What is the purpose of the text? / Who is the text intended for? / The author writes this passage to...",
+            "写作目的常见类型：to inform, to persuade, to entertain, to warn, to instruct, to advertise",
+            "文体决定目的：说明文多为 inform，议论文多为 persuade，广告多为 attract customers",
+            "读者对象题看措辞与内容深度：儿童读物用词简单，学术文章含术语与数据",
+            "注意区分\"文章目的\"与\"某段目的\"，后者范围更小",
+            "目的题答案通常是不定式短语，需与文章整体功能一致"
+          ],
+          "formulas": [
+            "目的 = 文体 + 主要信息 + 预期读者反应",
+            "说明文 inform；议论文 persuade；广告 advertise；指南 instruct"
+          ],
+          "commonMistakes": [
+            "把某段目的当作全文目的；原因是未区分层级",
+            "目的与主旨混淆；原因是不知道目的侧重\"为何写\"、主旨侧重\"写了什么\"",
+            "读者对象判断仅凭生词量；原因是忽略内容与场景提示"
+          ],
+          "examTips": [
+            "目的题先定文体，再定动词，两步即可排除大部分选项",
+            "答案多为 to do 形式，若选项为完整句则要警惕",
+            "读者对象题关注称呼、广告用语、专业术语密度三类线索"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2021_168",
+            "ENG_2018_159",
+            "ENG_2019_104"
+          ]
+        },
+        {
+          "id": "r-applied-text",
+          "name": "应用文阅读（广告、通知、指南）",
+          "keyPoints": [
+            "应用文包括广告、通知、说明指南、活动海报、网页信息等，多出现在阅读 A 篇",
+            "结构特征：标题醒目、分点罗列、含时间地点价格等具体信息",
+            "设题以细节题为主，常考时间、地点、价格、条件、联系方式",
+            "注意限定条件：only, except, free for, available to, deadline 等词决定答案边界",
+            "价格与折扣题需做简单计算，注意区分原价、优惠价与会员价",
+            "指南类文章按步骤设题，注意顺序词 first, then, finally"
+          ],
+          "formulas": [
+            "定位关键词 → 回原文对应条目 → 核对限定条件",
+            "价格题：原价 × 折扣 或 原价 − 优惠额",
+            "限定词清单：only / except / free / available / deadline"
+          ],
+          "commonMistakes": [
+            "忽略 only、except 等限定词导致选错；原因是只找关键词不看限定",
+            "价格题直接选文中出现的数字；原因是未做必要计算",
+            "把相邻条目的信息混在一起；原因是未按条目标题对齐"
+          ],
+          "examTips": [
+            "应用文先扫读小标题，建立信息地图，再按题定位",
+            "把 only、except、free、not included 圈出来，答案往往就在这些词附近",
+            "价格与时间计算题在草稿上写一步算式，避免口算出错"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2018_157",
+            "ENG_2020_164",
+            "ENG_2025_184"
+          ]
+        },
+        {
+          "id": "r-expository",
+          "name": "科普说明文阅读",
+          "keyPoints": [
+            "科普说明文结构常为\"现象—研究—解释—应用\"或\"问题—原因—对策\"",
+            "首段多提出新发现或新问题，是主旨所在",
+            "注意研究类表达：researchers found that, a study shows, according to a survey",
+            "数据与结论要区分：数据是证据，结论是作者的推论",
+            "科普文常出现专业术语，一般会在上下文中给出解释或举例",
+            "设题以细节题和推理题为主，偶有词义猜测"
+          ],
+          "formulas": [
+            "研究类信号词：study / research / survey / experiment / findings",
+            "结论信号词：suggest / indicate / conclude / it is likely that"
+          ],
+          "commonMistakes": [
+            "把研究结论扩大化为普遍规律；原因是忽略限定条件",
+            "混淆研究者观点与作者观点；原因是未追踪引述来源",
+            "遇到术语就卡住；原因是不知道术语通常在上下文中被解释"
+          ],
+          "examTips": [
+            "先读首段和末段，抓住\"发现了什么、意味着什么\"两条主线",
+            "遇到研究数据，重点看结论句而非数字本身",
+            "术语题看其前后的同位语、破折号或举例说明"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_RC_2024_10",
+            "ENG_RC_2025_13",
+            "ENG_2022_50"
+          ]
+        },
+        {
+          "id": "r-argument",
+          "name": "议论文阅读与论点识别",
+          "keyPoints": [
+            "议论文结构：提出论点—展开论据—反驳或让步—得出结论",
+            "论点常在首段末句或第二段开头，标志词有 I believe, in my view, the point is",
+            "论据类型：事实、数据、研究、专家观点、个人经历",
+            "注意让步结构（admittedly, it is true that... but...），作者真正立场在转折之后",
+            "反驳性段落中的观点未必是作者观点，要追踪引述归属",
+            "设题常考论点、论据作用、作者态度与写作目的"
+          ],
+          "formulas": [
+            "论点信号：I argue / In my opinion / The truth is",
+            "让步信号：Admittedly / While it is true that ... , ...",
+            "结论信号：Therefore / In conclusion / All things considered"
+          ],
+          "commonMistakes": [
+            "把让步部分的观点当作者立场；原因是没读到转折之后",
+            "把引用的他人观点当作者观点；原因是忽略引述动词",
+            "把某个论据当主旨；原因是未区分论点与论据"
+          ],
+          "examTips": [
+            "议论文重点读首段末句与各段首句，论点通常就在其中",
+            "见到 admittedly、critics say，继续读到 but/however 之后再定立场",
+            "论据作用题回答\"支持哪个论点\"，而不是复述论据内容"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_98",
+            "ENG_2026_77",
+            "ENG_2024_64"
+          ]
+        },
+        {
+          "id": "r-narrative",
+          "name": "记叙文与人物传记阅读",
+          "keyPoints": [
+            "记叙文六要素：who, what, when, where, why, how，抓住要素即可理清情节",
+            "人物传记按时间顺序展开，注意出生、求学、事业、成就、晚年等阶段",
+            "关注人物性格与品质的词：determined, generous, persistent, modest",
+            "情节转折处常设推理题，注意 but, however, unexpectedly 等信号",
+            "设题常考细节、人物性格、事件因果与作者写作意图",
+            "时间线题需按文中先后排序，注意 before/after/later 等时间标记"
+          ],
+          "formulas": [
+            "要素法：who + did what + when/where + result",
+            "传记顺序：born → education → career → achievement → influence",
+            "转折信号：however / but / to everyone's surprise"
+          ],
+          "commonMistakes": [
+            "人物性格题凭印象判断；原因是未依据文中具体行为",
+            "时间排序题只看数字；原因是忽略 before/after 等相对时间",
+            "把人物经历与作者观点混为一谈；原因是未区分叙述与评论"
+          ],
+          "examTips": [
+            "传记类文章先画一条时间线，把事件按顺序填入，细节题几乎不丢分",
+            "人物性格题必须找到支撑行为，一个性格词对应一个事例",
+            "遇到引号内的直接引语，注意说话人身份，常考人物态度"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2025_17",
+            "ENG_2019_29",
+            "ENG_2024_64"
+          ]
+        },
+        {
+          "id": "r-news",
+          "name": "新闻报道与新闻结构",
+          "keyPoints": [
+            "新闻结构为倒金字塔：导语概括最重要的五要素，后续段落按重要性递减展开",
+            "导语通常包含 who, what, when, where, why, how",
+            "新闻语言客观，多用被动语态和引述（according to, said, reported）",
+            "注意信息来源差异：官方声明、目击者描述、专家评论要区分",
+            "设题以细节题为主，常考数字、时间、地点与事件原因",
+            "新闻中的背景段提供原因与影响，是推理题的依据"
+          ],
+          "formulas": [
+            "倒金字塔：导语（最重要）→ 细节 → 背景",
+            "引述信号：according to / said / told reporters / a statement from"
+          ],
+          "commonMistakes": [
+            "把引述内容当记者立场；原因是未区分信息来源",
+            "细节题定位到导语就停止；原因是忽略后文细节更精确",
+            "时间与数字混淆；原因是新闻中常出现多个时间点"
+          ],
+          "examTips": [
+            "新闻类阅读先读导语，30 秒即可掌握全文核心",
+            "细节题按关键词定位到具体段落，注意不同来源的不同说法",
+            "涉及数字的题在原文标注，避免多个数据混淆"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2025_70",
+            "ENG_2020_37",
+            "ENG_2025_71"
+          ]
+        },
+        {
+          "id": "r-graph",
+          "name": "图表与数据信息题",
+          "keyPoints": [
+            "图表题以表格、柱状图、折线图或流程图形式呈现信息，多见于应用文与说明文",
+            "先读图表标题、横纵轴含义和单位，再读数据",
+            "常见问法：According to the chart, ... / Which period saw the largest increase?",
+            "数据题注意比较级与最高级表达：the largest, twice as much as, compared with",
+            "注意百分比与绝对值的区别，以及总数与部分的关系",
+            "简单计算题先列式再选答案，避免口算失误"
+          ],
+          "formulas": [
+            "增长/下降：increase by（幅度）/ increase to（结果）",
+            "倍数：twice as much as / three times the number of",
+            "占比：account for + 百分比"
+          ],
+          "commonMistakes": [
+            "increase by 与 increase to 混用；原因是忽略\"幅度\"与\"终值\"的区别",
+            "把百分比当作绝对数量；原因是未看单位",
+            "计算题直接选文中数字；原因是漏做加减或比例运算"
+          ],
+          "examTips": [
+            "图表题先花 10 秒读标题与坐标轴，再看题目问的是趋势还是具体值",
+            "遇到 by 与 to 一定要区分，这是最常见的设错点",
+            "计算结果要与选项比对量级，量级不符立即排除"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_158",
+            "ENG_2025_185",
+            "ENG_2019_101"
+          ]
+        },
+        {
+          "id": "r-sequence",
+          "name": "事件排序与时间线题",
+          "keyPoints": [
+            "事件排序题要求按文中发生顺序排列若干事件，常见于记叙文与说明流程文",
+            "先给每个事件标号，再回原文找对应时间或顺序标记",
+            "顺序标记：first, then, after that, later, finally, before, meanwhile",
+            "注意倒叙与插叙，文章呈现顺序不等于事件发生顺序",
+            "相对时间（before/after）比绝对时间更常作为判断依据",
+            "排完后按顺序复述一遍，检查逻辑是否通顺"
+          ],
+          "formulas": [
+            "顺序词：first → then → after that → finally",
+            "倒叙识别：开头出现结果或回忆，后文回溯过程"
+          ],
+          "commonMistakes": [
+            "按文章段落顺序直接排序；原因是忽略倒叙与插叙",
+            "只看绝对时间忽略相对时间；原因是文中未给具体年份",
+            "漏掉某个事件的隐含发生时间；原因是未读到段末"
+          ],
+          "examTips": [
+            "排序题先找每个事件在原文的定位句，标上段号和行号再排",
+            "遇到 first、later 等词立刻在旁边标注序号，可省大量回读时间",
+            "排完后用\"先……再……最后……\"口头复述验证"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2021_167",
+            "ENG_2019_102",
+            "ENG_2026_188"
+          ]
+        },
+        {
+          "id": "r-reference",
+          "name": "指代关系题",
+          "keyPoints": [
+            "指代题问法：What does the underlined word \"it/they/this\" refer to?",
+            "代词指代遵循就近原则与性数一致原则，先看本句，再看前一句",
+            "this/that/which 可指代整个句子或上文提到的事实",
+            "one/ones 指代同类事物，it 指代同一事物，that 指代同类特指",
+            "指代对象代入原句后必须语法通顺、语义合理",
+            "注意代词可能指代前文的多个候选，需用代入法逐一验证"
+          ],
+          "formulas": [
+            "代词 → 向前找最近的、单复数一致的先行词",
+            "it（同一物）/ one（同类泛指）/ that（同类特指）",
+            "this/which 可指代整句"
+          ],
+          "commonMistakes": [
+            "只按就近原则选指代对象；原因是忽略单复数与语义一致性",
+            "把 this 指代的对象局限于紧邻名词；原因是不知道 this 可指代整句",
+            "指代题不代入验证；原因是主观判断替代了检验"
+          ],
+          "examTips": [
+            "指代题一定做代入检验：把候选对象放进原句读一遍，通顺且合理才是答案",
+            "关注单复数：they 对应复数名词，it 对应单数名词或不可数名词",
+            "this/which 指代整句时，答案往往需要用一句话概括上文"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2019_97",
+            "ENG_2020_162",
+            "ENG_2026_187"
+          ]
+        },
+        {
+          "id": "r-sentence-insert",
+          "name": "句子复位与段落衔接",
+          "keyPoints": [
+            "句子复位题要求把抽出的句子放回原文最合适的位置，考查语篇衔接",
+            "判断依据一：代词指代必须有先行词，且位置在指代对象之后",
+            "判断依据二：逻辑连接词必须与上下文关系一致（转折、因果、递进、举例）",
+            "判断依据三：词汇复现（同词、同义、反义）在上下文中形成呼应",
+            "判断依据四：句子的话题要与所在段落主旨一致",
+            "复位后通读该段，检查是否出现指代无着落或逻辑跳跃"
+          ],
+          "formulas": [
+            "四查：代词、连接词、词汇复现、段落主旨",
+            "段首句多为主题句，段中多为过渡或例证，段尾多为总结"
+          ],
+          "commonMistakes": [
+            "只看空格前后一句就定位置；原因是忽略段落整体话题",
+            "忽略代词的先行词位置；原因是不检查指代是否成立",
+            "把话题相关但逻辑相反的句子放入；原因是未看连接词"
+          ],
+          "examTips": [
+            "先找含明显代词或连接词的选项，这类题最容易判定",
+            "把每个候选句的首词（However/Therefore/For example）当作路标",
+            "全部复位后通读整段，检验段落是否只讲一个中心"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_100",
+            "ENG_2021_170",
+            "ENG_RC_2024_11"
+          ]
+        },
+        {
+          "id": "r-fact-opinion",
+          "name": "观点与事实区分题",
+          "keyPoints": [
+            "事实是可以被验证的客观陈述，观点是作者或他人的判断、评价与推测",
+            "事实句常含具体时间、数据、事件；观点句常含 should, must, best, believe, seem",
+            "问法：Which of the following is an opinion rather than a fact?",
+            "引述句注意归属：Experts believe... 是他人观点，不是作者陈述的事实",
+            "评价性形容词（amazing, disappointing, impressive）通常提示观点",
+            "区分事实与观点是判断推理题与态度题的基础"
+          ],
+          "formulas": [
+            "观点信号词：should / must / best / believe / seem / likely",
+            "事实信号词：数字、年份、according to a report、was built in"
+          ],
+          "commonMistakes": [
+            "把带数据的句子一律当事实；原因是数据也可能被用来支撑主观评价",
+            "把专家观点当作客观事实；原因是忽略引述动词",
+            "凭个人认同判断事实与观点；原因是混淆\"正确\"与\"客观\""
+          ],
+          "examTips": [
+            "先找句子中的情态动词与评价词，有则为观点",
+            "判断题若问 opinion，优先选含 should 或评价形容词的选项",
+            "态度题与事实观点题可共用一套判断标准"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_186",
+            "ENG_RC_2023_08",
+            "ENG_2025_71"
+          ]
+        },
+        {
+          "id": "r-academic",
+          "name": "学术类文章与科学词汇",
+          "keyPoints": [
+            "学术类文章语言正式，多使用名词化结构和被动语态",
+            "常见学术词汇：hypothesis, evidence, phenomenon, mechanism, correlation, significant",
+            "长难句多由从句和分词短语叠加构成，先找主干再挂修饰",
+            "学术文逻辑严密，注意 however、therefore、in contrast 等论证标记",
+            "数据与结论要区分：数据支持结论，但结论常带限定（may, tend to, in some cases）",
+            "词义猜测题在学术文中多考词根词缀与上下文定义"
+          ],
+          "formulas": [
+            "学术信号：hypothesis — evidence — conclusion",
+            "限定表达：may / tend to / is likely to / in general",
+            "长句拆解：找谓语 → 定主语 → 挂修饰"
+          ],
+          "commonMistakes": [
+            "把含 may 的结论当作确定结论；原因是忽略模糊限定语",
+            "被名词化结构绕晕；原因是不会还原为动词短语",
+            "遇到专业术语即放弃；原因是不知道术语多在上下文中被定义"
+          ],
+          "examTips": [
+            "学术文先读摘要式首段与结论段，把握研究问题与结果",
+            "把 may、tend to 等限定词圈出，选项若表述绝对即可排除",
+            "长句先做减法（去插入语、去从句），主干立刻清楚"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2022_01",
+            "ENG_RC_2025_18",
+            "ENG_2021_43"
+          ]
+        },
+        {
+          "id": "r-culture",
+          "name": "文化类文章阅读",
+          "keyPoints": [
+            "文化类文章多介绍传统技艺、节日习俗、文化遗产或跨文化体验",
+            "结构常为\"现状—历史渊源—具体形式—当代价值\"",
+            "关注文化专有名词的解释句，通常在名词后用同位语或定语从句说明",
+            "作者对传统文化的态度多为肯定与呼吁保护，注意评价性词汇",
+            "文化对比类文章注意区分不同文化的做法，避免张冠李戴",
+            "设题常考细节、文化内涵理解与作者态度"
+          ],
+          "formulas": [
+            "文化解释结构：专有名词 + 同位语/定语从句",
+            "态度信号：value / preserve / pass down / be at risk"
+          ],
+          "commonMistakes": [
+            "把不同文化的习俗混在一起；原因是未按段落区分对象",
+            "忽略文化专有名词的解释；原因是直接跳过生词",
+            "态度题按个人印象作答；原因是未依据文中评价词"
+          ],
+          "examTips": [
+            "文化类文章先分清\"介绍对象\"与\"介绍内容\"，再读细节",
+            "遇到文化专有名词，重点读紧随其后的解释成分",
+            "涉及保护与传承的段落常是作者态度所在"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2020_37",
+            "ENG_2019_29",
+            "ENG_2025_183"
+          ]
+        },
+        {
+          "id": "r-scanning",
+          "name": "略读扫读与定位技巧",
+          "keyPoints": [
+            "略读（skimming）用于抓主旨，读首末段与各段首句即可",
+            "扫读（scanning）用于找细节，靠关键词快速移动视线，不逐词阅读",
+            "定位关键词优先选专有名词、数字、大写词和生僻词",
+            "题干中的同义替换要提前预判，避免只找原词",
+            "阅读顺序可按\"题干→原文→选项\"循环，减少无效回读",
+            "每篇阅读建议控制在 7-8 分钟，先易后难"
+          ],
+          "formulas": [
+            "主旨：略读首末段 + 各段首句",
+            "细节：扫读关键词 → 读定位句及上下句",
+            "时间分配：A 篇 5 分钟，B/C 篇 8 分钟，D 篇 9 分钟"
+          ],
+          "commonMistakes": [
+            "通篇逐词精读导致时间不足；原因是没有区分精读与扫读任务",
+            "只找题干原词而忽略同义替换；原因是定位策略单一",
+            "定位到句子后只读半句；原因是忽略上下文限定"
+          ],
+          "examTips": [
+            "先看题干不看选项，带着问题扫读，效率最高",
+            "定位句必须连读前后各一句，答案常在限定或转折处",
+            "遇到卡住的题先标记跳过，做完其他题再回头"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2023_05",
+            "ENG_RC_2024_09",
+            "ENG_2025_184"
+          ]
+        },
+        {
+          "id": "r-distractors",
+          "name": "干扰项规律与排除策略",
+          "keyPoints": [
+            "常见干扰项类型：偷换概念、张冠李戴、无中生有、以偏概全、反向干扰、程度不当",
+            "偷换概念：把原文的主体或对象替换成相近但不相同的对象",
+            "张冠李戴：把 A 的观点或行为安到 B 身上",
+            "程度不当：原文用 may、some，选项改为 always、all",
+            "反向干扰：选项与原文意思相反，但用词高度相似",
+            "正确选项通常是原文的同义改写，措辞比干扰项更克制"
+          ],
+          "formulas": [
+            "排除清单：偷换概念 / 张冠李戴 / 无中生有 / 以偏概全 / 反向 / 绝对化",
+            "警惕绝对词：always / never / all / only / must"
+          ],
+          "commonMistakes": [
+            "选择与原文用词最像的选项；原因是误把词汇重合当作正确依据",
+            "忽略选项中的绝对化表达；原因是只比较内容不比较程度",
+            "排除时凭感觉；原因是未逐项回原文核对"
+          ],
+          "examTips": [
+            "把每个选项的关键名词与原文比对，主体不符即可排除",
+            "见到 always、never、all 先标记，除非原文同样绝对，否则排除",
+            "正确项通常是\"改写\"而非\"照抄\"，用词越像越要警惕"
+          ],
+          "tags": [
+            "阅读理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2024_10",
+            "ENG_2019_102",
+            "ENG_2026_188"
+          ]
         }
       ]
     },
@@ -1107,6 +4554,375 @@
             "ENG_2025_149",
             "ENG_2025_150"
           ]
+        },
+        {
+          "id": "w-outline",
+          "name": "写作审题与要点提纲",
+          "keyPoints": [
+            "审题三问：写给谁（对象）、写什么（文体）、写几点（要点数）",
+            "把题目要点逐条编号，写在草稿纸上，写完后逐条打勾核对",
+            "判断文体决定格式：书信、通知、演讲稿、记叙文格式各不相同",
+            "确定人称与时态：介绍活动多用第一人称和一般现在时或将来时",
+            "分配段落：100 词左右建议三段，开头点题、中间展开、结尾收束",
+            "预留 2 分钟检查要点覆盖与语法，避免因漏点大幅失分"
+          ],
+          "formulas": [
+            "审题三问：对象 / 文体 / 要点数",
+            "三段式：点题 2 句 + 展开 4-6 句 + 收束 2 句",
+            "要点核对：写完后逐条打勾"
+          ],
+          "commonMistakes": [
+            "漏掉题目给出的要点；原因是没有列提纲逐条核对",
+            "文体判断错误导致格式不符；原因是只看话题不看任务要求",
+            "人称时态混乱；原因是动笔前未确定叙述视角"
+          ],
+          "examTips": [
+            "提纲只写关键词，不写完整句，节省时间且不易跑题",
+            "每个要点至少保证一个完整句，宁可语言简单也不能漏点",
+            "最后 2 分钟专用于核对要点与拼写，回报率最高"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "必修",
+          "relatedQuestions": [
+            "ENG_2024_195",
+            "ENG_2025_198",
+            "ENG_2026_153"
+          ]
+        },
+        {
+          "id": "w-sentence-patterns",
+          "name": "高级句式：非谓语与从句的写作运用",
+          "keyPoints": [
+            "非谓语作状语可使句子紧凑：Faced with the challenge, we decided to take action.",
+            "定语从句用于补充说明，避免连续使用简单句",
+            "名词性从句可作主语或表语，提升表达的正式度（What matters most is that...）",
+            "倒装句用于强调：Not only did we finish the task, but we also helped others.",
+            "强调句 It is ... that ... 可用于突出关键信息",
+            "高级句式要服务于表达，不能为炫技而生硬堆砌"
+          ],
+          "formulas": [
+            "Faced with / Facing + 名词, 主句",
+            "What matters most is that + 从句",
+            "Not only + 助动词 + S + V, but also ...",
+            "It is ... that ..."
+          ],
+          "commonMistakes": [
+            "非谓语逻辑主语与主句主语不一致；原因是写作时未检查呼应",
+            "从句套从句导致句子失控；原因是没有先写主干再加修饰",
+            "为用高级句式而改变原意；原因是把句式当装饰"
+          ],
+          "examTips": [
+            "每段至少使用一个非谓语或定语从句，语言分会明显提升",
+            "先写简单句保证正确，再把其中一两句升级为从句或非谓语",
+            "高级句式控制在 3-4 处，过多反而增加出错风险"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_152",
+            "ENG_2023_62",
+            "ENG_2021_48"
+          ]
+        },
+        {
+          "id": "w-cohesion",
+          "name": "衔接词与段落连贯",
+          "keyPoints": [
+            "段落内衔接靠连接词与指代，段与段之间靠主题句承接",
+            "并列递进：firstly, besides, moreover, what's more, finally",
+            "转折对比：however, on the contrary, in contrast, whereas",
+            "因果：therefore, as a result, consequently, thus",
+            "举例：for example, for instance, take ... as an example",
+            "指代衔接：this, these, such, the former ... the latter"
+          ],
+          "formulas": [
+            "并列：firstly → besides → finally",
+            "转折：however / in contrast；因果：therefore / as a result",
+            "举例：for example / take ... as an example"
+          ],
+          "commonMistakes": [
+            "连接词堆砌但不合逻辑；原因是只求形式不查语义",
+            "however 后接逗号直接连句；原因是忽略其副词属性",
+            "整段无衔接词，句子各自独立；原因是写作时未考虑读者理解路径"
+          ],
+          "examTips": [
+            "每段开头用衔接词点明关系，读者一眼即可抓住逻辑",
+            "同一段内连接词不要重复，避免 first...first... 的单调",
+            "指代衔接比连接词更高级，可用 this 概括上句内容"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2021_48",
+            "ENG_2024_195",
+            "ENG_2026_199"
+          ]
+        },
+        {
+          "id": "w-description",
+          "name": "场景与动作描写（读后续写素材）",
+          "keyPoints": [
+            "场景描写交代时间、天气、环境，为情节提供氛围（The wind howled outside the window.）",
+            "动作描写用具体动词替代笼统动词：walked → dashed / crept / wandered",
+            "动作要分解为连贯的小动作：reached for the door, turned the handle, pushed it open",
+            "感官描写五感并用：看见、听见、闻到、触到、感觉到",
+            "环境与人物情绪相互映衬：紧张时环境显得压抑，释然时环境显得明亮",
+            "描写要为情节服务，控制在 3-5 句，不能变成写景作文"
+          ],
+          "formulas": [
+            "具体动词替换：say → whisper/murmur; look → glance/stare",
+            "动作分解：A, B, and C 三个连续小动作",
+            "感官句式：I could hear / smell / feel ..."
+          ],
+          "commonMistakes": [
+            "通篇 walked、said、looked 等笼统动词；原因是词汇储备不足",
+            "描写与情节无关；原因是为凑字数而堆砌环境",
+            "动作顺序混乱；原因是未按时间顺序排列小动作"
+          ],
+          "examTips": [
+            "准备 5 组\"紧张/轻松/惊讶\"场景的固定表达，考场上直接调用",
+            "每个关键场景写一个感官细节，文章立刻生动",
+            "动作链用逗号与 and 连接，句子流畅且有画面感"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_156",
+            "ENG_2026_151",
+            "ENG_2025_197"
+          ]
+        },
+        {
+          "id": "w-emotion",
+          "name": "心理与情感描写（读后续写素材）",
+          "keyPoints": [
+            "情感描写要与情节阶段匹配：冲突时紧张，解决后释然",
+            "常用结构：a wave of + 情感名词 + washed over me（一阵……涌上心头）",
+            "身体反应替代直接抒情：my heart pounded, my hands trembled, I held my breath",
+            "内心独白可用引号或 think to oneself 表达",
+            "情感变化要有过渡，不能从绝望直接跳到狂喜",
+            "结尾情感升华通常落在感激、成长或领悟上"
+          ],
+          "formulas": [
+            "A wave of relief/panic washed over me.",
+            "My heart sank / pounded / raced.",
+            "I came to realize that ...",
+            "Tears of joy filled my eyes."
+          ],
+          "commonMistakes": [
+            "只写 I was very happy 这类贴标签表达；原因是缺少具体化手段",
+            "情感与情节矛盾；原因是未按情节节点安排情绪",
+            "情感词重复堆砌；原因是没有配合动作与身体反应"
+          ],
+          "examTips": [
+            "情感句后面紧跟一个身体反应或动作，句子立刻有感染力",
+            "按\"紧张—转折—释然\"三段布置情感词，结构清晰",
+            "结尾用 I came to realize that 引出领悟，稳妥且扣题"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_156",
+            "ENG_2025_197",
+            "ENG_2026_151"
+          ]
+        },
+        {
+          "id": "w-dialogue",
+          "name": "对话与细节描写",
+          "keyPoints": [
+            "对话能推动情节并展现人物性格，读后续写中可用 1-2 处简短对话",
+            "对话要与人物身份、年龄、情绪匹配，避免所有人物语气相同",
+            "引述动词多样化：whispered, murmured, shouted, replied, added",
+            "对话可配合动作（said, handing me the letter），增强画面感",
+            "直接引语与间接引语可交替使用，避免全篇对话",
+            "对话后要有一句叙述承接，保持叙事节奏"
+          ],
+          "formulas": [
+            "\"...,\" he whispered, + 动作",
+            "间接引语：He asked me whether I was ready."
+          ],
+          "commonMistakes": [
+            "全篇用 said；原因是引述动词单一",
+            "对话过长导致情节停滞；原因是把对话当主要内容",
+            "引语标点使用错误；原因是未掌握英文引号与逗号规则"
+          ],
+          "examTips": [
+            "对话控制在 2 句以内，用引述动词加动作体现人物状态",
+            "关键转折处用一句对话点睛，比大段叙述更有效",
+            "对话后加一句环境或心理描写，节奏更自然"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_156",
+            "ENG_2026_151",
+            "ENG_2025_150"
+          ]
+        },
+        {
+          "id": "w-summary",
+          "name": "概要写作",
+          "keyPoints": [
+            "概要写作要求在 60 词左右概括原文主旨与要点，不能照抄原句",
+            "步骤：读原文找主题句 → 提炼每段要点 → 用自己的话合并成一段",
+            "保留核心信息：对象、主要观点、关键结论；删除细节、例子和数据",
+            "改写手段：同义替换、词性转换、句式合并（把两句并为一句）",
+            "使用连接词体现要点之间的关系（besides, however, therefore）",
+            "不得加入个人观点，不得改变原文立场"
+          ],
+          "formulas": [
+            "The passage mainly discusses ...",
+            "要点合并：A, and therefore B",
+            "改写三法：同义替换、词性转换、句式合并"
+          ],
+          "commonMistakes": [
+            "直接摘抄原文句子；原因是改写能力不足",
+            "加入个人评价；原因是混淆概要与议论文写作",
+            "保留过多细节导致超词数；原因是未做信息筛选"
+          ],
+          "examTips": [
+            "先用一句话写出原文主旨，再补两到三条要点，最后压缩字数",
+            "把原文的长句拆短再重组，比逐句替换更容易控制字数",
+            "写完后核对：是否覆盖主旨、是否超词、是否有个人观点"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_199",
+            "ENG_2025_196"
+          ]
+        },
+        {
+          "id": "w-chart",
+          "name": "图表作文",
+          "keyPoints": [
+            "图表作文分三段：描述数据、分析原因、得出结论或建议",
+            "首段用一句话点明图表主题，再概括最显著的趋势",
+            "描述数据用比较级与最高级：the largest proportion, rose sharply, remained stable",
+            "常用结构：account for（占比）、increase by（增幅）、increase to（达到）",
+            "原因分析给出 2 条合理解释，可用 This may be because ... 结构",
+            "结尾提出建议或预测，用 It is high time that ... / I believe ..."
+          ],
+          "formulas": [
+            "As is shown in the chart, ...",
+            "account for + 百分比；increase by + 幅度；increase to + 数值",
+            "This may be because ... / One possible reason is that ..."
+          ],
+          "commonMistakes": [
+            "罗列全部数据；原因是不会筛选最显著信息",
+            "increase by 与 increase to 混用；原因是忽略\"幅度\"与\"终值\"",
+            "只描述不分析；原因是未完成图表作文的第三层任务"
+          ],
+          "examTips": [
+            "数据只描述两到三个最显著的点，其余略过",
+            "原因分析写两条即可，每条一句，避免逻辑发散",
+            "结尾给出可操作建议，比空泛表态得分更高"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2025_196",
+            "ENG_2026_199",
+            "ENG_2024_193"
+          ]
+        },
+        {
+          "id": "w-open-topic",
+          "name": "开放性话题与观点表达",
+          "keyPoints": [
+            "开放性写作要求表明立场并用理由支撑，观点必须明确，不能模棱两可",
+            "立场句常用：From my perspective, ... / I firmly believe that ...",
+            "理由一般写两条，每条配一个例子或细节，避免空谈",
+            "让步段可写一句 Admittedly, ... but ... 体现思维深度",
+            "结尾重申观点并给出呼吁或展望",
+            "语言上注意避免绝对化表达，可用 tend to, in most cases 等"
+          ],
+          "formulas": [
+            "From my perspective, ... because ...",
+            "Admittedly, ... However, ...",
+            "Therefore, I strongly suggest that ..."
+          ],
+          "commonMistakes": [
+            "观点模糊（It depends）；原因是回避表态",
+            "理由与观点无关；原因是写作前未想清论证链条",
+            "通篇绝对化（all people must）；原因是缺少限定表达"
+          ],
+          "examTips": [
+            "开头第二句必须出现明确立场，阅卷老师最看重这一点",
+            "两条理由各配一个具体例子，比三条空泛理由更有效",
+            "结尾一句呼吁，让文章有收束感"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2026_152",
+            "ENG_2024_195",
+            "ENG_2026_80"
+          ]
+        },
+        {
+          "id": "w-proofreading",
+          "name": "写作自查与常见语法错误修正",
+          "keyPoints": [
+            "自查清单：主谓一致、时态一致、单复数、冠词、介词搭配、拼写",
+            "每句只能有一个谓语，出现两个谓语须加连词或改非谓语",
+            "检查 -ed 与 -ing 形容词是否与修饰对象匹配",
+            "检查连接词是否与语义一致，避免 and 通篇连接",
+            "检查要点是否覆盖，字数是否符合要求",
+            "预留 2 分钟专做检查，可挽回 1-2 分"
+          ],
+          "formulas": [
+            "自查顺序：主谓 → 时态 → 单复数 → 冠词 → 搭配 → 拼写",
+            "一句一谓语；一段一主题"
+          ],
+          "commonMistakes": [
+            "写完全文不检查；原因是把时间全用在写作上",
+            "只查拼写不查语法；原因是检查缺乏系统顺序",
+            "改动时引入新错误；原因是修改时不重读整句"
+          ],
+          "examTips": [
+            "按固定顺序逐项检查，比随机扫视更容易发现问题",
+            "重点盯住第三人称单数、动词过去式和名词复数三处",
+            "修改后必须重读整句，确认句子结构完整"
+          ],
+          "tags": [
+            "书面表达",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2025_149",
+            "ENG_2024_193",
+            "ENG_2026_192"
+          ]
         }
       ]
     },
@@ -1258,6 +5074,960 @@
           ],
           "grade": "综合",
           "relatedQuestions": []
+        },
+        {
+          "id": "l-numbers",
+          "name": "听力数字与时间计算",
+          "keyPoints": [
+            "数字题常需简单计算：折扣、找零、时间加减、人数变化",
+            "注意易混数字：thirteen/thirty, fifteen/fifty, -teen 与 -ty 的重音区别",
+            "时间表达：a quarter past, half past, a quarter to, 以及 24 小时制转换",
+            "价格题注意货币单位与折扣表达（20% off, half price, two for one）",
+            "日期与星期题注意序数词与月份读法",
+            "题干若出现 how much/how long/what time，听时重点抓数字"
+          ],
+          "formulas": [
+            "折扣：原价 × (1 − 折扣率)",
+            "时间：a quarter to nine = 8:45",
+            "两位数：-teen 重音在后，-ty 重音在前"
+          ],
+          "commonMistakes": [
+            "直接选听到的第一个数字；原因是忽略题目要求的计算结果",
+            "thirteen 与 thirty 混淆；原因是对重音差异不敏感",
+            "时间加减算错；原因是没在草稿上写算式"
+          ],
+          "examTips": [
+            "听前看到选项是数字，提前在选项旁标注可能的运算",
+            "听到数字立刻记下，再做一步计算，不要边听边算",
+            "注意 but、actually 之后的数字常是修正后的最终答案"
+          ],
+          "tags": [
+            "听力理解",
+            "计算题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_85",
+            "ENG_2018_83",
+            "ENG_2024_178"
+          ]
+        },
+        {
+          "id": "l-scene",
+          "name": "听力场景词汇与地点推断",
+          "keyPoints": [
+            "餐厅场景：menu, order, bill, tip, reservation, takeaway",
+            "机场场景：boarding pass, departure, gate, luggage, delay, customs",
+            "医院药店：prescription, symptom, appointment, injection, pharmacy",
+            "酒店场景：check in, room service, single room, book a room, check out",
+            "图书馆与学校：borrow, due date, catalogue, lecture, assignment",
+            "地点推断看三类线索：场景名词、人物称呼、背景音提示"
+          ],
+          "formulas": [
+            "地点 = 场景名词 + 人物称呼 + 行为动词",
+            "高频场景：餐厅 / 机场 / 医院 / 酒店 / 图书馆 / 银行 / 商店"
+          ],
+          "commonMistakes": [
+            "只凭一个词判断地点；原因是忽略其他干扰线索",
+            "混淆机场与火车站场景词；原因是对场景词汇掌握不牢",
+            "忽略说话人的职业称呼；原因是没注意 sir、doctor 等提示"
+          ],
+          "examTips": [
+            "按场景分类背词汇，每类 8-10 个，覆盖绝大多数题目",
+            "听到多个场景词时，以出现频率最高的一组为准",
+            "地点题答案常在对话开头，注意第一句的信息"
+          ],
+          "tags": [
+            "听力理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_35",
+            "ENG_2023_56",
+            "ENG_2024_63"
+          ]
+        },
+        {
+          "id": "l-relationship",
+          "name": "人物关系与身份判断",
+          "keyPoints": [
+            "常见关系：师生、医患、店员与顾客、父母与子女、同事、朋友、司机与乘客",
+            "判断依据一：称呼（Mr., Doctor, Mum, Professor）",
+            "判断依据二：语气正式程度与礼貌用语",
+            "判断依据三：话题内容（看病、购物、学习、工作安排）",
+            "判断依据四：说话人之间的权力关系（谁在提要求、谁在解释）",
+            "身份题注意职业专属词汇，如 teacher 对应 homework、exam"
+          ],
+          "formulas": [
+            "关系 = 称呼 + 语气 + 话题 + 权力关系",
+            "职业词群：teacher / doctor / waiter / librarian / receptionist"
+          ],
+          "commonMistakes": [
+            "只凭称呼判断；原因是称呼也可能用于陌生人",
+            "把同事关系误判为朋友；原因是忽略工作话题",
+            "忽略语气线索；原因是只抓关键词不听语调"
+          ],
+          "examTips": [
+            "听第一句就判断关系类型，后续信息用于验证",
+            "注意 who asks for help，求助方与提供方常提示关系",
+            "身份题优先排除与话题不符的职业"
+          ],
+          "tags": [
+            "听力理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_86",
+            "ENG_2022_49",
+            "ENG_2021_42"
+          ]
+        },
+        {
+          "id": "l-attitude",
+          "name": "语气语调与态度判断",
+          "keyPoints": [
+            "态度判断依据：形容词与评价词、语调升降、语速与停顿",
+            "赞同：Exactly, Absolutely, I couldn't agree more",
+            "反对：I'm afraid not, Actually, I don't think so, That's not quite right",
+            "犹豫：Well, Let me see, Hmm, It depends",
+            "不耐烦或惊讶常通过语调升高、语速加快体现",
+            "注意 but、actually 之后才是真实态度"
+          ],
+          "formulas": [
+            "赞同：Exactly / I couldn't agree more",
+            "反对：I'm afraid ... / Actually ... / That's not quite right",
+            "犹豫：Well ... / It depends"
+          ],
+          "commonMistakes": [
+            "把礼貌的婉拒当作同意；原因是只听到 sure、okay 等词",
+            "忽略转折后的态度；原因是注意力集中在前半句",
+            "混淆说话人双方态度；原因是未分清谁在说话"
+          ],
+          "examTips": [
+            "重点听第二说话人的回应，态度题答案多在其回应中",
+            "听到 I'm afraid、actually 立即警觉，后面常是真实态度",
+            "把选项按\"积极/消极/中立\"三档归类，边听边缩小范围"
+          ],
+          "tags": [
+            "听力理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_91",
+            "ENG_2024_177",
+            "ENG_2026_75"
+          ]
+        },
+        {
+          "id": "l-request",
+          "name": "请求、建议与婉拒表达",
+          "keyPoints": [
+            "请求表达：Could you possibly...? / Would you mind...? / I was wondering if you could...",
+            "建议表达：Why not...? / How about...? / You'd better... / Have you considered...?",
+            "接受建议：That sounds great. / Good idea. / I'll do that.",
+            "婉拒表达：I'm afraid I can't. / I'd love to, but... / Thanks, but maybe another time.",
+            "Would you mind... 的同意回答用 Not at all，拒绝用 I'm afraid...",
+            "注意建议与请求的区分：建议是给对方选择，请求是希望对方行动"
+          ],
+          "formulas": [
+            "请求：Could you possibly / Would you mind + doing",
+            "建议：Why not + do / How about + doing",
+            "婉拒：I'd love to, but ..."
+          ],
+          "commonMistakes": [
+            "Would you mind 的回答用 Yes 表示同意；原因是按中文思维作答",
+            "把婉拒当接受；原因是只听到 I'd love to",
+            "混淆 suggest 与 ask 的功能；原因是忽略句型差异"
+          ],
+          "examTips": [
+            "听到 Would you mind，答案多为 Not at all 或 I'm afraid...",
+            "I'd love to, but 之后是拒绝理由，题目常问\"她为什么不去\"",
+            "建议类题常考\"说话人建议做什么\"，注意动词短语"
+          ],
+          "tags": [
+            "听力理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_21",
+            "ENG_2018_89",
+            "ENG_2018_22"
+          ]
+        },
+        {
+          "id": "l-news",
+          "name": "听力独白：新闻与通知",
+          "keyPoints": [
+            "独白类材料包括新闻播报、校园通知、活动介绍、天气预报",
+            "新闻类开头即点明事件主体与结果，注意 who 与 what",
+            "通知类注意时间、地点、参与对象与要求四项信息",
+            "天气预报注意温度变化、降水概率与出行建议",
+            "独白结构清晰：引入—细节—结论或提醒，按结构记笔记",
+            "注意数字、日期与专有名词，通常是设题点"
+          ],
+          "formulas": [
+            "通知四要素：时间 + 地点 + 对象 + 要求",
+            "天气：temperature, showers, cloudy, strong wind"
+          ],
+          "commonMistakes": [
+            "只记零散信息不记结构；原因是边听边记没有分层",
+            "忽略通知的截止时间；原因是信息量太大抓不住重点",
+            "把新闻背景当主要内容；原因是未听清首句"
+          ],
+          "examTips": [
+            "独白开始前先看题目，预判是通知、新闻还是天气",
+            "按\"时间—地点—人物—要求\"四栏速记，符号代替整词",
+            "第一遍抓结构，第二遍补细节，避免第一遍就逐词记录"
+          ],
+          "tags": [
+            "听力理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_93",
+            "ENG_2025_69",
+            "ENG_2025_181"
+          ]
+        },
+        {
+          "id": "l-note",
+          "name": "听力笔记与信息整合",
+          "keyPoints": [
+            "笔记原则：只记关键词，用缩写、符号和箭头代替完整单词",
+            "常用符号：↑上升、↓下降、→导致、= 等于、w/ 与、b/c 因为",
+            "按题目顺序记笔记，避免信息错位",
+            "长对话按说话人分栏记录，观点不混",
+            "数字、时间、地点单独成列，便于快速核对",
+            "第二遍听时在已记信息旁打勾验证，不重复记录"
+          ],
+          "formulas": [
+            "笔记符号：↑↓→ = w/ b/c",
+            "分栏法：A 说话人 | B 说话人",
+            "验证法：第二遍打勾核对"
+          ],
+          "commonMistakes": [
+            "试图记下完整句子；原因是把听写当成听力",
+            "笔记与原题顺序错位；原因是未按题号排列",
+            "第二遍重复记录已得信息；原因是未做标记"
+          ],
+          "examTips": [
+            "考前练熟 10 个常用符号，听力中可节省大量时间",
+            "笔记只服务题目，题干关键词优先记录",
+            "第二遍只听未打勾的部分，效率最高"
+          ],
+          "tags": [
+            "听力理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_81",
+            "ENG_2018_87",
+            "ENG_2024_179"
+          ]
+        },
+        {
+          "id": "l-practice",
+          "name": "听力训练方法与错题复盘",
+          "keyPoints": [
+            "训练结构：泛听培养语感、精听逐句听写、真题模拟实战，三者结合",
+            "精听步骤：听一句写一句 → 对照原文标错 → 跟读模仿语音语调",
+            "错题复盘要记录三项：错因（没听清/不懂词/走神）、原文句、正确选项依据",
+            "场景词汇与数字训练应单独安排短时高频练习",
+            "每天 15-20 分钟持续训练比考前突击更有效",
+            "考前一周做整套真题，严格计时，适应考试节奏"
+          ],
+          "formulas": [
+            "精听三步：听写 → 对照 → 跟读",
+            "错题三记：错因 + 原文 + 依据"
+          ],
+          "commonMistakes": [
+            "只泛听不精听；原因是觉得精听耗时",
+            "错题只记答案不记原因；原因是复盘流于形式",
+            "考前突击大量刷题；原因是缺少日常积累"
+          ],
+          "examTips": [
+            "把同类错题归类（数字题、场景题、态度题），针对性补漏",
+            "精听一篇胜过泛听十篇，重点在对照与跟读",
+            "考前保持每天听 15 分钟，维持耳朵的敏感度"
+          ],
+          "tags": [
+            "听力理解",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_90",
+            "ENG_2025_182",
+            "ENG_2024_177"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "name": "完形填空",
+      "topics": [
+        {
+          "id": "cz-overview",
+          "name": "完形填空命题规律与解题流程",
+          "keyPoints": [
+            "完形填空共 15 空，首句通常不设空，是把握主旨与人物关系的关键",
+            "考点分布：实词（动词、名词、形容词、副词）约占七成，虚词（介词、连词、代词）约占三成",
+            "解题流程：通读全文抓主旨 → 逐空试填 → 复读全文校准，禁止看一句填一空",
+            "通读时只求读懂大意，不纠缠生词，目标是确定文章主题与情感基调",
+            "选项设置以近义辨析为主，需从搭配、语体、感情色彩三方面区分",
+            "完形填空本质是语篇题，答案由上下文决定，而非单句语法"
+          ],
+          "formulas": [
+            "三步流程：通读（1-2 分钟）→ 试填 → 复读校验",
+            "实词七成、虚词三成",
+            "辨析三看：搭配、语体、感情色彩"
+          ],
+          "commonMistakes": [
+            "逐句孤立作答；原因是把完形当单句语法题，忽略语篇逻辑",
+            "通读时纠结生词导致时间不够；原因是没有区分\"读懂大意\"与\"逐词理解\"",
+            "选完不复查；原因是低估复读校准的纠错作用"
+          ],
+          "examTips": [
+            "先花 1-2 分钟通读全文，只确定主旨、人物和情感基调，再动笔",
+            "第一遍先把有把握的空填上，把难题标记留到第二遍",
+            "最后把答案代入通读，重点检查逻辑与搭配是否连贯"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2018_25",
+            "ENG_2022_52",
+            "ENG_2026_78"
+          ]
+        },
+        {
+          "id": "cz-noun",
+          "name": "完形填空：名词与名词搭配",
+          "keyPoints": [
+            "名词选项辨析看三点：与动词的搭配、与介词的搭配、上下文复现",
+            "常见搭配：make a difference, take measures, draw a conclusion, play a role, leave an impression",
+            "抽象名词常与固定介词连用：effect on, reason for, access to, attitude towards",
+            "注意可数与不可数的差别对选项的影响（advice 不可数，suggestion 可数）",
+            "名词复现是重要线索：后文出现的同义词或同一话题词常指向正确答案",
+            "感情色彩决定名词选择：褒义语境不选 failure、burden 等负面名词"
+          ],
+          "formulas": [
+            "v. + n. 搭配优先（make/take/draw/play）",
+            "n. + prep. 搭配（effect on / reason for / access to）",
+            "复现线索：同词、同义、反义"
+          ],
+          "commonMistakes": [
+            "只按中文意思选名词；原因是忽略英语搭配习惯",
+            "忽略上下文复现；原因是未回读前后句",
+            "褒贬色彩判断错误；原因是只看词义不看语境态度"
+          ],
+          "examTips": [
+            "名词题先看空前动词和空后介词，搭配成立再比较语义",
+            "把选项逐个代入原句，读一遍是否自然，语感可排除一半错误",
+            "关注段落中重复出现的话题词，正确答案往往与之呼应"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_109",
+            "ENG_2020_118",
+            "ENG_2020_113"
+          ]
+        },
+        {
+          "id": "cz-verb",
+          "name": "完形填空：动词与短语动词",
+          "keyPoints": [
+            "动词是完形填空占比最高的考点，需同时判断语义、搭配和时态",
+            "动作链分析：按情节发展顺序判断动作先后，前因后果决定动词选择",
+            "及物性判断：不及物动词不能直接接宾语，可据此排除选项",
+            "短语动词按核心动词成组记忆（take/get/put/turn/come/give 系列）",
+            "注意动词与主语的主被动关系，被动语境不能选及物主动形式",
+            "情感类动词要与人物心理一致（comfort, encourage, blame, complain）"
+          ],
+          "formulas": [
+            "动作链：先发生什么 → 后发生什么",
+            "及物性：vt. + 宾语；vi. + 介词",
+            "短语动词：以核心动词为线索分组"
+          ],
+          "commonMistakes": [
+            "忽略动作先后导致因果颠倒；原因是未梳理情节链",
+            "把不及物动词当及物使用；原因是只比较中文含义",
+            "短语动词漏掉介词导致搭配错误；原因是只记核心动词"
+          ],
+          "examTips": [
+            "动词题先明确该动作的发出者与承受者，再判断主被动与搭配",
+            "遇到两个近义动词，比较其搭配对象与语体正式程度",
+            "复读时重点检查动词时态是否与全文基调一致"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_31",
+            "ENG_2023_59",
+            "ENG_2025_72"
+          ]
+        },
+        {
+          "id": "cz-adj-adv",
+          "name": "完形填空：形容词与副词",
+          "keyPoints": [
+            "形容词辨析看修饰对象与感情色彩，副词辨析看逻辑关系与程度",
+            "副词常承担逻辑衔接功能：however, therefore, besides, instead, otherwise",
+            "程度副词要与语境强度匹配（slightly, extremely, barely, completely）",
+            "描写人物时形容词要与前文性格铺垫一致，不能自相矛盾",
+            "-ed 与 -ing 形容词的选择取决于所修饰对象是人还是物",
+            "形容词与副词同现时，先判断修饰名词还是动词"
+          ],
+          "formulas": [
+            "副词逻辑：转折 however / 因果 therefore / 递进 besides / 替代 instead",
+            "程度梯度：slightly < fairly < quite < extremely",
+            "修饰人用 -ed，修饰物用 -ing"
+          ],
+          "commonMistakes": [
+            "副词逻辑判断错误；原因是只看本句不看上下文关系",
+            "程度副词与语境不匹配（用 extremely 描写微小变化）；原因是对程度梯度不敏感",
+            "形容词与人物性格矛盾；原因是未通读全文把握人物"
+          ],
+          "examTips": [
+            "副词题先判断前后句是转折、因果还是递进，逻辑定了答案基本就定了",
+            "形容词题回到被修饰的名词或人物，检查感情色彩是否一致",
+            "程度副词要与上下文的强度对比，注意 rather、fairly 等中度词"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_38",
+            "ENG_2020_110",
+            "ENG_2020_115"
+          ]
+        },
+        {
+          "id": "cz-prep",
+          "name": "完形填空：介词与固定搭配",
+          "keyPoints": [
+            "介词选项考查固定搭配与语义方向，需整体记忆词组而非孤立判断",
+            "常见搭配：be aware of, be responsible for, depend on, result in, consist of",
+            "方位与时间介词要按\"点、面、体\"和\"时间单位大小\"判断",
+            "介词短语作状语时要注意与上下文的逻辑一致（in spite of 表让步）",
+            "注意介词与动词的固定组合，如 accuse sb of, remind sb of, prevent sb from",
+            "介词后接动词一律用动名词，可据此排除形式错误的选项"
+          ],
+          "formulas": [
+            "v. + sb + of/from/for + sth",
+            "be + adj. + of/for/to/with",
+            "介词 + doing"
+          ],
+          "commonMistakes": [
+            "按中文语义猜介词；原因是未记忆固定搭配",
+            "忽略介词短语的逻辑含义；原因是只看形式不看功能",
+            "介词后选动词原形；原因是忘记动名词要求"
+          ],
+          "examTips": [
+            "介词题优先回忆搭配表，搭配不确定再看语义方向",
+            "含 of/from/for 的动词短语要成组记忆（accuse/remind/prevent）",
+            "复读时检查介词短语是否与上下文逻辑一致"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_111",
+            "ENG_2020_119",
+            "ENG_2024_189"
+          ]
+        },
+        {
+          "id": "cz-conjunction",
+          "name": "完形填空：连词与逻辑关系",
+          "keyPoints": [
+            "连词选项直接体现句间逻辑：并列、转折、因果、递进、让步、条件",
+            "转折类：but, yet, however, whereas, instead；因果类：so, therefore, thus, for",
+            "递进类：besides, moreover, furthermore, what's more",
+            "让步类：although, though, even if, while；条件类：if, unless, otherwise",
+            "判断方法：把连词两侧的句子读完，比较语义方向是一致还是相反",
+            "otherwise 常表\"否则\"，隐含与事实相反的假设"
+          ],
+          "formulas": [
+            "转折 but/however/yet；因果 so/therefore/thus",
+            "递进 besides/moreover；让步 although/while",
+            "条件 if/unless/otherwise"
+          ],
+          "commonMistakes": [
+            "只看前半句就选连词；原因是未读到后半句的语义转折",
+            "把 however 当连词连接两个句子；原因是忽略其副词属性",
+            "otherwise 与 instead 混用；原因是未区分\"否则\"与\"代替\""
+          ],
+          "examTips": [
+            "连词题必须读完整两句，先判断语义方向，再选对应逻辑词",
+            "把每段内的逻辑词连起来看，可验证整段论证是否顺畅",
+            "见到 otherwise，检查前文是否为条件或建议句"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_106",
+            "ENG_2020_108",
+            "ENG_2024_65"
+          ]
+        },
+        {
+          "id": "cz-pronoun",
+          "name": "完形填空：代词与指代线索",
+          "keyPoints": [
+            "代词选项需回前文找指代对象，注意人称、单复数和性别一致",
+            "one/it/that 的区分：one 同类泛指，it 同一事物，that 同类特指",
+            "反身代词出现时要判断动作是否反射回主语自身",
+            "不定代词 some/others/the others 常与前文的分类描写对应",
+            "关系代词 who/which/that 的选择取决于先行词与从句成分",
+            "代词是语篇衔接的重要标记，可帮助判断句间关系"
+          ],
+          "formulas": [
+            "代词 → 前文最近且性数一致的先行词",
+            "one / it / that 三分法",
+            "some...others...the others 分类结构"
+          ],
+          "commonMistakes": [
+            "代词指代对象找错；原因是只看最近名词不看语义",
+            "单复数不一致；原因是忽略先行词形式",
+            "反身代词与宾格混用；原因是未判断动作是否作用于主语自身"
+          ],
+          "examTips": [
+            "代词题先找先行词，再代入原句检验是否通顺",
+            "分类描写段落中，注意 some/others/the others 的对应关系",
+            "复读时检查全文代词指代链是否一致"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2020_117",
+            "ENG_2020_121",
+            "ENG_2025_190"
+          ]
+        },
+        {
+          "id": "cz-narrative-line",
+          "name": "完形填空：记叙类语篇的情节与情感线",
+          "keyPoints": [
+            "记叙类完形以人物经历为主线，情节与情感双线并行",
+            "情节线：起因—发展—转折—结果，每个空都要符合当前情节阶段",
+            "情感线：人物态度会随情节变化，后半段选项常由情感转向决定",
+            "关注人物关系与身份，称呼与语气可帮助判断",
+            "转折处常设\"意外\"类选项（unexpectedly, to one's surprise）",
+            "结尾多为主题升华，选词偏向积极、反思类"
+          ],
+          "formulas": [
+            "情节四段：起因 → 发展 → 转折 → 结果",
+            "情感路径：紧张 → 挫败 → 转折 → 释然/成长",
+            "结尾词群：realize / appreciate / valuable / lesson"
+          ],
+          "commonMistakes": [
+            "中途改变人物性格设定；原因是未通读全文建立人物形象",
+            "忽略情感线导致选词与人物状态矛盾；原因是只看单句",
+            "结尾选消极词；原因是未把握文章升华方向"
+          ],
+          "examTips": [
+            "通读时用一句话记录人物、困境与结局，三个信息足以支撑大部分选项",
+            "遇到情感类空格，先问\"此刻人物是什么心情\"，再选词",
+            "结尾段的空优先考虑积极、感悟类词汇"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2021_45",
+            "ENG_2025_72",
+            "ENG_2026_78"
+          ]
+        },
+        {
+          "id": "cz-expository-line",
+          "name": "完形填空：说明与议论类语篇",
+          "keyPoints": [
+            "说明类完形以介绍事物、解释原理为主，逻辑链条清晰",
+            "议论类完形以观点与论证为主线，注意论点句与论据句的区分",
+            "此类语篇的选项更依赖逻辑衔接词而非情感判断",
+            "注意定义、举例、对比、因果四类结构标记",
+            "术语类空格通常在前文或后文有解释句可对应",
+            "结尾常总结观点，选词偏向概括性、评价性词汇"
+          ],
+          "formulas": [
+            "结构标记：for example（举例）/ in contrast（对比）/ therefore（因果）",
+            "说明文逻辑：定义 → 特征 → 例证 → 意义"
+          ],
+          "commonMistakes": [
+            "用记叙文的情感思路做说明文；原因是未识别文体",
+            "忽略定义句导致术语类空格选错；原因是未读前后解释",
+            "论证段中把论据当作论点；原因是未区分层级"
+          ],
+          "examTips": [
+            "先判断文体：有人物情节按记叙处理，有观点论证按议论处理",
+            "说明文的空格多与前后定义、例证呼应，注意同义复现",
+            "议论类结尾空优先选择概括观点的抽象名词"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2023_59",
+            "ENG_2022_52",
+            "ENG_2020_105"
+          ]
+        },
+        {
+          "id": "cz-review",
+          "name": "完形填空：复读验证与答案校准",
+          "keyPoints": [
+            "复读是把答案代入原文通读一遍，检查逻辑、语法与语义是否连贯",
+            "检查重点一：段落主旨是否统一，有无自相矛盾的选项",
+            "检查重点二：时态、主谓一致、单复数是否与全文一致",
+            "检查重点三：固定搭配是否完整，介词与副词是否遗漏",
+            "若某空两个选项都通顺，回看主题与情感基调，选更贴合主旨的一个",
+            "修改要有依据，不能凭感觉反复改动"
+          ],
+          "formulas": [
+            "复读三查：逻辑连贯、语法一致、搭配完整",
+            "两难选择：以主旨与情感基调为最终依据"
+          ],
+          "commonMistakes": [
+            "填完直接交卷不复查；原因是低估复读的纠错价值",
+            "无依据反复改动答案；原因是缺乏判断标准",
+            "只查语法不查逻辑；原因是把完形当语法题"
+          ],
+          "examTips": [
+            "留出 3 分钟复读，重点读含空格的完整句子而非孤立单词",
+            "两难时优先保留与首段主旨一致的选项",
+            "改动答案必须有明确依据（搭配错误、逻辑冲突），否则保留原选项"
+          ],
+          "tags": [
+            "完形填空",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2024_65",
+            "ENG_2018_25",
+            "ENG_2020_105"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "name": "七选五",
+      "topics": [
+        {
+          "id": "qx-position",
+          "name": "七选五：空格位置与句间关系",
+          "keyPoints": [
+            "空格在段首多为主题句，需概括本段内容并与上一段形成衔接",
+            "空格在段中多为过渡句或例证句，需承接前句并引出后句",
+            "空格在段尾多为总结句或引出下段，注意与下一段首句的呼应",
+            "小标题类空格要与同级标题句式一致、长度相近",
+            "先判断空格位置功能，再读前后句确定内容方向",
+            "每个空必须同时满足\"承上\"与\"启下\"两个条件"
+          ],
+          "formulas": [
+            "段首 = 主题句；段中 = 过渡/例证；段尾 = 总结/引出下文",
+            "小标题：同级句式一致 + 动词开头优先"
+          ],
+          "commonMistakes": [
+            "只看空格后一句就选择；原因是忽略\"承上\"要求",
+            "小标题与正文句式不一致；原因是未观察同级标题格式",
+            "段尾空选了细节句；原因是未判断该位置需要总结功能"
+          ],
+          "examTips": [
+            "先给每个空标注\"段首/段中/段尾\"，功能定位后选项范围立刻缩小",
+            "段中空重点看前句的宾语与后句的主语，找出衔接缺口",
+            "小标题题先横向比较同级标题的句式与长度"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_100",
+            "ENG_2021_170"
+          ]
+        },
+        {
+          "id": "qx-topic",
+          "name": "七选五：主题句与小标题填空",
+          "keyPoints": [
+            "主题句概括整段内容，通常不涉及具体细节",
+            "小标题是段落的\"名字\"，多为名词短语或动词原形开头",
+            "小标题之间必须保持平行结构（同为名词短语或同为祈使句）",
+            "主题句常位于段首，若有空格在段首，优先考虑概括性表述",
+            "判断方法：把候选句与段落其余句子比对，能覆盖全部内容的才是主题句",
+            "警惕\"话题相关但过于具体\"的干扰项"
+          ],
+          "formulas": [
+            "主题句 = 概括段落全部内容，不含具体数字与细节",
+            "小标题平行：全部名词短语 或 全部动词原形开头"
+          ],
+          "commonMistakes": [
+            "把小标题写成完整句子；原因是未观察同级格式",
+            "主题句选得过窄；原因是只覆盖段落一半内容",
+            "主题句含具体细节；原因是把例证句当主题句"
+          ],
+          "examTips": [
+            "小标题题先看同级标题的形式，再检查候选句是否同形",
+            "主题句题读完整段，用一句话概括后再比对选项",
+            "候选句含具体数字、人名、年份时，一般不是主题句"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_100",
+            "ENG_RC_2024_12"
+          ]
+        },
+        {
+          "id": "qx-transition",
+          "name": "七选五：过渡句与逻辑衔接",
+          "keyPoints": [
+            "过渡句连接上下两层意思，常含 however, therefore, besides, in fact, instead 等标记",
+            "转折过渡：前句说 A，后句说与 A 相反或相对的内容",
+            "因果过渡：前句为原因，后句为结果，或反之",
+            "递进过渡：在后句补充新信息，常用 additionally, what's more",
+            "过渡句还可通过指代前句内容实现衔接（this, such a view）",
+            "判断过渡句必须同时读懂前后两句"
+          ],
+          "formulas": [
+            "转折：however / yet / instead / on the contrary",
+            "因果：therefore / as a result / consequently",
+            "递进：besides / moreover / in addition"
+          ],
+          "commonMistakes": [
+            "只根据单个连接词选句；原因是未核对前后语义是否匹配",
+            "把转折句放在顺承关系中；原因是未读后句",
+            "忽略指代衔接；原因是未检查 this 等词是否有对应内容"
+          ],
+          "examTips": [
+            "先找候选句中的逻辑词，再验证前后语义方向是否一致",
+            "把前后两句各用三个字概括，若方向相反则选转折类过渡句",
+            "过渡句代入后必须让段落读起来自然，不能出现逻辑跳跃"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_100",
+            "ENG_RC_2024_11"
+          ]
+        },
+        {
+          "id": "qx-example",
+          "name": "七选五：例证句与细节支撑",
+          "keyPoints": [
+            "例证句用来支撑前一句的观点，常见标记 for example, for instance, such as",
+            "例证句内容必须与前句观点属于同一范畴，不能另起话题",
+            "前句为概括性陈述，后句为具体事例，这是典型的\"总—分\"关系",
+            "注意例证句中的具体名词（人名、地点、数据）应与前句关键词呼应",
+            "若空格后已有 another example，则空格处应为第一个例子",
+            "例证句一般不承担段落主旨功能"
+          ],
+          "formulas": [
+            "总—分：概括陈述 + for example + 具体事例",
+            "并列例证：one example ... another example"
+          ],
+          "commonMistakes": [
+            "把例证句放在段首当主题句；原因是未判断该句含具体细节",
+            "例证内容与前句观点范畴不同；原因是只看到话题相关",
+            "忽略 another example 的提示导致顺序错误；原因是未看后文标记"
+          ],
+          "examTips": [
+            "看到 for example、such as，先确定被举例的观点句在哪",
+            "若空格后出现 another，空格处必然是第一个例子，可据此定位",
+            "例证句含具体细节词，与主题句的概括性形成对比，可用来排除"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2024_11",
+            "ENG_2019_96"
+          ]
+        },
+        {
+          "id": "qx-summary",
+          "name": "七选五：段尾总结句",
+          "keyPoints": [
+            "段尾空格常需总结本段或引出下一段，功能上看后一句是否开启新话题",
+            "总结句常用 in short, in conclusion, therefore, as a result 等标记",
+            "若后一段仍在同一话题，段尾句多为过渡性总结，承上启下",
+            "总结句不能引入全新细节，否则与段首主题句冲突",
+            "注意段尾句与段首主题句的呼应关系，两者常构成\"总—总\"结构",
+            "排除只在复述某一细节的选项"
+          ],
+          "formulas": [
+            "段尾功能：总结本段（in short）或引出下段（thus, therefore）",
+            "呼应检验：段首主题句 ↔ 段尾总结句"
+          ],
+          "commonMistakes": [
+            "段尾选细节句；原因是未判断该位置需要概括功能",
+            "总结句与段首主题矛盾；原因是未回看段首",
+            "把引出下段的句子当总结句；原因是未读下一段首句"
+          ],
+          "examTips": [
+            "段尾题先读下一段首句：若另起话题，本空应为过渡总结",
+            "把候选句与段首主题句对照，意思一致者优先",
+            "含具体数字或事例的选项在段尾基本可排除"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_100",
+            "ENG_2021_170"
+          ]
+        },
+        {
+          "id": "qx-pronoun",
+          "name": "七选五：代词与词汇复现",
+          "keyPoints": [
+            "选项中的代词必须在空前文找到对应名词，否则不能选",
+            "单复数与性别必须与指代对象一致（they 对应复数，it 对应单数）",
+            "词汇复现包括原词复现、同义复现和反义复现，是最强的衔接信号",
+            "this/these + 名词 结构通常指代前一句的整句内容",
+            "注意 the + 名词 的定指用法，说明该名词前文已出现",
+            "同一语义场词汇的重复出现可确认话题一致"
+          ],
+          "formulas": [
+            "代词 → 前文最近且性数一致的先行词",
+            "复现三类：原词、同义、反义",
+            "the + n. 提示前文已提及"
+          ],
+          "commonMistakes": [
+            "忽略代词指代直接选句；原因是只比较话题相关性",
+            "单复数不匹配；原因是未核对先行词形式",
+            "忽略 the + 名词的定指提示；原因是未注意冠词"
+          ],
+          "examTips": [
+            "把选项中的代词圈出来，逐个在前文找先行词，找不到就排除",
+            "同义复现比原词复现更常考，注意近义词与上下义词",
+            "the + 抽象名词 出现时，答案往往紧跟其首次提及处"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_RC_2024_11",
+            "ENG_2019_97"
+          ]
+        },
+        {
+          "id": "qx-distractor",
+          "name": "七选五：干扰项特征与排除",
+          "keyPoints": [
+            "七选五有两个多余选项，干扰项通常话题相关但逻辑不成立",
+            "干扰项特征一：指代无着落（代词在前文找不到先行词）",
+            "干扰项特征二：逻辑方向相反（顺承处给转折句）",
+            "干扰项特征三：与段落主旨冲突或另起话题",
+            "干扰项特征四：句式与同级小标题不一致",
+            "排除法是最稳的策略，先锁定最有把握的空，再逐步缩小范围"
+          ],
+          "formulas": [
+            "四查排除：指代、逻辑、主旨、句式",
+            "先易后难：有明显标记的空先做"
+          ],
+          "commonMistakes": [
+            "先做难题导致后面连锁错位；原因是未采用先易后难策略",
+            "把话题相关当作答案依据；原因是忽略逻辑与指代检验",
+            "排除后不复核已填选项；原因是缺少整体观"
+          ],
+          "examTips": [
+            "先用排除法去掉两个明显不合适的选项，剩余范围立刻清晰",
+            "每个保留的选项都要通过指代与逻辑双重检验",
+            "剩余两个选项做二选一时，回看段落主旨做最终裁决"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_102",
+            "ENG_RC_2024_10"
+          ]
+        },
+        {
+          "id": "qx-check",
+          "name": "七选五：回填通读与整体校验",
+          "keyPoints": [
+            "全部填完后必须通读全文，检查段落主题是否统一",
+            "检查每个选项是否同时满足承上与启下两个条件",
+            "检查段落之间是否有清晰的推进关系（并列、递进、转折）",
+            "检查小标题与正文内容是否对应，有无标题与内容错位",
+            "检查时态、人称与语体是否全文一致",
+            "若发现某段逻辑不顺，优先怀疑该段内选项互换"
+          ],
+          "formulas": [
+            "通读三查：段落主题、承上启下、整体推进",
+            "错位排查：同段选项互换是最常见错误"
+          ],
+          "commonMistakes": [
+            "填完不读全文；原因是认为逐空判断已足够",
+            "只查单空不查段落；原因是缺少语篇视角",
+            "发现问题却不愿意改动；原因是沉没成本心理"
+          ],
+          "examTips": [
+            "留 2 分钟通读，重点读每段首尾句，检查主题是否一致",
+            "若某段读起来跳跃，先尝试同段内两个选项互换",
+            "最后核对是否还有未使用的选项与已用选项数量是否匹配"
+          ],
+          "tags": [
+            "七选五",
+            "概念题"
+          ],
+          "grade": "综合",
+          "relatedQuestions": [
+            "ENG_2019_100",
+            "ENG_2021_170"
+          ]
         }
       ]
     }

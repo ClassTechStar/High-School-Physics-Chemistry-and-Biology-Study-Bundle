@@ -1,0 +1,775 @@
+{
+  "subject": "english",
+  "source": "gaokao-listening-batch1",
+  "scenes": [
+    {
+      "id": "ENG-LS-01",
+      "name": "校园生活",
+      "words": [
+        {
+          "word": "lecture",
+          "phonetic": "/ˈlektʃə/",
+          "zh": "讲座；课"
+        },
+        {
+          "word": "seminar",
+          "phonetic": "/ˈsemɪnɑː/",
+          "zh": "研讨课"
+        },
+        {
+          "word": "tutorial",
+          "phonetic": "/tjuːˈtɔːriəl/",
+          "zh": "小班辅导课"
+        },
+        {
+          "word": "assignment",
+          "phonetic": "/əˈsaɪnmənt/",
+          "zh": "作业；任务"
+        },
+        {
+          "word": "deadline",
+          "phonetic": "/ˈdedlaɪn/",
+          "zh": "截止日期"
+        },
+        {
+          "word": "term",
+          "phonetic": "/tɜːm/",
+          "zh": "学期"
+        },
+        {
+          "word": "semester",
+          "phonetic": "/sɪˈmestə/",
+          "zh": "学期（半学年）"
+        },
+        {
+          "word": "library",
+          "phonetic": "/ˈlaɪbrəri/",
+          "zh": "图书馆"
+        },
+        {
+          "word": "laboratory",
+          "phonetic": "/ləˈbɒrətri/",
+          "zh": "实验室"
+        },
+        {
+          "word": "scholarship",
+          "phonetic": "/ˈskɒləʃɪp/",
+          "zh": "奖学金"
+        },
+        {
+          "word": "graduate",
+          "phonetic": "/ˈɡrædʒuət/",
+          "zh": "毕业生"
+        },
+        {
+          "word": "tutor",
+          "phonetic": "/ˈtjuːtə/",
+          "zh": "导师；辅导员"
+        },
+        {
+          "word": "campus",
+          "phonetic": "/ˈkæmpəs/",
+          "zh": "校园"
+        },
+        {
+          "word": "enrol",
+          "phonetic": "/ɪnˈrəʊl/",
+          "zh": "注册；报名"
+        },
+        {
+          "word": "curriculum",
+          "phonetic": "/kəˈrɪkjələm/",
+          "zh": "课程体系"
+        }
+      ],
+      "phrases": [
+        "attend a lecture 听课",
+        "hand in the assignment 交作业",
+        "meet the deadline 赶上截止日期",
+        "sign up for a course 报名选课",
+        "take notes 记笔记",
+        "pass the exam with flying colours 高分通过考试",
+        "apply for a scholarship 申请奖学金",
+        "miss a class 缺课"
+      ],
+      "traps": [
+        "时间推算：from now on、the week after next（两周后）与 by next Friday 容易混，选项常只改时间状语，要按对话起点重新推算。",
+        "转折词后才是真实信息：I would love to, but I have a paper due 中，but 之后的态度才是答案。",
+        "同义替换：deadline 常被换成 the last day to hand it in，选项几乎不会照抄原文用词。"
+      ]
+    },
+    {
+      "id": "ENG-LS-02",
+      "name": "餐厅点餐",
+      "words": [
+        {
+          "word": "menu",
+          "phonetic": "/ˈmenjuː/",
+          "zh": "菜单"
+        },
+        {
+          "word": "reserve",
+          "phonetic": "/rɪˈzɜːv/",
+          "zh": "预订"
+        },
+        {
+          "word": "order",
+          "phonetic": "/ˈɔːdə/",
+          "zh": "点餐；订单"
+        },
+        {
+          "word": "starter",
+          "phonetic": "/ˈstɑːtə/",
+          "zh": "前菜"
+        },
+        {
+          "word": "dessert",
+          "phonetic": "/dɪˈzɜːt/",
+          "zh": "甜点"
+        },
+        {
+          "word": "bill",
+          "phonetic": "/bɪl/",
+          "zh": "账单"
+        },
+        {
+          "word": "tip",
+          "phonetic": "/tɪp/",
+          "zh": "小费"
+        },
+        {
+          "word": "waiter",
+          "phonetic": "/ˈweɪtə/",
+          "zh": "男服务员"
+        },
+        {
+          "word": "special",
+          "phonetic": "/ˈspeʃl/",
+          "zh": "特色菜；特价菜"
+        },
+        {
+          "word": "vegetarian",
+          "phonetic": "/ˌvedʒəˈteəriən/",
+          "zh": "素食的；素食者"
+        },
+        {
+          "word": "spicy",
+          "phonetic": "/ˈspaɪsi/",
+          "zh": "辣的"
+        },
+        {
+          "word": "takeaway",
+          "phonetic": "/ˈteɪkəweɪ/",
+          "zh": "外卖；外带的"
+        },
+        {
+          "word": "refill",
+          "phonetic": "/ˌriːˈfɪl/",
+          "zh": "续杯；再装满"
+        },
+        {
+          "word": "recommend",
+          "phonetic": "/ˌrekəˈmend/",
+          "zh": "推荐"
+        },
+        {
+          "word": "change",
+          "phonetic": "/tʃeɪndʒ/",
+          "zh": "零钱"
+        }
+      ],
+      "phrases": [
+        "book a table for two 预订两人桌",
+        "Could I see the menu, please? 请给我看一下菜单好吗？",
+        "I will have the steak, please. 我要牛排。",
+        "Is service included? 服务费包含在内吗？",
+        "pay by card 刷卡付款",
+        "split the bill 平摊账单",
+        "for here or to take away 堂食还是外带"
+      ],
+      "traps": [
+        "价格两步计算：先报原价再提折扣（It is twelve pounds, but with the student discount it comes to nine），问的是最终实付价。",
+        "委婉否定：顾客说 I would rather not have chips 或 Not really, thanks 表示不要，不能按字面理解为同意。",
+        "近音混淆：dessert 甜点与 desert 沙漠；fifteen 与 fifty 的重音位置不同，点单报价时极易听错。"
+      ]
+    },
+    {
+      "id": "ENG-LS-03",
+      "name": "购物消费",
+      "words": [
+        {
+          "word": "discount",
+          "phonetic": "/ˈdɪskaʊnt/",
+          "zh": "折扣"
+        },
+        {
+          "word": "refund",
+          "phonetic": "/ˈriːfʌnd/",
+          "zh": "退款"
+        },
+        {
+          "word": "receipt",
+          "phonetic": "/rɪˈsiːt/",
+          "zh": "收据"
+        },
+        {
+          "word": "exchange",
+          "phonetic": "/ɪksˈtʃeɪndʒ/",
+          "zh": "换货；交换"
+        },
+        {
+          "word": "counter",
+          "phonetic": "/ˈkaʊntə/",
+          "zh": "柜台"
+        },
+        {
+          "word": "sale",
+          "phonetic": "/seɪl/",
+          "zh": "促销；销售"
+        },
+        {
+          "word": "size",
+          "phonetic": "/saɪz/",
+          "zh": "尺码；大小"
+        },
+        {
+          "word": "cashier",
+          "phonetic": "/kæˈʃɪə/",
+          "zh": "收银员"
+        },
+        {
+          "word": "bargain",
+          "phonetic": "/ˈbɑːɡən/",
+          "zh": "便宜货；讨价还价"
+        },
+        {
+          "word": "warranty",
+          "phonetic": "/ˈwɒrənti/",
+          "zh": "保修"
+        },
+        {
+          "word": "quality",
+          "phonetic": "/ˈkwɒləti/",
+          "zh": "质量"
+        },
+        {
+          "word": "purchase",
+          "phonetic": "/ˈpɜːtʃəs/",
+          "zh": "购买；购买物"
+        },
+        {
+          "word": "brand",
+          "phonetic": "/brænd/",
+          "zh": "品牌"
+        },
+        {
+          "word": "queue",
+          "phonetic": "/kjuː/",
+          "zh": "队伍；排队"
+        },
+        {
+          "word": "voucher",
+          "phonetic": "/ˈvaʊtʃə/",
+          "zh": "代金券"
+        }
+      ],
+      "phrases": [
+        "try it on 试穿",
+        "on sale 打折出售",
+        "out of stock 缺货",
+        "get a refund 退款",
+        "keep the receipt 保留收据",
+        "half price 半价",
+        "in the sale 在促销活动中",
+        "pay in cash 付现金"
+      ],
+      "traps": [
+        "折扣换算：buy one get one free、twenty per cent off 都要换算成实付金额，选项常直接给原价。",
+        "金额连读：fifteen fifty 指 15.50，与 fifteen fifteen 只差一个词，笔记要写清小数点位置。",
+        "转折补位：店员先说 We have sold out，随后 but we can order it for you，问题问的是能不能买到。"
+      ]
+    },
+    {
+      "id": "ENG-LS-04",
+      "name": "问路与交通",
+      "words": [
+        {
+          "word": "direction",
+          "phonetic": "/dəˈrekʃn/",
+          "zh": "方向"
+        },
+        {
+          "word": "straight",
+          "phonetic": "/streɪt/",
+          "zh": "笔直地"
+        },
+        {
+          "word": "corner",
+          "phonetic": "/ˈkɔːnə/",
+          "zh": "拐角"
+        },
+        {
+          "word": "crossroads",
+          "phonetic": "/ˈkrɒsrəʊdz/",
+          "zh": "十字路口"
+        },
+        {
+          "word": "traffic",
+          "phonetic": "/ˈtræfɪk/",
+          "zh": "交通；车流"
+        },
+        {
+          "word": "roundabout",
+          "phonetic": "/ˈraʊndəbaʊt/",
+          "zh": "环岛"
+        },
+        {
+          "word": "subway",
+          "phonetic": "/ˈsʌbweɪ/",
+          "zh": "地铁"
+        },
+        {
+          "word": "platform",
+          "phonetic": "/ˈplætfɔːm/",
+          "zh": "站台"
+        },
+        {
+          "word": "fare",
+          "phonetic": "/feə/",
+          "zh": "车费"
+        },
+        {
+          "word": "passenger",
+          "phonetic": "/ˈpæsɪndʒə/",
+          "zh": "乘客"
+        },
+        {
+          "word": "transfer",
+          "phonetic": "/ˈtrænsfɜː/",
+          "zh": "换乘；转车"
+        },
+        {
+          "word": "opposite",
+          "phonetic": "/ˈɒpəzɪt/",
+          "zh": "在……对面"
+        },
+        {
+          "word": "nearby",
+          "phonetic": "/ˌnɪəˈbaɪ/",
+          "zh": "附近的"
+        },
+        {
+          "word": "block",
+          "phonetic": "/blɒk/",
+          "zh": "街区"
+        },
+        {
+          "word": "exit",
+          "phonetic": "/ˈeksɪt/",
+          "zh": "出口"
+        }
+      ],
+      "phrases": [
+        "go straight ahead 一直往前走",
+        "turn left at the corner 在拐角处左转",
+        "it is a ten-minute walk 步行十分钟",
+        "take the second turning 走第二个路口",
+        "get on the bus 上公交车",
+        "change at the next station 在下一站换乘",
+        "be opposite the bank 在银行对面",
+        "miss the stop 坐过站"
+      ],
+      "traps": [
+        "先错后改：说话人先说 Sorry, I mean turn right，前面给出的方向作废，只认最后一次修正。",
+        "距离换单位：three blocks 与 five minutes on foot 是同一处地方，选项故意用另一套单位表述。",
+        "方位词混淆：across from、next to、behind 在选项里被互换，要抓住原句的参照物（银行、邮局）。"
+      ]
+    },
+    {
+      "id": "ENG-LS-05",
+      "name": "医院健康",
+      "words": [
+        {
+          "word": "appointment",
+          "phonetic": "/əˈpɔɪntmənt/",
+          "zh": "预约"
+        },
+        {
+          "word": "symptom",
+          "phonetic": "/ˈsɪmptəm/",
+          "zh": "症状"
+        },
+        {
+          "word": "prescribe",
+          "phonetic": "/prɪˈskraɪb/",
+          "zh": "开药方"
+        },
+        {
+          "word": "medicine",
+          "phonetic": "/ˈmedsn/",
+          "zh": "药"
+        },
+        {
+          "word": "dose",
+          "phonetic": "/dəʊs/",
+          "zh": "剂量"
+        },
+        {
+          "word": "fever",
+          "phonetic": "/ˈfiːvə/",
+          "zh": "发烧"
+        },
+        {
+          "word": "headache",
+          "phonetic": "/ˈhedeɪk/",
+          "zh": "头痛"
+        },
+        {
+          "word": "cough",
+          "phonetic": "/kɒf/",
+          "zh": "咳嗽"
+        },
+        {
+          "word": "injury",
+          "phonetic": "/ˈɪndʒəri/",
+          "zh": "受伤；损伤"
+        },
+        {
+          "word": "clinic",
+          "phonetic": "/ˈklɪnɪk/",
+          "zh": "诊所"
+        },
+        {
+          "word": "patient",
+          "phonetic": "/ˈpeɪʃnt/",
+          "zh": "病人"
+        },
+        {
+          "word": "recover",
+          "phonetic": "/rɪˈkʌvə/",
+          "zh": "康复"
+        },
+        {
+          "word": "allergy",
+          "phonetic": "/ˈælədʒi/",
+          "zh": "过敏"
+        },
+        {
+          "word": "pharmacy",
+          "phonetic": "/ˈfɑːməsi/",
+          "zh": "药房"
+        },
+        {
+          "word": "injection",
+          "phonetic": "/ɪnˈdʒekʃn/",
+          "zh": "注射；打针"
+        },
+        {
+          "word": "check-up",
+          "phonetic": "/ˈtʃekʌp/",
+          "zh": "体检"
+        }
+      ],
+      "phrases": [
+        "make an appointment 预约挂号",
+        "take the medicine three times a day 一天服药三次",
+        "have a sore throat 喉咙痛",
+        "see a doctor 看医生",
+        "feel under the weather 身体不舒服",
+        "stay in bed 卧床休息",
+        "morning or afternoon 上午还是下午"
+      ],
+      "traps": [
+        "频次与时间错位：three times a day after meals 中次数和时间分属两层，选项常把 after meals 写成 before meals。",
+        "否定建议：医生说 You do not need an injection 意为不必打针，听到 injection 就选打针是典型错法。",
+        "预约改期：先说 Tuesday，再用 Actually, Thursday would be better 改口，问题问的是最终时间。"
+      ]
+    },
+    {
+      "id": "ENG-LS-06",
+      "name": "旅游与酒店",
+      "words": [
+        {
+          "word": "reservation",
+          "phonetic": "/ˌrezəˈveɪʃn/",
+          "zh": "预订"
+        },
+        {
+          "word": "check-in",
+          "phonetic": "/ˈtʃek ɪn/",
+          "zh": "入住登记"
+        },
+        {
+          "word": "luggage",
+          "phonetic": "/ˈlʌɡɪdʒ/",
+          "zh": "行李"
+        },
+        {
+          "word": "reception",
+          "phonetic": "/rɪˈsepʃn/",
+          "zh": "前台；接待处"
+        },
+        {
+          "word": "twin",
+          "phonetic": "/twɪn/",
+          "zh": "双床的"
+        },
+        {
+          "word": "deposit",
+          "phonetic": "/dɪˈpɒzɪt/",
+          "zh": "押金；定金"
+        },
+        {
+          "word": "view",
+          "phonetic": "/vjuː/",
+          "zh": "景色；视野"
+        },
+        {
+          "word": "guide",
+          "phonetic": "/ɡaɪd/",
+          "zh": "导游；指南"
+        },
+        {
+          "word": "souvenir",
+          "phonetic": "/ˌsuːvəˈnɪə/",
+          "zh": "纪念品"
+        },
+        {
+          "word": "itinerary",
+          "phonetic": "/aɪˈtɪnərəri/",
+          "zh": "行程安排"
+        },
+        {
+          "word": "sightseeing",
+          "phonetic": "/ˈsaɪtsiːɪŋ/",
+          "zh": "观光"
+        },
+        {
+          "word": "brochure",
+          "phonetic": "/ˈbrəʊʃə/",
+          "zh": "宣传册"
+        },
+        {
+          "word": "available",
+          "phonetic": "/əˈveɪləbl/",
+          "zh": "可预订的；有空的"
+        },
+        {
+          "word": "tourist",
+          "phonetic": "/ˈtʊərɪst/",
+          "zh": "游客"
+        },
+        {
+          "word": "cancel",
+          "phonetic": "/ˈkænsl/",
+          "zh": "取消"
+        }
+      ],
+      "phrases": [
+        "book a room with a view 预订景观房",
+        "check in and check out 入住与退房",
+        "leave the luggage at reception 把行李寄存在前台",
+        "a guided tour 有导游的旅行",
+        "full board 全餐（含三餐）",
+        "be fully booked 订满了",
+        "set off at seven 七点出发"
+      ],
+      "traps": [
+        "天数改口：先说 two nights，随即说 Actually, make it three，问题问的是最后住了几晚。",
+        "房价不含早：room rate excludes breakfast 时，问总价必须另加早餐费，选项常只给房费。",
+        "日期与前缀：the 13th 与 the 30th 只差一个尾音，thirteen 与 thirty 靠重音区分，需要边听边记数字。"
+      ]
+    },
+    {
+      "id": "ENG-LS-07",
+      "name": "机场与车站",
+      "words": [
+        {
+          "word": "departure",
+          "phonetic": "/dɪˈpɑːtʃə/",
+          "zh": "出发；离港"
+        },
+        {
+          "word": "arrival",
+          "phonetic": "/əˈraɪvl/",
+          "zh": "到达"
+        },
+        {
+          "word": "boarding",
+          "phonetic": "/ˈbɔːdɪŋ/",
+          "zh": "登机"
+        },
+        {
+          "word": "gate",
+          "phonetic": "/ɡeɪt/",
+          "zh": "登机口"
+        },
+        {
+          "word": "delay",
+          "phonetic": "/dɪˈleɪ/",
+          "zh": "延误"
+        },
+        {
+          "word": "announcement",
+          "phonetic": "/əˈnaʊnsmənt/",
+          "zh": "广播通知"
+        },
+        {
+          "word": "passport",
+          "phonetic": "/ˈpɑːspɔːt/",
+          "zh": "护照"
+        },
+        {
+          "word": "baggage",
+          "phonetic": "/ˈbæɡɪdʒ/",
+          "zh": "行李"
+        },
+        {
+          "word": "aisle",
+          "phonetic": "/aɪl/",
+          "zh": "过道"
+        },
+        {
+          "word": "terminal",
+          "phonetic": "/ˈtɜːmɪnl/",
+          "zh": "航站楼"
+        },
+        {
+          "word": "timetable",
+          "phonetic": "/ˈtaɪmteɪbl/",
+          "zh": "时刻表"
+        },
+        {
+          "word": "security",
+          "phonetic": "/sɪˈkjʊərəti/",
+          "zh": "安检；安全"
+        },
+        {
+          "word": "connect",
+          "phonetic": "/kəˈnekt/",
+          "zh": "衔接；转乘"
+        },
+        {
+          "word": "customs",
+          "phonetic": "/ˈkʌstəmz/",
+          "zh": "海关"
+        },
+        {
+          "word": "shuttle",
+          "phonetic": "/ˈʃʌtl/",
+          "zh": "摆渡车；班车"
+        }
+      ],
+      "phrases": [
+        "boarding pass 登机牌",
+        "the flight is delayed by two hours 航班延误两小时",
+        "go through security 过安检",
+        "a window seat or an aisle seat 靠窗还是靠过道座位",
+        "one-way or return 单程还是往返",
+        "miss the connecting flight 错过转机航班",
+        "platform three 三号站台"
+      ],
+      "traps": [
+        "时间连改：公告先说 departs at nine fifteen，再说 now boarding at nine forty-five，问的是最新登机时间。",
+        "数字串听辨：Gate fourteen 与 Gate forty、flight BA three seven zero 中的数字要逐位记下。",
+        "否定陷阱：The flight is not cancelled, just delayed 中的 not 一旦漏听，结论会完全相反。"
+      ]
+    },
+    {
+      "id": "ENG-LS-08",
+      "name": "职场与电话",
+      "words": [
+        {
+          "word": "interview",
+          "phonetic": "/ˈɪntəvjuː/",
+          "zh": "面试；采访"
+        },
+        {
+          "word": "colleague",
+          "phonetic": "/ˈkɒliːɡ/",
+          "zh": "同事"
+        },
+        {
+          "word": "application",
+          "phonetic": "/ˌæplɪˈkeɪʃn/",
+          "zh": "申请；申请书"
+        },
+        {
+          "word": "position",
+          "phonetic": "/pəˈzɪʃn/",
+          "zh": "职位；位置"
+        },
+        {
+          "word": "salary",
+          "phonetic": "/ˈsæləri/",
+          "zh": "薪水"
+        },
+        {
+          "word": "schedule",
+          "phonetic": "/ˈʃedjuːl/",
+          "zh": "日程安排"
+        },
+        {
+          "word": "overtime",
+          "phonetic": "/ˈəʊvətaɪm/",
+          "zh": "加班"
+        },
+        {
+          "word": "client",
+          "phonetic": "/ˈklaɪənt/",
+          "zh": "客户"
+        },
+        {
+          "word": "receptionist",
+          "phonetic": "/rɪˈsepʃənɪst/",
+          "zh": "前台接待员"
+        },
+        {
+          "word": "extension",
+          "phonetic": "/ɪkˈstenʃn/",
+          "zh": "分机；延期"
+        },
+        {
+          "word": "confirm",
+          "phonetic": "/kənˈfɜːm/",
+          "zh": "确认"
+        },
+        {
+          "word": "message",
+          "phonetic": "/ˈmesɪdʒ/",
+          "zh": "留言；消息"
+        },
+        {
+          "word": "manager",
+          "phonetic": "/ˈmænɪdʒə/",
+          "zh": "经理"
+        },
+        {
+          "word": "vacancy",
+          "phonetic": "/ˈveɪkənsi/",
+          "zh": "职位空缺"
+        },
+        {
+          "word": "voicemail",
+          "phonetic": "/ˈvɔɪsmeɪl/",
+          "zh": "语音留言"
+        }
+      ],
+      "phrases": [
+        "hold on a moment 请稍等",
+        "put me through to Mr Li 帮我接李先生",
+        "take a message 留言转达",
+        "extension two zero five 分机 205",
+        "call back later 稍后回电",
+        "apply for the position 申请该职位",
+        "work overtime 加班",
+        "confirm the appointment 确认预约"
+      ],
+      "traps": [
+        "号码听辨：分机号与电话号码常连读，double five 表示 55，eight 与 eighteen 尾音易混。",
+        "转接即不在：He is in a meeting, can I take a message 说明本人无法接听，问题常问下一步做什么。",
+        "转折改口：I would love to, but I am tied up until six 中 but 之后才是真实空闲时间。"
+      ]
+    }
+  ]
+}

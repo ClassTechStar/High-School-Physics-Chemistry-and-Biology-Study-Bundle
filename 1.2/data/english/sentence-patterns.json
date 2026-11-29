@@ -1,0 +1,1266 @@
+{
+  "subject": "english",
+  "source": "gaokao-patterns-batch1",
+  "patterns": [
+    {
+      "id": "ENG-SP-001",
+      "pattern": "It is + 被强调部分 + that/who + 句子其余部分.",
+      "zh": "正是……（才）……",
+      "usage": [
+        "用于书面表达中强调原因、时间、地点或人物，把论证重心推到读者眼前",
+        "强调人时 that 可换成 who；强调其他成分一律用 that，不可用 which",
+        "还原后原句成分必须完整，缺成分的才是强调句，否则是定语从句"
+      ],
+      "examples": [
+        {
+          "en": "It is constant practice, rather than talent alone, that makes a fluent speaker.",
+          "zh": "造就一个表达流利的人的是持续练习，而不是单纯的天赋。"
+        },
+        {
+          "en": "It is in the small choices of every day that a person's character is revealed.",
+          "zh": "一个人的品格正是在每天的小选择中显露出来的。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-002",
+      "pattern": "Not only + 助动词 + 主语 + 动词 ..., but (also) ...",
+      "zh": "不仅……而且……",
+      "usage": [
+        "用于递进论证，一句话给出两条理由，比 and 并列更有层次",
+        "Not only 置于句首时前一分句必须部分倒装，but also 后的分句用陈述语序",
+        "连接两个并列主语时前一分句不倒装，谓语与靠近的主语保持一致"
+      ],
+      "examples": [
+        {
+          "en": "Not only does reading broaden our horizons, but it also sharpens our thinking.",
+          "zh": "阅读不仅开阔我们的眼界，也磨砺我们的思维。"
+        },
+        {
+          "en": "Not only did the volunteers clean up the river, but they also persuaded nearby factories to stop dumping waste.",
+          "zh": "志愿者们不仅清理了河流，还说服附近的工厂停止倾倒废料。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-003",
+      "pattern": "Only when/after/if + 从句 + 助动词 + 主语 + 动词 ...",
+      "zh": "只有……才……",
+      "usage": [
+        "用于提出必要条件并顺势给出解决办法，常见于建议类议论文",
+        "Only 引导的状语或状语从句置于句首时，主句部分倒装，从句本身保持陈述语序",
+        "常与 can、will 等情态动词搭配，倒装时只提前助动词"
+      ],
+      "examples": [
+        {
+          "en": "Only when we learn to listen can we truly understand one another.",
+          "zh": "只有学会倾听，我们才能真正相互理解。"
+        },
+        {
+          "en": "Only by working together can a class turn a difficult task into an enjoyable experience.",
+          "zh": "只有一个班齐心协力，才能把艰巨的任务变成愉快的经历。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-004",
+      "pattern": "形容词/副词 + as/though + 主语 + 谓语, 主句.",
+      "zh": "尽管……，……",
+      "usage": [
+        "用于让步论证，避免全文反复出现 although 造成的句式单调",
+        "表语或状语提前后，系动词或实义动词留在原位，构成部分倒装",
+        "as 前不能加 very 等修饰语，though 前则可以"
+      ],
+      "examples": [
+        {
+          "en": "Difficult as the task was, the students refused to give up halfway.",
+          "zh": "尽管任务艰巨，学生们也不肯半途而废。"
+        },
+        {
+          "en": "Hard though they tried, the team could not finish the project on time.",
+          "zh": "尽管他们很努力，团队还是没能按时完成项目。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-005",
+      "pattern": "主语 + 谓语 ..., doing/done ...（分词作伴随或结果状语）",
+      "zh": "……，同时/从而……",
+      "usage": [
+        "用于续写中把两个动作压进一句，让动作链更紧凑连贯",
+        "分词的逻辑主语必须与主句主语一致，否则要改用独立主格",
+        "表伴随多用 doing，表结果多用 doing 放句末，表被动或完成用 done"
+      ],
+      "examples": [
+        {
+          "en": "The little girl dashed to the gate, waving her arms wildly.",
+          "zh": "小女孩冲向大门，拼命挥动双臂。"
+        },
+        {
+          "en": "He stood by the window, watching the rain wash the dusty street clean.",
+          "zh": "他站在窗边，看着雨水把满是灰尘的街道冲刷干净。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-006",
+      "pattern": "With + 宾语 + doing/done/形容词/介词短语, 主句.",
+      "zh": "随着/由于……，……",
+      "usage": [
+        "用于交代背景、原因或伴随状态，一个短语就能多带一层信息",
+        "宾语与补足语是主动关系用 doing，被动或已完成用 done",
+        "with 复合结构只是句子成分，不能单独成句，也不能代替谓语"
+      ],
+      "examples": [
+        {
+          "en": "With the final exam approaching, many students have started to set a daily study plan.",
+          "zh": "随着期末考试临近，许多学生开始制定每日学习计划。"
+        },
+        {
+          "en": "With all the windows closed, the room felt warm and safe against the howling wind.",
+          "zh": "窗户全都关着，屋子在呼啸的寒风中显得温暖而安全。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-007",
+      "pattern": "名词/代词 + doing/done + ..., 主句.（独立主格）",
+      "zh": "……（与此同时/由于……），……",
+      "usage": [
+        "用于续写中描写两个不同主体同时发生的动作或状态",
+        "独立主格自带逻辑主语，与主句主语不同，这是它与分词状语的关键区别",
+        "多用于书面描写，口语中一般改写为两个并列分句"
+      ],
+      "examples": [
+        {
+          "en": "Her hands trembling, she unfolded the letter from her mother.",
+          "zh": "双手颤抖着，她展开了母亲寄来的信。"
+        },
+        {
+          "en": "The campfire dying down, the travellers wrapped themselves in blankets and fell asleep.",
+          "zh": "篝火渐渐熄灭，旅人们裹紧毯子睡着了。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-008",
+      "pattern": "..., 介词 + which/whom + 从句.",
+      "zh": "……，其中/对此……",
+      "usage": [
+        "用于非限制性定语从句，补充说明前文名词且不打断主句节奏",
+        "介词由从句中动词或形容词的固定搭配决定，如 depend on、learn from",
+        "先行词指人用 whom，指物用 which；口语中介词也可后置"
+      ],
+      "examples": [
+        {
+          "en": "The library offers a quiet reading room, in which students can prepare for exams without distraction.",
+          "zh": "图书馆提供了一间安静的阅览室，学生们可以在里面安心备考。"
+        },
+        {
+          "en": "She introduced me to her coach, from whom I learned the value of daily practice.",
+          "zh": "她把我介绍给她的教练，我从他那儿懂得了每日练习的价值。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-009",
+      "pattern": "..., which + 谓语 ...（which 指代前面整个句子）",
+      "zh": "……，这一点……",
+      "usage": [
+        "用于书信或通知中评价前文安排，收束信息而不另起一句",
+        "which 前必须有逗号，从句谓语一般用单数，且不能用 what 替换",
+        "句子已有的主语不要再用 it 重指，避免重复"
+      ],
+      "examples": [
+        {
+          "en": "The activity will be held in the school hall next Friday, which gives everyone enough time to prepare.",
+          "zh": "活动将于下周五在学校礼堂举行，这让大家有充足的时间准备。"
+        },
+        {
+          "en": "Our club meets every Wednesday afternoon, which allows members to share ideas regularly.",
+          "zh": "我们社团每周三下午活动，这让成员能够定期交流想法。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-010",
+      "pattern": "What + 主语 + 谓语 + be (that) ...",
+      "zh": "……的是……",
+      "usage": [
+        "用主语从句开篇亮出核心观点，比 I think 更有分量",
+        "what 在从句中充当主语或宾语，从句一律用陈述语序",
+        "主句谓语通常用单数，表语可以是名词、不定式或从句"
+      ],
+      "examples": [
+        {
+          "en": "What matters most in an interview is not your vocabulary but your honesty.",
+          "zh": "面试中最重要的不是你的词汇量，而是你的真诚。"
+        },
+        {
+          "en": "What impressed the judges was the way the team solved problems together.",
+          "zh": "打动评委的是这个团队共同解决问题的方式。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-011",
+      "pattern": "It is universally acknowledged that ...",
+      "zh": "人们普遍认为……",
+      "usage": [
+        "用于应用文或议论文开头引出公认事实，语气正式而客观",
+        "that 从句用陈述语序，后文必须补充具体例证，否则显得空泛",
+        "同义替换可用 It is widely accepted that，但同一篇中不宜重复"
+      ],
+      "examples": [
+        {
+          "en": "It is universally acknowledged that a good night's sleep improves both memory and mood.",
+          "zh": "人们普遍认为，一夜好眠能改善记忆和情绪。"
+        },
+        {
+          "en": "It is widely accepted that learning a language takes steady daily effort rather than sudden enthusiasm.",
+          "zh": "人们普遍认同，学一门语言靠的是每天稳定的投入，而不是一时的热情。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-012",
+      "pattern": "There is no denying that ...",
+      "zh": "不可否认……",
+      "usage": [
+        "用于让步段先承认对方观点的合理性，再用转折亮出自己的立场",
+        "后接完整从句，常与 however、yet 呼应，形成让步—转折结构",
+        "语气较强，一篇作文用一次即可，反复使用会显得武断"
+      ],
+      "examples": [
+        {
+          "en": "There is no denying that smartphones save us a great deal of time in daily communication.",
+          "zh": "不可否认，智能手机在日常交流中为我们节省了大量时间。"
+        },
+        {
+          "en": "There is no denying that pressure can push us forward, yet too much of it wears us down.",
+          "zh": "不可否认压力能推动我们前进，但压力过大会把人拖垮。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-013",
+      "pattern": "The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语.",
+      "zh": "越……，越……",
+      "usage": [
+        "用于说明因果递进关系，适合环保、学习习惯、健康等话题",
+        "前后分句都用陈述语序，比较级前可加 much、even 加强语气",
+        "两个分句的主语不可省略，否则句子结构不完整"
+      ],
+      "examples": [
+        {
+          "en": "The earlier you start reviewing, the less anxious you will feel before the exam.",
+          "zh": "你越早开始复习，考前就越不焦虑。"
+        },
+        {
+          "en": "The more we recycle, the cleaner our neighbourhood becomes.",
+          "zh": "我们回收得越多，社区就越干净。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-014",
+      "pattern": "It is high time that + 主语 + 过去式/should do ...",
+      "zh": "该是……的时候了",
+      "usage": [
+        "用于建议信或倡议书结尾提出行动要求，语气客气而坚定",
+        "从句谓语用一般过去时或 should + 动词原形，不可用现在时",
+        "that 可省略，句末可加具体时间状语限定范围"
+      ],
+      "examples": [
+        {
+          "en": "It is high time that we took action to cut down on food waste in the canteen.",
+          "zh": "我们该采取行动减少食堂里的食物浪费了。"
+        },
+        {
+          "en": "It is high time that every student should take responsibility for keeping the classroom tidy.",
+          "zh": "每个学生都该为保持教室整洁负起责任了。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-015",
+      "pattern": "If only + 主语 + had done/一般过去时 ...!",
+      "zh": "要是……就好了！",
+      "usage": [
+        "用于续写中人物的懊悔、遗憾或急切期盼，替代 I regretted very much",
+        "对过去的遗憾用 had done，对现在的愿望用一般过去时",
+        "常独立成句并以感叹号收尾，与前文的动作描写形成停顿"
+      ],
+      "examples": [
+        {
+          "en": "If only I had listened to my grandfather's warning before setting out.",
+          "zh": "要是我出发前听了爷爷的告诫就好了。"
+        },
+        {
+          "en": "If only the rain would stop for a single afternoon.",
+          "zh": "但愿这雨能停一个下午。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-016",
+      "pattern": "A wave of + 情绪名词 + swept over + sb.",
+      "zh": "一阵……涌上某人心头",
+      "usage": [
+        "用于续写中集中描写情绪爆发，替代 he was very happy 之类的平铺直叙",
+        "可换成 A sense of ... filled sb. 或 ... washed over sb.，同一段避免重复 swept",
+        "情绪名词后常加同位语从句或 when 从句交代触发原因"
+      ],
+      "examples": [
+        {
+          "en": "A wave of relief swept over her the moment she saw her brother safe at the door.",
+          "zh": "看到弟弟安然站在门口的那一刻，一阵宽慰涌上她的心头。"
+        },
+        {
+          "en": "A wave of shame swept over him as he realized what he had just said.",
+          "zh": "意识到自己刚才说了什么，一阵羞愧涌上他的心头。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-017",
+      "pattern": "Having done ..., 主语 + 谓语 ..., and then ...",
+      "zh": "在……之后，某人……，随后……",
+      "usage": [
+        "用于续写中把先后发生的三个动作串成一条清晰的动作链",
+        "完成式分词强调前一动作已经结束，逻辑主语须与主句一致",
+        "and then 引出收尾动作，避免全段都用 then 开头"
+      ],
+      "examples": [
+        {
+          "en": "Having checked the map twice, Tom locked the door, and then set off along the river bank.",
+          "zh": "把地图核对了两次后，汤姆锁上门，随后沿着河岸出发了。"
+        },
+        {
+          "en": "Having finished the last page, she closed the book and sat still for a long while.",
+          "zh": "读完最后一页，她合上书，静静地坐了很久。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-018",
+      "pattern": "It dawned on + sb. + that ...",
+      "zh": "某人突然明白……",
+      "usage": [
+        "用于续写中人物的顿悟转折，比 suddenly he knew 更自然",
+        "dawn on 后接 that 从句，从句用陈述语序，主语 it 不可替换",
+        "常放在段落末尾，用一个认知转折推动情节发展"
+      ],
+      "examples": [
+        {
+          "en": "It dawned on me that the old man had been waiting there all morning just to return my wallet.",
+          "zh": "我突然明白，那位老人整个上午守在那里，只是为了把钱包还给我。"
+        },
+        {
+          "en": "It dawned on the boy that his parents' silence was not anger but worry.",
+          "zh": "男孩忽然明白，父母的沉默不是生气，而是担忧。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-019",
+      "pattern": "Such was + 名词 + that + 从句 / So + 形容词 + be + 主语 + that ...",
+      "zh": "如此……以至于……",
+      "usage": [
+        "用于强调程度并顺势引出结果，比普通 so ... that 更醒目",
+        "Such 或 So 置于句首时全句倒装，主语位于 be 动词之后",
+        "so 后接形容词或副词，such 后接名词或名词短语"
+      ],
+      "examples": [
+        {
+          "en": "Such was the noise outside that she could hardly concentrate on her reading.",
+          "zh": "外面的噪音如此之大，她几乎无法专心读书。"
+        },
+        {
+          "en": "So convincing was his speech that even his opponents began to nod.",
+          "zh": "他的演讲如此有说服力，连对手都开始点头。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-020",
+      "pattern": "To begin with, ... What is more, ... Last but not least, ...",
+      "zh": "首先……此外……最后但同样重要的是……",
+      "usage": [
+        "用于应用文或议论文分层陈述理由，让结构一目了然",
+        "三条衔接语后都要接完整句子，不能只跟名词短语",
+        "同一篇中不要与 firstly、secondly 混用，保持衔接体系一致"
+      ],
+      "examples": [
+        {
+          "en": "To begin with, reading aloud builds confidence; what is more, it trains pronunciation; last but not least, it makes the text easier to remember.",
+          "zh": "首先，朗读能建立自信；此外，它能训练发音；最后同样重要的是，它让文章更容易记住。"
+        },
+        {
+          "en": "To begin with, the course is free of charge; what is more, it fits our timetable; last but not least, it offers certificates that employers value.",
+          "zh": "首先，这门课程免费；此外，它不与我们的课表冲突；最后同样重要的是，它提供雇主看重的证书。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-021",
+      "pattern": "What I am trying to say is (that) ...",
+      "zh": "我想说的是……",
+      "usage": [
+        "用于口语中澄清或重述观点，防止一次没说清造成误解",
+        "后接 that 从句，口语中 that 常省略，正式场合保留更清楚",
+        "同一段中不要连续使用，否则显得表达犹豫"
+      ],
+      "examples": [
+        {
+          "en": "What I am trying to say is that we don't have to finish everything today.",
+          "zh": "我想说的是，我们不必今天把所有事都做完。"
+        },
+        {
+          "en": "What I am trying to say is nobody blames you for the delay.",
+          "zh": "我想说的是，没有人因为这个延误怪你。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-022",
+      "pattern": "I am writing to + 动词原形 ..., in the hope that ...",
+      "zh": "我写信是为了……，希望……",
+      "usage": [
+        "用于书信开头交代写作目的，避免 I write this letter because 的冗长",
+        "in the hope that 后接完整从句，同一段不宜再用 hope to 重复",
+        "申请、邀请、建议三类信件都可套用，只替换第一个动词"
+      ],
+      "examples": [
+        {
+          "en": "I am writing to apply for a place in the summer camp, in the hope that I can improve my spoken English.",
+          "zh": "我写信是想申请夏令营的名额，希望能提高英语口语。"
+        },
+        {
+          "en": "I am writing to invite you to our school's science fair, in the hope that you can share your research with us.",
+          "zh": "我写信是想邀请您参加我校的科技展，希望您能与大家分享您的研究。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-023",
+      "pattern": "Tears welled up in one's eyes as/when + 从句.",
+      "zh": "当……时，某人热泪盈眶",
+      "usage": [
+        "用于续写中写人物被触动而落泪的瞬间，替代 he cried 的直白表达",
+        "as 或 when 从句交代触发情境，主句与从句时态保持一致",
+        "落泪之后应接一个具体动作，如沉默、转身、拥抱，情绪才有着落"
+      ],
+      "examples": [
+        {
+          "en": "Tears welled up in her eyes as the old photograph brought back the summer she had spent with her grandmother.",
+          "zh": "那张旧照片让她想起和奶奶一起度过的夏天，泪水涌上她的眼眶。"
+        },
+        {
+          "en": "Tears welled up in his eyes when the audience rose to applaud the boy who had stuttered through his speech.",
+          "zh": "当观众起立为那个结结巴巴讲完演讲的男孩鼓掌时，他热泪盈眶。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-024",
+      "pattern": "If I were you, I would + 动词原形 ...",
+      "zh": "如果我是你，我会……",
+      "usage": [
+        "用于口语中给出委婉建议，语气比 you should 柔和得多",
+        "were 适用于所有人称，主句用 would 或 could 加动词原形",
+        "建议后追一句理由，否则听起来像命令"
+      ],
+      "examples": [
+        {
+          "en": "If I were you, I would talk to the teacher before the deadline.",
+          "zh": "如果我是你，我会在截止日期前跟老师谈谈。"
+        },
+        {
+          "en": "If I were you, I wouldn't take that job without asking about the working hours.",
+          "zh": "如果我是你，不问清工作时间我是不会接那份工作的。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-025",
+      "pattern": "It would be appreciated if + 主语 + could ...",
+      "zh": "如能……，将不胜感激",
+      "usage": [
+        "用于书信中提出请求，礼貌而不给对方施压",
+        "if 从句用 could 或 would，不用 will；句末可加具体时间",
+        "同义说法 I would appreciate it if 后仍要接完整 if 从句"
+      ],
+      "examples": [
+        {
+          "en": "It would be appreciated if you could send me the schedule by Friday.",
+          "zh": "如能在周五前把日程表发给我，将不胜感激。"
+        },
+        {
+          "en": "It would be greatly appreciated if you could arrange a visit for our students next month.",
+          "zh": "如能为我们学生安排下个月的参观，将不胜感激。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-026",
+      "pattern": "Were it not for + 名词, 主语 + would + 动词原形 ...",
+      "zh": "要不是……，……就……",
+      "usage": [
+        "用于虚拟条件句的倒装形式，正式简洁，适合议论与演讲",
+        "Were it not for 对应现在或将来事实，Had it not been for 对应过去事实",
+        "主句须用 would、could 或 might 加动词原形，不能误用 will"
+      ],
+      "examples": [
+        {
+          "en": "Were it not for the support of my teachers, I would not be standing here today.",
+          "zh": "要不是老师们的支持，我今天不会站在这里。"
+        },
+        {
+          "en": "Were it not for mobile payment, daily shopping in China would be far less convenient.",
+          "zh": "要不是移动支付，中国的日常购物会麻烦得多。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-027",
+      "pattern": "Would you mind if I + 一般过去时 ...?",
+      "zh": "你介意我……吗？",
+      "usage": [
+        "用于口语中礼貌地请求许可，比 Can I 更客气",
+        "if 从句用一般过去时表委婉，不用现在时",
+        "同意时回答 No, not at all；拒绝时先致歉再给理由"
+      ],
+      "examples": [
+        {
+          "en": "Would you mind if I opened the window for a moment?",
+          "zh": "我开一会儿窗，你介意吗？"
+        },
+        {
+          "en": "Would you mind if I joined your group for the project?",
+          "zh": "我加入你们组做这个项目，你介意吗？"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-028",
+      "pattern": "Hardly had + 主语 + done ... when + 主句.",
+      "zh": "刚一……就……",
+      "usage": [
+        "用于续写中写两个动作几乎同时发生，制造紧迫感",
+        "Hardly 置于句首用过去完成时倒装，后接 when 引导的一般过去时",
+        "同义结构 no sooner ... than 用 than 连接，两个连词不可混用"
+      ],
+      "examples": [
+        {
+          "en": "Hardly had she stepped off the train when a familiar voice called her name.",
+          "zh": "她刚下火车，就听见一个熟悉的声音在叫她。"
+        },
+        {
+          "en": "Hardly had the lights gone out when the whole hall burst into laughter.",
+          "zh": "灯刚灭，整个礼堂就爆发出笑声。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-029",
+      "pattern": "It's not that ..., but that ...",
+      "zh": "并不是……，而是……",
+      "usage": [
+        "用于口语中澄清误解，把否定的原因和真正的原因分开说",
+        "两个 that 从句结构都要完整，第一个 that 口语中可省略",
+        "常用于回应对方的猜测，前面先复述其误解更自然"
+      ],
+      "examples": [
+        {
+          "en": "It's not that I dislike the plan, but that we simply don't have enough time.",
+          "zh": "不是我不喜欢这个计划，而是我们实在没有足够的时间。"
+        },
+        {
+          "en": "It's not that he is unfriendly, but that he is too shy to start a conversation.",
+          "zh": "不是他不友好，而是他太害羞，不敢主动开口。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-030",
+      "pattern": "On behalf of + 团体, I am delighted to invite you to ...",
+      "zh": "我代表……，诚挚邀请您……",
+      "usage": [
+        "用于邀请信开头点明身份与目的，语气正式",
+        "on behalf of 后接团体名称，invite sb. to 后接活动或场合",
+        "后文应紧跟时间、地点与活动内容，信息不留缺口"
+      ],
+      "examples": [
+        {
+          "en": "On behalf of the Students' Union, I am delighted to invite you to our annual English evening.",
+          "zh": "我代表学生会，诚挚邀请您参加我们的年度英语晚会。"
+        },
+        {
+          "en": "On behalf of all the volunteers, I am delighted to invite you to the opening ceremony of the reading week.",
+          "zh": "我代表全体志愿者，诚挚邀请您出席读书周的开幕式。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-031",
+      "pattern": "You can't imagine how + 形容词/副词 + 主语 + 谓语 ...",
+      "zh": "你想象不到……有多……",
+      "usage": [
+        "用于口语中强调感受程度，并自然引出后续细节",
+        "how 后先接形容词或副词，再接主语和谓语，语序不倒装",
+        "常与 and 或 but 连用，把话题推进到具体经历"
+      ],
+      "examples": [
+        {
+          "en": "You can't imagine how nervous I was before the interview.",
+          "zh": "你想象不到面试前我有多紧张。"
+        },
+        {
+          "en": "You can't imagine how quickly the semester has gone by.",
+          "zh": "你想象不到这个学期过得多快。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-032",
+      "pattern": "Compared with + 名词, 主语 + 谓语 + 比较级 ...",
+      "zh": "与……相比，……更……",
+      "usage": [
+        "用于比较论证，突出所选方案的合理性",
+        "compared with 是分词短语，其逻辑主语应与主句主语一致",
+        "比较对象必须对应，不能把两个以上事物混在一句里比较"
+      ],
+      "examples": [
+        {
+          "en": "Compared with printed dictionaries, mobile apps offer quicker access to example sentences.",
+          "zh": "与纸质词典相比，手机应用查例句更快。"
+        },
+        {
+          "en": "Compared with staying up late, an early start leaves students far more alert in class.",
+          "zh": "与熬夜相比，早睡早起能让学生上课时清醒得多。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-033",
+      "pattern": "As long as + 从句, 主语 + 情态动词 + 动词原形 ...",
+      "zh": "只要……，就……",
+      "usage": [
+        "用于口语中给出条件承诺或安慰，比 if 更有保证感",
+        "从句用一般现在时表将来，主句用 will 或 can",
+        "条件必须是对方能做到的，否则承诺显得空泛"
+      ],
+      "examples": [
+        {
+          "en": "As long as you tell me in advance, I can cover your shift.",
+          "zh": "只要你提前告诉我，我可以替你值班。"
+        },
+        {
+          "en": "As long as we keep practicing, we will get the pronunciation right eventually.",
+          "zh": "只要我们坚持练习，最终一定能把发音练对。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-034",
+      "pattern": "Before + 主语 + could + 动词原形 ..., 主语 + had already done ...",
+      "zh": "还没等……，……就已经……",
+      "usage": [
+        "用于续写中制造反差与意外，常放在情节转折处",
+        "before 从句用 could 加动词原形，主句用过去完成时",
+        "前后主语可以不同，但动作的先后顺序必须清楚"
+      ],
+      "examples": [
+        {
+          "en": "Before he could explain, the teacher had already turned to the next question.",
+          "zh": "还没等他解释，老师已经转向下一个问题了。"
+        },
+        {
+          "en": "Before she could reach for the phone, it had stopped ringing.",
+          "zh": "她还没来得及去拿手机，铃声就停了。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-035",
+      "pattern": "I am writing to apply for ..., for which I ...",
+      "zh": "我写信申请……，对此我……",
+      "usage": [
+        "用于申请信开头，一句话交代申请对象与自身条件",
+        "for which 引导非限制性定语从句补充说明，避免另起一句",
+        "后文应分条列出经历或能力，与从句中的优势呼应"
+      ],
+      "examples": [
+        {
+          "en": "I am writing to apply for the position of library assistant, for which I have two years of experience.",
+          "zh": "我写信申请图书管理员助理一职，我在这方面有两年经验。"
+        },
+        {
+          "en": "I am writing to apply for a scholarship, for which I meet all the academic requirements.",
+          "zh": "我写信申请奖学金，我符合全部学业要求。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-036",
+      "pattern": "Correct me if I'm wrong, but ...",
+      "zh": "如果我说错了请纠正，不过……",
+      "usage": [
+        "用于口语中委婉提出不同看法，给对方留台阶",
+        "but 后接完整句子，语气缓和，不宜用于正式书面语",
+        "后面要给出事实依据，否则只是客套而无说服力"
+      ],
+      "examples": [
+        {
+          "en": "Correct me if I'm wrong, but didn't we agree to meet at six?",
+          "zh": "如果我没记错的话，我们不是说好六点见吗？"
+        },
+        {
+          "en": "Correct me if I'm wrong, but the report is due next Monday, not this Friday.",
+          "zh": "如果我记错了请纠正，不过报告的截止日期是下周一，不是这周五。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-037",
+      "pattern": "As scheduled, the + 活动 + will take place in/at + 地点 + on + 时间.",
+      "zh": "按计划，……将于……在……举行",
+      "usage": [
+        "用于通知类应用文交代时间地点，信息顺序固定且清楚",
+        "in 接大地点或室内场所，at 接具体地点，日期前用 on",
+        "活动名称前用定冠词，首次出现时可加同位语解释"
+      ],
+      "examples": [
+        {
+          "en": "As scheduled, the lecture will take place in the school hall on 15 June.",
+          "zh": "按计划，讲座将于6月15日在学校礼堂举行。"
+        },
+        {
+          "en": "As scheduled, the sports meeting will take place at the east playground on Friday afternoon.",
+          "zh": "按计划，运动会将于周五下午在东操场举行。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-038",
+      "pattern": "I couldn't agree more that ...",
+      "zh": "我非常同意……",
+      "usage": [
+        "用于口语中表达强烈赞同，比 I agree 更有力度",
+        "否定词加比较级表最高级含义，前面不能再加 very",
+        "后接 that 从句，that 可省略，随后补充自己的理由"
+      ],
+      "examples": [
+        {
+          "en": "I couldn't agree more that breakfast makes a real difference to a morning's work.",
+          "zh": "我非常同意，早餐对一个上午的工作影响很大。"
+        },
+        {
+          "en": "I couldn't agree more that the trip was worth every minute.",
+          "zh": "我完全同意，这趟旅行每一分钟都值得。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-039",
+      "pattern": "A voice in one's head whispered/kept saying ...",
+      "zh": "一个声音在某人心头低语/不停地说……",
+      "usage": [
+        "用于续写中呈现人物的犹豫与自我说服，替代 he thought 的单调",
+        "引语可用引号或直接接从句，时态随叙事统一为过去时",
+        "与动作描写交替使用，避免整段都是心理活动"
+      ],
+      "examples": [
+        {
+          "en": "A voice in his head kept saying that it was not too late to turn back.",
+          "zh": "他心里的一个声音不停地说，现在回头还不算晚。"
+        },
+        {
+          "en": "A small voice in her head whispered that she had seen the man somewhere before.",
+          "zh": "她心底有个细小的声音低语：她以前在哪儿见过这个人。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-040",
+      "pattern": "How I wish + 主语 + 谓语 ...!",
+      "zh": "我多么希望……啊！",
+      "usage": [
+        "用于口语中表达强烈愿望或遗憾，感叹语气明显",
+        "从句用一般过去时表与现在事实相反，用 had done 表对过去的遗憾",
+        "常单独成句，前后配一句现实情况形成对照"
+      ],
+      "examples": [
+        {
+          "en": "How I wish I could join you on the trip!",
+          "zh": "我多么希望能和你们一起去旅行啊！"
+        },
+        {
+          "en": "How I wish I had taken that chance when it came.",
+          "zh": "我多么希望当初机会来临时我抓住了它。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-041",
+      "pattern": "There is a growing tendency for sb. + to do sth.",
+      "zh": "越来越多的人倾向于……",
+      "usage": [
+        "用于现象描述段开头，客观呈现趋势而不急于下结论",
+        "tendency 后接 for sb. to do，也可改写为 There is a tendency that 从句",
+        "趋势之后必须紧跟数据、实例或原因，否则只是空喊口号"
+      ],
+      "examples": [
+        {
+          "en": "There is a growing tendency for teenagers to learn cooking from short videos.",
+          "zh": "越来越多的青少年倾向于跟着短视频学做饭。"
+        },
+        {
+          "en": "There is a growing tendency for city dwellers to spend weekends in the countryside.",
+          "zh": "越来越多的城市居民倾向于到乡村过周末。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-042",
+      "pattern": "I am writing to express my sincere gratitude for ..., without which ...",
+      "zh": "我写信衷心感谢……，没有它……",
+      "usage": [
+        "用于感谢信开头，明确感谢对象与具体事件",
+        "without which 后常接 would have done，构成对过去的虚拟",
+        "感谢要落到一次具体帮助上，通篇只写 thank you 会显得空泛"
+      ],
+      "examples": [
+        {
+          "en": "I am writing to express my sincere gratitude for your help with my application, without which I would have missed the deadline.",
+          "zh": "我写信衷心感谢您对我申请材料的帮助，没有您的帮助我就会错过截止日期。"
+        },
+        {
+          "en": "I am writing to express my sincere gratitude for the books you sent, without which my report would have been impossible.",
+          "zh": "我写信衷心感谢您寄来的书，没有这些书我的报告根本写不成。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-043",
+      "pattern": "Not until + 时间/从句 + 助动词 + 主语 + 动词 ...",
+      "zh": "直到……才……",
+      "usage": [
+        "用于强调时间或条件，常见于记叙与议论结合的段落",
+        "Not until 位于句首时主句部分倒装，until 从句本身用陈述语序",
+        "与 It was not until ... that 句型区分使用，两者不可混在一句里"
+      ],
+      "examples": [
+        {
+          "en": "Not until I lost my voice did I realize how much I relied on talking in class.",
+          "zh": "直到嗓子哑了，我才意识到自己上课有多依赖讲话。"
+        },
+        {
+          "en": "Not until the final week did the team begin to take the deadline seriously.",
+          "zh": "直到最后一周，团队才开始认真对待这个截止日期。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-044",
+      "pattern": "The moment + 从句, 主句.",
+      "zh": "……的那一刻，……",
+      "usage": [
+        "用于续写中把两个动作瞬间衔接，节奏干脆",
+        "the moment 起连词作用，后接从句，主句用一般过去时",
+        "同类表达还有 the instant、the minute，同一篇中择一使用"
+      ],
+      "examples": [
+        {
+          "en": "The moment the door opened, the dog shot out into the yard.",
+          "zh": "门一开，狗就冲进了院子。"
+        },
+        {
+          "en": "The moment she heard the news, she dropped everything and ran downstairs.",
+          "zh": "听到消息的那一刻，她放下手里的一切跑下楼去。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-045",
+      "pattern": "There is no point in doing ..., since ...",
+      "zh": "既然……，做……也没有意义",
+      "usage": [
+        "用于口语中劝人放弃无效做法，理由紧跟 since 从句",
+        "in 是介词，后接动名词，不能接动词原形",
+        "语气较直接，对长辈或陌生人宜改用 It might not help to ..."
+      ],
+      "examples": [
+        {
+          "en": "There is no point in arguing about it now, since the decision has already been made.",
+          "zh": "既然决定已经做了，现在再争也没有意义。"
+        },
+        {
+          "en": "There is no point in rushing the work, since we still have two days left.",
+          "zh": "既然还有两天时间，赶工也没有意义。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-046",
+      "pattern": "I sincerely apologize for ..., and I would like to make up for it by ...",
+      "zh": "我为……真诚道歉，并愿意通过……弥补",
+      "usage": [
+        "用于道歉信开头直接承认过失，态度明确不推诿",
+        "apologize for 后接名词或动名词，make up for 后说明补救方式",
+        "一次明确道歉加一条具体补救，胜过反复堆砌 sorry"
+      ],
+      "examples": [
+        {
+          "en": "I sincerely apologize for missing the rehearsal, and I would like to make up for it by helping with the stage setup.",
+          "zh": "我为缺席排练真诚道歉，并愿意通过帮忙布置舞台来弥补。"
+        },
+        {
+          "en": "I sincerely apologize for damaging your book, and I would like to make up for it by replacing it this week.",
+          "zh": "我为弄坏你的书真诚道歉，并愿意这周买一本新的赔给你。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-047",
+      "pattern": "Sb. stood rooted to the spot, + doing/形容词短语.",
+      "zh": "某人呆立原地，……",
+      "usage": [
+        "用于续写中写人物因震惊或恐惧而僵住，替代 he was very surprised",
+        "rooted to the spot 为过去分词短语作状语，后接分词表同时状态",
+        "僵住之后要接一个反应动作，情绪才有着落"
+      ],
+      "examples": [
+        {
+          "en": "She stood rooted to the spot, staring at the empty cage.",
+          "zh": "她呆立原地，盯着那只空笼子。"
+        },
+        {
+          "en": "He stood rooted to the spot, unable to believe what he had just heard.",
+          "zh": "他呆立原地，无法相信刚才听到的话。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-048",
+      "pattern": "To be honest, + 主句.",
+      "zh": "说实话，……",
+      "usage": [
+        "用于口语中坦诚表态，常引出与对方预期不同的看法",
+        "可置于句首或句中作插入语，后接完整句子",
+        "一次对话用一次即可，反复使用会削弱分量"
+      ],
+      "examples": [
+        {
+          "en": "To be honest, I didn't enjoy the film as much as I had expected.",
+          "zh": "说实话，这部电影没有我预期的那么好看。"
+        },
+        {
+          "en": "To be honest, I'd rather stay home than go to another party this weekend.",
+          "zh": "说实话，这周末我宁愿待在家，也不想去参加别的聚会。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-049",
+      "pattern": "I would like to suggest that + 主语 + (should) do ...",
+      "zh": "我想建议……",
+      "usage": [
+        "用于建议信主体提出具体做法，语气礼貌不生硬",
+        "suggest 后的从句用 should 加动词原形，should 可省略",
+        "建议要可操作，最好附上理由或预期效果"
+      ],
+      "examples": [
+        {
+          "en": "I would like to suggest that the library extend its opening hours during the exam week.",
+          "zh": "我想建议图书馆在考试周延长开放时间。"
+        },
+        {
+          "en": "I would like to suggest that we set up a corner where students can leave used books for others.",
+          "zh": "我想建议设一个角落，让学生把用过的书留给别人。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-050",
+      "pattern": "No sooner had + 主语 + done ... than + 主句.",
+      "zh": "刚……就……",
+      "usage": [
+        "用于续写中强调动作衔接之快，制造紧张感",
+        "No sooner 置于句首用过去完成时倒装，固定搭配 than",
+        "与 hardly ... when 同义，但连词不能互换"
+      ],
+      "examples": [
+        {
+          "en": "No sooner had the whistle blown than the runners exploded off the line.",
+          "zh": "哨声刚响，选手们就冲出了起跑线。"
+        },
+        {
+          "en": "No sooner had he closed his eyes than the alarm went off.",
+          "zh": "他刚闭上眼，闹钟就响了。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-051",
+      "pattern": "Speaking of ..., + 主句.",
+      "zh": "说到……，……",
+      "usage": [
+        "用于口语中自然切换话题，承接对方刚提到的内容",
+        "of 后接名词或动名词，后一句另起完整句子",
+        "只适合承接已出现的话题，不能凭空起头"
+      ],
+      "examples": [
+        {
+          "en": "Speaking of music, have you heard the band's new album?",
+          "zh": "说到音乐，你听过这支乐队的新专辑吗？"
+        },
+        {
+          "en": "Speaking of the trip, I still owe you for the train tickets.",
+          "zh": "说到这次旅行，我还欠你火车票的钱呢。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-052",
+      "pattern": "In contrast, ..., while ...",
+      "zh": "相比之下，……，而……",
+      "usage": [
+        "用于对比论证，把两种做法或现象并列呈现",
+        "while 连接两个分句表对比时，前后结构应尽量对称",
+        "In contrast 后加逗号，也可用 By contrast 替换"
+      ],
+      "examples": [
+        {
+          "en": "In contrast, students who plan their week in advance waste far less time, while those who leave everything to the last minute often panic.",
+          "zh": "相比之下，提前规划一周的学生浪费的时间少得多，而把一切拖到最后一刻的学生常常手忙脚乱。"
+        },
+        {
+          "en": "In contrast, online courses let learners review difficult parts again and again, while classroom lessons push everyone forward at the same speed.",
+          "zh": "相比之下，网课允许学习者反复回看难点，而课堂教学让所有人以相同速度前进。"
+        }
+      ],
+      "scene": "写作"
+    },
+    {
+      "id": "ENG-SP-053",
+      "pattern": "Any suggestions you could offer would be highly appreciated.",
+      "zh": "您提出的任何建议都将不胜感激",
+      "usage": [
+        "用于建议信或咨询信结尾，礼貌收束并邀请回复",
+        "主语是 suggestions，谓语用 would be，不能写成 will be appreciated by you",
+        "句中定语从句省略了关系代词 that，正式写作中也可补出"
+      ],
+      "examples": [
+        {
+          "en": "Any suggestions you could offer about the venue would be highly appreciated.",
+          "zh": "您对场地提出的任何建议都将不胜感激。"
+        },
+        {
+          "en": "Any advice you could offer on how to attract more volunteers would be greatly appreciated.",
+          "zh": "您就如何吸引更多志愿者提出的任何建议都将不胜感激。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-054",
+      "pattern": "A lump rose in one's throat as + 从句.",
+      "zh": "当……时，某人喉头哽咽",
+      "usage": [
+        "用于续写中写强忍情绪的瞬间，比 he wanted to cry 更克制",
+        "as 从句交代触发情境，常与 swallowed hard、turned away 搭配",
+        "适合离别、致谢、重逢等场景，不宜用于激烈冲突"
+      ],
+      "examples": [
+        {
+          "en": "A lump rose in her throat as she watched the bus carry her son away.",
+          "zh": "看着公交车把儿子带走，她喉头一阵哽咽。"
+        },
+        {
+          "en": "A lump rose in his throat as he read the last line of his father's letter.",
+          "zh": "读到父亲来信的最后一行，他喉头哽住了。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-055",
+      "pattern": "It depends on whether + 从句.",
+      "zh": "这取决于是否……",
+      "usage": [
+        "用于口语中避免绝对回答，把结论交给具体条件",
+        "介词 on 后接 whether 从句，此处不能用 if 替换",
+        "回答后应补充判断条件，让对方知道该怎么决定"
+      ],
+      "examples": [
+        {
+          "en": "It depends on whether the library is open during the holiday.",
+          "zh": "这要看图书馆假期开不开门。"
+        },
+        {
+          "en": "It depends on whether we can get the tickets before Friday.",
+          "zh": "这要看我们能不能在周五前买到票。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-056",
+      "pattern": "I am writing to complain about ..., which has caused me great inconvenience.",
+      "zh": "我写信投诉……，这给我带来很大不便",
+      "usage": [
+        "用于投诉信开头陈述问题与影响，态度克制而清楚",
+        "which 指代前文事件，从句用现在完成时说明影响持续",
+        "提出诉求时给出可接受的解决方案，而不是只表达不满"
+      ],
+      "examples": [
+        {
+          "en": "I am writing to complain about the noise from the construction site, which has caused me great inconvenience.",
+          "zh": "我写信投诉工地传来的噪音，这给我带来很大不便。"
+        },
+        {
+          "en": "I am writing to complain about the damaged goods I received, which has caused me great inconvenience.",
+          "zh": "我写信投诉收到的破损商品，这给我带来很大不便。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-057",
+      "pattern": "In the middle of + 地点 + stood/lay + 名词 ...",
+      "zh": "在……中央，立着/躺着……",
+      "usage": [
+        "用于续写中交代场景焦点，倒装让画面更有镜头感",
+        "地点状语置于句首后全倒装，谓语与后面真正的主语一致",
+        "主语后接定语从句或分词短语补充细节，画面才具体"
+      ],
+      "examples": [
+        {
+          "en": "In the middle of the yard stood an old apple tree, its branches heavy with fruit.",
+          "zh": "院子中央立着一棵老苹果树，枝头挂满了果子。"
+        },
+        {
+          "en": "In the middle of the room lay a wooden box, covered with dust and faded labels.",
+          "zh": "屋子中央放着一只木箱，落满灰尘，贴着褪色的标签。"
+        }
+      ],
+      "scene": "读后续写"
+    },
+    {
+      "id": "ENG-SP-058",
+      "pattern": "However + 形容词/副词 + 主语 + 谓语, + 主句.",
+      "zh": "无论多么……，……",
+      "usage": [
+        "用于口语中让步，先承认困难再给出结论",
+        "however 引导让步状语从句，形容词或副词必须紧跟其后",
+        "主句用一般现在时或情态动词，前后逻辑保持一致"
+      ],
+      "examples": [
+        {
+          "en": "However tired you feel, a short walk will clear your head.",
+          "zh": "无论你多累，出去走一小会儿都能让头脑清醒。"
+        },
+        {
+          "en": "However hard the question looks, it usually has a simple answer.",
+          "zh": "无论这道题看起来多难，答案通常都很简单。"
+        }
+      ],
+      "scene": "口语"
+    },
+    {
+      "id": "ENG-SP-059",
+      "pattern": "Good morning, everyone. It is a great privilege for me to stand here and share ... with you.",
+      "zh": "大家早上好。很荣幸站在这里与大家分享……",
+      "usage": [
+        "用于演讲稿开头致意并点明主题，语气庄重",
+        "share 后接分享内容，with you 置于句末，也可换成 talk about",
+        "开场后应立刻给出一个具体事例，避免长时间客套"
+      ],
+      "examples": [
+        {
+          "en": "Good morning, everyone. It is a great privilege for me to stand here and share what I have learned from three years of volunteering.",
+          "zh": "大家早上好。很荣幸站在这里，与大家分享我三年志愿服务中学到的东西。"
+        },
+        {
+          "en": "Good morning, everyone. It is a great privilege for me to stand here and share my thoughts on reading with you.",
+          "zh": "大家早上好。很荣幸站在这里，与大家分享我对阅读的看法。"
+        }
+      ],
+      "scene": "应用文"
+    },
+    {
+      "id": "ENG-SP-060",
+      "pattern": "What do you say to + doing ...?",
+      "zh": "你觉得……怎么样？",
+      "usage": [
+        "用于口语中提出建议并征求对方意见，比 Let's 更民主",
+        "to 是介词，后接动名词，不能接动词原形",
+        "与具体时间地点搭配，提议才显得可执行"
+      ],
+      "examples": [
+        {
+          "en": "What do you say to meeting at the school gate at seven?",
+          "zh": "我们七点在校门口见，你觉得怎么样？"
+        },
+        {
+          "en": "What do you say to taking a short break before we continue?",
+          "zh": "我们先休息一会儿再继续，你觉得怎么样？"
+        }
+      ],
+      "scene": "口语"
+    }
+  ]
+}
