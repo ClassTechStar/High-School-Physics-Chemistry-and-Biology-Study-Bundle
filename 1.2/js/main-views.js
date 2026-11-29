@@ -1563,37 +1563,277 @@
                 { title: "同分异构书写顺序", formula: "\u78b3\u94fe\u2192\u4f4d\u7f6e\u2192\u5b98\u80fd\u56e2\u2192\u624b\u6027", note: "先碳链异构，再位置异构，再官能团异构" },
                 { title: "加聚反应通式", formula: "nCH\u2082=CHX \u2192 [-CH\u2082-CHX-]n", note: "双键变单键，两端连起来" }
             ]}
+        ],
+        // v1.10 生物二级结论：分类与 data/biology/knowledge.json 的章节主题对齐
+        // （cell→细胞代谢/跨膜运输、genetics→遗传规律/分子遗传、physiology+homeostasis→调节与稳态、
+        //  ecology+evolution→种群群落生态与进化），每条含适用场景/常见考法/易错提示/典型例题。
+        biology: [
+            { category: "细胞的结构与功能", links: ["细胞的基本结构", "原核细胞与真核细胞"], items: [
+                { title: "原核真核判定捷径", formula: "无核膜（无成形细胞核）= 原核；有细胞壁 ≠ 是植物细胞",
+                  note: "细菌壁成分为肽聚糖，植物壁为纤维素+果胶，真菌壁成分不同",
+                  scene: "给出细胞结构图或生物名单，判断生物类群",
+                  exam: "乳酸菌、酵母菌、蓝藻、衣藻等常见生物的类别归属辨析",
+                  pitfall: "蓝藻（蓝细菌）无叶绿体但含叶绿素和藻蓝素，能光合作用；硝化细菌无光合色素，靠化能合成作用",
+                  example: "「没有线粒体的细胞只能厌氧呼吸」是错的——好氧型细菌无线粒体仍可进行有氧呼吸（在细胞膜上进行）" },
+                { title: "细胞器分工速记", formula: "产 ATP 的细胞器：线粒体+叶绿体；产 [H] 的场所：细胞质基质+线粒体+叶绿体（类囊体）",
+                  note: "叶绿体产生的 ATP 只用于暗反应，不供给其他生命活动",
+                  scene: "分泌蛋白合成运输、细胞器协调配合类题目",
+                  exam: "同位素示踪分泌蛋白路径；具膜细胞器归类",
+                  pitfall: "核糖体、中心体无膜；分泌蛋白加工运输中膜面积变化：内质网减小、细胞膜增大、高尔基体基本不变（先增后减）",
+                  example: "抗体合成到分泌经过 核糖体→内质网→囊泡→高尔基体→囊泡→细胞膜，跨 0 层膜（均为囊泡运输）" },
+                { title: "气体与物质穿膜层数", formula: "叶绿体产生 O₂ 被同一细胞线粒体利用：跨 4 层膜（8 层磷脂分子）",
+                  note: "单层膜=1 层膜=2 层磷脂分子；线粒体、叶绿体均为双层膜",
+                  scene: "光合作用与呼吸作用气体交换、肺泡处 O₂ 进入红细胞的层数计算",
+                  exam: "外界 CO₂ 进入叶肉细胞被固定所穿膜层数",
+                  pitfall: "进入红细胞「利用」不穿膜（血红蛋白在细胞内，O₂ 自由扩散进细胞要算 1 层膜）；穿过血管壁细胞需加 2 层膜",
+                  example: "肺泡中的 O₂ 进入红细胞与血红蛋白结合：肺泡壁一层细胞 2 层膜 + 毛细血管壁一层细胞 2 层膜 + 进红细胞 1 层膜，共 5 层膜" }
+            ]},
+            { category: "细胞代谢", links: ["细胞代谢", "物质跨膜运输方式"], items: [
+                { title: "条件骤变时 C₃/C₅ 走向", formula: "停 CO₂ → C₃↓ C₅↑；停光照 → C₃↑ C₅↓",
+                  note: "抓两条路径：CO₂ 固定消耗 C₅ 生成 C₃，C₃ 还原再生 C₅——哪条被切断就看另一端",
+                  scene: "突然改变光照或 CO₂ 浓度后叶绿体内物质含量的瞬时变化判断",
+                  exam: "给曲线或情境，判断 C₃、C₅、[H]（NADPH）、ATP 含量的升降顺序",
+                  pitfall: "停光时先 [H] 和 ATP 下降、后 C₃ 上升，别把因果顺序写反；夏季「午休」本质是 CO₂ 不足，不是光照不足",
+                  example: "正常光照的植物突然停止 CO₂ 供应，短时间内 C₅ 上升——固定受阻而 C₃ 还原仍在再生 C₅" },
+                { title: "夏季「午休」现象", formula: "正午高温 → 气孔关闭 → CO₂ 吸收↓ → 暗反应减弱 → 光合速率凹陷",
+                  note: "曲线 12~14 时的凹陷是净光合下降，叶绿素并未被破坏",
+                  scene: "密闭温室或大田植物一天中光合曲线分析",
+                  exam: "解释正午光合下降原因并给出缓解措施（合理浇水、适当遮阴）",
+                  pitfall: "并非所有正午下降都是「午休」：若伴随温度过高导致酶活性下降或光抑制，主因表述不同",
+                  example: "夏季晴天曲线呈双峰，午间低谷的直接原因是气孔部分关闭导致胞间 CO₂ 浓度下降" },
+                { title: "净光合与总光合", formula: "总(真)光合 = 净光合(实测) + 呼吸",
+                  note: "光下测得的 CO₂ 吸收/O₂ 释放/有机物积累都是净值；遮光测定得呼吸速率",
+                  scene: "光黑瓶、密闭小室 CO₂ 传感器等数据换算",
+                  exam: "由光照与黑暗条件下的气体数据计算真正光合速率与一昼夜有机物积累量",
+                  pitfall: "「植株吸收 CO₂」是净值，「叶肉细胞固定 CO₂」常指总值；夜间只进行呼吸，不为光合提供 [H]",
+                  example: "光下每小时吸收 CO₂ 6 mg、黑暗每小时释放 4 mg，则总光合固定 CO₂ 为 10 mg/h" },
+                { title: "呼吸底物与气体交换", formula: "葡萄糖有氧呼吸：吸 O₂ = 放 CO₂；脂肪作底物：吸 O₂ > 放 CO₂",
+                  note: "脂肪 H 比例高、O 比例低，氧化分解耗氧更多",
+                  scene: "萌发种子（花生 vs 小麦）密闭装置液滴移动分析",
+                  exam: "根据 O₂ 吸收量与 CO₂ 释放量的比值判断呼吸类型与底物",
+                  pitfall: "产乳酸的无氧呼吸不释放 CO₂（乳酸菌、骨骼肌、马铃薯块茎、玉米胚）；CO₂ 释放 > O₂ 吸收说明同时存在酒精发酵",
+                  example: "萌发花生种子装置中液滴左移，表明耗氧量大于 CO₂ 释放量——底物含脂肪" },
+                { title: "酶实验检测试剂选择", formula: "温度系列：用碘液，不用斐林（需水浴升温）；pH 系列：用斐林，慎用碘液（碘与碱反应）",
+                  note: "检测试剂本身不得改变或干扰自变量",
+                  scene: "探究温度/pH 对酶活性的影响、酶专一性实验的方案评价",
+                  exam: "判断检测试剂选择是否合理并说明理由",
+                  pitfall: "斐林试剂需 50~65 ℃ 水浴，会破坏低温组设定温度；碘在碱性溶液中发生歧化影响显色",
+                  example: "探究温度对淀粉酶活性的影响，各温度组加碘液比较蓝色深浅，而不加斐林试剂" },
+                { title: "ATP 速记", formula: "ATP → ADP + Pi + 能量（末端磷酸基团易脱离）",
+                  note: "ATP 与 ADP 相互转化迅速，细胞内含量少、转化快，是直接能源而非储能物质",
+                  scene: "各项生命活动能量供应、发光发电等实例",
+                  exam: "ATP 的组成、合成能量来源（光反应/呼吸）与利用实例判断",
+                  pitfall: "ATP 中的 A 是腺苷（腺嘌呤+核糖），与 DNA 中 A（腺嘌呤）不同；ATP 脱去两个磷酸基团后是 RNA 的基本单位之一",
+                  example: "1 分子 ATP 含 1 个腺苷、3 个磷酸基团，水解时通常远离腺苷的那个特殊化学键断裂" }
+            ]},
+            { category: "细胞分裂与遗传规律", links: ["细胞分裂", "孟德尔遗传定律", "伴性遗传"], items: [
+                { title: "分裂图像判定三步法", formula: "一看同源（有无）→ 二看行为（联会/分离=减Ⅰ）→ 三看细胞质是否均等分裂",
+                  note: "有同源且出现联会、四分体排板、同源分离→减Ⅰ；有同源且着丝粒分裂→有丝后期；无同源→减Ⅱ",
+                  scene: "精子/卵细胞形成过程图像与曲线综合识别",
+                  exam: "判断分裂时期、细胞名称、同源染色体对数与染色体组数",
+                  pitfall: "减Ⅱ后期染色体数暂时加倍与体细胞相等，但仍无同源染色体；含同源染色体不一定处于有丝分裂（减Ⅰ全程都有）",
+                  example: "图像中着丝粒分裂、姐妹染色单体移向两极且每一极均无同源染色体→减数第二次分裂后期" },
+                { title: "DNA 与染色体数目加倍时点", formula: "DNA 加倍在间期（复制）；染色体加倍在有丝后期/减Ⅱ后期（着丝粒分裂）",
+                  note: "口诀「DNA 先加，染色体后加」",
+                  scene: "有丝/减数分裂过程中 DNA、染色体数目曲线",
+                  exam: "曲线分段与时期对应，求某段染色体:染色单体:DNA 之比",
+                  pitfall: "染色体数目加倍的原因是着丝粒分裂，不是复制；四分体时期 染色体:染色单体:DNA = 1:2:2",
+                  example: "四分体时期每对同源染色体含 2 条染色体、4 条染色单体、4 个 DNA 分子" },
+                { title: "连续自交基因型频率", formula: "Aa 自交 n 代：Aa=(1/2)ⁿ，AA=aa=[1−(1/2)ⁿ]/2",
+                  note: "每代杂合子减半；若逐代淘汰隐性个体则 Aa=2/(n+2)",
+                  scene: "育种中连续自交提高纯合度的计算",
+                  exam: "求某代特定基因型比例或纯合子比例",
+                  pitfall: "「自交」与「自由交配」结果不同：自由交配用基因频率法，自交用逐代拆分法",
+                  example: "Aa 连续自交 2 代且不做选择，F₂ 中 Aa 占 1/4、纯合子共占 3/4" },
+                { title: "多对遗传逐对拆分", formula: "AaBb×AaBb → 表型比 (3:1)×(3:1)=9:3:3:1；基因型 3×3 种",
+                  note: "前提：两对基因分别位于两对同源染色体上；「和为 16」是双杂合自交的特征",
+                  scene: "自由组合比例及其变形（9:7、9:3:4、12:3:1、15:1 等）分析",
+                  exam: "由变形比例反推基因互作类型，或计算特定表型概率",
+                  pitfall: "比例变形仍遵循自由组合；若后代比例明显偏离且不为 16 的约分形式，考虑致死或连锁",
+                  example: "AaBb 自交后代 9:6:1，是双显、单显、双隐三类表型的互作结果，仍符合自由组合定律" },
+                { title: "系谱判定口诀", formula: "无中生有为隐性，隐性看女病，女病父正非伴性；有中生无为显性，显性看男病，男病母正非伴性",
+                  note: "「非伴性」即常染色体遗传",
+                  scene: "人类遗传病系谱图遗传方式判断",
+                  exam: "判断显隐性与基因位置，再计算再生育风险",
+                  pitfall: "家系个体少时结论应写「最可能」；若父传子、子传孙全为患者，先考虑伴 Y",
+                  example: "双亲正常却生出患病女儿→必为常染色体隐性（若为伴 X 隐性，患病女儿的父亲必患病）" }
+            ]},
+            { category: "分子遗传与变异", links: ["DNA与基因", "生物变异", "基因工程与应用"], items: [
+                { title: "半保留复制计算", formula: "复制 n 代：DNA 共 2ⁿ 个；含原始母链的分子恒为 2 个",
+                  note: "¹⁵N→¹⁴N 转移后离心：第一代全为中带，第二代中带:轻带=1:1",
+                  scene: "同位素标记与密度梯度离心实验分析",
+                  exam: "求含标记的 DNA 比例、某代累计需要的游离脱氧核苷酸数",
+                  pitfall: "「含 ¹⁵N 的 DNA」永远只有 2 个，「只含 ¹⁴N」的比例为 1−2/2ⁿ；第 n 代「该次复制」需原料 a·2ⁿ⁻¹",
+                  example: "¹⁵N 标记的 DNA 在 ¹⁴N 中复制 3 次，子代中含 ¹⁵N 的分子占 2/8，全部分子都含 ¹⁴N" },
+                { title: "碱基互补配对计算", formula: "双链中 A=T、G=C，A+G=T+C=50%；(A+T)/(G+C) 单双链等值",
+                  note: "互补链间 A₁=T₂、G₁=C₂，比例「交叉对应」",
+                  scene: "DNA 分子及转录产物中碱基比例推算",
+                  exam: "已知一条链某碱基占比，求互补链或整个分子的占比",
+                  pitfall: "单链内部 A=T 不一定成立；以 DNA 一条链为模板转录的 RNA 中，A 对应模板链的 T、U 对应模板链的 A",
+                  example: "一条链 A:T:G:C=1:2:3:4，则互补链 T:A:C:G=1:2:3:4，整个分子 A:T:G:C=3:3:7:7" },
+                { title: "三类可遗传变异辨析", formula: "基因突变产生新基因；基因重组产生新基因型；染色体变异改变数目或排列",
+                  note: "光学显微镜下可见的只有染色体变异（及分裂图像）",
+                  scene: "由细胞图像、电泳带型或基因序列变化判断变异类型",
+                  exam: "区分交叉互换（基因重组）与易位（染色体结构变异）",
+                  pitfall: "交叉互换发生在同源染色体的非姐妹染色单体之间；易位发生在非同源染色体之间；基因突变光镜下看不到",
+                  example: "四分体时期非姐妹染色单体片段交换属于基因重组；非同源染色体间片段移接属于易位" },
+                { title: "秋水仙素与多倍体育种", formula: "秋水仙素抑制纺锤体形成 → 染色体不移向两极 → 细胞内染色体数目加倍",
+                  note: "只处理正在旺盛分裂的种子或幼苗，处理成熟植株无效",
+                  scene: "多倍体（八倍体小黑麦、无子西瓜）培育流程分析",
+                  exam: "写出无子西瓜「年年制种」过程并解释育性原因",
+                  pitfall: "三倍体每组有三条同源染色体但联会紊乱故不育；「无子」指种子，西瓜瓤由母本子房壁发育而来",
+                  example: "四倍体(♀)×二倍体所结西瓜：胚为 3n、胚乳为 5n、种皮与果皮为母本 4n" },
+                { title: "中心法则与病毒信息流", formula: "DNA→(转录)RNA→(翻译)蛋白质；部分病毒有 RNA 复制与逆转录",
+                  note: "逆转录酶、RNA 复制酶由病毒基因编码，原料能量酶场由宿主提供",
+                  scene: "HIV、流感病毒、烟草花叶病毒等遗传信息流动分析",
+                  exam: "按病毒类型补全信息流箭头，判断抑制剂作用环节",
+                  pitfall: "HIV 是逆转录病毒（RNA→DNA 后整合进宿主基因组）；RNA 复制病毒可 RNA→RNA 再翻译",
+                  example: "抗 HIV 药物 AZT 抑制逆转录过程，使病毒 RNA 无法生成 DNA 整合到 T 细胞基因组中" }
+            ]},
+            { category: "生命活动调节与稳态", links: ["动物生命活动调节", "植物生命活动调节", "神经调节机制", "体液调节与激素", "免疫调节", "植物激素调节", "内环境与稳态", "血糖与水盐平衡调节"], items: [
+                { title: "膜电位离子机制", formula: "静息：K⁺ 外流（协助扩散）外正内负；动作：Na⁺ 内流（协助扩散）外负内正",
+                  note: "去极化与复极化都顺浓度梯度、经通道蛋白，不直接耗 ATP；浓度梯度靠钠钾泵耗 ATP 维持",
+                  scene: "神经纤维电位曲线、微电极测量实验",
+                  exam: "由曲线判断电位状态与离子流向；改变膜外 Na⁺ 浓度预测峰值变化",
+                  pitfall: "膜外 Na⁺ 高于膜内、膜内 K⁺ 高于膜外是前提分布；动作电位峰值取决于膜外 Na⁺ 浓度，与刺激强度无关（全或无）",
+                  example: "降低膜外 Na⁺ 浓度后，受刺激时 Na⁺ 内流驱动力减小，动作电位峰值下降" },
+                { title: "突触传递单向性", formula: "递质只能由突触前膜释放，作用于突触后膜受体：电→化学→电",
+                  note: "单向传递的原因在突触，不在神经纤维",
+                  scene: "两个相连神经元的刺激点位分析与电流计偏转判断",
+                  exam: "判断刺激某点后哪些位置能测到电位变化；麻醉剂/药物作用位点分析",
+                  pitfall: "递质有兴奋性与抑制性两类；发挥作用后即被降解或回收，否则会引起持续兴奋或抑制",
+                  example: "刺激突触后神经元，突触前神经元测不到电位变化——因为递质不能逆向释放" },
+                { title: "甲状腺激素分级与反馈", formula: "下丘脑(TRH)→垂体(TSH)→甲状腺(TH)；TH 过高反向下抑制前两者",
+                  note: "分级放大、负反馈稳态；碘是 TH 的原料而非信号分子",
+                  scene: "内分泌轴激素水平数据与病变部位推断",
+                  exam: "给三项激素水平变化组合，判断病变在甲状腺、垂体还是下丘脑",
+                  pitfall: "缺碘时 TH 低、负反馈减弱、TSH 偏高，甲状腺代偿性增生（大脖子病）而不是萎缩",
+                  example: "患者 TH 偏低而 TSH 显著升高，最可能病变在甲状腺本身（如碘缺乏或甲状腺发育不良）" },
+                { title: "血糖调节激素网络", formula: "唯一降糖激素：胰岛素（促摄取利用储存、抑两来源）；升糖：胰高血糖素为主、肾上腺素协同",
+                  note: "正常空腹血糖约 3.9~6.1 mmol/L；血糖超过肾糖阈出现尿糖",
+                  scene: "餐后、空腹、运动状态下血糖与激素变化分析",
+                  exam: "曲线中激素分泌的升降判断；I 型与 II 型糖尿病机理区分",
+                  pitfall: "II 型糖尿病胰岛素水平可正常甚至偏高，病因是靶细胞受体敏感性下降；胰高血糖素与胰岛素是拮抗关系",
+                  example: "II 型患者注射胰岛素效果不佳，应从受体功能与信号转导角度解释" },
+                { title: "抗利尿激素要点链", formula: "细胞外液渗透压↑ → 下丘脑渗透压感受器 → ADH 释放↑ → 肾小管集合管重吸水↑ → 尿量↓",
+                  note: "ADH 由下丘脑合成、垂体释放；渴觉中枢在大脑皮层",
+                  scene: "饮水不足、食物过咸、快速大量饮水后的尿量曲线",
+                  exam: "补全水盐平衡调节图解并标注感受器/中枢/效应部位",
+                  pitfall: "「合成部位」与「释放部位」别混淆；ADH 作用后被灭活，故机体需不断产生",
+                  example: "一次快速饮水 1 L 后短时间内尿量大增，原因是渗透压下降使 ADH 释放减少" },
+                { title: "生长素两重性与顶端优势", formula: "低浓度促进、高浓度抑制；敏感度：根＞芽＞茎",
+                  note: "顶端优势：顶芽产生的生长素经极性运输积累于侧芽，高浓度抑制侧芽发育",
+                  scene: "根的向地性、茎背地性、除草剂（高浓度 2,4-D）应用分析",
+                  exam: "给浓度-效应曲线判断最适浓度区间与生产应用",
+                  pitfall: "根的向地性体现两重性；茎的背地性与向光性两侧都是促进（程度不同），不属于两重性",
+                  example: "水平放置的幼苗根向下弯曲：近地侧生长素浓度高抑制生长，远地侧浓度低促进生长" },
+                { title: "五类植物激素功能对号", formula: "生长素促伸长；赤霉素促茎伸长、打破休眠；细胞分裂素促分裂；脱落酸关气孔、维持休眠；乙烯促果实成熟",
+                  note: "乙烯是气体激素，可作用于植株各部位；多种激素共同平衡调节",
+                  scene: "种子萌发、果实储运、抗旱气孔关闭等实例配对",
+                  exam: "由实验处理结果推断涉及的激素及其相互作用",
+                  pitfall: "「催熟」用乙烯（或乙烯利）；脱落酸与赤霉素在种子萌发上为拮抗",
+                  example: "将熟芒果与生柿子混放可加速柿子变软，利用的是熟果释放的乙烯" }
+            ]},
+            { category: "种群、群落与生态系统", links: ["种群与群落", "生态系统", "生态系统的结构", "生态系统物质循环与能量流动", "生态系统的稳定性"], items: [
+                { title: "种群密度调查方法", formula: "样方法（植物、活动弱动物、虫卵）：随机取样、多次取均值；标志重捕法：N = M×n/m",
+                  note: "标志重捕前提：标志不影响存活与被重捕、标志不脱落",
+                  scene: "跳蝻、蚜虫卵、鼠类、蒲公英等密度调查方案选择",
+                  exam: "按公式估算种群数量并做误差方向分析",
+                  pitfall: "标志脱落或重捕变难 → m 偏小 → 估算值偏高；黑光灯诱捕调查的是趋光性昆虫，不能直接换算总密度",
+                  example: "首次捕获 100 只鼠标记放回，重捕 80 只中有标记 20 只，估算种群约 100×80/20=400 只" },
+                { title: "J 型与 S 型曲线应用", formula: "J 型：λ 恒定、增长速率持续增大；S 型：增长速率先增后减，K/2 时最大",
+                  note: "J 型条件：食物空间充裕、气候适宜、无天敌（外来入侵初期近似）",
+                  scene: "渔业捕捞强度设计、害虫防治时机选择",
+                  exam: "由曲线读 K 值与最大增长速率点，解释防治与捕捞策略依据",
+                  pitfall: "K 值随环境改变而改变；捕捞后剩余量维持在 K/2（可持续高产），防治要在 K/2 之前尽早进行",
+                  example: "为持续获得最大渔获量，应使捕捞后种群数量保持在 K/2 左右" },
+                { title: "群落结构辨析", formula: "垂直结构：分层（植物因光照，动物因食物与栖息空间）；水平结构：镶嵌分布",
+                  note: "分层与镶嵌都提高环境资源利用率",
+                  scene: "森林分层现象、农作物间作套种、湖泊群落的解释",
+                  exam: "区分垂直结构与水平结构实例；种间关系曲线（捕食/竞争/寄生/互利共生）识别",
+                  pitfall: "同种生物（如一片竹林高低不齐）的高矮不属于群落垂直结构——群落结构指不同物种之间",
+                  example: "玉米和大豆间作利用两者株高与需光差异，提高光能利用率" },
+                { title: "摄入量与同化量", formula: "同化量 = 摄入量 − 粪便量；同化量 = 呼吸散失 + 用于生长、发育、繁殖",
+                  note: "粪便中的能量属于上一营养级固定的能量",
+                  scene: "食物链能量流动图解与定量分析",
+                  exam: "求相邻营养级之间的能量传递效率（同化量之比 10%~20%）",
+                  pitfall: "传递效率按同化量计算而非摄入量；消费者粪便能量仍归入上一营养级流向分解者的部分",
+                  example: "狼摄入兔肉，其中未被同化的粪便能量仍属于兔同化量的一部分" },
+                { title: "能量流动极值计算", formula: "知高营养级求低：最少消耗走最短链按 20%、最多消耗走最长链按 10%",
+                  note: "「至少/至多」题先定链条长短，再定效率高低",
+                  scene: "食物网中草→鹰类增重的粮食消耗计算",
+                  exam: "给定最高营养级增重求生产者消耗极值，或反向求供养量极值",
+                  pitfall: "方向别弄反：知低（生产者）求高（顶级消费者）时，最多供养=最短链×20%、最少=最长链×10%",
+                  example: "鹰增重 1 kg（草→兔→鹰），至少消耗草 1÷20%÷20%=25 kg" },
+                { title: "碳循环与温室效应", formula: "碳进群落：光合作用+化能合成作用；碳回无机环境：呼吸、分解、化石燃料燃烧",
+                  note: "群落与无机环境之间以 CO₂ 形式循环，食物链内以含碳有机物形式传递",
+                  scene: "碳循环图解中箭头与生理过程对应、低碳措施分析",
+                  exam: "识别图解中的生产者/消费者/分解者与化石燃料库，说明 CO₂ 增加主因",
+                  pitfall: "「固定 CO₂」不只靠光合作用（硝化细菌等为化能合成作用）；物质可循环而能量单向、不能循环",
+                  example: "温室效应加剧的主因是化石燃料大量燃烧与森林减少，使碳排放超过生物圈的吸收能力" }
+            ]},
+            { category: "生物进化与生物多样性", links: ["现代生物进化理论", "物种形成与隔离", "生物多样性"], items: [
+                { title: "进化与物种形成的标志", formula: "种群基因频率改变 = 生物进化；出现生殖隔离 = 新物种形成",
+                  note: "突变和基因重组提供原材料，自然选择决定方向，隔离使物种形成",
+                  scene: "抗生素耐药性、工业黑化、地雀喙形分析",
+                  exam: "用现代生物进化理论解释耐药性产生，辨析变异与选择的先后",
+                  pitfall: "变异在前、选择在后——抗生素只起选择作用，不能诱导细菌产生耐药变异；进化了不一定形成新物种",
+                  example: "长期使用抗生素药效下降，是敏感个体被淘汰、耐药个体比例上升，种群基因频率发生了改变" },
+                { title: "协同进化与多样性价值", formula: "协同进化：生物与生物、生物与无机环境之间相互选择、共同进化",
+                  note: "生物多样性三个层次：基因（遗传）多样性、物种多样性、生态系统多样性",
+                  scene: "传粉昆虫与花器形态的匹配、生物多样性保护实例",
+                  exam: "判断实例属于哪个多样性层次、区分直接/间接/潜在价值",
+                  pitfall: "生态功能（调节气候、涵养水源）属间接价值；尚不清楚的用途属潜在价值",
+                  example: "湿地蓄洪防旱、净化水质体现生物多样性的间接价值" }
+            ]}
         ]
     };
 
-    function renderSecondaryConclusions() {
+    var SC_TABS = ['physics', 'chemistry', 'biology'];
+    var SC_TAB_LABELS = { physics: '\u26a1 \u7269\u7406\u4e8c\u7ea7\u7ed3\u8bba', chemistry: '\u2697\ufe0f \u5316\u5b66\u4e8c\u7ea7\u7ed3\u8bba', biology: '\ud83e\uddec \u751f\u7269\u4e8c\u7ea7\u7ed3\u8bba' };
+    var SC_TAB_COLORS = { physics: 'var(--physics)', chemistry: 'var(--chemistry)', biology: 'var(--biology)' };
+
+    // initialTab：由入口按钮 data-sc-tab 透传（见 main-nav.js 的 navigateToolPage）
+    function renderSecondaryConclusions(initialTab) {
         var app = document.getElementById('secondary-conclusions-app');
         if (!app) return;
-        var currentTab = 'physics';
+        var currentTab = SC_TABS.indexOf(initialTab) >= 0 ? initialTab : 'physics';
         function render() {
-            var data = secondaryConclusions[currentTab];
+            var data = secondaryConclusions[currentTab] || [];
             var html = '<div class="knowledge-section">';
             html += '<div data-style="display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;">';
-            html += '<button class="btn ' + (currentTab==='physics'?'btn-primary':'btn-secondary') + '" id="sc-tab-physics">\u26a1 \u7269\u7406\u4e8c\u7ea7\u7ed3\u8bba</button>';
-            html += '<button class="btn ' + (currentTab==='chemistry'?'btn-primary':'btn-secondary') + '" id="sc-tab-chemistry">\u2697\ufe0f \u5316\u5b66\u4e8c\u7ea7\u7ed3\u8bba</button>';
+            for (var ti = 0; ti < SC_TABS.length; ti++) {
+                var t = SC_TABS[ti];
+                html += '<button class="btn ' + (currentTab === t ? 'btn-primary' : 'btn-secondary') + '" id="sc-tab-' + t + '">' + SC_TAB_LABELS[t] + '</button>';
+            }
             html += '</div>';
             html += '<div data-style="background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:12px 16px;margin-bottom:16px;font-size:0.9rem;color:#92400e;">\u26a0\ufe0f <b>\u9002\u7528\u6761\u4ef6\u63d0\u9192</b>\uff1a\u4e8c\u7ea7\u7ed3\u8bba\u4ec5\u5728\u7279\u5b9a\u6761\u4ef6\u4e0b\u6210\u7acb\uff0c\u4f7f\u7528\u65f6\u8bf7\u6ce8\u610f\u5176\u9002\u7528\u8303\u56f4\uff0c\u5207\u52ff\u751f\u642c\u786c\u5957\uff01</div>';
             data.forEach(function(cat) {
                 html += '<div class="knowledge-card">';
-                html += '<h4 data-style="color:' + (currentTab==='physics'?'var(--physics)':'var(--chemistry)') + ';">' + cat.category + ' <span data-style="font-size:0.8rem;color:#94a3b8;">(' + cat.items.length + '\u6761)</span></h4>';
+                html += '<h4 data-style="color:' + SC_TAB_COLORS[currentTab] + ';">' + cat.category + ' <span data-style="font-size:0.8rem;color:#94a3b8;">(' + cat.items.length + '\u6761)</span></h4>';
                 cat.items.forEach(function(item) {
                     html += '<div class="key-point" data-style="margin-bottom:8px;">';
                     html += '<strong>' + item.title + '</strong>';
                     html += '<div data-style="font-family:var(--font-mono);font-size:1.1rem;font-weight:700;color:var(--primary-dark);background:linear-gradient(135deg,#eff6ff,#f0fdf4);padding:8px 14px;border-radius:6px;margin:6px 0;border:1px solid #c7d2fe;">' + item.formula + '</div>';
                     if (item.note) html += '<div data-style="font-size:0.85rem;color:#64748b;font-style:italic;">\ud83d\udca1 ' + item.note + '</div>';
+                    if (item.scene) html += '<div data-style="font-size:0.85rem;color:#334155;margin-top:4px;">\ud83c\udfaf \u9002\u7528\u573a\u666f\uff1a' + item.scene + '</div>';
+                    if (item.exam) html += '<div data-style="font-size:0.85rem;color:#334155;margin-top:2px;">\ud83d\udcdd \u5e38\u89c1\u8003\u6cd5\uff1a' + item.exam + '</div>';
+                    if (item.pitfall) html += '<div data-style="font-size:0.85rem;color:#92400e;margin-top:2px;">\u26a0\ufe0f \u6613\u9519\u63d0\u793a\uff1a' + item.pitfall + '</div>';
+                    if (item.example) html += '<div data-style="font-size:0.85rem;color:#1e40af;margin-top:2px;">\ud83d\udcda \u5178\u578b\u4f8b\u9898\uff1a' + item.example + '</div>';
                     html += '</div>';
                 });
+                // 关联知识点映射：与 data/biology/knowledge.json 主题名一致，供检索与讲解页对照
+                if (cat.links && cat.links.length) {
+                    html += '<div data-style="font-size:0.8rem;color:#94a3b8;margin-top:6px;">\ud83d\udd17 \u5173\u8054\u77e5\u8bc6\u70b9\uff1a' + cat.links.join('\u3001') + '</div>';
+                }
                 html += '</div>';
             });
             html += '</div>';
             app.innerHTML = html;
-            document.getElementById('sc-tab-physics').onclick = function() { currentTab='physics'; render(); };
-            document.getElementById('sc-tab-chemistry').onclick = function() { currentTab='chemistry'; render(); };
+            SC_TABS.forEach(function(t) {
+                var tabBtn = document.getElementById('sc-tab-' + t);
+                if (tabBtn) tabBtn.onclick = function() { currentTab = t; render(); };
+            });
         }
         render();
     }

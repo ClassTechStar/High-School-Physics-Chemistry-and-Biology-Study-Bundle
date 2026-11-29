@@ -164,7 +164,7 @@
 <button class="tool-card" data-tool="exam-dashboard"><div class="tool-icon" aria-hidden="true">备</div><h4>备考数据中心</h4><p>分数线、知识图谱、个性化推荐、进度追踪</p><span class="tool-tag exam">备考</span></button>
 <button class="tool-card" data-tool="platform-overview"><div class="tool-icon" aria-hidden="true">平</div><h4>平台结构总览</h4><p>三层结构、各模块权重、题库构成</p><span class="tool-tag platform">平台</span></button>
 <button class="tool-card" data-tool="chinese-knowledge"><div class="tool-icon" aria-hidden="true">语</div><h4>语文知识点合集</h4><p>现代文、文言文、诗词、作文全解</p><span class="tool-tag chinese">语文</span></button>
-<button class="tool-card" data-tool="secondary-conclusions"><div class="tool-icon" aria-hidden="true">物</div><h4>物化二级结论</h4><p>物理快捷公式、化学核心结论速查</p><span class="tool-tag physics">必备</span></button>
+<button class="tool-card" data-tool="secondary-conclusions"><div class="tool-icon" aria-hidden="true">结</div><h4>物化生二级结论</h4><p>物化生快捷公式、核心结论与考法易错速查</p><span class="tool-tag physics">必备</span></button>
 <button class="tool-card" data-tool="valence-atlas"><div class="tool-icon" aria-hidden="true">元</div><h4>元素价态图谱</h4><p>Na、Fe、S、N 价态二维图、反应网络</p><span class="tool-tag chemistry">化学</span></button>
 <button class="tool-card" data-tool="english-grammar-quiz"><div class="tool-icon" aria-hidden="true">英</div><h4>英语语法闯关</h4><p>30道语法题、三级难度、即时解析</p><span class="tool-tag english">英语</span></button>
 <button class="tool-card" data-tool="english-reading-trainer"><div class="tool-icon" aria-hidden="true">阅</div><h4>阅读理解训练</h4><p>8篇文章、32题、计时练习</p><span class="tool-tag english">英语</span></button>
@@ -307,7 +307,7 @@
 <button class="tool-access-btn" data-tool="timed-quiz">计时刷题</button>
 <button class="tool-access-btn" data-tool="daily-learning">每日一题</button>
 <button class="tool-access-btn" data-tool="interdisciplinary">学科交叉</button>
-<button class="tool-access-btn" data-tool="secondary-conclusions">物理二级结论速查</button>
+<button class="tool-access-btn" data-tool="secondary-conclusions" data-sc-tab="physics">物理二级结论速查</button>
 </div>
 </div>
 </section>
@@ -334,7 +334,7 @@
 <button class="tool-access-btn" data-tool="chemistry-notebook">方程式抄本</button>
 <button class="tool-access-btn" data-tool="chemistry-process-analyzer">流程分析器</button>
 <button class="tool-access-btn" data-tool="valence-atlas">元素价态图谱</button>
-<button class="tool-access-btn" data-tool="secondary-conclusions">化学二级结论速查</button>
+<button class="tool-access-btn" data-tool="secondary-conclusions" data-sc-tab="chemistry">化学二级结论速查</button>
 </div>
 </div>
 </section>
@@ -364,6 +364,7 @@
                     <button class="tool-access-btn" data-tool="biology-metabolism">糖类·脂质·ATP</button>
                     <button class="tool-access-btn" data-tool="biology-evolution">进化理论</button>
                     <button class="tool-access-btn" data-tool="biology-biotech">微生物·发酵·细胞工程</button>
+                    <button class="tool-access-btn" data-tool="secondary-conclusions" data-sc-tab="biology">生物二级结论速查</button>
 </div>
 </div>
 </section>
@@ -515,7 +516,7 @@
     <section id="biology-evolution-section" class="section"><div class="tool-header"><button class="back-btn" data-back="biology">← 返回生物</button><h2>🦎 进化理论全解</h2></div><div id="biology-evolution-app" class="biology-app"></div></section>
     <section id="biology-biotech-section" class="section"><div class="tool-header"><button class="back-btn" data-back="biology">← 返回生物</button><h2>🔬 微生物·发酵·细胞工程</h2></div><div id="biology-biotech-app" class="biology-app"></div></section>
 <section id="chemistry-process-analyzer-section" class="section"><div class="tool-header"><button class="back-btn" data-back="chemistry">← 返回化学</button><h2>📊 化工流程分析器</h2></div><div id="process-analyzer-app" class="chemistry-app"></div></section>
-<section id="secondary-conclusions-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📋 物化二级结论速查</h2></div><div id="secondary-conclusions-app"></div></section>
+<section id="secondary-conclusions-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📋 物化生二级结论速查</h2></div><div id="secondary-conclusions-app"></div></section>
 <section id="valence-atlas-section" class="section"><div class="tool-header"><button class="back-btn" data-back="chemistry">← 返回化学</button><h2>⚗️ 元素价态图谱</h2></div><div id="valence-atlas-app"></div></section>
 
 <section id="formula-handbook-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📐 公式手册与速查卡</h2></div><div id="formula-handbook-app"></div></section>

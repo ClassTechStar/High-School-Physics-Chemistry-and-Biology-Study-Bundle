@@ -62,7 +62,7 @@
         if (btn) btn.classList.add('active');
     }
 
-    function navigateToolPage(tool) {
+    function navigateToolPage(tool, opts) {
         if (!tool) return;
         try {
             var sectionId = tool + '-section';
@@ -185,7 +185,7 @@
                     if(M.PS && M.PS.renderPlatformPage) M.PS.renderPlatformPage();
                     break;
                 case 'secondary-conclusions':
-                    M.views.renderSecondaryConclusions();
+                    M.views.renderSecondaryConclusions(opts && opts.tab);
                     break;
                 case 'valence-atlas':
                     M.views.renderValenceAtlas();
@@ -975,7 +975,9 @@
             e.stopPropagation();
             var tool = toolEl.getAttribute('data-tool');
             if (!tool) return;
-            try { navigateToolPage(tool); } catch(err) {
+            // v1.10：入口按钮可用 data-sc-tab 预选工具内标签（二级结论速查）
+            var tabOpt = toolEl.getAttribute('data-sc-tab');
+            try { navigateToolPage(tool, tabOpt ? { tab: tabOpt } : null); } catch(err) {
                 console.error('Tool navigation error:', err, 'tool:', tool);
                 alert('工具 "' + tool + '" 加载失败，请刷新页面重试');
             }
