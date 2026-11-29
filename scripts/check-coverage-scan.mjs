@@ -38,10 +38,10 @@ const counts = {
   confusions: (confusions && confusions.groups || []).length,
   virtualWords: (virtual && virtual.words || []).length
 };
-ok(counts.vocab >= 500, `vocab 条数 ${counts.vocab} < 500`);
-ok(counts.formulas >= 60, `formulas 条数 ${counts.formulas} < 60`);
-ok(counts.cards >= 38, `model-cards 条数 ${counts.cards} < 38`);
-ok(counts.confusions >= 35, `confusions 条数 ${counts.confusions} < 35`);
+ok(counts.vocab >= 1000, `vocab 条数 ${counts.vocab} < 1000`);
+ok(counts.formulas >= 90, `formulas 条数 ${counts.formulas} < 90`);
+ok(counts.cards >= 60, `model-cards 条数 ${counts.cards} < 60`);
+ok(counts.confusions >= 60, `confusions 条数 ${counts.confusions} < 60`);
 ok(counts.virtualWords >= 18, `virtual-words 条数 ${counts.virtualWords} < 18`);
 
 const summary = [];

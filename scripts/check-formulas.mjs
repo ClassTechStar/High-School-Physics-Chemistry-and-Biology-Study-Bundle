@@ -14,7 +14,7 @@ const FILES = ['math', 'physics', 'chemistry', 'biology'].map((s) => ({
   subject: s,
   path: join(ROOT, '1.2', 'data', s, 'formulas.json')
 }));
-const MIN_FORMULAS = 60;
+const MIN_FORMULAS = 90;
 
 let pass = 0, fail = 0;
 const ok = (cond, msg) => { if (cond) { pass++; } else { fail++; console.error('  ✗ ' + msg); } };

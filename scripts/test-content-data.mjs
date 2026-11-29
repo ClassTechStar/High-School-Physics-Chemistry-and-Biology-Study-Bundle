@@ -20,7 +20,7 @@ function ok(cond, msg) {
 
 // ---------- 英语词汇 ----------
 const vocab = read('english/vocab.json').words;
-ok(vocab.length === 500, `词汇批次2 500 词（实际 ${vocab.length}）`);
+ok(vocab.length === 1000, `词汇批次3 1000 词（实际 ${vocab.length}）`);
 const words = new Set(vocab.map((w) => w.word));
 ok(words.size === vocab.length, '词汇无重复');
 ok(vocab.filter((w) => !/^\/.+\/$/.test(w.phonetic)).length === 0, '音标全部为 /.../ 形式');
@@ -28,7 +28,7 @@ ok(vocab.filter((w) => w.phrases.length < 1).length === 0, '每词至少 1 条�
 
 // ---------- 数学公式 ----------
 const formulas = read('math/formulas.json').formulas;
-ok(formulas.length === 60, `公式批次2 60 条（实际 ${formulas.length}）`);
+ok(formulas.length === 90, `公式批次3 90 条（实际 ${formulas.length}）`);
 ok(new Set(formulas.map((f) => f.id)).size === formulas.length, '公式 id 唯一');
 ok(formulas.every((f) => f.derivation.length >= 2), '每条公式推导 ≥2 步');
 
@@ -38,15 +38,15 @@ for (const s of ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'
   for (const q of read(`exam/${s}.json`).questions) examIds.add(q.id);
 }
 const cards = read('shared/model-cards.json').cards;
-ok(cards.length === 38, `模型卡 38 张（实际 ${cards.length}）`);
+ok(cards.length === 60, `模型卡 60 张（实际 ${cards.length}）`);
 ok(cards.every((c) => c.examples.every((id) => examIds.has(id))), '模型卡 examples 全部命中真题 id');
 const bySubject = {};
 cards.forEach((c) => { bySubject[c.subject] = (bySubject[c.subject] || 0) + 1; });
-ok(bySubject.physics === 11 && bySubject.chemistry === 10 && bySubject.biology === 9 && bySubject.math === 8,
-  '模型卡分科数量 11/10/9/8');
+ok(bySubject.physics === 16 && bySubject.chemistry === 15 && bySubject.biology === 14 && bySubject.math === 15,
+  '模型卡分科数量 16/15/14/15');
 
 const confusions = read('shared/confusions.json').groups;
-ok(confusions.length === 35, `易混对照 35 组（实际 ${confusions.length}）`);
+ok(confusions.length === 60, `易混对照 60 组（实际 ${confusions.length}）`);
 ok(confusions.every((g) => g.pair.length === 2 && g.pair[0] !== g.pair[1]), '易混 pair 均为两个不同概念');
 ok(confusions.every((g) => examIds.has(g.exampleQuestionId)), '易混例题全部命中真题 id');
 
@@ -72,10 +72,10 @@ for (const s of SUBJECTS) {
     }
   }
 }
-ok(topics === 210, `知识点 210 条（实际 ${topics}）`);
+ok(topics === 240, `知识点 240 条（实际 ${topics}）`);
 ok(tagged === topics && graded === topics, `tags/grade 全覆盖（${tagged}/${graded}）`);
-ok(related > 80, `关联真题覆盖 ${related} 条`);
-ok(recite >= 28, `生物遮罩声明 ${recite} 条`);
+ok(related > 140, `关联真题覆盖 ${related} 条`);
+ok(recite >= 38, `生物遮罩声明 ${recite} 条`);
 
 console.log(`\n内容数据单测: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
