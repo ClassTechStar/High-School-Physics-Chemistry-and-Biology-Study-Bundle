@@ -57,9 +57,35 @@ window.HSPCBBoot = (function () {
         if (typeof setTimeout !== 'function') { audit(); return; }
         setTimeout(audit, 5000);
     }
+
+    /* v1.11.1：file:// 协议提示。README 提到可直接双击 index.html，
+       但浏览器禁止 file:// 读取本地 JSON，题库会静默空白——给出明确指引。 */
+    function showFileProtocolBanner() {
+        try {
+            if (typeof location === 'undefined' || location.protocol !== 'file:') return;
+            if (typeof document === 'undefined' || !document.body) return;
+            if (document.getElementById('file-protocol-banner')) return;
+            var bar = document.createElement('div');
+            bar.id = 'file-protocol-banner';
+            bar.className = 'file-protocol-banner';
+            bar.setAttribute('role', 'alert');
+            bar.textContent = '⚠ 当前以 file:// 方式打开：题库与知识点需要本地服务器。'
+                + '请在项目根目录运行 npm run serve（或 cd 1.2 && python -m http.server 8000），'
+                + '再访问 http://localhost:8000。';
+            document.body.insertBefore(bar, document.body.firstChild);
+        } catch (e) { /* 自检不抛错 */ }
+    }
+
     if (typeof document !== 'undefined') {
-        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scheduleAudit);
-        else scheduleAudit();
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', function () {
+                showFileProtocolBanner();
+                scheduleAudit();
+            });
+        } else {
+            showFileProtocolBanner();
+            scheduleAudit();
+        }
     }
 
     return {

@@ -142,9 +142,12 @@
         if (!el) return;
         e.preventDefault();
         e.stopPropagation();
+        // v1.11.1：注入期间给目标按钮 aria-busy + 视觉态，消除「点了没反应」错觉
+        try { el.setAttribute('aria-busy', 'true'); el.classList.add('is-loading'); } catch (e2) { /* ignore */ }
         window.__hspcbLazyAll = true;
         ensureAll().then(function () {
             window.__hspcbLazyAll = false;
+            try { el.removeAttribute('aria-busy'); el.classList.remove('is-loading'); } catch (e3) { /* ignore */ }
             var ev = new MouseEvent('click', {
                 bubbles: true, cancelable: true, view: window,
                 detail: 1

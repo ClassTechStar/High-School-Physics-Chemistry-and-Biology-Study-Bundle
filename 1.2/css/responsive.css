@@ -43,3 +43,49 @@
   .question-passage-box, .subjective-box { padding: var(--space-3); }
   .options-box .option-label { min-width: 0; }
 }
+
+/* v1.11.1：小屏档（480px）与触控目标尺寸 */
+@media (max-width: 480px) {
+  .container { padding: 6px; }
+  .main-header h1 { font-size: 18px; }
+  .subject-nav { gap: 2px; }
+  /* 44×44 触控目标：导航与工具卡不再因点击区域过小误触 */
+  .nav-btn {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+  }
+  .tool-card { min-height: 44px; padding: var(--space-3); }
+  .tool-card h4 { font-size: 0.95rem; }
+  .tool-card p { font-size: 0.8rem; }
+  .primary-entry { min-height: 44px; }
+  .back-btn { min-height: 40px; }
+  .hspcb-fab-stack { bottom: 8px; right: 8px; }
+  .hspcb-fab-stack .theme-toggle { width: 44px; height: 44px; }
+  .score-circle { width: 84px; height: 84px; }
+  .quick-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* 宽表格在小屏内横向滚动，避免顶破视口 */
+  .hub-conf-table, .knowledge-panel table { display: block; overflow-x: auto; }
+}
+
+/* 懒加载注入期间的按钮视觉态（aria-busy） */
+[aria-busy="true"].is-loading {
+  opacity: 0.65;
+  cursor: progress;
+}
+
+/* file:// 协议提示横幅（boot-guard.js 注入） */
+.file-protocol-banner {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  padding: 10px 16px;
+  background: #fef3c7;
+  color: #92400e;
+  border-bottom: 1px solid #f59e0b;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}

@@ -132,9 +132,22 @@
             }
         }
 
- /* 2) data-call 批量机制 */
+ /* 2) data-call 批量机制
+       v1.11.1 修复：此前所有登记事件都会触发同一个 data-call，一次点击会依次在
+       mousedown / mouseup / click / focusin 上各跑一遍，非幂等处理器（提交答案、
+       加入错题本）被重复执行。现在按元素类型只认一个语义事件：
+         表单控件（input/select/textarea）→ change 或 input（值变更）
+         其余元素                        → click */
         var el = target.closest('[data-call]');
-        if (el) runCall(el, ev);
+        if (!el) return;
+        var tag = (el.tagName || '').toUpperCase();
+        var isForm = tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA';
+        if (isForm) {
+            if (ev.type !== 'change' && ev.type !== 'input') return;
+        } else if (ev.type !== 'click') {
+            return;
+        }
+        runCall(el, ev);
     }
 
     EVENTS.forEach(function (type) {
