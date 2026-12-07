@@ -1917,6 +1917,30 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
 .result-icon { font-size: 1.3rem; font-weight: 700; margin-bottom: var(--space-3); }
 .result-details p { font-size: var(--text-sm); margin: var(--space-1) 0; color: var(--text-primary); }
 
+/* v1.11.1：答错后「已加入错题本」轻提示（写入链路对用户可见） */
+.result-hint {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+    margin-top: var(--space-3);
+    padding-top: var(--space-3);
+    border-top: 1px dashed var(--border-color);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+.btn-goto-notebook {
+    border: 1px solid var(--primary);
+    background: var(--primary-lighter, #e0f2fe);
+    color: var(--primary);
+    border-radius: var(--radius-sm);
+    padding: 6px 12px;
+    font-size: var(--text-sm);
+    cursor: pointer;
+}
+.btn-goto-notebook:hover { background: var(--primary); color: #fff; }
+
 .analysis-box {
     background: var(--accent-light);
     border: 1px solid var(--accent);

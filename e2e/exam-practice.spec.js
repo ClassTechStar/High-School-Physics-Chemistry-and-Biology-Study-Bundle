@@ -51,3 +51,51 @@ test('题库筛选后开题作答，提交出现结果框', async ({ page }) => 
   await expect(resultBox).toContainText('本题分值');
   await expect(page.locator('#analysis-box')).toBeVisible();
 });
+
+// v1.11.1 P0-1：练习答错 → 错题本 +1 → 仪表盘计数同步 → 复习队列可见
+test('练习答错后自动进入错题本并同步仪表盘', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('.nav-btn[data-subject="exam"]').click();
+  await expect(page.locator('#exam-list .btn-start-exam').first()).toBeVisible();
+
+  // 选定一道「正确答案不是 A」的物理题，保证选 A 必然答错
+  const picked = await page.evaluate(async () => {
+    const eps = window.examPracticeSystem;
+    await eps.ensureSubject('physics');
+    const list = eps.getAllExams('physics');
+    const q = list.find((x) => x.answer !== 'A' && (x.options || []).length >= 2);
+    if (!q) return null;
+    eps.showExamDetail(q.id);
+    return { id: q.id, text: q.question.slice(0, 12) };
+  });
+  expect(picked, '题库中应存在可答错的物理选择题').not.toBeNull();
+  await expect(page.locator('#exam-detail')).toBeVisible();
+
+  await page.locator('label.option-label[data-option="A"]').click();
+  await page.locator('.btn-submit-answer').click();
+
+  const resultBox = page.locator('#result-box');
+  await expect(resultBox).toContainText('回答错误');
+  await expect(resultBox).toContainText('已加入错题本');
+  await expect(resultBox.locator('[data-call="examPracticeSystem.openErrorNotebook"]')).toBeVisible();
+
+  // 数据链路：错题本卡片 + 仪表盘计数来源
+  const chain = await page.evaluate((qid) => {
+    const list = (window.errorNotebook && window.errorNotebook.getAllErrors()) || [];
+    const card = list.find((e) => e.questionId === qid);
+    const dash = (window.HSPCBProgress && HSPCBProgress.get('wrongQuestions', [])) || [];
+    return {
+      card: !!card,
+      wrongCount: card ? card.wrongCount : 0,
+      mirror: dash.filter((x) => x && x.questionId === qid).length
+    };
+  }, picked.id);
+  expect(chain.card, '错题本应出现该题卡片').toBe(true);
+  expect(chain.wrongCount).toBe(1);
+  expect(chain.mirror, '仪表盘错题计数应按 questionId 镜像 1 条').toBe(1);
+
+  // 错题本页面真实渲染出卡片
+  await page.evaluate(() => navigateToolPage('error-notebook'));
+  await expect(page.locator('#error-notebook-app')).toBeVisible();
+  await expect(page.locator('#error-notebook-app')).toContainText('错题');
+});

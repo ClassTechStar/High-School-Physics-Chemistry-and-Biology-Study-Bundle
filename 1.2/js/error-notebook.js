@@ -2,8 +2,9 @@ window.errorNotebook = (function() {
     'use strict';
 
     var STORAGE_KEY = 'hspcb_error_notebook';
-    var SUBJECTS = ['physics', 'chemistry', 'biology', 'chinese', 'math'];
-    var SUBJECT_NAMES = { physics: '物理', chemistry: '化学', biology: '生物', chinese: '语文', math: '数学' };
+    // v1.11.1 修复：此前缺少 english，英语错题能写入但统计/分科筛选看不到
+    var SUBJECTS = ['physics', 'chemistry', 'biology', 'chinese', 'math', 'english'];
+    var SUBJECT_NAMES = { physics: '物理', chemistry: '化学', biology: '生物', chinese: '语文', math: '数学', english: '英语' };
     var DIFFICULTY_LABELS = { easy: '基础', medium: '中等', hard: '较难' };
     var DIFFICULTY_STARS = { easy: '⭐', medium: '⭐⭐', hard: '⭐⭐⭐' };
 
@@ -40,29 +41,113 @@ window.errorNotebook = (function() {
         return new Date().toISOString();
     }
 
- /* Add a wrong answer entry. Called by exam-review-system or other quiz modules. */
+ /* Add a wrong answer entry. Called by exam-review-system or other quiz modules.
+    v1.11.1：同一 questionId 重复答错只累加 wrongCount，不重复建卡（防复习队列爆炸）；
+    新增错题同时镜像到 HSPCBProgress.wrongQuestions，仪表盘「错题概览」才不再是 0。 */
     function addError(entry) {
+        entry = entry || {};
         var data = loadData();
+        var qid = entry.questionId || entry.id || '';
+        if (qid) {
+            for (var i = 0; i < data.errors.length; i++) {
+                var old = data.errors[i];
+                if (old.questionId && old.questionId === qid) {
+                    old.wrongCount = (old.wrongCount || 1) + 1;
+                    old.userAnswer = entry.userAnswer || old.userAnswer;
+                    old.timestamp = entry.timestamp || nowISO();
+                    // 再次答错视为重新暴露：撤销已掌握状态，重新进入复习队列
+                    old.mastered = false;
+                    old.correctCount = 0;
+                    if (window.HSPCBSpacedRepetition && HSPCBSpacedRepetition.initCard) {
+                        old.sm2 = HSPCBSpacedRepetition.initCard();
+                    }
+                    saveData(data);
+                    return old;
+                }
+            }
+        }
         var err = {
-            id: entry.id || generateId(),
+            id: entry.id || ('err_' + Date.now() + '_' + Math.floor(Math.random() * 100000)),
+            questionId: qid || '',
             question: entry.question || '',
             userAnswer: entry.userAnswer || '',
             correctAnswer: entry.correctAnswer || '',
             subject: entry.subject || 'physics',
             difficulty: entry.difficulty || 'medium',
             chapter: entry.chapter || '',
+            knowledgePoints: Array.isArray(entry.knowledgePoints) ? entry.knowledgePoints : [],
             options: entry.options || [],
             explanation: entry.explanation || '',
             timestamp: entry.timestamp || nowISO(),
             mastered: false,
             correctCount: 0,
+            wrongCount: 1,
             sm2: (window.HSPCBSpacedRepetition ? HSPCBSpacedRepetition.initCard() : null),
             source: entry.source || 'unknown'
         };
         data.errors.push(err);
         saveData(data);
+        mirrorToProgress(err);
+        if (window.HSPCBBus && typeof HSPCBBus.emit === 'function') {
+            try {
+                HSPCBBus.emit('error:added', {
+                    id: err.id, questionId: err.questionId, subject: err.subject,
+                    wrongCount: err.wrongCount, source: err.source
+                });
+            } catch (e) { /* 订阅方异常不影响写入 */ }
+        }
         return err;
     }
+
+    /* 仪表盘错题概览读的是 HSPCBProgress.wrongQuestions（progress.js 主档），
+       这里按 questionId 去重镜像，避免出现「错题本有卡、概览还是 0」。 */
+    function mirrorToProgress(err) {
+        try {
+            if (!window.HSPCBProgress || typeof HSPCBProgress.append !== 'function') return;
+            var list = HSPCBProgress.get('wrongQuestions', []) || [];
+            for (var i = 0; i < list.length; i++) {
+                if (list[i] && list[i].questionId && list[i].questionId === err.questionId) return;
+            }
+            HSPCBProgress.append('wrongQuestions', {
+                id: err.id,
+                questionId: err.questionId,
+                subject: err.subject,
+                question: err.question,
+                userAnswer: err.userAnswer,
+                correctAnswer: err.correctAnswer,
+                knowledgePoints: err.knowledgePoints,
+                timestamp: err.timestamp,
+                source: err.source
+            });
+        } catch (e) { /* 存储异常不影响错题本 */ }
+    }
+
+    /* 订阅答题事件：答错 → 自动入本。
+       修复前 addError 全仓零调用，练习/模考答错都不会进错题本，
+       导致错题本、仪表盘概览、SM-2 复习队列三个下游全是空的。 */
+    function subscribeBus() {
+        if (!window.HSPCBBus || typeof HSPCBBus.on !== 'function') return;
+        // 幂等：脚本若被重复注入（懒加载与旧加载器并发），只允许订阅一次
+        if (window.__hspcbErrorNotebookBusBound) return;
+        window.__hspcbErrorNotebookBusBound = true;
+        HSPCBBus.on('exam:answered', function (p) {
+            if (!p || p.isCorrect !== false || p.pending) return;
+            addError({
+                questionId: p.questionId || p.examId || '',
+                question: p.questionText || '',
+                userAnswer: p.myAnswer || '',
+                correctAnswer: p.correctAnswer || '',
+                subject: p.subject || 'physics',
+                difficulty: p.difficulty || 'medium',
+                chapter: p.category || '',
+                knowledgePoints: p.knowledgePoints || [],
+                options: p.options || [],
+                explanation: p.explanation || '',
+                source: p.source || 'practice'
+            });
+        });
+    }
+    subscribeBus();
 
     function deleteError(id) {
         var data = loadData();

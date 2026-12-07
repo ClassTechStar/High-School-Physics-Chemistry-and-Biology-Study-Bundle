@@ -51,7 +51,11 @@ window.HSPCBProgress = (function () {
     var V1_MAP = [
         // 错题: 多源合并
         { v1: 'hspcb_wrong_records', v2: 'wrongQuestions', merge: true },
-        { v1: 'hspcb_error_notebook', v2: 'wrongQuestions', merge: true },
+        // 错题本主档是 {errors:[],redoStats:{}} 对象；不取 errors 会把对象键当成错题混进数组
+        { v1: 'hspcb_error_notebook', v2: 'wrongQuestions', merge: true, wrap: function (val) {
+            if (Array.isArray(val)) return val;
+            return (val && Array.isArray(val.errors)) ? val.errors : [];
+        } },
         { v1: 'wrongPhotosynthesis', v2: 'wrongQuestions', merge: true, wrap: function (arr, v1key) {
             if (!Array.isArray(arr)) return [];
             return arr.map(function (x) {

@@ -1212,6 +1212,33 @@ window.mockExam = (function() {
         };
     }
 
+    /** 交卷后把答错题目批量写入错题本；addError 按 questionId 去重，重复考试不会重复建卡。 */
+    function recordWrongAnswers(scoreData) {
+        var en = window.errorNotebook;
+        if (!en || typeof en.addError !== 'function') return 0;
+        var written = 0;
+        for (var i = 0; i < scoreData.results.length; i++) {
+            var r = scoreData.results[i];
+            if (r.isCorrect !== false) continue; // 主观题 null 需人工评阅，不入本
+            var q = state.questions[r.index] || {};
+            en.addError({
+                questionId: q.id || ('mock:' + state.subject + ':' + r.index),
+                question: r.question || q.question || '',
+                userAnswer: r.userAnswer === '(未作答)' ? '' : r.userAnswer,
+                correctAnswer: r.correctAnswer,
+                subject: state.subject,
+                difficulty: q.difficulty || 'medium',
+                chapter: r.category || q.category || '',
+                knowledgePoints: q.knowledgePoints || [],
+                options: q.options || [],
+                explanation: r.analysis || '',
+                source: 'mock'
+            });
+            written++;
+        }
+        return written;
+    }
+
     function renderResults() {
         collectAnswers();
         var scoreData = calculateScore();
@@ -1233,6 +1260,9 @@ window.mockExam = (function() {
             timeUsed: usedTime,
             date: dateStr
         });
+
+        // v1.11.1：交卷后把答错题目批量写入错题本（source=mock，按 questionId 去重）
+        recordWrongAnswers(scoreData);
 
         var app = document.getElementById('mock-exam-app');
         if (!app) return;

@@ -78,7 +78,8 @@ window.HSPCBMastery = (function () {
     }
 
     function applyAnswer(payload) {
-        if (!payload || payload.pending) return; // 主观题待自评：不计入正确率
+        // 主观题待自评：不计入正确率；自评补发的 fromSelfAssess 事件只用于错题本，不重复计作答
+        if (!payload || payload.pending || payload.fromSelfAssess) return;
         var subject = payload.subject || 'general';
         var points = pointsOf(payload, payload.category);
         var now = Date.now();

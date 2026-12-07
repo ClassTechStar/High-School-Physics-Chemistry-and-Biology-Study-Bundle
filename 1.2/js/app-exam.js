@@ -287,14 +287,23 @@ const examPracticeSystem = {
 
         this.results.push(result);
         // v1.5：发布全局事件（插件/游戏化等订阅方解耦消费）
+        // v1.11.1：载荷补齐题目正文/答案/选项/解析，错题本才能据此建卡
         if (window.HSPCBBus) {
             HSPCBBus.emit('exam:answered', {
                 examId,
+                questionId: examId,
                 subject: exam.subject,
                 category: exam.category,
                 knowledgePoints: exam.knowledgePoints || [],
                 isCorrect,
-                pending: result.pending
+                pending: result.pending,
+                difficulty: exam.difficulty,
+                questionText: exam.question || '',
+                myAnswer: selectedOption == null ? '' : String(selectedOption),
+                correctAnswer: exam.answer,
+                options: exam.options || [],
+                explanation: exam.analysis || '',
+                source: options.source || 'practice'
             });
         }
         this.stats.totalAnswered++;
@@ -788,6 +797,8 @@ const examPracticeSystem = {
                 <p>正确答案：<strong>${this._esc(result.correctAnswer)}</strong></p>
                 <p>本题分值：<strong>${result.points}分</strong></p>
             </div>
+            ${result.isCorrect ? '' : '<div class="result-hint">📥 已加入错题本' +
+                '<button type="button" class="btn-goto-notebook" data-call="examPracticeSystem.openErrorNotebook">查看复习计划</button></div>'}
         `;
 
         analysisBox.style.display = 'block';
@@ -870,6 +881,32 @@ const examPracticeSystem = {
         const hIdx = st.history.findIndex(h => h === result);
         if (hIdx >= 0) st.history[hIdx] = result;
         this.saveStats();
+        // v1.11.1：自评答错同样入错题本；fromSelfAssess 让掌握度统计不重复计一次作答
+        if (!isCorrect && window.HSPCBBus) {
+            const exam = this.getAllExams('all').find(e => e.id === result.examId) || {};
+            HSPCBBus.emit('exam:answered', {
+                examId: result.examId,
+                questionId: result.examId,
+                subject: result.subject,
+                category: result.category,
+                knowledgePoints: exam.knowledgePoints || [],
+                isCorrect: false,
+                pending: false,
+                fromSelfAssess: true,
+                difficulty: result.difficulty,
+                questionText: exam.question || '',
+                myAnswer: '',
+                correctAnswer: result.correctAnswer,
+                options: exam.options || [],
+                explanation: exam.analysis || '',
+                source: 'practice'
+            });
+        }
+    },
+
+    /** 结果框「查看复习计划」：直达错题本 */
+    openErrorNotebook() {
+        if (typeof navigateToolPage === 'function') navigateToolPage('error-notebook');
     },
 
     backToList() {
