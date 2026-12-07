@@ -67,7 +67,8 @@ window.HSPCBDeepLink = (function () {
                 });
             }
             if (typeof history !== 'undefined' && history.replaceState) {
-                history.replaceState(null, '', location.pathname);
+                // v1.11.1：保留 main-nav 写入的导航状态，避免返回键导航被清空
+                history.replaceState(history.state, '', location.pathname);
             }
         } catch (e) { /* ignore */ }
     }

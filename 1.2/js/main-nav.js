@@ -33,7 +33,38 @@
         }
     }
 
-    function showSection(id) {
+    /* ---------- 浏览器/安卓返回键导航（v1.11.1） ----------
+       129 个 section 的单页应用此前没有 popstate：按返回键直接退出整个应用。
+       这里给每次导航入栈一条 {section, tool} 状态，返回时按栈回退。 */
+    var navState = { section: null, tool: null };
+
+    function pushNavState(section, tool) {
+        try {
+            if (!window.history || !history.pushState) return;
+            tool = tool || null;
+            if (navState.section === section && navState.tool === tool) return;
+            navState = { section: section, tool: tool };
+            history.pushState({ hspcbNav: true, section: section, tool: tool }, '');
+        } catch (e) { /* 隐私模式等 pushState 受限时静默降级 */ }
+    }
+
+    function applyNavState(st) {
+        if (!st || !st.hspcbNav) return;
+        navState = { section: st.section, tool: st.tool || null };
+        var run = function () {
+            if (st.tool) navigateToolPage(st.tool, { fromHistory: true });
+            else showSection(st.section, { fromHistory: true });
+        };
+        // 返回到的工具页可能还没注入脚本：先补齐再重放
+        if (st.tool && window.HSPCBLazy && typeof HSPCBLazy.allDone === 'function'
+            && typeof HSPCBLazy.ensureAll === 'function' && !HSPCBLazy.allDone()) {
+            HSPCBLazy.ensureAll().then(run);
+        } else {
+            run();
+        }
+    }
+
+    function showSection(id, opts) {
         materializeSection(id);
         document.querySelectorAll('.section').forEach(function(s) { s.classList.remove('active'); });
         var sec = document.getElementById(id);
@@ -54,6 +85,7 @@
         if (subject === 'platform' && typeof handlePlatformTab === 'function') {
             handlePlatformTab('overview');
         }
+        if (!opts || !opts.fromHistory) pushNavState(id, null);
     }
 
     function setActiveNav(subject) {
@@ -69,7 +101,8 @@
             var targetSection = document.getElementById(sectionId);
             if (!targetSection) { console.warn('Section not found:', sectionId); return; }
 
-            showSection(sectionId);
+            showSection(sectionId, { fromHistory: true });
+            if (!opts || !opts.fromHistory) pushNavState(sectionId, tool);
 
             var appEl = targetSection.querySelector('.tool-app-container') || targetSection.querySelector('[id$="-app"]');
 
@@ -1053,12 +1086,29 @@
 
     // Init Chinese sidebar when section is shown
     var origShowSection = showSection;
-    showSection = function(id) {
-        origShowSection(id);
+    showSection = function(id, opts) {
+        origShowSection(id, opts);
         if (id === "chinese-section") {
             window.initChineseSidebar();
         }
     };
+
+    // 基线状态：首屏当前 section 写入 history，返回键才能逐级回到首页而不是直接退出
+    try {
+        if (window.history && history.replaceState) {
+            var active = document.querySelector('.section.active');
+            var baseSection = active ? active.id : 'home-section';
+            navState = { section: baseSection, tool: null };
+            history.replaceState({ hspcbNav: true, section: baseSection, tool: null }, '');
+        }
+    } catch (e) { /* ignore */ }
+
+    // 假 DOM（Node 冒烟/单测）可能没有 addEventListener，按能力降级
+    if (window && typeof window.addEventListener === 'function') {
+        window.addEventListener('popstate', function (e) {
+            applyNavState(e.state);
+        });
+    }
 
     // v1.3: 暴露到全局 —— 修复内联事件属性无法引用 IIFE 内部函数的问题
     window.showSection = showSection;
