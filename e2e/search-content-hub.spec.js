@@ -20,6 +20,13 @@ test('搜索「氧化还原」命中内容中心讲义并可深链打开', async
   await hubItems.first().click();
   await expect(page.locator('#content-hub-app')).toBeVisible({ timeout: 15000 });
   await expect(page.locator('#content-hub-app .hub-lecture h3').first()).not.toBeEmpty();
+  // v1.11.2：地址栏同步 #content-hub/<subject>/<topicId>，可分享/刷新恢复
+  await expect(page).toHaveURL(/#content-hub\/[a-z]+\/[^/]+$/);
+  const hash = new URL(page.url()).hash;
+  await page.reload();
+  await page.evaluate(() => navigateToolPage('content-hub'));
+  await expect(page.locator('#content-hub-app .hub-lecture h3').first()).not.toBeEmpty({ timeout: 15000 });
+  expect(new URL(page.url()).hash).toBe(hash);
 });
 
 test('搜索「化学方程式」能命中专题库条目', async ({ page }) => {

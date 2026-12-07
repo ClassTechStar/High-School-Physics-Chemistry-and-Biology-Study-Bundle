@@ -1026,7 +1026,7 @@ window.HSPCBContentHub = (function () {
     }
 
     /** 搜索结果深链：讲义定位到具体知识点，模型卡切到卡库，其余进专题库 */
-    function openHit(hit) {
+    function openHit(hit, opts) {
         if (!hit) return;
         if (hit.hubType === 'lecture' && hit.topicId) {
             state.tab = 'tree';
@@ -1040,7 +1040,37 @@ window.HSPCBContentHub = (function () {
             state.tab = 'library';
         }
         saveState();
+        // v1.11.2：同步可分享的 hash 深链（replaceState 不新增历史栈，返回键行为不变）
+        if (!opts || !opts.fromHash) {
+            try {
+                if (window.history && history.replaceState) {
+                    var hash = state.tab === 'tree' && state.topicId
+                        ? '#content-hub/' + encodeURIComponent(state.subject) + '/' + encodeURIComponent(state.topicId)
+                        : '#content-hub/' + state.tab;
+                    history.replaceState(history.state, '', location.pathname + location.search + hash);
+                }
+            } catch (e) { /* ignore */ }
+        }
         if (document.getElementById('content-hub-app')) render(null);
+    }
+
+    /** 解析 #content-hub/<subject>/<topicId> 或 #content-hub/<tab> */
+    function hitFromHash() {
+        var raw = (typeof location !== 'undefined' && location.hash) || '';
+        var m = /^#content-hub(?:\/([^/?#]+))?(?:\/([^/?#]+))?/.exec(raw);
+        if (!m) return null;
+        if (m[2]) {
+            return { hubType: 'lecture', subjectKey: decodeURIComponent(m[1]), topicId: decodeURIComponent(m[2]) };
+        }
+        if (m[1] === 'cards' || m[1] === 'library' || m[1] === 'mask' || m[1] === 'map') {
+            return { hubType: m[1] === 'cards' ? 'model' : 'library' };
+        }
+        return null;
+    }
+
+    function applyHash() {
+        var hit = hitFromHash();
+        if (hit) openHit(hit, { fromHash: true });
     }
 
     function registerSearch() {
@@ -1053,6 +1083,10 @@ window.HSPCBContentHub = (function () {
     if (typeof document !== 'undefined') {
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', registerSearch);
         else registerSearch();
+    }
+    // hashchange（浏览器地址栏手动改 hash / 外链跳转）跟随定位
+    if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+        window.addEventListener('hashchange', applyHash);
     }
 
     /* ---------------- 外壳与渲染 ---------------- */
@@ -1077,6 +1111,18 @@ window.HSPCBContentHub = (function () {
     function render(initialTab) {
         loadState();
         if (initialTab && TABS.some(function (t) { return t.key === initialTab; })) state.tab = initialTab;
+        // hash 深链优先于上次浏览位置（#content-hub/physics/xxx）
+        var hashHit = hitFromHash();
+        if (hashHit && hashHit.hubType === 'lecture') {
+            state.tab = 'tree';
+            state.subject = hashHit.subjectKey;
+            state.chapterId = null;
+            state.topicId = hashHit.topicId;
+        } else if (hashHit && hashHit.hubType === 'model') {
+            state.tab = 'cards';
+        } else if (hashHit && hashHit.hubType === 'library') {
+            state.tab = 'library';
+        }
         var host = document.getElementById('content-hub-app');
         if (!host) return;
         var html = '<div data-style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px;">';
@@ -1136,6 +1182,7 @@ window.HSPCBContentHub = (function () {
         printNotebook: printNotebook,
         printPaper: printPaper,
         collectSearchEntries: collectSearchEntries,
-        openHit: openHit
+        openHit: openHit,
+        hitFromHash: hitFromHash
     };
 })();
