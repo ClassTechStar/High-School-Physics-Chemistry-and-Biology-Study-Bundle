@@ -130,6 +130,19 @@ window.HSPCBNotify = (function () {
 
             toast.appendChild(icon); toast.appendChild(body);
 
+            // v1.11.2：可选动作按钮（如「去复习」直达错题本）
+            if (payload.action && payload.action.label && typeof payload.action.run === 'function') {
+                var act = document.createElement('button');
+                act.className = 'hspcb-toast-action';
+                act.type = 'button';
+                act.textContent = payload.action.label;
+                act.addEventListener('click', function () {
+                    try { payload.action.run(); } catch (e) { /* ignore */ }
+                    removeToast(toast);
+                });
+                toast.appendChild(act);
+            }
+
             if (payload.closable !== false) {
                 var close = document.createElement('button');
                 close.className = 'hspcb-toast-close';

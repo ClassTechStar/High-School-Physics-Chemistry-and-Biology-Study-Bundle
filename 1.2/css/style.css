@@ -1941,6 +1941,20 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
 }
 .btn-goto-notebook:hover { background: var(--primary); color: #fff; }
 
+/* 通知 toast 动作按钮（v1.11.2） */
+.hspcb-toast-action {
+    align-self: center;
+    border: 1px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    border-radius: var(--radius-sm);
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.hspcb-toast-action:hover { background: var(--primary); color: #fff; }
+
 .analysis-box {
     background: var(--accent-light);
     border: 1px solid var(--accent);

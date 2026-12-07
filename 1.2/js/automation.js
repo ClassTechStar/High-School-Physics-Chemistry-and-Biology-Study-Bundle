@@ -84,7 +84,18 @@ window.HSPCBAutomation = (function () {
                 fire('backlog', {
                     providerId: 'automation.backlog', level: 'warn',
                     title: '错题本积压 ' + wrongCount + ' 题',
-                    message: '建议先清理一周前的旧错题，再继续刷新题。'
+                    message: '建议先清理一周前的旧错题，再继续刷新题。',
+                    action: {
+                        label: '去复习',
+                        run: function () {
+                            if (typeof navigateToolPage === 'function') navigateToolPage('error-notebook');
+                            setTimeout(function () {
+                                if (window.errorNotebook && typeof errorNotebook.switchTab === 'function') {
+                                    errorNotebook.switchTab('redo');
+                                }
+                            }, 300);
+                        }
+                    }
                 });
             }
         } catch (e) { /* ignore */ }
