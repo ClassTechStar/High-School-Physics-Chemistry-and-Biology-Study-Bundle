@@ -1,7 +1,7 @@
 # 架构说明（ARCHITECTURE）
 
 > 面向维护者：读懂这张图再改代码，能避开本仓 90% 的历史坑。
-> 版本基线 v1.9.0。安全相关结论见 [SECURITY.md](SECURITY.md)。
+> 版本基线 v1.11.1。安全相关结论见 [SECURITY.md](SECURITY.md)。
 
 ## 1. 定位与技术约束
 
@@ -132,8 +132,8 @@ e2e/                      Playwright 端到端测试
 | `check:contrib` | 投稿 Schema + 去重 |
 | `check:runtime` | 浏览器语义复现脚本执行顺序（117 项） |
 | `check:asset-sync` | 安卓资产与站点一致 |
-| `test` | 9 组单测（进度/跨科/作息/SM-2/更新链/导入事务/数据同步/配平器/ESM） |
-| `test:smoke` | 假 DOM 冒烟 |
-| `test:e2e` | Playwright 17 用例 / 102+ 断言（六科判分、错题本、搜索、键盘、模考计时） |
+| `test` | 13 组单测（进度/跨科/作息/SM-2/更新链/导入事务/数据同步/配平器/ESM×2/掌握度/内容数据/错题本链路） |
+| `test:smoke` | 假 DOM 冒烟（77 项） |
+| `test:e2e` | Playwright 41 用例（六科判分、错题本写入闭环、返回键、搜索、内容中心、键盘、模考计时） |
 
 门禁自举：`verify-gate-tamper.mjs` 会故意注入缺陷，证明门禁真的会红。

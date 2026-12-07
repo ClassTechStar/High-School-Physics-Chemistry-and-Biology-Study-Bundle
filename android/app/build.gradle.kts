@@ -12,8 +12,8 @@ android {
         applicationId = "com.classtechstar.hspcb"
         minSdk = 24
         targetSdk = 34
-        versionCode = 16
-        versionName = "1.11.0"
+        versionCode = 17
+        versionName = "1.11.1"
     }
 
     buildTypes {
