@@ -2,7 +2,8 @@
  * Global Search Tool - HSPCB High School Study Platform
  * ES5 Compatible | IIFE Pattern | window.globalSearch
  *
- * Indexes: 84 tools, 5 knowledge graphs, 628 exam questions, cross-subject topics
+ * Indexes: 84 tools, 5 knowledge graphs, 1218 exam questions, cross-subject topics,
+ *          content-hub (1000 lectures / 60 model cards / 60 confusables / 专题库) — v1.11.1
  * Features: real-time filtering, grouped results, Ctrl+K shortcut, recent searches
  */
 window.globalSearch = (function() {
@@ -129,7 +130,11 @@ window.globalSearch = (function() {
         recentSearches: [],
         isOpen: false,
         selectedIndex: -1,
-        searchIndex: null
+        searchIndex: null,
+        // v1.11.1 内容中心索引源（惰性拉取，完成后作废索引并自动重搜）
+        hubProvider: null,
+        hubEntries: null,
+        hubLoading: false
     };
 
     // RECENT SEARCHES (localStorage)
@@ -376,7 +381,8 @@ window.globalSearch = (function() {
             tools: [],
             knowledge: [],
             exams: [],
-            crossSubject: []
+            crossSubject: [],
+            hub: []
         };
 
         // 1. Tools from page DOM
@@ -436,8 +442,38 @@ window.globalSearch = (function() {
         // 5. Cross-subject topics
         index.crossSubject = extractCrossSubjectTopics();
 
+        // 6. 学习内容中心（v1.11.1）：惰性拉取，完成后作废索引并重搜
+        var hubProvider = state.hubProvider
+            || (window.HSPCBContentHub && typeof window.HSPCBContentHub.collectSearchEntries === 'function'
+                ? window.HSPCBContentHub.collectSearchEntries : null);
+        if (hubProvider) {
+            if (state.hubEntries) {
+                index.hub = state.hubEntries;
+            } else if (!state.hubLoading) {
+                state.hubLoading = true;
+                try {
+                    Promise.resolve(hubProvider()).then(function (entries) {
+                        state.hubEntries = Array.isArray(entries) ? entries : [];
+                        state.hubLoading = false;
+                        state.searchIndex = null;
+                        if (state.isOpen && state.query) performSearch();
+                    }).catch(function () { state.hubEntries = []; state.hubLoading = false; });
+                } catch (e) { state.hubEntries = []; state.hubLoading = false; }
+            }
+        }
+
         state.searchIndex = index;
         return index;
+    }
+
+    /** 注册外部索引源（内容中心 init 后调用；未注册时自动探测 HSPCBContentHub） */
+    function registerSource(provider) {
+        if (typeof provider !== 'function') return false;
+        state.hubProvider = provider;
+        state.hubEntries = null;
+        state.searchIndex = null;
+        if (state.isOpen && state.query) performSearch();
+        return true;
     }
 
     // SEARCH ENGINE
@@ -554,6 +590,24 @@ window.globalSearch = (function() {
             }
         }
 
+        // v1.11.1：学习内容中心（讲义 / 模型卡 / 专题库）
+        for (var h = 0; h < index.hub.length; h++) {
+            var hit = index.hub[h];
+            var hText = (hit.title || '') + ' ' + (hit.excerpt || '') + ' ' + (hit.subject || '');
+            if (!matchesQuery(hText, queryTerms)) continue;
+            var hubCat = hit.hubType === 'lecture' ? 'lectures'
+                : (hit.hubType === 'model' ? 'models' : 'library');
+            results.push({
+                category: hubCat,
+                icon: hubCat === 'lectures' ? '📖' : (hubCat === 'models' ? '🗂' : '📚'),
+                title: hit.title,
+                excerpt: hit.excerpt || '',
+                subject: hit.subject,
+                action: 'hub',
+                hub: hit
+            });
+        }
+
         state.results = results;
     }
 
@@ -580,8 +634,11 @@ window.globalSearch = (function() {
     var CATEGORY_CONFIG = {
         tools:       { label: '🔧 工具',       order: 1 },
         knowledge:   { label: '📚 知识点',     order: 2 },
-        exams:       { label: '📝 真题',       order: 3 },
-        crossSubject:{ label: '🌐 跨学科',     order: 4 }
+        lectures:    { label: '📖 讲义',       order: 3 },
+        models:      { label: '🗂 模型卡',     order: 4 },
+        library:     { label: '📚 专题库',     order: 5 },
+        exams:       { label: '📝 真题',       order: 6 },
+        crossSubject:{ label: '🌐 跨学科',     order: 7 }
     };
 
     function groupResults(results) {
@@ -779,6 +836,28 @@ window.globalSearch = (function() {
         closeSearch();
     }
 
+    /** v1.11.1：内容中心条目深链——直接打开对应讲义/模型卡/专题库位置 */
+    function navigateHubResult(item) {
+        var hit = item.hub || {};
+        if (typeof window.navigateToolPage === 'function') {
+            window.navigateToolPage('content-hub');
+        }
+        var open = function () {
+            try {
+                if (window.HSPCBContentHub && typeof HSPCBContentHub.openHit === 'function') {
+                    HSPCBContentHub.openHit(hit);
+                }
+            } catch (e) { /* 内容中心未就绪时仅停留在工具页 */ }
+        };
+        if (window.HSPCBLazy && typeof HSPCBLazy.allDone === 'function'
+            && typeof HSPCBLazy.ensureAll === 'function' && !HSPCBLazy.allDone()) {
+            HSPCBLazy.ensureAll().then(open);
+        } else {
+            setTimeout(open, 60);
+        }
+        closeSearch();
+    }
+
     // RENDER
 
     function renderSearchInput() {
@@ -829,7 +908,9 @@ window.globalSearch = (function() {
 
         var itemsHtml = '';
         for (var i = 0; i < group.items.length; i++) {
-            itemsHtml += renderResultItem(group.items[i], i, queryTerms);
+            // v1.11.1：用全局扁平下标，修复「组内第 2 条点开的是扁平第 2 条」的错位
+            var idx = group.items[i].__flatIndex;
+            itemsHtml += renderResultItem(group.items[i], typeof idx === 'number' ? idx : i, queryTerms);
         }
 
         return '<div class="gs-result-group">' +
@@ -871,7 +952,7 @@ window.globalSearch = (function() {
         return '<div class="gs-empty">' +
             '<div class="gs-empty-icon">😕</div>' +
             '<div class="gs-empty-text">未找到相关结果</div>' +
-            '<div class="gs-empty-hint">试试其他关键词，或调整搜索范围</div>' +
+            '<div class="gs-empty-hint">试试其他关键词，或调整上方搜索范围（工具 / 知识点 / 真题）</div>' +
             '</div>';
     }
 
@@ -885,6 +966,13 @@ window.globalSearch = (function() {
         }
 
         var groups = groupResults(state.results);
+        // 扁平下标与 getAllResultItems() 的顺序严格一致（键盘与鼠标共用同一套索引）
+        var flatIndex = 0;
+        for (var g = 0; g < groups.length; g++) {
+            for (var k = 0; k < groups[g].items.length; k++) {
+                groups[g].items[k].__flatIndex = flatIndex++;
+            }
+        }
         var html = '';
         for (var i = 0; i < groups.length; i++) {
             html += renderResultGroup(groups[i], queryTerms);
@@ -1110,6 +1198,9 @@ window.globalSearch = (function() {
             case 'crossSubject':
                 navigateCrossSubjectResult(item);
                 break;
+            case 'hub':
+                navigateHubResult(item);
+                break;
             default:
                 if (item.tool) {
                     navigateToolResult(item);
@@ -1254,7 +1345,13 @@ window.globalSearch = (function() {
         getState: function() { return state; },
         getToolIndex: function() { return TOOL_INDEX; },
         buildSearchIndex: buildSearchIndex,
+        registerSource: registerSource,
         clearRecent: clearRecentSearches
     };
 
 })();
+
+// v1.11.1：语义化别名，供内容中心等模块按名注册索引源
+if (typeof window !== 'undefined' && window.globalSearch) {
+    window.HSPCBGlobalSearch = window.globalSearch;
+}

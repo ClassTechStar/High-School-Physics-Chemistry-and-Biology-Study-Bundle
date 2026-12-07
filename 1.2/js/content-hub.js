@@ -948,6 +948,113 @@ window.HSPCBContentHub = (function () {
         });
     }
 
+    /* ---------------- 全局搜索索引源（v1.11.1） ----------------
+       v1.10 的内容中心是搜索盲区：1000 知识点讲义、60 模型卡、60 易混、
+       186 方程式都搜不到。这里提供惰性索引源，全局搜索首次需要时拉取并缓存。 */
+
+    var searchEntriesCache = null, searchEntriesLoading = null;
+
+    function collectSearchEntries() {
+        if (searchEntriesCache) return Promise.resolve(searchEntriesCache);
+        if (searchEntriesLoading) return searchEntriesLoading;
+        var jobs = [getAux()].concat(SUBJECTS.map(function (s) { return getKnowledge(s.key); }));
+        searchEntriesLoading = Promise.all(jobs).then(function (list) {
+            var aux = list[0] || {};
+            var entries = [];
+            SUBJECTS.forEach(function (s, i) {
+                var data = list[i + 1];
+                ((data && data.chapters) || []).forEach(function (ch) {
+                    (ch.topics || []).forEach(function (t) {
+                        entries.push({
+                            title: t.name,
+                            excerpt: (t.keyPoints || []).slice(0, 2).join('；'),
+                            subject: s.zh, subjectKey: s.key,
+                            hubType: 'lecture', chapterId: ch.id, topicId: t.id
+                        });
+                    });
+                });
+            });
+            ((aux.cards && aux.cards.cards) || []).forEach(function (c) {
+                entries.push({
+                    title: c.modelName,
+                    excerpt: (c.features || []).join('；'),
+                    subject: SUBJECT_ZH[c.subject] || c.subject, subjectKey: c.subject,
+                    hubType: 'model', cardId: c.id
+                });
+            });
+            ((aux.confusions && aux.confusions.groups) || []).forEach(function (g) {
+                entries.push({
+                    title: g.pair.join(' vs '), excerpt: g.tip,
+                    subject: SUBJECT_ZH[g.subject] || g.subject, subjectKey: g.subject,
+                    hubType: 'library'
+                });
+            });
+            ((aux.equations && aux.equations.groups) || []).forEach(function (grp) {
+                (grp.equations || []).forEach(function (eq) {
+                    entries.push({
+                        title: eq.equation,
+                        excerpt: [eq.type, eq.conditions, eq.phenomenon].filter(Boolean).join(' · '),
+                        subject: '化学', subjectKey: 'chemistry', hubType: 'library'
+                    });
+                });
+            });
+            ((aux.patterns && aux.patterns.patterns) || []).forEach(function (p) {
+                entries.push({
+                    title: p.pattern, excerpt: p.zh,
+                    subject: '英语', subjectKey: 'english', hubType: 'library'
+                });
+            });
+            ((aux.chineseTopics && aux.chineseTopics.sections) || []).forEach(function (sec) {
+                (sec.items || []).forEach(function (it) {
+                    entries.push({
+                        title: it.word || it.title,
+                        excerpt: it.meaning || it.answer || it.tip || '',
+                        subject: '语文', subjectKey: 'chinese', hubType: 'library'
+                    });
+                });
+            });
+            searchEntriesCache = entries;
+            searchEntriesLoading = null;
+            return entries;
+        }).catch(function () {
+            // 失败也缓存空数组，避免每次搜索都重复拉取 6 份 knowledge.json
+            searchEntriesCache = [];
+            searchEntriesLoading = null;
+            return [];
+        });
+        return searchEntriesLoading;
+    }
+
+    /** 搜索结果深链：讲义定位到具体知识点，模型卡切到卡库，其余进专题库 */
+    function openHit(hit) {
+        if (!hit) return;
+        if (hit.hubType === 'lecture' && hit.topicId) {
+            state.tab = 'tree';
+            state.subject = hit.subjectKey || state.subject;
+            state.chapterId = hit.chapterId || null;
+            state.topicId = hit.topicId;
+        } else if (hit.hubType === 'model') {
+            state.tab = 'cards';
+            state.cardSubject = hit.subjectKey || 'all';
+        } else {
+            state.tab = 'library';
+        }
+        saveState();
+        if (document.getElementById('content-hub-app')) render(null);
+    }
+
+    function registerSearch() {
+        try {
+            if (window.HSPCBGlobalSearch && typeof HSPCBGlobalSearch.registerSource === 'function') {
+                HSPCBGlobalSearch.registerSource(collectSearchEntries);
+            }
+        } catch (e) { /* 搜索模块未就绪时由 global-search 自动探测 */ }
+    }
+    if (typeof document !== 'undefined') {
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', registerSearch);
+        else registerSearch();
+    }
+
     /* ---------------- 外壳与渲染 ---------------- */
 
     function renderTab() {
@@ -1027,6 +1134,8 @@ window.HSPCBContentHub = (function () {
         renderTab: renderTab,
         toggleFocus: toggleFocus,
         printNotebook: printNotebook,
-        printPaper: printPaper
+        printPaper: printPaper,
+        collectSearchEntries: collectSearchEntries,
+        openHit: openHit
     };
 })();
