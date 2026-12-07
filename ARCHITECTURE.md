@@ -1,7 +1,7 @@
 # 架构说明（ARCHITECTURE）
 
 > 面向维护者：读懂这张图再改代码，能避开本仓 90% 的历史坑。
-> 版本基线 v1.11.1。安全相关结论见 [SECURITY.md](SECURITY.md)。
+> 版本基线 v1.11.2。安全相关结论见 [SECURITY.md](SECURITY.md)。
 
 ## 1. 定位与技术约束
 
