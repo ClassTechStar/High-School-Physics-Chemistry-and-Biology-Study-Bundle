@@ -82,14 +82,15 @@ test('遮罩引擎：填空版/答案版切换 + 闪卡翻面与评分', async (
   await openHub(page);
   await page.locator('#content-hub-app [data-hub-tab="mask"]').click();
 
-  // 默认填空版：出现占位符
+  // 默认填空版：出现占位符（用 textContent：WebKit 的 content-visibility 会把
+  // 视口外卡片跳过渲染，innerText 取不到被跳过的文本，导致偶发断言失败）
   await expect(page.locator('#content-hub-app .hub-mask-grid').first()).toBeVisible({ timeout: 15000 });
-  expect((await page.locator('#content-hub-app').innerText()).includes('＿')).toBe(true);
+  expect((await page.locator('#content-hub-app').textContent()).includes('＿')).toBe(true);
 
   // 答案版：占位符消失（或显著减少）
-  const blankMarks = (await page.locator('#content-hub-app').innerText()).split('＿').length;
+  const blankMarks = (await page.locator('#content-hub-app').textContent()).split('＿').length;
   await page.locator('#content-hub-app [data-mask-mode="answer"]').click();
-  const answerMarks = (await page.locator('#content-hub-app').innerText()).split('＿').length;
+  const answerMarks = (await page.locator('#content-hub-app').textContent()).split('＿').length;
   expect(answerMarks).toBeLessThan(blankMarks);
 
   // 闪卡

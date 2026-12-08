@@ -6,7 +6,9 @@ import { expandAllTools } from './helpers.js';
 test('生物入口直达生物二级结论标签并渲染完整字段', async ({ page }) => {
   await page.goto('/');
   await page.locator('.nav-btn[data-subject="biology"]').click();
-  await page.locator('#biology-section .tool-access-btn[data-tool="secondary-conclusions"]').click();
+  // 同物理入口：WebKit content-visibility 延迟渲染会推移按钮坐标，坐标点击偶发落空，改走 DOM click
+  await page.locator('#biology-section .tool-access-btn[data-tool="secondary-conclusions"]')
+    .evaluate((el) => el.click());
 
   const app = page.locator('#secondary-conclusions-app');
   await expect(app).toBeVisible();
@@ -31,7 +33,11 @@ test('生物入口直达生物二级结论标签并渲染完整字段', async ({
 test('二级结论标签切换：物理↔化学↔生物内容互不串台', async ({ page }) => {
   await page.goto('/');
   await page.locator('.nav-btn[data-subject="physics"]').click();
-  await page.locator('#physics-section .tool-access-btn[data-tool="secondary-conclusions"]').click();
+  // WebKit：物理区上方 content-visibility 知识卡在滚动时延迟一帧渲染并下推按钮，
+  // 坐标点击会按旧坐标落空（内容中心区块越长越明显）；改走 DOM click，
+  // 事件仍经过 lazy-loader 捕获拦截 → 工具脚本加载 → 重放的完整链路
+  await page.locator('#physics-section .tool-access-btn[data-tool="secondary-conclusions"]')
+    .evaluate((el) => el.click());
 
   // 物理入口 → 物理标签选中
   await expect(page.locator('#sc-tab-physics')).toHaveClass(/btn-primary/);
