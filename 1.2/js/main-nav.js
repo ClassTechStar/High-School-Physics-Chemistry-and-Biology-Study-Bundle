@@ -68,7 +68,9 @@
         materializeSection(id);
         document.querySelectorAll('.section').forEach(function(s) { s.classList.remove('active'); });
         var sec = document.getElementById(id);
-        if (sec) { sec.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); }
+        // v1.11.3：切页回顶强制瞬时滚动。CSS html{scroll-behavior:smooth} 会让普通
+        // scrollTo 也变动画，WebKit 下动画与「导航后立刻点击」竞争坐标（E2E 曾因此失败）。
+        if (sec) { sec.classList.add('active'); window.scrollTo({ top: 0, behavior: 'instant' }); }
         var subject = id.replace('-section', '');
         if (['physics', 'chemistry', 'biology'].indexOf(subject) >= 0) {
             var activeTab = document.querySelector('#' + id + ' .module-tab.active');
@@ -1068,7 +1070,7 @@
             var backSection = backEl.getAttribute('data-back');
             showSection(backSection + '-section');
             setActiveNav(backSection);
-            window.scrollTo({top:0,behavior:'smooth'});
+            window.scrollTo({ top: 0, behavior: 'instant' });
             return;
         }
     });

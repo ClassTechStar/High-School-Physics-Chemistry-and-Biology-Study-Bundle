@@ -784,7 +784,8 @@ window.globalSearch = (function() {
             var target = document.getElementById(toolId + '-section');
             if (target) {
                 target.classList.add('active');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
+                // v1.11.3：搜索跳转后强制瞬时回顶，避免滚动动画与后续点击竞争
+                window.scrollTo({ top: 0, behavior: 'instant' });
             }
         }
         closeSearch();

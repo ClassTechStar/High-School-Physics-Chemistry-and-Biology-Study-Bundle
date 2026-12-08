@@ -1251,7 +1251,8 @@ function navigateTo(section) {
             examPracticeSystem.renderExamDashboard(examContainer);
         }
     }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    // v1.11.3：切页回顶强制瞬时（CSS smooth 会把 scrollTo 也变动画，抢后续点击坐标）
+    window.scrollTo({ top: 0, behavior: 'instant' });
 
     const navBtn = document.querySelector('[data-subject="' + resolved + '"]');
     if (navBtn) {

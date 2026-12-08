@@ -251,7 +251,9 @@
 }
 
 html {
-    scroll-behavior: smooth;
+    /* v1.11.3：不再全局 scroll-behavior:smooth —— 它会让所有程序化滚动（含
+       scrollIntoView）变动画，WebKit 下点击坐标与滚动动画竞争导致点错元素；
+       需要平滑的场景由 JS 显式 behavior:'smooth' 指定。 */
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
 }
