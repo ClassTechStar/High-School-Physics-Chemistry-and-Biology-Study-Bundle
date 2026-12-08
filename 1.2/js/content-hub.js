@@ -41,6 +41,7 @@ window.HSPCBContentHub = (function () {
     var state = {
         tab: 'tree', subject: 'physics', chapterId: null, topicId: null,
         expanded: {}, maskDeck: 'vocab', maskMode: 'blank',
+        maskLimit: 60,
         cardSubject: 'all', flashKey: null, flashFlipped: false,
         libraryTab: 'chinese'
     };
@@ -483,8 +484,11 @@ window.HSPCBContentHub = (function () {
                 html += '<p class="hub-empty">当前学科暂无可遮罩条目：知识点填空仅生物学科已声明 recite 字段，'
                     + '可切到「生物」或改用英语词汇 / 数学公式 / 文言虚词。</p>';
             } else {
+                // v1.11.3：牌组分批渲染（默认 60 条）。词汇牌组有 3500 条，
+                // 一次性 innerHTML 会让 Firefox 下模式切换卡死数秒并撑爆移动端内存。
+                var shown = items.slice(0, Math.max(20, state.maskLimit || 60));
                 html += '<div class="hub-mask-grid" data-style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;">';
-                items.forEach(function (it) {
+                shown.forEach(function (it) {
                     html += '<div class="knowledge-card" data-style="margin:0;">';
                     html += '<div data-style="font-weight:600;margin-bottom:6px;">' + esc(it.title) + '</div>';
                     html += '<div data-style="font-size:14px;line-height:1.7;color:#334155;white-space:pre-wrap;">'
@@ -496,14 +500,25 @@ window.HSPCBContentHub = (function () {
                     html += '</div>';
                 });
                 html += '</div>';
+                if (items.length > shown.length) {
+                    html += '<div data-style="text-align:center;margin-top:12px;">'
+                        + '<button class="btn btn-secondary" data-mask-more="1">显示更多（已显示 '
+                        + shown.length + ' / ' + items.length + ' 条）</button></div>';
+                }
             }
             root.innerHTML = html;
             root.querySelectorAll('[data-mask-deck]').forEach(function (b) {
                 b.addEventListener('click', function () {
                     state.maskDeck = b.getAttribute('data-mask-deck');
+                    state.maskLimit = 60;
                     state.flashKey = null; state.flashFlipped = false;
                     saveState(); renderTab();
                 });
+            });
+            var more = root.querySelector('[data-mask-more]');
+            if (more) more.addEventListener('click', function () {
+                state.maskLimit = (state.maskLimit || 60) + 60;
+                saveState(); renderTab();
             });
             root.querySelectorAll('[data-mask-mode]').forEach(function (b) {
                 b.addEventListener('click', function () {
