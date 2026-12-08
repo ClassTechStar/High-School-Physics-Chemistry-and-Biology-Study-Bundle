@@ -22,8 +22,8 @@ jobs:
       - name: 安装依赖
         run: npm ci
 
-      - name: 安装 Chromium（含系统依赖）
-        run: npx playwright install --with-deps chromium
+      - name: 安装三大内核（Chromium / Firefox / WebKit，含系统依赖）
+        run: npx playwright install --with-deps chromium firefox webkit
 
       - name: 运行 Playwright E2E
         run: npx playwright test

@@ -21,6 +21,15 @@ export default defineConfig({
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
+    // v1.11.2 起三内核全量回归：Firefox / WebKit 与 Chromium 同套用例
+    {
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'] },
+    },
+    {
+      name: 'webkit',
+      use: { ...devices['Desktop Safari'] },
+    },
   ],
   webServer: {
     command: 'node scripts/serve.mjs 4180 1.2',
