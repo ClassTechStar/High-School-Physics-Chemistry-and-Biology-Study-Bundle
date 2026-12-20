@@ -3729,3 +3729,69 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     .btn-hard:active { transform: none; }
 }
 
+
+/* v1.12 S2/T2.4：学习路径节点视图 */
+.lpr-path-nodes {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    overflow-x: auto;
+    padding: 14px 12px;
+    margin-bottom: 12px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+}
+.lpr-path-node-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 86px;
+    max-width: 120px;
+    text-align: center;
+    flex: 0 0 auto;
+}
+.lpr-path-node {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    border: 2px solid var(--border-default);
+}
+.lpr-path-node.is-current {
+    color: var(--text-inverse);
+    background: var(--primary);
+    border-color: var(--primary);
+}
+.lpr-path-node.is-done {
+    color: var(--secondary);
+    border-color: var(--secondary);
+}
+.lpr-path-node:focus-visible { outline: 2px solid var(--primary-light); outline-offset: 2px; }
+.lpr-path-node-label {
+    margin-top: 6px;
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--text-primary);
+    overflow-wrap: anywhere;
+}
+.lpr-path-node-state { margin-top: 2px; font-size: 10px; color: var(--text-secondary); }
+.lpr-path-node-state.is-current { color: var(--primary); font-weight: 600; }
+.lpr-path-node-state.is-done { color: var(--secondary); }
+.lpr-path-link {
+    width: 22px;
+    height: 2px;
+    margin-top: 16px;
+    flex: 0 0 auto;
+    background: var(--border-default);
+}
+.lpr-path-step.is-focused {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 2px;
+}
+

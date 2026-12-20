@@ -562,7 +562,8 @@ window.learningPathRecommender = (function () {
             html += '<div data-style="font-size:12px;color:#9ca3af;">去做一些练习题，错题将自动记录，系统会根据错题为你推荐学习路径</div>';
             html += '</div>';
         } else {
-            // 路径步骤
+            // 路径节点视图（方案 §8.2）+ 路径步骤列表（列表视图保留）
+            html += renderPathNodes();
             html += '<div id="lpr-path-container">';
             for (var j = 0; j < state.recommendPath.length; j++) {
                 html += renderPathStep(state.recommendPath[j]);
@@ -586,12 +587,75 @@ window.learningPathRecommender = (function () {
         drawKnowledgeGraph();
     }
 
+    // —— 路径节点视图（v1.12 S2/T2.4）——
+    // 方案 §8.2：把推荐序列画成节点（done / current / open），点击节点进练习；
+    // 下面的列表视图（renderPathStep 的卡片）原样保留。
+
+    function escText(s) {
+        if (window.CommonUtils && CommonUtils.escapeHtml) return CommonUtils.escapeHtml(s);
+        return String(s == null ? '' : s);
+    }
+
+    function masteryRecords() {
+        try {
+            var raw = window.HSPCBStore ? HSPCBStore.get('mastery.records') : null;
+            var obj = raw ? JSON.parse(raw) : null;
+            return (obj && typeof obj === 'object') ? obj : {};
+        } catch (e) { return {}; }
+    }
+
+    /** 节点状态：第一个是「当前推荐」，已掌握的标「已掌握」，其余「待学习」。 */
+    function pathNodeState(step, index) {
+        if (index === 0) return 'current';
+        var recs = masteryRecords();
+        var subjEn = SUBJECT_EN[state.currentSubject] || state.currentSubject;
+        var rec = recs[subjEn + '::' + step.topic];
+        if (rec && rec.attempts > 0 && rec.correct / rec.attempts >= 0.8) return 'done';
+        return 'open';
+    }
+
+    function renderPathNodes() {
+        if (!state.recommendPath.length) return '';
+        var html = '<div class="lpr-path-nodes" id="lpr-path-nodes" role="list" aria-label="推荐学习路径节点">';
+        for (var i = 0; i < state.recommendPath.length; i++) {
+            var st = state.recommendPath[i];
+            var st2 = pathNodeState(st, i);
+            var label = st2 === 'done' ? '已掌握' : (st2 === 'current' ? '当前推荐' : '待学习');
+            html += '<div class="lpr-path-node-wrap" role="listitem">';
+            html += '<button type="button" class="lpr-path-node is-' + st2 + '"' +
+                ' data-call="window.learningPathRecommender.gotoPathStep" data-arg1="@s:' + (i + 1) + '"' +
+                ' title="' + escText(st.topic || '') + '"' +
+                ' aria-label="' + label + '：' + escText(st.topic || '') + '">' + (i + 1) + '</button>';
+            html += '<div class="lpr-path-node-label">' + escText(st.topic || '') + '</div>';
+            html += '<div class="lpr-path-node-state is-' + st2 + '">' + label + '</div>';
+            html += '</div>';
+            if (i < state.recommendPath.length - 1) html += '<div class="lpr-path-link"></div>';
+        }
+        html += '</div>';
+        return html;
+    }
+
+    /** 点击节点：定位到对应步骤卡片，并直接进入该知识点的练习。 */
+    function gotoPathStep(stepNo) {
+        var n = Number(stepNo) || 1;
+        var step = state.recommendPath[n - 1];
+        if (!step) return;
+        var card = document.getElementById('lpr-step-' + n);
+        if (card) {
+            card.classList.add('is-focused');
+            if (card.scrollIntoView) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            setTimeout(function () { card.classList.remove('is-focused'); }, 2400);
+        }
+        var qs = step.recommendedQuestions || [];
+        if (qs.length && qs[0] && qs[0].id && typeof startPractice === 'function') startPractice(qs[0].id);
+    }
+
     function renderPathStep(step) {
         var html = '';
         var levelColor = step.weakLevel === '高' ? '#ef4444' : (step.weakLevel === '中' ? '#f59e0b' : '#10b981');
         var levelBg = step.weakLevel === '高' ? '#fef2f2' : (step.weakLevel === '中' ? '#fffbeb' : '#f0fdf4');
 
-        html += '<div data-style="background:' + levelBg + ';border:1px solid ' + levelColor + ';border-left:4px solid ' + levelColor + ';border-radius:10px;padding:16px;margin-bottom:12px;">';
+        html += '<div id="lpr-step-' + step.step + '" class="lpr-path-step" data-style="background:' + levelBg + ';border:1px solid ' + levelColor + ';border-left:4px solid ' + levelColor + ';border-radius:10px;padding:16px;margin-bottom:12px;">';
 
         // 步骤头
         html += '<div data-style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">';
@@ -894,6 +958,7 @@ window.learningPathRecommender = (function () {
         selectSubject: selectSubject,
         refresh: refresh,
         startPractice: startPractice,
+        gotoPathStep: gotoPathStep,
         openTemplate: openTemplate
     };
 })();
