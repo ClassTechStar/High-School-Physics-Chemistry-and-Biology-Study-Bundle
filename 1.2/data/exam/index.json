@@ -2,7 +2,7 @@
   "meta": {
     "version": "1.0",
     "description": "广东省高考真题库 (9年完整覆盖)",
-    "totalQuestions": 1218,
+    "totalQuestions": 1418,
     "subjects": [
       "physics",
       "chemistry",
@@ -23,11 +23,21 @@
       2026
     ],
     "dedupedAt": "2026-10-25",
-    "duplicatesArchived": 520
+    "duplicatesArchived": 520,
+    "interactiveTypes": [
+      "matching",
+      "multiple_choice",
+      "ordering",
+      "true_false"
+    ],
+    "generatedFrom": [
+      "data/shared/confusions.json",
+      "data/shared/model-cards.json"
+    ]
   },
   "physics": {
     "name": "物理",
-    "total": 188,
+    "total": 246,
     "categories": [
       "力学",
       "电磁学",
@@ -37,7 +47,7 @@
   },
   "chemistry": {
     "name": "化学",
-    "total": 187,
+    "total": 244,
     "categories": [
       "工艺流程",
       "实验探究",
@@ -47,7 +57,7 @@
   },
   "biology": {
     "name": "生物",
-    "total": 218,
+    "total": 288,
     "categories": [
       "遗传与变异",
       "代谢调节",
@@ -57,7 +67,7 @@
   },
   "math": {
     "name": "数学",
-    "total": 201,
+    "total": 216,
     "categories": [
       "集合与逻辑",
       "函数与导数",
