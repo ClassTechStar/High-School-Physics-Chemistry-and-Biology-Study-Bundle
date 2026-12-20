@@ -269,14 +269,18 @@ const examPracticeSystem = {
         // 主观题：文本无法可靠等价比较，pending 阶段一律不计入 correct，
         // 待用户自评后由 settleSubjectiveResult 补记。
         const isChoice = this._isChoice(exam);
-        const isCorrect = isChoice ? selectedOption === exam.answer : false;
+        // v1.12 S1：新题型的判分结果由 judge.js 给出（options.isCorrect）；
+        // 未提供时沿用旧逻辑——选择题比字母，其余一律不预判对错。
+        let isCorrect = isChoice ? selectedOption === exam.answer : false;
+        if (typeof options.isCorrect === 'boolean') isCorrect = options.isCorrect;
         const result = {
             examId,
             selectedOption,
             correctAnswer: exam.answer,
             isCorrect,
-            pending: isChoice ? false : !!options.selfAssess,
+            pending: options.pending != null ? !!options.pending : (isChoice ? false : !!options.selfAssess),
             answerMode: isChoice ? 'choice' : 'subjective',
+            questionKind: this._kind(exam),
             timestamp: Date.now(),
             subject: exam.subject,
             year: exam.year,
@@ -575,6 +579,27 @@ const examPracticeSystem = {
     _isChoice(exam) {
         return this._choices(exam).length >= 2;
     },
+
+    // v1.12 S1：v2 题型分流。判题内核（js/modules/judge.js）就绪时以它为准；
+    // 未就绪（极旧浏览器不支持动态 import）退回「有选项即单选、否则主观题」的旧判据，
+    // 保证行为与改造前一致，不产生回归。
+    _judgeCore() {
+        return (window.HSPCBJudge && HSPCBJudge.ready) ? HSPCBJudge : null;
+    },
+    _kind(exam) {
+        var core = this._judgeCore();
+        if (core) return core.classifyQuestion(exam);
+        return this._choices(exam).length >= 2 ? 'single_choice' : 'subjective';
+    },
+    // 数组洗牌（匹配题右列打乱用）
+    _shuffle(arr) {
+        var a = arr.slice();
+        for (var i = a.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+    },
     // 依据答案形态细分主观题，决定作答区 UI 与判分文案
     _subjectiveKind(exam) {
         const ans = String((exam && exam.answer) || '');
@@ -668,8 +693,8 @@ const examPracticeSystem = {
         detailEl.style.display = 'block';
 
         const choices = this._choices(exam);
-        const isChoice = this._isChoice(exam);
-        const kind = isChoice ? null : this._subjectiveKind(exam);
+        const qKind = this._kind(exam);
+        const kind = qKind === 'subjective' || qKind === 'fill' ? this._subjectiveKind(exam) : null;
         const KIND_LABEL = { essay: '写作作答', correct: '改写作答', multi_blank: '多空填写', fill: '填空作答' };
         const KIND_HINT = {
             essay: '本题为主观写作题，提交后对照参考答案自行复盘评分。',
@@ -691,31 +716,13 @@ const examPracticeSystem = {
                     <div class="passage-content">${this._esc(exam.passage).replace(/\n/g, '<br>')}</div>
                 </div>` : '';
 
-        const answerAreaHtml = isChoice ? `
-                <div class="options-box">
-                    <h4>📝 请选择答案</h4>
-                    ${choices.map((opt, i) => `
-                        <label class="option-label" data-option="${String.fromCharCode(65+i)}">
-                            <input type="radio" name="exam-answer" value="${String.fromCharCode(65+i)}">
-                            <span class="option-letter">${String.fromCharCode(65+i)}</span>
-                            <span class="option-text">${this._esc(opt)}</span>
-                        </label>
-                    `).join('')}
-                </div>` : `
-                <div class="subjective-box" data-kind="${kind}">
-                    <h4>✍️ ${KIND_LABEL[kind]}</h4>
-                    <p class="subjective-hint">${KIND_HINT[kind]}</p>
-                    ${kind === 'essay' ? `
-                        <textarea class="subjective-input" id="exam-subjective-input" rows="10"
-                            placeholder="${this._esc(ANSWER_PLACEHOLDER[kind])}"></textarea>
-                        <div class="essay-counter">已写 <span id="essay-count">0</span> 字</div>`
-                        : `<input type="text" class="subjective-input" id="exam-subjective-input"
-                            placeholder="${this._esc(ANSWER_PLACEHOLDER[kind])}">`}
-                    <div class="subjective-reference">
-                        <span class="ref-label">参考答案</span>
-                        <span class="ref-text">${this._esc(exam.answer)}</span>
-                    </div>
-                </div>`;
+        const answerAreaHtml = this._answerAreaHtml(exam, qKind, {
+            choices: choices,
+            subjKind: kind,
+            KIND_LABEL: KIND_LABEL,
+            KIND_HINT: KIND_HINT,
+            ANSWER_PLACEHOLDER: ANSWER_PLACEHOLDER
+        });
 
         detailEl.innerHTML = `
             <div class="exam-detail-content">
@@ -759,6 +766,165 @@ const examPracticeSystem = {
                 counter.textContent = String(essayInput.value.trim().length);
             });
         }
+
+        this._wireAnswerInteractions(exam, qKind);
+    },
+
+    // ── v2 题型的作答区渲染 ──────────────────────────────────────
+    _answerAreaHtml(exam, qKind, ctx) {
+        const choices = ctx.choices;
+        const subjKind = ctx.subjKind;
+
+        if (qKind === 'single_choice') {
+            return `
+                <div class="options-box">
+                    <h4>📝 请选择答案</h4>
+                    ${choices.map((opt, i) => `
+                        <label class="option-label" data-option="${String.fromCharCode(65+i)}">
+                            <input type="radio" name="exam-answer" value="${String.fromCharCode(65+i)}">
+                            <span class="option-letter">${String.fromCharCode(65+i)}</span>
+                            <span class="option-text">${this._esc(opt)}</span>
+                        </label>
+                    `).join('')}
+                </div>`;
+        }
+
+        if (qKind === 'multiple_choice') {
+            return `
+                <div class="options-box hspcb-multi-options">
+                    <h4>📝 请选出所有正确选项（可多选）</h4>
+                    ${choices.map((opt, i) => `
+                        <label class="option-label" data-option="${String.fromCharCode(65+i)}">
+                            <input type="checkbox" name="exam-answer-multi" value="${String.fromCharCode(65+i)}">
+                            <span class="option-letter">${String.fromCharCode(65+i)}</span>
+                            <span class="option-text">${this._esc(opt)}</span>
+                        </label>
+                    `).join('')}
+                </div>`;
+        }
+
+        if (qKind === 'true_false') {
+            return `
+                <div class="options-box hspcb-tf-options">
+                    <h4>📝 请判断正误</h4>
+                    <button type="button" class="option-label" data-tf="true">
+                        <span class="option-letter">✓</span><span class="option-text">正确</span>
+                    </button>
+                    <button type="button" class="option-label" data-tf="false">
+                        <span class="option-letter">✗</span><span class="option-text">错误</span>
+                    </button>
+                </div>`;
+        }
+
+        if (qKind === 'matching') return this._matchingHtml(exam);
+        if (qKind === 'ordering') return this._orderingHtml(exam);
+
+        if (qKind === 'fill') {
+            // 填空题不预显参考答案（否则等于把答案摆在题面上），判分结果里再给
+            return `
+                <div class="subjective-box" data-kind="fill">
+                    <h4>✍️ 填空作答</h4>
+                    <p class="subjective-hint">系统按规范化答案自动判分（忽略全半角、空格与常见符号写法）；若等价写法未被收录，可点「我答对了」自评。</p>
+                    <input type="text" class="subjective-input" id="exam-subjective-input"
+                        placeholder="${this._esc(ctx.ANSWER_PLACEHOLDER.fill)}">
+                </div>`;
+        }
+
+        // 主观题（沿用改造前的结构）
+        return `
+                <div class="subjective-box" data-kind="${subjKind}">
+                    <h4>✍️ ${ctx.KIND_LABEL[subjKind]}</h4>
+                    <p class="subjective-hint">${ctx.KIND_HINT[subjKind]}</p>
+                    ${subjKind === 'essay' ? `
+                        <textarea class="subjective-input" id="exam-subjective-input" rows="10"
+                            placeholder="${this._esc(ctx.ANSWER_PLACEHOLDER[subjKind])}"></textarea>
+                        <div class="essay-counter">已写 <span id="essay-count">0</span> 字</div>`
+                        : `<input type="text" class="subjective-input" id="exam-subjective-input"
+                            placeholder="${this._esc(ctx.ANSWER_PLACEHOLDER[subjKind])}">`}
+                    <div class="subjective-reference">
+                        <span class="ref-label">参考答案</span>
+                        <span class="ref-text">${this._esc(exam.answer)}</span>
+                    </div>
+                </div>`;
+    },
+
+    // 匹配题：左列概念 + 右列下拉；右列打乱避免「同序即答案」
+    _matchingHtml(exam) {
+        const pairs = Array.isArray(exam.pairs) ? exam.pairs
+            : (Array.isArray(exam.answer) && exam.answer.length && Array.isArray(exam.answer[0]) ? exam.answer : []);
+        if (!pairs.length) {
+            return '<div class="subjective-box" data-kind="matching"><p class="subjective-hint">本题缺少匹配数据，请对照参考答案自评。</p></div>';
+        }
+        const rights = exam.shuffle === false ? pairs.map(p => p[1]) : this._shuffle(pairs.map(p => p[1]));
+        this._matchState = { pairs: pairs, rights: rights };
+        const marks = '①②③④⑤⑥';
+        const rows = pairs.map((p, i) => `
+            <div class="hspcb-match-row" data-left-index="${i}">
+                <span class="option-letter">${marks[i] || (i + 1)}</span>
+                <span class="option-text">${this._esc(p[0])}</span>
+                <select class="hspcb-match-select" data-left-index="${i}" aria-label="为第 ${i + 1} 项选择对应项">
+                    <option value="">— 请选择 —</option>
+                    ${rights.map((r, j) => `<option value="${j}">${this._esc(r)}</option>`).join('')}
+                </select>
+            </div>`).join('');
+        return `
+            <div class="options-box hspcb-matching">
+                <h4>📝 请为每一项选择它的对应项</h4>
+                ${rows}
+            </div>`;
+    },
+
+    // 排序题：条目 + ↑↓ 调整
+    _orderingHtml(exam) {
+        const items = Array.isArray(exam.items) ? exam.items : [];
+        if (items.length < 2) {
+            return '<div class="subjective-box" data-kind="ordering"><p class="subjective-hint">本题缺少排序数据，请对照参考答案自评。</p></div>';
+        }
+        const rows = items.map((it, i) => `
+            <li class="hspcb-order-item" data-item-index="${i}">
+                <span class="option-text">${this._esc(it)}</span>
+                <span class="hspcb-order-ops">
+                    <button type="button" class="hspcb-order-btn" data-op="up" data-index="${i}" aria-label="上移">↑</button>
+                    <button type="button" class="hspcb-order-btn" data-op="down" data-index="${i}" aria-label="下移">↓</button>
+                </span>
+            </li>`).join('');
+        return `
+            <div class="options-box hspcb-ordering">
+                <h4>📝 请按正确顺序排列（用 ↑ ↓ 调整）</h4>
+                <ol class="hspcb-order-list" id="hspcb-order-list">${rows}</ol>
+            </div>`;
+    },
+
+    // 匹配/排序题的交互接线（不写内联事件属性，符合 CSP）
+    _wireAnswerInteractions(exam, qKind) {
+        if (qKind === 'ordering') {
+            const list = document.getElementById('hspcb-order-list');
+            if (!list) return;
+            const btns = list.querySelectorAll('.hspcb-order-btn');
+            for (let i = 0; i < btns.length; i++) {
+                btns[i].addEventListener('click', () => {
+                    const li = btns[i].closest('.hspcb-order-item');
+                    if (!li) return;
+                    if (btns[i].dataset.op === 'up' && li.previousElementSibling) {
+                        li.parentNode.insertBefore(li, li.previousElementSibling);
+                    } else if (btns[i].dataset.op === 'down' && li.nextElementSibling) {
+                        li.parentNode.insertBefore(li.nextElementSibling, li);
+                    }
+                });
+            }
+        }
+        if (qKind === 'true_false') {
+            const box = document.querySelector('.hspcb-tf-options');
+            if (!box) return;
+            const btns = box.querySelectorAll('[data-tf]');
+            for (let i = 0; i < btns.length; i++) {
+                btns[i].addEventListener('click', () => {
+                    for (let j = 0; j < btns.length; j++) btns[j].classList.remove('selected');
+                    btns[i].classList.add('selected');
+                    box.dataset.picked = btns[i].dataset.tf;
+                });
+            }
+        }
     },
 
     submitCurrentAnswer() {
@@ -767,7 +933,18 @@ const examPracticeSystem = {
         const analysisBox = document.getElementById('analysis-box');
         if (!exam || !resultBox || !analysisBox) return;
 
-        if (this._isChoice(exam)) {
+        const qKind = this._kind(exam);
+        if (qKind === 'multiple_choice') {
+            this._submitMultipleChoice(exam, resultBox, analysisBox);
+        } else if (qKind === 'true_false') {
+            this._submitTrueFalse(exam, resultBox, analysisBox);
+        } else if (qKind === 'matching') {
+            this._submitMatching(exam, resultBox, analysisBox);
+        } else if (qKind === 'ordering') {
+            this._submitOrdering(exam, resultBox, analysisBox);
+        } else if (qKind === 'fill') {
+            this._submitFill(exam, resultBox, analysisBox);
+        } else if (this._isChoice(exam)) {
             this._submitChoiceAnswer(exam, resultBox, analysisBox);
         } else {
             this._submitSubjectiveAnswer(exam, resultBox, analysisBox);
@@ -813,6 +990,182 @@ const examPracticeSystem = {
                 label.classList.add('show-correct');
             }
         });
+    },
+
+    // ── v2 题型的提交实现（判题统一走 js/modules/judge.js）──────────
+
+    // 通用结果面板：对/错 + 你的答案 + 正确答案 + 分值
+    _renderJudgedResult(resultBox, analysisBox, result, judged, receivedText, expectedText, extraHint) {
+        const isCorrect = !!judged.correct;
+        resultBox.style.display = 'block';
+        resultBox.className = 'result-box ' + (isCorrect ? 'correct' : 'wrong');
+        resultBox.innerHTML = `
+            <div class="result-icon">${isCorrect ? '🎉 回答正确！' : '❌ 回答错误'}</div>
+            <div class="result-details">
+                <p>你的答案：<strong>${this._esc(receivedText)}</strong></p>
+                <p>正确答案：<strong>${this._esc(expectedText)}</strong></p>
+                <p>本题分值：<strong>${result.points}分</strong></p>
+                ${extraHint ? `<p class="result-hint">${this._esc(extraHint)}</p>` : ''}
+            </div>
+            ${isCorrect ? '' : '<div class="result-hint">📥 已加入错题本' +
+                '<button type="button" class="btn-goto-notebook" data-call="examPracticeSystem.openErrorNotebook">查看复习计划</button></div>'}
+        `;
+        analysisBox.style.display = 'block';
+    },
+
+    // 多选题：勾选的字母集合
+    _submitMultipleChoice(exam, resultBox, analysisBox) {
+        const core = this._judgeCore();
+        const picked = Array.prototype.slice
+            .call(document.querySelectorAll('input[name="exam-answer-multi"]:checked'))
+            .map(el => el.value);
+        if (!picked.length) {
+            alert('请先选择答案！');
+            return;
+        }
+        const judged = core
+            ? core.judgeQuestion(exam, picked)
+            : { correct: false, expected: exam.answer, received: picked };
+        const result = this.submitAnswer(exam.id, picked.join(','), {
+            isCorrect: judged.correct, pending: false
+        });
+        let hint = '';
+        if (judged.missing && judged.missing.length) hint = '漏选：' + judged.missing.join('、');
+        else if (judged.extra && judged.extra.length) hint = '多选：' + judged.extra.join('、');
+        this._renderJudgedResult(resultBox, analysisBox, result, judged,
+            picked.join('、'), String(judged.expected || '').replace(/,/g, '、'), hint);
+    },
+
+    // 判断题：点「正确/错误」
+    _submitTrueFalse(exam, resultBox, analysisBox) {
+        const core = this._judgeCore();
+        const box = document.querySelector('.hspcb-tf-options');
+        const picked = box ? box.dataset.picked : '';
+        if (!picked) {
+            alert('请先判断正误！');
+            return;
+        }
+        const userVal = picked === 'true';
+        const judged = core
+            ? core.judgeQuestion(exam, userVal)
+            : { correct: false, expected: exam.answer, received: userVal };
+        const result = this.submitAnswer(exam.id, picked, {
+            isCorrect: judged.correct, pending: false
+        });
+        this._renderJudgedResult(resultBox, analysisBox, result, judged,
+            userVal ? '正确' : '错误', judged.expected === true || judged.expected === '正确' ? '正确' : '错误', '');
+    },
+
+    // 匹配题：每行左项 → 下拉选中的右项
+    _submitMatching(exam, resultBox, analysisBox) {
+        const core = this._judgeCore();
+        const state = this._matchState || { pairs: [], rights: [] };
+        const selects = document.querySelectorAll('.hspcb-match-select');
+        const response = [];
+        let missing = 0;
+        for (let i = 0; i < state.pairs.length; i++) {
+            const sel = selects[i];
+            const v = sel ? sel.value : '';
+            if (v === '') { missing += 1; continue; }
+            response.push([state.pairs[i][0], state.rights[Number(v)]]);
+        }
+        if (missing > 0) {
+            alert('还有 ' + missing + ' 项没有选择对应项！');
+            return;
+        }
+        const judged = core
+            ? core.judgeQuestion(exam, response)
+            : { correct: false, expected: exam.answer, received: response };
+        const result = this.submitAnswer(exam.id, response.map(r => r[0] + '→' + r[1]).join('；'), {
+            isCorrect: judged.correct, pending: false
+        });
+        const expectedText = state.pairs.map(p => p[0] + '→' + p[1]).join('；');
+        const receivedText = response.map(r => r[0] + '→' + r[1]).join('；');
+        this._renderJudgedResult(resultBox, analysisBox, result, judged,
+            receivedText, expectedText, judged.wrongCount ? ('有 ' + judged.wrongCount + ' 对配错') : '');
+    },
+
+    // 排序题：当前 DOM 顺序即用户排出的顺序
+    _submitOrdering(exam, resultBox, analysisBox) {
+        const core = this._judgeCore();
+        const list = document.getElementById('hspcb-order-list');
+        if (!list) return;
+        const items = list.querySelectorAll('.hspcb-order-item');
+        const response = [];
+        const texts = [];
+        for (let i = 0; i < items.length; i++) {
+            response.push(Number(items[i].dataset.itemIndex));
+            const t = items[i].querySelector('.option-text');
+            texts.push(t ? t.textContent : '');
+        }
+        const judged = core
+            ? core.judgeQuestion(exam, response)
+            : { correct: false, expected: exam.answer, received: response };
+        const result = this.submitAnswer(exam.id, response.join(','), {
+            isCorrect: judged.correct, pending: false
+        });
+        const order = Array.isArray(exam.items) ? exam.items : [];
+        const expectedText = (Array.isArray(judged.expected) ? judged.expected : [])
+            .map(i => order[i]).filter(Boolean).join(' → ');
+        this._renderJudgedResult(resultBox, analysisBox, result, judged,
+            texts.join(' → '), expectedText, '');
+    },
+
+    // 填空题：规范化自动判分；判错时保留自评兜底（等价写法未被收录的情况）
+    _submitFill(exam, resultBox, analysisBox) {
+        const core = this._judgeCore();
+        const input = document.getElementById('exam-subjective-input');
+        const userText = input ? input.value.trim() : '';
+        if (!userText) {
+            alert('请先填写你的答案！');
+            if (input) input.focus();
+            return;
+        }
+        const judged = core
+            ? core.judgeQuestion(exam, userText)
+            : { correct: false, expected: exam.answer, received: userText, reason: 'subjective' };
+
+        if (judged.correct) {
+            // 自动判对：直接落账
+            const result = this.submitAnswer(exam.id, userText, { isCorrect: true, pending: false });
+            this._renderJudgedResult(resultBox, analysisBox, result, judged,
+                userText, String(judged.expected || exam.answer), '');
+            return;
+        }
+
+        // 自动判错：先挂起（不进掌握度），由学生自评「我答对了/我答错了」落账
+        const result = this.submitAnswer(exam.id, userText, { selfAssess: true, pending: true });
+        const selfJudge = document.createElement('div');
+        selfJudge.className = 'self-judge';
+        selfJudge.innerHTML = `
+            <span class="self-judge-label">系统判定未匹配参考答案（等价写法可能未被收录），请自评：</span>
+            <button type="button" class="btn-self-correct" data-correct="1">✓ 我答对了</button>
+            <button type="button" class="btn-self-wrong" data-correct="0">✗ 我答错了</button>
+        `;
+        resultBox.style.display = 'block';
+        resultBox.className = 'result-box wrong';
+        resultBox.innerHTML = `
+            <div class="result-icon">❓ 未匹配到参考答案</div>
+            <div class="result-details">
+                <p>你的答案：<strong>${this._esc(userText)}</strong></p>
+                <p>参考答案：<strong>${this._esc(exam.answer)}</strong></p>
+                <p>本题分值：<strong>${result.points}分</strong></p>
+            </div>
+        `;
+        analysisBox.style.display = 'block';
+        resultBox.insertBefore(selfJudge, resultBox.firstChild);
+
+        const buttons = selfJudge.querySelectorAll('button');
+        for (let i = 0; i < buttons.length; i++) {
+            buttons[i].addEventListener('click', () => {
+                const isCorrect = buttons[i].dataset.correct === '1';
+                for (let j = 0; j < buttons.length; j++) buttons[j].disabled = true;
+                this.settleSubjectiveResult(result, isCorrect);
+                resultBox.className = 'result-box ' + (isCorrect ? 'correct' : 'wrong');
+                const icon = resultBox.querySelector('.result-icon');
+                if (icon) icon.textContent = isCorrect ? '🎉 自评：回答正确' : '📖 自评：回答错误';
+            });
+        }
     },
 
     // 主观题：文本对照 + 自评。不自动判对错（答案文本无法可靠等价比较），

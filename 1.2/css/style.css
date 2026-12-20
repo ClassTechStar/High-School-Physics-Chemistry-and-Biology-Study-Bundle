@@ -3637,3 +3637,78 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
 /* 工具加载失败提示（替代原来的 alert，避免空白无提示） */
 .tool-error { padding:16px 18px; border:1px solid var(--danger,#ef4444); border-left:4px solid var(--danger,#ef4444); border-radius: var(--radius-md); background:var(--bg-card); color:var(--text-primary); font-size:14px; }
 .tool-error-detail { margin-top:6px; font-size:12px; color:var(--text-secondary); font-family:ui-monospace,Consolas,monospace; word-break:break-all; }
+
+
+/* ══════════════════════════════════════════════════════════════
+   v1.12 S1：v2 交互题型（多选 / 判断 / 匹配 / 排序）的作答区
+   颜色一律走 tokens 变量，暗色模式自动跟随，不写死色值。
+   ══════════════════════════════════════════════════════════════ */
+.hspcb-tf-options .option-label {
+    width: 100%;
+    box-sizing: border-box;
+    font: inherit;
+    text-align: left;
+}
+.hspcb-multi-options .option-label { align-items: flex-start; }
+
+.hspcb-match-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--bg-primary);
+    border: 2px solid var(--border-default);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-3);
+}
+.hspcb-match-row .option-text {
+    flex: 1;
+    font-size: 15px;
+    color: var(--text-primary);
+}
+.hspcb-match-select {
+    min-width: 170px;
+    max-width: 48%;
+    padding: 8px 10px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+}
+.hspcb-match-select:focus { outline: 2px solid var(--primary-light); outline-offset: 1px; }
+
+.hspcb-order-list { list-style: none; margin: 0; padding: 0; }
+.hspcb-order-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--bg-primary);
+    border: 2px solid var(--border-default);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-2);
+}
+.hspcb-order-item .option-text {
+    flex: 1;
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text-primary);
+}
+.hspcb-order-ops { display: inline-flex; gap: 6px; }
+.hspcb-order-btn {
+    width: 32px;
+    height: 32px;
+    font: inherit;
+    font-size: 15px;
+    line-height: 1;
+    cursor: pointer;
+    color: var(--text-primary);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-sm);
+}
+.hspcb-order-btn:hover { border-color: var(--primary-light); background: var(--primary-lighter); }
+.hspcb-order-btn:focus-visible { outline: 2px solid var(--primary-light); outline-offset: 1px; }
+
