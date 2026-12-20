@@ -342,6 +342,11 @@
                     if(typeof onboarding!=='undefined'&&typeof onboarding.render==='function')onboarding.render();
                     else if(appEl)appEl.innerHTML='<div class="knowledge-section"><p>新手引导加载中...</p></div>';
                     break;
+                case 'ai-ingest':
+                    // v1.12 S5：AI 拆题设置面板（可选功能，默认关闭）
+                    if(typeof HSPCBAIIngest!=='undefined'&&typeof HSPCBAIIngest.renderSettings==='function')HSPCBAIIngest.renderSettings();
+                    else if(appEl)appEl.innerHTML='<div class="knowledge-section"><p>AI 拆题面板加载中...</p></div>';
+                    break;
                 case 'study-dashboard':
                     if(typeof studyDashboard!=='undefined'&&typeof studyDashboard.render==='function')studyDashboard.render();
                     else if(appEl)appEl.innerHTML='<div class="knowledge-section"><p>学习仪表盘加载中...</p></div>';

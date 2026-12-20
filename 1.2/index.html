@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https: https://api.github.com https://raw.githubusercontent.com https://cdn.jsdelivr.net https://gitee.com https://raw.giteeusercontent.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://cdn.jsdelivr.net https://gitee.com https://raw.giteeusercontent.com https://open.bigmodel.cn https://api.deepseek.com https://dashscope.aliyuncs.com https://api.moonshot.cn https://api.openai.com; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="六科题库、错题归因与学习仪表盘——纯静态、可离线、数据零上传的高中学习工具。">
 <title>高中物化生语数英学习大礼包</title>
@@ -19,6 +19,8 @@
 <link rel="stylesheet" href="css/icons.css">
 <link rel="stylesheet" href="css/global-search.css" id="gs-styles">
 <link rel="stylesheet" href="css/content-hub.css">
+<!-- v1.12 S5：AI 拆题面板样式 -->
+<link rel="stylesheet" href="css/ai-ingest.css">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -197,6 +199,7 @@
 <button class="tool-card" data-tool="biology-cell-division"><div class="tool-icon" aria-hidden="true">细</div><h4>细胞分裂动画</h4><p>有丝分裂、减数分裂、分步演示</p><span class="tool-tag biology">生物</span></button>
 <button class="tool-card" data-tool="study-dashboard"><div class="tool-icon" aria-hidden="true">学</div><h4>学习数据仪表盘</h4><p>学习时长、正确率趋势、科目分布</p><span class="tool-tag platform">数据</span></button>
 <button class="tool-card" data-tool="english-vocabulary"><div class="tool-icon" aria-hidden="true">英</div><h4>英语词汇记忆</h4><p>120高频词、单词卡片、选择题测试</p><span class="tool-tag english">英语</span></button>
+<button class="tool-card" data-tool="ai-ingest"><div class="tool-icon" aria-hidden="true">AI</div><h4>AI 拆题</h4><p>自带 Key，把资料按严格协议拆成可练的题包（默认关闭）</p><span class="tool-tag platform">可选</span></button>
 
 </div>
 <div class="tools-section mt-20">
@@ -576,6 +579,8 @@
 <section id="study-dashboard-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📊 学习数据仪表盘</h2></div><div id="study-dashboard-app"></div></section>
 <section id="english-vocabulary-section" class="section"><div class="tool-header"><button class="back-btn" data-back="english">← 返回英语</button><h2>📖 英语词汇记忆</h2></div><div id="english-vocabulary-app"></div></section>
 <section id="onboarding-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🛈 新手引导</h2></div><div id="onboarding-app"></div></section>
+<!-- v1.12 S5：AI 拆题（默认关闭，Key 只存本机） -->
+<section id="ai-ingest-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🤖 AI 拆题</h2></div><div id="ai-ingest-app"></div></section>
 <!-- ===== V2/V3 INTERACTIVE MODULES ===== -->
 <section id="chem-lab-builder-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🧪 实验装置拼装</h2></div><div id="chem-lab-builder-app"></div></section>
 <section id="physics-graph-lab-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📐 物理图像实验室</h2></div><div id="physics-graph-lab-app"></div></section>
@@ -1639,6 +1644,9 @@
 <script src="js/common-utils.js"></script>
 <!-- v1.12 S0：判题内核浏览器桥（动态 import js/modules/judge.js，与 Node 端同一份实现） -->
 <script src="js/judge-runtime.js"></script>
+<!-- v1.12 S5：AI 拆题（可选、默认关、用户自带 Key） -->
+<script src="js/ai-providers.js" defer></script>
+<script src="js/ai-ingest.js" defer></script>
 <script src="js/progress.js"></script>
 <script src="js/csp-delegation.js"></script>
 <script defer src="js/tick-bus.js"></script>
