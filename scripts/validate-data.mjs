@@ -327,7 +327,11 @@ function validateQuestion(q, subject, index, stats) {
 
   if (!isNonEmptyString(q.id)) error('exam/' + subject + '.json', `${tag}: 缺少 id`, id);
   if (!isNonEmptyString(q.question)) error('exam/' + subject + '.json', `${tag}: 题干为空`, id);
-  if (!isNonEmptyString(q.answer) && !(Array.isArray(q.answer) && q.answer.length)) {
+  // answer 形态：字符串 / 字符串数组 / 布尔（v2 判断题用 true|false）
+  const answerOk = isNonEmptyString(q.answer)
+    || (Array.isArray(q.answer) && q.answer.length > 0)
+    || typeof q.answer === 'boolean';
+  if (!answerOk) {
     error('exam/' + subject + '.json', `${tag}: answer 缺失`, id);
   }
 
