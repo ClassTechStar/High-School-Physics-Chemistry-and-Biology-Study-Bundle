@@ -600,7 +600,9 @@ window.mockExam = (function() {
                         category: q.category || '',
                         question: q.question || '',
                         options: q.options || [],
-                        answer: q.answer || '',
+                        answer: q.answer === undefined || q.answer === null ? '' : q.answer,
+                        // v1.12 S1：带出 v2 题型，供模考判断这道题能不能进卷
+                        qType: q.qType || '',
                         analysis: q.analysis || ''
                     });
                 }
@@ -661,6 +663,25 @@ window.mockExam = (function() {
         return !!(q && Array.isArray(q.options) && q.options.filter(function (o) {
             return String(o == null ? '' : o).trim() !== '';
         }).length >= 2);
+    }
+
+    // v1.12 S1：模考卷面只有「字母比对」与「主观」两种判分方式，
+    // 多选 / 判断 / 匹配 / 排序四类新题型的答法模考不支持，
+    // 因此不进模考题池（练习页与随机挑战仍可正常做这些题）。
+    var MOCK_UNSUPPORTED_QTYPES = {
+        multiple_choice: true, true_false: true, matching: true, ordering: true
+    };
+
+    function mockGradeable(q) {
+        return !(q && q.qType && MOCK_UNSUPPORTED_QTYPES[q.qType]);
+    }
+
+    /** 把 answer 归一成可安全参与字符串比较的形态（数组/布尔/字符串都兼容）。 */
+    function safeAnswerText(answer) {
+        if (answer === undefined || answer === null) return '';
+        if (Array.isArray(answer)) return answer.join('').trim().toUpperCase();
+        if (typeof answer === 'boolean') return answer ? '正确' : '错误';
+        return String(answer).trim().toUpperCase();
     }
 
  /** 卷面题型 → 该题型的判分模式 */
@@ -724,7 +745,9 @@ window.mockExam = (function() {
                 for (var u = 0; u < selected.length; u++) { usedIds[selected[u].id] = true; }
                 candidates = [];
                 for (var p = 0; p < pool.length; p++) {
-                    if (!usedIds[pool[p].id]) candidates.push(pool[p]);
+                    if (usedIds[pool[p].id]) continue;
+                    if (!mockGradeable(pool[p])) continue;
+                    candidates.push(pool[p]);
                 }
                 candidates = shuffle(candidates);
             } else {
@@ -743,7 +766,7 @@ window.mockExam = (function() {
                     category: q.category || '',
                     question: q.question,
                     options: q.options,
-                    answer: (q.answer || '').trim().toUpperCase(),
+                    answer: safeAnswerText(q.answer),
                     analysis: q.analysis || '',
                     isEssay: (mode === 'essay'),
                     // 记录判分模式，calculateScore 据此分流，避免拿主观题当字母比
@@ -1155,8 +1178,8 @@ window.mockExam = (function() {
 
         for (var i = 0; i < state.questions.length; i++) {
             var q = state.questions[i];
-            var userAns = (state.userAnswers[i] || '').trim().toUpperCase();
-            var correctAns = (q.answer || '').trim().toUpperCase();
+            var userAns = safeAnswerText(state.userAnswers[i]);
+            var correctAns = safeAnswerText(q.answer);
 
             totalPoints += q.points;
 
