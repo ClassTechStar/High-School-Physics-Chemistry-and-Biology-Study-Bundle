@@ -68,5 +68,19 @@
       "short_name": "英语",
       "url": "index.html?subject=english"
     }
-  ]
+  ],
+  "share_target": {
+    "action": "index.html?tool=user-pack",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    },
+    "mime_types": [
+      "text/plain",
+      "image/*",
+      "application/pdf"
+    ]
+  }
 }

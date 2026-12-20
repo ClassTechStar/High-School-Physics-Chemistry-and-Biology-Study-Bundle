@@ -34,6 +34,31 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
+            <!-- v1.12 S4 分享入：系统「分享到本应用」。
+                 MIME 白名单（text/plain、image/*、application/pdf）与 Web 侧
+                 1.2/manifest.json 的 share_target.mime_types 一一对应，
+                 由 scripts/check-share-target.mjs 断言，两边不一致即失败。
+                 注意：本壳是 WebView 资产域，拿不到 Intent extras，
+                 文本分享的实际通路是「分享 → 打开网页 → URL 带参」
+                 （见 js/share-service.js 支持的 ?share_text= / ?text= / ?title= / ?url=）。 -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="application/pdf" />
+            </intent-filter>
+
+            <!-- 「分享到本应用」的纯文本变体：额外接住 hspcb://share?text=... 这类
+                 带参定向分享（站内「分享出」生成的自带参链接）。 -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="hspcb" />
+                <data android:host="share" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
         </activity>
     </application>
 </manifest>
