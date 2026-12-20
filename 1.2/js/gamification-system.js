@@ -8,33 +8,49 @@
 window.achievementSystem = (function () {
     'use strict';
 
-    // 成就定义（20 个）。每个含分类、图标、名称、描述、目标值、积分
+    // 成就定义（20 个）。**声明式阈值表**（v1.12 S6/T6.1）：
+    // 每条只写数据——metric 指向 gatherStats() 的字段名，goal 是阈值，
+    // 达成判定统一由 reaches() 计算，表里不再塞函数，便于审阅与单测。
+    // 文案约束：不使用「学霸/天才」这类标签化称呼（优化方案 §12）。
     var ACHIEVEMENTS = [
         // —— 刷题类（5 个） ——
-        { id: 'q10',    cat: '刷题', icon: '🌱', name: '初出茅庐', desc: '做满 10 题',     goal: 10,   score: 10,  check: function (s) { return s.totalQuestions; } },
-        { id: 'q100',   cat: '刷题', icon: '📚', name: '勤学苦练', desc: '做满 100 题',    goal: 100,  score: 30,  check: function (s) { return s.totalQuestions; } },
-        { id: 'q500',   cat: '刷题', icon: '🔥', name: '刷题达人', desc: '做满 500 题',    goal: 500,  score: 80,  check: function (s) { return s.totalQuestions; } },
-        { id: 'q1000',  cat: '刷题', icon: '⚔️', name: '千题斩',   desc: '做满 1000 题',   goal: 1000, score: 150, check: function (s) { return s.totalQuestions; } },
-        { id: 'q2000',  cat: '刷题', icon: '🌊', name: '题海无涯', desc: '做满 2000 题',   goal: 2000, score: 300, check: function (s) { return s.totalQuestions; } },
+        { id: 'q10',    cat: '刷题', icon: '🌱', name: '初出茅庐', desc: '做满 10 题',     goal: 10,   score: 10,  metric: 'totalQuestions' },
+        { id: 'q100',   cat: '刷题', icon: '📚', name: '勤学苦练', desc: '做满 100 题',    goal: 100,  score: 30,  metric: 'totalQuestions' },
+        { id: 'q500',   cat: '刷题', icon: '🔥', name: '刷题达人', desc: '做满 500 题',    goal: 500,  score: 80,  metric: 'totalQuestions' },
+        { id: 'q1000',  cat: '刷题', icon: '⚔️', name: '千题斩',   desc: '做满 1000 题',   goal: 1000, score: 150, metric: 'totalQuestions' },
+        { id: 'q2000',  cat: '刷题', icon: '🌊', name: '题海无涯', desc: '做满 2000 题',   goal: 2000, score: 300, metric: 'totalQuestions' },
         // —— 打卡类（5 个） ——
-        { id: 'c3',     cat: '打卡', icon: '📅', name: '坚持三天', desc: '连续打卡 3 天',  goal: 3,    score: 20,  check: function (s) { return s.streakDays; } },
-        { id: 'c7',     cat: '打卡', icon: '⭐', name: '坚持之星', desc: '连续打卡 7 天',  goal: 7,    score: 50,  check: function (s) { return s.streakDays; } },
-        { id: 'c15',    cat: '打卡', icon: '🌟', name: '半月不懈', desc: '连续打卡 15 天', goal: 15,   score: 100, check: function (s) { return s.streakDays; } },
-        { id: 'c30',    cat: '打卡', icon: '🌙', name: '月度坚持', desc: '连续打卡 30 天', goal: 30,   score: 200, check: function (s) { return s.streakDays; } },
-        { id: 'c100',   cat: '打卡', icon: '🏆', name: '百日誓师', desc: '连续打卡 100 天', goal: 100, score: 500, check: function (s) { return s.streakDays; } },
+        { id: 'c3',     cat: '打卡', icon: '📅', name: '坚持三天', desc: '连续打卡 3 天',  goal: 3,    score: 20,  metric: 'streakDays' },
+        { id: 'c7',     cat: '打卡', icon: '⭐', name: '坚持之星', desc: '连续打卡 7 天',  goal: 7,    score: 50,  metric: 'streakDays' },
+        { id: 'c15',    cat: '打卡', icon: '🌟', name: '半月不懈', desc: '连续打卡 15 天', goal: 15,   score: 100, metric: 'streakDays' },
+        { id: 'c30',    cat: '打卡', icon: '🌙', name: '月度坚持', desc: '连续打卡 30 天', goal: 30,   score: 200, metric: 'streakDays' },
+        { id: 'c100',   cat: '打卡', icon: '🏆', name: '百日誓师', desc: '连续打卡 100 天', goal: 100, score: 500, metric: 'streakDays' },
         // —— 正确率类（5 个） ——
-        { id: 'a60',    cat: '正确率', icon: '🎯', name: '小试牛刀', desc: '单科正确率 > 60%',  goal: 60,  score: 30,  check: function (s) { return s.maxSubjectAcc; } },
-        { id: 'a70',    cat: '正确率', icon: '📈', name: '稳中有进', desc: '单科正确率 > 70%',  goal: 70,  score: 60,  check: function (s) { return s.maxSubjectAcc; } },
-        { id: 'a80',    cat: '正确率', icon: '🎓', name: '学霸降临', desc: '单科正确率 > 80%',  goal: 80,  score: 100, check: function (s) { return s.maxSubjectAcc; } },
-        { id: 'aperf',  cat: '正确率', icon: '💯', name: '满分达人', desc: '单次练习全对',      goal: 1,   score: 80,  check: function (s) { return s.perfectPractice ? 1 : 0; } },
-        { id: 'aall',   cat: '正确率', icon: '🏅', name: '全科精通', desc: '六科正确率均 > 75%', goal: 6,   score: 250, check: function (s) { return s.subjectsOver75; } },
+        { id: 'a60',    cat: '正确率', icon: '🎯', name: '小试牛刀', desc: '单科正确率 > 60%',  goal: 60,  score: 30,  metric: 'maxSubjectAcc' },
+        { id: 'a70',    cat: '正确率', icon: '📈', name: '稳中有进', desc: '单科正确率 > 70%',  goal: 70,  score: 60,  metric: 'maxSubjectAcc' },
+        { id: 'a80',    cat: '正确率', icon: '🎓', name: '步步登高', desc: '单科正确率 > 80%',  goal: 80,  score: 100, metric: 'maxSubjectAcc' },
+        { id: 'aperf',  cat: '正确率', icon: '💯', name: '满分达人', desc: '单次练习全对',      goal: 1,   score: 80,  metric: 'perfectPractice' },
+        { id: 'aall',   cat: '正确率', icon: '🏅', name: '全科精通', desc: '六科正确率均 > 75%', goal: 6,   score: 250, metric: 'subjectsOver75' },
         // —— 探索类（5 个） ——
-        { id: 'tools',  cat: '探索', icon: '🔍', name: '博览群书',   desc: '使用过 20 个不同工具',    goal: 20, score: 100, check: function (s) { return s.toolsUsed; } },
-        { id: 'allsub', cat: '探索', icon: '🛡️', name: '全能战士',   desc: '六科都做过题',            goal: 6,  score: 80,  check: function (s) { return s.subjectsTouched; } },
-        { id: 'wrong',  cat: '探索', icon: '❌', name: '错题终结者', desc: '重做错题正确率 > 80%',    goal: 80, score: 120, check: function (s) { return s.redoAcc; } },
-        { id: 'note',   cat: '探索', icon: '✍️', name: '笔耕不辍',   desc: '创建 10 条笔记',          goal: 10, score: 60,  check: function (s) { return s.notesCount; } },
-        { id: 'mock',   cat: '探索', icon: '🧪', name: '模考勇士',   desc: '完成 3 次模拟考试',       goal: 3,  score: 90,  check: function (s) { return s.mockCount; } }
+        { id: 'tools',  cat: '探索', icon: '🔍', name: '博览群书',   desc: '使用过 20 个不同工具',    goal: 20, score: 100, metric: 'toolsUsed' },
+        { id: 'allsub', cat: '探索', icon: '🛡️', name: '全能战士',   desc: '六科都做过题',            goal: 6,  score: 80,  metric: 'subjectsTouched' },
+        { id: 'wrong',  cat: '探索', icon: '❌', name: '错题终结者', desc: '重做错题正确率 > 80%',    goal: 80, score: 120, metric: 'redoAcc' },
+        { id: 'note',   cat: '探索', icon: '✍️', name: '笔耕不辍',   desc: '创建 10 条笔记',          goal: 10, score: 60,  metric: 'notesCount' },
+        { id: 'mock',   cat: '探索', icon: '🧪', name: '模考勇士',   desc: '完成 3 次模拟考试',       goal: 3,  score: 90,  metric: 'mockCount' }
     ];
+
+    /** 取成就指标当前值：布尔视作 1/0，缺字段视作 0。 */
+    function metricValue(a, stats) {
+        var v = stats ? stats[a.metric] : 0;
+        if (typeof v === 'boolean') return v ? 1 : 0;
+        var n = Number(v);
+        return isFinite(n) ? n : 0;
+    }
+
+    /** 声明式达成判定：指标值 ≥ 阈值。 */
+    function reaches(a, stats) {
+        return metricValue(a, stats) >= a.goal;
+    }
 
     var STORAGE_KEY = 'hspcb_achievements';
     var CAT_COLORS = {
@@ -196,8 +212,7 @@ window.achievementSystem = (function () {
         var newlyUnlocked = [];
         for (var i = 0; i < ACHIEVEMENTS.length; i++) {
             var a = ACHIEVEMENTS[i];
-            var val = a.check(stats);
-            var reached = (a.id === 'aperf') ? (val >= 1) : (val >= a.goal);
+            var reached = reaches(a, stats);
             if (reached && !unlocked[a.id]) {
                 unlocked[a.id] = todayStr();
                 newlyUnlocked.push(a);
