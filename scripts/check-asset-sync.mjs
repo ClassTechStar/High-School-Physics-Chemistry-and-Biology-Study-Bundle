@@ -5,7 +5,7 @@
  * v1.7.1 时代 android/app/assets/web/ 整份副本入库，本脚本直接比对两目录；
  * 但副本靠「记得重跑 build-apk.sh 第 0 步」人工保持一致，门禁只能报警不能防事故。
  * v1.8 起资产副本不再入库（见 .gitignore），本门禁改为「同步演练」：
- *   按 build-apk.sh 第 0 步的语义把 1.2/ 同步到临时目录，再逐文件哈希比对，
+ *   按 build-apk.sh 第 0 步的语义把 1.12/ 同步到临时目录，再逐文件哈希比对，
  *   保证同步机制本身产出字节一致的拷贝 —— CI 无需 Android SDK 即可验证。
  * 另外：若本地存在 android/app/assets/web/（跑过 build-apk.sh 的开发机），
  * 则一并做真实比对并输出提示 —— 但副本是构建产物（build-apk.sh 第 0 步必先
@@ -17,9 +17,10 @@ import { cpSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from
 import { tmpdir } from 'node:os';
 import { join, dirname, resolve, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2');
+const SRC = join(ROOT, APP_DIR);
 const DST = join(ROOT, 'android', 'app', 'assets', 'web');
 
 function walk(dir, base = dir, out = new Map()) {
@@ -62,10 +63,10 @@ let fail = 0;
 // ---------- 同步演练：按 build-apk.sh 第 0 步语义拷贝到临时目录再比对 ----------
 const tmp = mkdtempSync(join(tmpdir(), 'hspcb-asset-drill-'));
 try {
-  // 与 build-apk.sh 一致：rm -rf 目标后 cp -r 1.2/. → 目标
+  // 与 build-apk.sh 一致：rm -rf 目标后 cp -r 1.12/. → 目标
   cpSync(SRC, tmp, { recursive: true });
   const drilled = walk(tmp);
-  fail |= report('同步演练（1.2/ → 临时目录）', diff(src, drilled),
+  fail |= report(`同步演练（${APP_DIR}/ → 临时目录）`, diff(src, drilled),
     'check-asset-sync: 演练失败说明同步机制本身有 bug（build-apk.sh 第 0 步与本脚本拷贝语义不一致）');
   if (!fail) console.log(`  ✓ 同步演练通过：${src.size} 个文件字节一致`);
 } finally {
@@ -79,7 +80,7 @@ try {
   const drift = diff(src, dst);
   const stale = drift.missing.length + drift.changed.length + drift.extra.length;
   if (stale === 0) {
-    console.log(`  ✓ android/app/assets/web 与 1.2/ 完全同步（${src.size} 个文件）`);
+    console.log(`  ✓ android/app/assets/web 与 1.12/ 完全同步（${src.size} 个文件）`);
   } else {
     console.warn(`  ⚠ android/app/assets/web 已陈旧（${stale} 个文件漂移）—— 构建时 build-apk.sh 第 0 步会自动重新同步，仅提示不拦截`);
   }

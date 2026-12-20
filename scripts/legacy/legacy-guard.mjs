@@ -14,9 +14,10 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
-export const BANK = join(ROOT, '1.2', 'data', 'exam-bank.json');
+export const BANK = join(ROOT, APP_DIR, 'data', 'exam-bank.json');
 
 const BANNER = `
 ════════════════════════════════════════════════════════════════════════
@@ -46,7 +47,7 @@ export function guard(scriptName, opts = {}) {
   const bank = existsSync(BANK) ? readFileSync(BANK, 'utf8') : '';
   const sha = createHash('sha256').update(bank).digest('hex').slice(0, 16);
   const size = (bank.length / 1024).toFixed(0);
-  console.error(`  目标文件 : 1.2/data/exam-bank.json (${size}KB, sha256:${sha})`);
+  console.error(`  目标文件 : 1.12/data/exam-bank.json (${size}KB, sha256:${sha})`);
   console.error(`  当前题量 : ${countQuestions(bank)}`);
   console.error('');
   console.error('  加 --apply 生效，例如：');

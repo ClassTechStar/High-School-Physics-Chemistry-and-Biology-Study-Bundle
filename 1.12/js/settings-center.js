@@ -624,7 +624,7 @@ window.HSPCBSettingsUI = (function () {
         var pluginCard = el('div', 'hspcb-card');
         pluginCard.appendChild(el('div', 'hspcb-row-label', '插件'));
         var list = window.HSPCBPlugins ? HSPCBPlugins.list() : [];
-        if (!list.length) pluginCard.appendChild(el('div', 'hspcb-row-hint', '未加载任何插件（清单见 1.2/plugins/index.json）'));
+        if (!list.length) pluginCard.appendChild(el('div', 'hspcb-row-hint', '未加载任何插件（清单见 1.12/plugins/index.json）'));
         list.forEach(function (p) {
             var r = el('div', 'hspcb-row');
             var label = p.name + (p.version ? ' · v' + p.version : '') + (p.failed ? '（失败：' + p.failed + '）' : '');

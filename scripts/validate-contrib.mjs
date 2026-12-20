@@ -15,9 +15,10 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadExamBank, EXAM_SUBJECTS } from './lib/exam-bank.mjs';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const APP = join(ROOT, '1.2');
+const APP = join(ROOT, APP_DIR);
 const CONTRIB = join(ROOT, 'contrib');
 const SCHEMA = JSON.parse(readFileSync(join(CONTRIB, 'schema', 'question.schema.json'), 'utf8'));
 

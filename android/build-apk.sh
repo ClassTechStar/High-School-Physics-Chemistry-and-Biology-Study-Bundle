@@ -52,14 +52,16 @@ echo "python    : $PY"
 
 APP_ID="com.classtechstar.hspcb"
 VER="$(grep -o '"version": *"[^"]*"' "$ROOT/package.json" | head -1 | grep -o '[0-9][^"]*')"
+# 前台目录名跟随版本号：1.12.1 → 1.12（与 scripts/lib/app-dir.mjs 同规则）
+APP_DIR="$(echo "$VER" | cut -d. -f1).$(echo "$VER" | cut -d. -f2)"
 
-# ---------- 0. 同步 Web 资产（仓库 1.2/ → assets/web/） ----------
-echo "── [0/7] 同步 Web 资产"
+# ---------- 0. 同步 Web 资产（仓库前台目录 $APP_DIR/ → assets/web/） ----------
+echo "── [0/7] 同步 Web 资产（$APP_DIR/）"
 rm -rf app/assets/web
 mkdir -p app/assets/web
-cp -r "$ROOT/1.2/." app/assets/web/
+cp -r "$ROOT/$APP_DIR/." app/assets/web/
 echo "   assets/web: $(find app/assets/web -type f | wc -l) 个文件"
-# 注意：assets 必须与 1.2/ 字节一致（scripts/check-asset-sync.mjs 会比对哈希）。
+# 注意：assets 必须与 $APP_DIR/ 字节一致（scripts/check-asset-sync.mjs 会比对哈希）。
 # 安卓端要的桌面视口由 AssetResponder 在返回 index.html 时改写，不落盘。
 
 # ---------- 1. 签名密钥（不入库，见 android/README.md「签名与分发」） ----------

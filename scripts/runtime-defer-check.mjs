@@ -22,9 +22,10 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadExamBank } from './lib/exam-bank.mjs';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const APP = join(ROOT, '1.2');
+const APP = join(ROOT, APP_DIR);
 
 let pass = 0, fail = 0;
 function ok(cond, msg) {
@@ -926,7 +927,7 @@ if (missingIds.size && missingIds.size < 25) console.log('         ', [...missin
 
 // §7.1：1.1 旧版已移出主仓（归档于 tag v1.1），原「归档页数字与 1.1 注册表一致」
 // 门禁随之退休（被检查对象已不存在）；保留存在性断言防误检回归，并继续约束
-// 1.2/ 下宣传页的旧口径文案。
+// 1.12/ 下宣传页的旧口径文案。
 {
   ok(!existsSync(join(ROOT, '1.1', 'index.html')),
     '1.1 旧版已移出主仓（需要时从 tag v1.1 取回）');

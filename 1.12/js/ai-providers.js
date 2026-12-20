@@ -4,7 +4,7 @@
 //   · 厂商预设：智谱 GLM / DeepSeek / Qwen / Moonshot / 自定义（OpenAI 兼容），
 //     每项带 keyHelpUrl（首次配置不迷路）；
 //   · 全部走 OpenAI 兼容的 /chat/completions 协议；
-//   · 请求地址必须命中 1.2/data/csp-allowlist.json 的白名单，否则拒绝发起请求
+//   · 请求地址必须命中 1.12/data/csp-allowlist.json 的白名单，否则拒绝发起请求
 //     （与 index.html 的 connect-src 同一份清单，由 scripts/check-csp-allowlist.mjs 保证同步）。
 //
 // 本文件是 classic script（同步可用），不依赖 DOM：单元测试用 node:vm 装载同一份源码。
@@ -59,7 +59,7 @@
     ];
 
     /**
-     * connect-src 白名单（与 1.2/data/csp-allowlist.json 的 domains 逐项一致，
+     * connect-src 白名单（与 1.12/data/csp-allowlist.json 的 domains 逐项一致，
      * 由 scripts/check-csp-allowlist.mjs 双向比对；改这里必须同步改那份 JSON 和 index.html）。
      */
     var ALLOWED_ORIGINS = [

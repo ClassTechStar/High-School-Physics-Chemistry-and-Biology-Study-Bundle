@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 /**
  * test-judge.mjs — 判题内核纯函数单测（v1.12 S0 / T0.4）
- * 直接 import 1.2/js/modules/judge.js（仓库根 package.json 为 type: module）。
+ * 直接 import 1.12/js/modules/judge.js（仓库根 package.json 为 type: module）。
  * 覆盖优化方案 §5.1 的六类可判题型，每类 ≥5 例。
  */
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2', 'js', 'modules', 'judge.js');
+const SRC = join(ROOT, APP_DIR, 'js', 'modules', 'judge.js');
 const J = await import(pathToFileURL(SRC).href);
 
 let pass = 0, fail = 0;

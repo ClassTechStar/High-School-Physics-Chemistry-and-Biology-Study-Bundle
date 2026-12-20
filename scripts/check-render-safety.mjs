@@ -18,9 +18,10 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, resolve, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const JS_DIR = join(ROOT, '1.2', 'js');
+const JS_DIR = join(ROOT, APP_DIR, 'js');
 
 const USER_FIELDS = /\b(userAnswer|userNote|userText|userInput|remark|comments?|nickname|displayName|noteText|note)\b/i;
 const SINK = /(innerHTML\s*=|insertAdjacentHTML\s*\()/;

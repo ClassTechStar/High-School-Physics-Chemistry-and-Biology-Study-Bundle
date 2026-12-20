@@ -26,10 +26,11 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadExamBank } from './lib/exam-bank.mjs';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
-const APP = join(ROOT, '1.2');
+const APP = join(ROOT, APP_DIR);
 const EXAM_INDEX = join(APP, 'data', 'exam', 'index.json'); // v1.8 拆分后题库清单
 const THES = join(APP, 'data', 'knowledgePoints-thesaurus.json');
 

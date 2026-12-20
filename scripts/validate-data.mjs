@@ -13,10 +13,11 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadExamBank } from './lib/exam-bank.mjs';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
-const DATA = join(ROOT, '1.2', 'data');
+const DATA = join(ROOT, APP_DIR, 'data');
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
 const SUBJECT_LABEL = {
   physics: '物理', chemistry: '化学', biology: '生物',
@@ -222,7 +223,7 @@ const QUESTION_FIELDS = new Set([
   'qType', 'pairs', 'items', 'judgeMode', 'shuffle',
 ]);
 
-/** v2 可交互题型枚举（与 1.2/js/modules/judge.js 的 QUESTION_TYPES 一致）。 */
+/** v2 可交互题型枚举（与 1.12/js/modules/judge.js 的 QUESTION_TYPES 一致）。 */
 const V2_TYPES = new Set([
   'single_choice', 'multiple_choice', 'true_false', 'matching', 'ordering', 'fill', 'subjective',
 ]);
@@ -418,7 +419,7 @@ function validateExamBank() {
   const rel = 'data/exam';
   let data;
   try {
-    data = loadExamBank(join(ROOT, '1.2'));
+    data = loadExamBank(join(ROOT, APP_DIR));
   } catch (e) {
     error(rel, `题库读取失败（index.json / {subject}.json 拆分文件）: ${e.message}`);
     return null;
@@ -547,7 +548,7 @@ function validateExtended() {
 /* ───────────────────────── SW 清单一致性 ───────────────────────── */
 
 function validateServiceWorkerAssets() {
-  const swPath = join(ROOT, '1.2', 'sw.js');
+  const swPath = join(ROOT, APP_DIR, 'sw.js');
   if (!existsSync(swPath)) {
     warn('sw.js', '不存在');
     return;
@@ -562,7 +563,7 @@ function validateServiceWorkerAssets() {
   for (const asset of assets) {
     // 跳过明显非相对路径
     if (asset.startsWith('http') || asset.startsWith('//')) continue;
-    const abs = join(ROOT, '1.2', asset);
+    const abs = join(ROOT, APP_DIR, asset);
     if (!existsSync(abs)) {
       error('sw.js', `缓存清单引用不存在的资源: ${asset}`, asset);
       missing += 1;
@@ -580,7 +581,7 @@ function validateServiceWorkerAssets() {
 /* ───────────────────────── HTML 结构冒烟 ───────────────────────── */
 
 function validateSubjectCardsHtml() {
-  const htmlPath = join(ROOT, '1.2', 'index.html');
+  const htmlPath = join(ROOT, APP_DIR, 'index.html');
   if (!existsSync(htmlPath)) {
     error('index.html', '不存在');
     return;

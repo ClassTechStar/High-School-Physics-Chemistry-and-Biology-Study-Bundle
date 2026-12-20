@@ -2,7 +2,7 @@
 /**
  * test-user-pack.mjs — 「我的题包」纯函数单测（v1.12 S3）
  *
- * 直接 import 1.2/js/modules/user-pack-core.js（仓库根 package.json 为 type: module），
+ * 直接 import 1.12/js/modules/user-pack-core.js（仓库根 package.json 为 type: module），
  * 与浏览器端 js/user-pack.js 共用同一份实现：
  *   · 文本导入解析（管道分隔 / JSON 数组 / JSON 对象）
  *   · CSV 导入解析（表头映射 / 引号转义 / 无表头固定列序）
@@ -14,9 +14,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { execFileSync } from 'node:child_process';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2', 'js', 'modules', 'user-pack-core.js');
+const SRC = join(ROOT, APP_DIR, 'js', 'modules', 'user-pack-core.js');
 const C = await import(pathToFileURL(SRC).href);
 
 let pass = 0, fail = 0;

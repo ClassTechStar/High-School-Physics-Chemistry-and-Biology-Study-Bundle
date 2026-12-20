@@ -4,9 +4,9 @@
  *
  * 背景：分享能力横跨三处声明，任何一处漂移都会让「分享到本应用」静默失灵，
  * 而且用户侧完全看不出问题（点了分享没反应，而不是报错）：
- *   1. 1.2/manifest.json 的 share_target —— Web Share Target 能力声明
+ *   1. 1.12/manifest.json 的 share_target —— Web Share Target 能力声明
  *   2. android/app/AndroidManifest.xml 的 ACTION_SEND intent-filter —— 安卓壳 MIME 白名单
- *   3. 1.2/js/modules/share-params.js 的参数名归一化表 —— 运行时真正认识的参数名
+ *   3. 1.12/js/modules/share-params.js 的参数名归一化表 —— 运行时真正认识的参数名
  *
  * 断言：
  *   A. share_target 齐备：method / action / params 齐备；
@@ -22,9 +22,10 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const WEB = join(ROOT, '1.2');
+const WEB = join(ROOT, APP_DIR);
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
 
 const problems = [];
@@ -35,9 +36,9 @@ const notes = [];
 
 let manifest = null;
 try {
-  manifest = JSON.parse(read('1.2/manifest.json'));
+  manifest = JSON.parse(read(APP_DIR + '/manifest.json'));
 } catch (e) {
-  fail('1.2/manifest.json 解析失败：' + e.message);
+  fail(APP_DIR + '/manifest.json 解析失败：' + e.message);
 }
 
 const PARAM_KEY_WHITELIST = ['title', 'text', 'url'];
@@ -65,7 +66,7 @@ let manifestParamNames = [];
 if (!manifest) {
   fail('manifest.json 不可用，无法校验 share_target');
 } else if (!manifest.share_target || typeof manifest.share_target !== 'object') {
-  fail('1.2/manifest.json 缺 share_target（Web Share Target 未声明，浏览器端分享入无入口）');
+  fail(APP_DIR + '/manifest.json 缺 share_target（Web Share Target 未声明，浏览器端分享入无入口）');
 } else {
   const st = manifest.share_target;
 
@@ -177,13 +178,13 @@ const paramsModulePath = join(WEB, 'js', 'modules', 'share-params.js');
 let aliasSet = new Set();
 
 if (!existsSync(paramsModulePath)) {
-  fail('1.2/js/modules/share-params.js 不存在（参数归一化表的单一来源缺失）');
+  fail(APP_DIR + '/js/modules/share-params.js 不存在（参数归一化表的单一来源缺失）');
 } else {
   let M = null;
   try {
     M = await import(pathToFileURL(paramsModulePath).href);
   } catch (e) {
-    fail('1.2/js/modules/share-params.js 导入失败：' + e.message);
+    fail(APP_DIR + '/js/modules/share-params.js 导入失败：' + e.message);
   }
   if (M) {
     const names = typeof M.aliasNames === 'function' ? M.aliasNames() : [];
@@ -198,7 +199,7 @@ for (const name of manifestParamNames) {
   }
 }
 
-const servicePath = '1.2/js/share-service.js';
+const servicePath = APP_DIR + '/js/share-service.js';
 if (!existsSync(join(ROOT, servicePath))) {
   fail(servicePath + ' 不存在');
 } else {

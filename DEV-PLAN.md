@@ -21,12 +21,12 @@
 
 | 任务 | 优先级 | 依赖 | 内容 | 状态 | 验收证据 |
 | --- | --- | --- | --- | --- | --- |
-| T0.1 | P0 | — | `1.2/js/modules/judge.js` 纯函数判题内核（7 类题型） | ✅ | `scripts/test-judge.mjs` 86 例绿 |
+| T0.1 | P0 | — | `1.12/js/modules/judge.js` 纯函数判题内核（7 类题型） | ✅ | `scripts/test-judge.mjs` 86 例绿 |
 | T0.2 | P0 | T0.1 | `DATA-SCHEMA.md` §2 增补 v2 契约 | ✅ | 文档字段名与代码一致 |
 | T0.3 | P0 | T0.1 | `scripts/validate-data.mjs` 扩展 v2 校验 | ✅ | `check:data` PASS |
 | T0.4 | P0 | T0.1 | `scripts/test-judge.mjs` 单测 | ✅ | 每类题型 ≥5 例 |
 | T0.5 | P1 | T0.1 | `scripts/analyze-question-types.mjs` 可判占比统计 | ✅ | 改造前基线 973/1218 = 79.9% |
-| T0.6 | P0 | T0.1 | `1.2/js/judge-runtime.js` 浏览器桥 | ✅ | 运行期与 Node 同一份实现 |
+| T0.6 | P0 | T0.1 | `1.12/js/judge-runtime.js` 浏览器桥 | ✅ | 运行期与 Node 同一份实现 |
 
 ### S1 题型转换与填空规范化（P0）— ✅ 完成
 

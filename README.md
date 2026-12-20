@@ -3,6 +3,10 @@
 一个网页版的高中学习工具，覆盖物理、化学、生物、数学、语文、英语六科。
 知识点、题库、错题本、模拟考试都在一个页面里，纯静态实现，不依赖后端。
 
+> v1.12.1：**前台目录改为跟随版本号**——原固定叫 `1.2/` 的应用目录改为按
+> `1.<主版本>.<次版本>` 派生（v1.12.x → `1.12/`），目录名的单一事实源是
+> [`scripts/lib/app-dir.mjs`](scripts/lib/app-dir.mjs)；所有构建脚本、门禁与本地服务都从它取目录名，
+> 更新清单 URL 改为运行时按自身版本推导。**线上地址不变**（Pages 直接发布该目录内容）。
 > v1.12.0：**题型层升级**——新增多选 / 判断 / 匹配 / 排序四类可自动判分的交互题型，
 > 填空题按规范化答案自动判分；**学习循环**新增随机挑战（跨科一局、薄弱加权）与每日目标进度条；
 > **我的题包**可手建 / 粘贴 / 导入文件，预览后收录并导出贡献包；**分享**支持 Web Share 出与分享目标入；
@@ -18,7 +22,7 @@
 
 在线版：<https://classtechstar.github.io/High-School-Physics-Chemistry-and-Biology-Study-Bundle/>
 
-参赛与答辩：见 [COMPETITION.md](COMPETITION.md)（评审维度映射、三分钟演示脚本、答辩 Q&A）；作品展示页：[showcase.html](1.2/showcase.html)。
+参赛与答辩：见 [COMPETITION.md](COMPETITION.md)（评审维度映射、三分钟演示脚本、答辩 Q&A）；作品展示页：[showcase.html](1.12/showcase.html)。
 安卓端：原生 APK；**检查更新**内置：启动静默检查（24h 频控）+ 设置 → 通用「检查更新」按钮，更新源默认 GitHub Release（Gitee 回退），安卓端应用内下载 APK 并唤起系统安装器（工具：`scripts/publish-release.py`）（源码在 [`android/`](android/)，构建说明见 [`android/README.md`](android/README.md)）；
 APK 从 [GitHub Releases](https://github.com/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle/releases) 下载（二进制不入库，发布时 CI 自动构建）。
 
@@ -28,7 +32,7 @@ APK 从 [GitHub Releases](https://github.com/ClassTechStar/High-School-Physics-C
 | --- | --- |
 | [功能](#里面有什么) | 六科覆盖的内容与新增能力（题型层 / 随机挑战 / 我的题包 / 分享 / AI 拆题） |
 | [技术栈](#目录说明) | 纯静态 PWA：原生 HTML/CSS/JS + ESM 模块 + Playwright e2e，无后端、不收数据 |
-| [目录结构](#目录说明) | `1.2/` 前台、`scripts/` 门禁、`e2e/` 用例、`android/` 原生壳、`contrib/` 贡献题包 |
+| [目录结构](#目录说明) | `1.12/` 前台、`scripts/` 门禁、`e2e/` 用例、`android/` 原生壳、`contrib/` 贡献题包 |
 | [快速开始](#怎么用) | 在线版 / 本地起服务 / PWA 安装 / 安卓 APK |
 | [配置](#settings-center) | 每日目标、主题、检查更新、AI 厂商与 Key、备份导出 |
 | [下载](#怎么用) | GitHub Releases（在线版 + APK）、Gitee 回退 |
@@ -46,7 +50,7 @@ python -m http.server 8000     # 然后打开 http://localhost:8000
 ```
 
 或者在仓库根目录跑 `npm run serve`（需要 Node 18 以上）。
-直接双击 `1.2/index.html` 也能看界面，但题目和部分数据加载不出来。
+直接双击 `1.12/index.html` 也能看界面，但题目和部分数据加载不出来。
 
 ## 里面有什么
 
@@ -86,7 +90,7 @@ python -m http.server 8000     # 然后打开 http://localhost:8000
 ## 目录说明
 
 ```
-1.2/                当前版本（站点根），所有功能在这里
+1.12/                当前版本（站点根），所有功能在这里
         ├── index.html     入口
         ├── css/           样式（含 css/responsive.css 移动端断点）
         ├── js/            功能脚本（js/modules/ 为新代码的 ES Module 目录）
@@ -123,14 +127,14 @@ npm run verify
 
 - 进度、错题这些存在浏览器 `localStorage` 里，用 `HSPCBProgress` 或 `HSPCBStore`
   读写，别直接操作 `localStorage`（三处历史例外在 `scripts/check-lint.mjs` 里登记过）。
-- 加题目写进 `1.2/data/exam/{subject}.json`（每科一个 `questions` 数组），
-  题量变化记得同步该科 `total` 与 `1.2/data/exam/index.json` 的 `meta.totalQuestions`
+- 加题目写进 `1.12/data/exam/{subject}.json`（每科一个 `questions` 数组），
+  题量变化记得同步该科 `total` 与 `1.12/data/exam/index.json` 的 `meta.totalQuestions`
   （`npm run check:data` 会交叉核对这三处）。
   `analysis` 字段写解析本身，别放「修正后」「TODO」这类草稿标记。
 - 样式改动如果涉及颜色，尽量用 `css/tokens.css` 里已有的变量，明暗主题会一起生效。
 - 模板里不要写 `onclick=` 和 `style=`（CSP 禁止），用 `data-call` / `data-hook` 事件委托
   和 `data-style` 声明式样式（`csp-delegation.js` / `cssom-style-bridge.js` 会接管）。
-- **新代码走 ES Module**：放 `1.2/js/modules/`，用 `export`；调用方用相对路径动态
+- **新代码走 ES Module**：放 `1.12/js/modules/`，用 `export`；调用方用相对路径动态
   `import()`（参考 `settings-center.js` 引入 `modules/time-format.js` 的写法）。
   存量 IIFE 维持现状，不需要也无需要求一次性迁移；详见 [ARCHITECTURE.md](ARCHITECTURE.md)。
 - 脚本分层、全局命名空间与门禁地图见 [ARCHITECTURE.md](ARCHITECTURE.md)；
@@ -145,12 +149,12 @@ npm run verify
 一个插件 = 一份清单 + 一个入口脚本，零构建：
 
 ```
-1.2/plugins/my-plugin/hspcb-plugin.json
+1.12/plugins/my-plugin/hspcb-plugin.json
 {
   "id": "my-plugin", "name": "我的插件", "version": "1.0.0",
   "apiVersion": "1.0.0", "entry": "my-plugin.js"
 }
-1.2/plugins/my-plugin/my-plugin.js
+1.12/plugins/my-plugin/my-plugin.js
 if (window.HSPCBPlugin) {
   window.HSPCBPlugin.register({
     id: 'my-plugin', name: '我的插件', version: '1.0.0', apiVersion: '1.0.0',
@@ -164,17 +168,17 @@ if (window.HSPCBPlugin) {
 }
 ```
 
-然后在 `1.2/plugins/index.json` 里加上清单路径即可。`apiVersion` 主版本与运行时不符、
+然后在 `1.12/plugins/index.json` 里加上清单路径即可。`apiVersion` 主版本与运行时不符、
 入口加载超时或脚本报错的插件会被自动隔离（连续 2 次失败停载）；
-地址栏加 `?safe=1` 可临时跳过全部插件。参考实现：`1.2/plugins/example/`。
+地址栏加 `?safe=1` 可临时跳过全部插件。参考实现：`1.12/plugins/example/`。
 
 ## 许可
 
 仅供学习交流。题目和知识点整理自公开教材与考纲，题目原文版权归原命题机构所有。
 
 - **代码与文档**：仓库根目录 `LICENSE`（CC BY-NC-SA 4.0）。
-- **数据库与汇编（`1.2/data/`）**：单独采用 **ODbL 1.0**，见
-  [`1.2/data/DATA-LICENSE`](1.2/data/DATA-LICENSE)。教师与公益学习组织可自由复用
+- **数据库与汇编（`1.12/data/`）**：单独采用 **ODbL 1.0**，见
+  [`1.12/data/DATA-LICENSE`](1.12/data/DATA-LICENSE)。教师与公益学习组织可自由复用
   这份题库编排，衍生数据库需以同协议开放。
 
 贡献题目见 [`contrib/README.md`](contrib/README.md)（JSON Schema 校验 + 评测脚本）。

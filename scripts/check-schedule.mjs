@@ -1,15 +1,16 @@
 #!/usr/bin/env node
 /**
  * check-schedule.mjs — 作息表数据校验（v1.5 / T6 门禁）
- * 校验 1.2/data/schedules/*.json 的 schema：时间格式、时段类型、周规则、overrides。
+ * 校验 1.12/data/schedules/*.json 的 schema：时间格式、时段类型、周规则、overrides。
  * 退出码：0 = 全部通过；1 = 存在失败。
  */
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const DIR = join(ROOT, '1.2', 'data', 'schedules');
+const DIR = join(ROOT, APP_DIR, 'data', 'schedules');
 
 const HM = /^([01]\d|2[0-3]):[0-5]\d$/;
 const TYPES = new Set(['study', 'break', 'activity']);

@@ -3,7 +3,7 @@
  * build-kp-thesaurus.mjs — 把 TOPIC_ALIAS_MAP 从代码抽到数据文件
  *
  * 背景（）：
- * `1.2/data/knowledgePoints-thesaurus.json` 早已存在，但**没有任何代码读取它**
+ * `1.12/data/knowledgePoints-thesaurus.json` 早已存在，但**没有任何代码读取它**
  * ——只在 `promo.html` 里被宣传、在 `sw.js` 里被预缓存。别名仍硬编码在
  * `learning-path-recommender.js` 的 `TOPIC_ALIAS_MAP` 里。
  *
@@ -19,10 +19,11 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
-const APP = join(ROOT, '1.2');
+const APP = join(ROOT, APP_DIR);
 const THES = join(APP, 'data', 'knowledgePoints-thesaurus.json');
 const REC = join(APP, 'js', 'learning-path-recommender.js');
 

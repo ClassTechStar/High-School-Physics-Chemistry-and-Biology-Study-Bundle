@@ -48,9 +48,10 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const APP = resolve(ROOT, '1.2');
+const APP = resolve(ROOT, APP_DIR);
 const INDEX = resolve(APP, 'index.html');
 
 const asJson = process.argv.includes('--json');

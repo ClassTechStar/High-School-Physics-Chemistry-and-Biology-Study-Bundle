@@ -1,6 +1,6 @@
 # HSPCB 安卓端（原生壳 + 内嵌 Web 应用）
 
-把仓库根目录 `1.2/` 的纯静态应用整体打包为原生 Android APK。
+把仓库根目录 `1.12/` 的纯静态应用整体打包为原生 Android APK。
 **UI 与功能与 Web 端完全一致**（同一份代码），原生层提供安装包、生命周期、
 返回键、外部链接移交与随系统明暗的原生主题。
 
@@ -10,7 +10,7 @@
 ┌─ MainActivity (Java, 无第三方依赖) ──────────────┐
 │  WebView 加载 https://appassets.local/index.html │
 │  shouldInterceptRequest 把该域请求映射到          │
-│  APK assets/web/**（即 1.2/ 的拷贝）              │
+│  APK assets/web/**（即 1.12/ 的拷贝）              │
 │  · 不创建 socket、不走网络（离线完整可用）          │
 │  · https 语义 → localStorage/fetch/朗读 正常       │
 │  · 外部链接自动移交系统浏览器                       │
@@ -55,7 +55,7 @@ ANDROID_HOME="<你的SDK路径>" bash build-apk.sh
 # 产物: android/releases/HSPCB-v<版本>-debug.apk
 ```
 
-脚本流水线：同步 `1.2/ → app/assets/web/` → aapt2 → javac → d8 →
+脚本流水线：同步 `1.12/ → app/assets/web/` → aapt2 → javac → d8 →
 打包 → zipalign → apksigner（签名密钥见下方「签名与分发」）。
 
 ## 用 Android Studio 打开（可选，未在本机验证）
@@ -104,8 +104,8 @@ android/
     ├── java/com/classtechstar/hspcb/
     │   ├── MainActivity.java      原生壳（WebView + 拦截 + 生命周期）
     │   └── AssetResponder.java    资产域映射（路径规范化/MIME/404）
-    ├── res/                       图标（来自 1.2/icons）+ 明暗主题
-    └── assets/web/                构建时由 build-apk.sh 第 0 步从 1.2/ 同步（不入库）
+    ├── res/                       图标（来自 1.12/icons）+ 明暗主题
+    └── assets/web/                构建时由 build-apk.sh 第 0 步从 1.12/ 同步（不入库）
 ```
 
 ## 版本对应

@@ -30,7 +30,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
  *
  * 检查链（与 Web 端 1.2/js/update-check.js 的源顺序一致）：
  *   1. GitHub Releases API（tag + 说明 + CI 自动构建的 APK 附件）
- *   2. GitHub raw 清单 1.2/update-manifest.json（轻量兜底）
+ *   2. GitHub raw 清单 <前台目录>/update-manifest.json（轻量兜底）
  *   3. Gitee 镜像（仅当用户在设置里显式开启「允许 Gitee 回退」实验项）
  * 结果经 evaluateJavascript 回调 window.__hspcbUpdateResult(json)，由
  * update-check.js 统一消费（设置中心 / 通知）。
@@ -49,13 +49,23 @@ public final class UpdateManager {
 
     private static final String GH_API =
             "https://api.github.com/repos/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle/releases/latest";
+    /**
+     * 前台目录名（1.<主>.<次>，随版本号变化）。
+     * 与仓库 scripts/lib/app-dir.mjs、Web 端 js/update-check.js 同规则；
+     * 由 scripts/check-update-security.mjs 与 package.json 交叉校验——
+     * 升级版本忘了同步这里，门禁会直接失败。
+     */
+    private static final String APP_DIR = "1.12";
+
     private static final String GH_RAW_MANIFEST =
-            "https://raw.githubusercontent.com/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle/main/1.2/update-manifest.json";
+            "https://raw.githubusercontent.com/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle/main/"
+                    + APP_DIR + "/update-manifest.json";
     /** Gitee 镜像（实验回退）：仅在用户显式开启设置项后参与检查/下载。 */
     private static final String GITEE_API =
             "https://gitee.com/api/v5/repos/qualcommsnapdragon/High-School-Physics-Chemistry-and-Biology-Study-Bundle/releases/latest";
     private static final String GITEE_RAW_MANIFEST =
-            "https://gitee.com/qualcommsnapdragon/High-School-Physics-Chemistry-and-Biology-Study-Bundle/raw/main/1.2/update-manifest.json";
+            "https://gitee.com/qualcommsnapdragon/High-School-Physics-Chemistry-and-Biology-Study-Bundle/raw/main/"
+                    + APP_DIR + "/update-manifest.json";
     private static final String PREFS = "hspcb_update";
     private static final String KEY_LAST_CHECK = "lastCheck";
     /** 实验项：允许 Gitee 镜像回退（默认 false，只走 GitHub）。 */

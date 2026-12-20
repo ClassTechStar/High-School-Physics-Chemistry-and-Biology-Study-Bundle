@@ -1,6 +1,6 @@
 /* user-pack.css — 「我的题包」界面样式（v1.12 S3）
  *
- * 全部颜色/间距/圆角走 1.2/css/tokens.css 的设计令牌：
+ * 全部颜色/间距/圆角走 1.12/css/tokens.css 的设计令牌：
  * 暗色模式由 theme-dark.css 在 [data-theme="dark"] 下重定义同一批令牌实现，
  * 本文件不需要（也不应该）写任何硬编码色值或 data-style 覆盖。
  */

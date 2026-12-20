@@ -1,5 +1,5 @@
 {
-  "_comment": "CSP connect-src 白名单（S5/T5.3）。connect-src 只允许这域名，避免裸 https: 通配让任意站点都能发起连接——这与「纯静态、不收数据」的承诺直接相关。改这里必须同步改 1.2/index.html 的 meta CSP，scripts/check-csp-allowlist.mjs 会比对两者。",
+  "_comment": "CSP connect-src 白名单（S5/T5.3）。connect-src 只允许这域名，避免裸 https: 通配让任意站点都能发起连接——这与「纯静态、不收数据」的承诺直接相关。改这里必须同步改 1.12/index.html 的 meta CSP，scripts/check-csp-allowlist.mjs 会比对两者。",
   "self": true,
   "domains": [
     "https://api.github.com",

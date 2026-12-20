@@ -1,8 +1,8 @@
 /**
  * exam-bank.mjs — 拆分后题库的开发期读取工具（v1.8）
  * 题库自 v1.8 起按学科拆分存放：
- *   1.2/data/exam/index.json      元信息 + 各科 {name,total,categories}（约 2 KB）
- *   1.2/data/exam/{subject}.json  单科题目（运行时按科懒加载，见 app-exam.js）
+ *   1.12/data/exam/index.json      元信息 + 各科 {name,total,categories}（约 2 KB）
+ *   1.12/data/exam/{subject}.json  单科题目（运行时按科懒加载，见 app-exam.js）
  * 质检/冒烟等开发期脚本需要整库视角，用本模块合并为
  * {meta, <subject>: {name,total,categories,questions}} 形状（与拆分前一致）。
  */

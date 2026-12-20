@@ -30,10 +30,11 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const APPLY = process.argv.includes('--apply');
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const FILE = resolve(ROOT, '1.2/css/theme-dark.css');
+const FILE = resolve(ROOT, APP_DIR + '/css/theme-dark.css');
 
 /**
  * 保留 !important 的规则。match 为规则选择器列表中的某一个完整选择器

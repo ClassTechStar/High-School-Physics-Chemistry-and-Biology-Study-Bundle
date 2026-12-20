@@ -1,15 +1,16 @@
 /**
  * test-sm2.mjs — 简化 SM-2 间隔重复调度单测（v1.8 P3）
- * 覆盖 1.2/js/spaced-repetition.js 的纯调度计算：初始态、递增间隔、
+ * 覆盖 1.12/js/spaced-repetition.js 的纯调度计算：初始态、递增间隔、
  * 忘记重排、ease 下限、到期判定与函数不变性。
  */
 import { readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const src = readFileSync(join(ROOT, '1.2', 'js', 'spaced-repetition.js'), 'utf8');
+const src = readFileSync(join(ROOT, APP_DIR, 'js', 'spaced-repetition.js'), 'utf8');
 
 const sandbox = { window: {} };
 vm.createContext(sandbox);

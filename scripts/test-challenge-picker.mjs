@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
  * test-challenge-picker.mjs — 随机挑战抽题内核单测（v1.12 S2 / T2.1）
- * 直接 import 1.2/js/modules/challenge-picker.js（ESM 纯函数）。
+ * 直接 import 1.12/js/modules/challenge-picker.js（ESM 纯函数）。
  */
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2', 'js', 'modules', 'challenge-picker.js');
+const SRC = join(ROOT, APP_DIR, 'js', 'modules', 'challenge-picker.js');
 const P = await import(pathToFileURL(SRC).href);
 
 let pass = 0, fail = 0;

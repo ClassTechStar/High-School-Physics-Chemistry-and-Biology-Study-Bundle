@@ -12,8 +12,8 @@ android {
         applicationId = "com.classtechstar.hspcb"
         minSdk = 24
         targetSdk = 34
-        versionCode = 19
-        versionName = "1.12.0"
+        versionCode = 20
+        versionName = "1.12.1"
     }
 
     buildTypes {
@@ -33,14 +33,20 @@ android {
         manifest.srcFile("AndroidManifest.xml")
         java.srcDirs("java")
         res.srcDirs("res")
-        assets.srcDirs("assets")                                        // 已入库的 1.2/ 同源拷贝
+        assets.srcDirs("assets")                                        // 已入库的 1.12/ 同源拷贝
         assets.srcDir(layout.buildDirectory.dir("generated/webAssets")) // 构建时刷新
     }
 }
 
-// 构建前用仓库根 1.2/ 刷新生成目录（与 build-apk.sh 第 0 步一致）
+// 构建前用仓库根前台目录刷新生成目录（与 build-apk.sh 第 0 步一致）。
+// 前台目录名跟随版本号：package.json 的 1.12.1 → 1.12。
+val appVersion = java.util.Properties().apply {
+    rootProject.file("../package.json").inputStream().use { load(it) }
+}.getProperty("version")
+val appDir = appVersion.split(".").let { if (it.size >= 2) "${it[0]}.${it[1]}" else it[0] }
+
 val syncWebAssets by tasks.registering(Copy::class) {
-    from(rootDir.resolve("../1.2"))
+    from(rootDir.resolve("../$appDir"))
     into(layout.buildDirectory.dir("generated/webAssets"))
 }
 tasks.named("preBuild") { dependsOn(syncWebAssets) }

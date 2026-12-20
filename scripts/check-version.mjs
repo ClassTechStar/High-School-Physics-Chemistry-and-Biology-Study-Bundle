@@ -4,11 +4,11 @@
  * 单一事实源：package.json "version"。此前版本号要在 package.json / PWA manifest /
  * AndroidManifest / Gradle 四处手工同步，靠「记得改」，漏改即发出版本错乱的产物。
  * 本门禁把这些字面量全部锁死：
- *   1. 1.2/manifest.json 的 "version" 字段
+ *   1. 1.12/manifest.json 的 "version" 字段
  *   2. android/app/AndroidManifest.xml 的 android:versionName
  *   3. android/app/build.gradle.kts 的 versionName
  *   4. 以上三处的 versionCode / versionCode 两两一致
- *   5. 1.2/sw.js CACHE_NAME 形如 hspcb-v<N>，且与文件头注释一致
+ *   5. 1.12/sw.js CACHE_NAME 形如 hspcb-v<N>，且与文件头注释一致
  *      （缓存版本是独立递增的整数线，不随语义化版本走，只锁格式与自洽）
  * 注：v1.10 起仓库不再维护 CHANGELOG.md——发布说明统一放
  *     .github/release-notes/<版本>.md 并随 GitHub Release 发布，历史可经
@@ -18,6 +18,7 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
@@ -34,12 +35,12 @@ if (!/^\d+\.\d+\.\d+$/.test(version || '')) {
 
 // ---------- 2. PWA manifest ----------
 try {
-  const manifest = JSON.parse(read('1.2/manifest.json'));
+  const manifest = JSON.parse(read(APP_DIR + '/manifest.json'));
   if (manifest.version !== version) {
-    fail(`1.2/manifest.json version "${manifest.version}" ≠ package.json "${version}"`);
+    fail(`1.12/manifest.json version "${manifest.version}" ≠ package.json "${version}"`);
   }
 } catch (e) {
-  fail(`1.2/manifest.json 解析失败: ${e.message}`);
+  fail(`1.12/manifest.json 解析失败: ${e.message}`);
 }
 
 // ---------- 3/4. 安卓两处版本 + versionCode ----------
@@ -60,21 +61,21 @@ if (xmlCode && gradleCode && xmlCode !== gradleCode) {
 }
 
 // ---------- 5. sw.js 缓存版本线 ----------
-const sw = read('1.2/sw.js');
+const sw = read(APP_DIR + '/sw.js');
 const cacheName = (sw.match(/var CACHE_NAME = '([^']+)'/) || [])[1];
 const cacheComment = (sw.match(/\/\/ 版本: (hspcb-v\d+)/) || [])[1];
 if (!cacheName || !/^hspcb-v\d+$/.test(cacheName)) {
-  fail(`1.2/sw.js CACHE_NAME "${cacheName}" 不符合 hspcb-v<N> 形式`);
+  fail(`1.12/sw.js CACHE_NAME "${cacheName}" 不符合 hspcb-v<N> 形式`);
 }
 if (cacheComment && cacheName && cacheComment !== cacheName) {
-  fail(`1.2/sw.js 头注释版本 "${cacheComment}" 与 CACHE_NAME "${cacheName}" 不一致`);
+  fail(`1.12/sw.js 头注释版本 "${cacheComment}" 与 CACHE_NAME "${cacheName}" 不一致`);
 }
 
 // ---------- 6. index.html data-app-version（update-check.js 的本地版本依据） ----------
-const html = read('1.2/index.html');
+const html = read(APP_DIR + '/index.html');
 const appVersion = (html.match(/data-app-version="([^"]+)"/) || [])[1];
 if (appVersion !== version) {
-  fail(`1.2/index.html data-app-version "${appVersion}" 与 package.json "${version}" 不一致`);
+  fail(`1.12/index.html data-app-version "${appVersion}" 与 package.json "${version}" 不一致`);
 }
 
 // ---------- 输出 ----------

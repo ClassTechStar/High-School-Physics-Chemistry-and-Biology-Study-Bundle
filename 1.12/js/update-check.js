@@ -2,7 +2,7 @@
 // update-check.js — 检查更新（v1.9，双端统一入口）
 // 更新源（按序尝试，任一成功即用）：
 //   1. GitHub Releases API   —— 权威源（tag + 说明 + CI 自动构建的 APK 附件）
-//   2. GitHub raw 清单        —— 仓库 1.2/update-manifest.json（轻量兜底）
+//   2. GitHub raw 清单        —— 仓库 1.12/update-manifest.json（轻量兜底）
 //   3. jsDelivr 镜像清单      —— 同源 CDN 镜像（校园网连不上 raw 时的回退）
 //   4. Gitee Releases / 清单  —— 实验项：仅当设置里显式开启「允许 Gitee 回退」
 // 安全：Gitee 仓库镜像可整仓投毒，故默认不在检查链里；安卓端下载 APK 后必须
@@ -30,6 +30,16 @@ window.HSPCBUpdate = (function () {
     function currentVersion() {
         var v = document.documentElement.getAttribute('data-app-version');
         return v || '0.0.0';
+    }
+
+    /**
+     * 前台目录名跟随版本号：1.12.1 → 1.12。
+     * 与仓库 scripts/lib/app-dir.mjs、安卓 UpdateManager 同规则；
+     * 运行时按自身版本推导，升级版本后不必再手工改清单 URL。
+     */
+    function appDir() {
+        var m = /^v?(\d+)\.(\d+)/.exec(currentVersion());
+        return m ? m[1] + '.' + m[2] : '1.0';
     }
 
     function norm(v) {
@@ -108,11 +118,12 @@ window.HSPCBUpdate = (function () {
 
     /** 逐源尝试，返回 {version, notes, releaseUrl, apkUrl, sha256, source} 或 null */
     function fetchRemote() {
+        var APP_DIR = appDir();
         var GH_API = 'https://api.github.com/repos/' + GH_REPO + '/releases/latest';
-        var GH_RAW = 'https://raw.githubusercontent.com/' + GH_REPO + '/main/1.2/update-manifest.json';
-        var JSD_RAW = 'https://cdn.jsdelivr.net/gh/' + GH_REPO + '@main/1.2/update-manifest.json';
+        var GH_RAW = 'https://raw.githubusercontent.com/' + GH_REPO + '/main/' + APP_DIR + '/update-manifest.json';
+        var JSD_RAW = 'https://cdn.jsdelivr.net/gh/' + GH_REPO + '@main/' + APP_DIR + '/update-manifest.json';
         var GITEE_API = 'https://gitee.com/api/v5/repos/' + GITEE_REPO + '/releases/latest';
-        var GITEE_RAW = 'https://gitee.com/' + GITEE_REPO + '/raw/main/1.2/update-manifest.json';
+        var GITEE_RAW = 'https://gitee.com/' + GITEE_REPO + '/raw/main/' + APP_DIR + '/update-manifest.json';
 
         function fromReleaseApi(url, source) {
             return xhrJSON(url, 8000).then(function (rel) {

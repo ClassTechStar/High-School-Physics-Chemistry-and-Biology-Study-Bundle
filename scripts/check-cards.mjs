@@ -10,12 +10,13 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const EXAM_DIR = join(ROOT, '1.2', 'data', 'exam');
+const EXAM_DIR = join(ROOT, APP_DIR, 'data', 'exam');
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
-const CARDS_FILE = join(ROOT, '1.2', 'data', 'shared', 'model-cards.json');
-const CONF_FILE = join(ROOT, '1.2', 'data', 'shared', 'confusions.json');
+const CARDS_FILE = join(ROOT, APP_DIR, 'data', 'shared', 'model-cards.json');
+const CONF_FILE = join(ROOT, APP_DIR, 'data', 'shared', 'confusions.json');
 
 const ids = new Set();
 for (const s of SUBJECTS) {
@@ -30,7 +31,7 @@ const ok = (cond, msg) => { if (cond) { pass++; } else { fail++; console.error('
 
 // ---------- 模型卡 ----------
 if (!existsSync(CARDS_FILE)) {
-  console.error('  ✗ 缺少 1.2/data/shared/model-cards.json');
+  console.error(`  ✗ 缺少 ${APP_DIR}/data/shared/model-cards.json`);
   process.exit(1);
 }
 const cards = (JSON.parse(readFileSync(CARDS_FILE, 'utf8')).cards) || [];
@@ -53,7 +54,7 @@ for (const c of cards) {
 
 // ---------- 易混对照 ----------
 if (!existsSync(CONF_FILE)) {
-  console.error('  ✗ 缺少 1.2/data/shared/confusions.json');
+  console.error(`  ✗ 缺少 ${APP_DIR}/data/shared/confusions.json`);
   process.exit(1);
 }
 const groups = (JSON.parse(readFileSync(CONF_FILE, 'utf8')).groups) || [];

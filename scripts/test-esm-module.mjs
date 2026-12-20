@@ -2,14 +2,15 @@
 /**
  * test-esm-module.mjs —— 首个 ES Module 单测（v1.9 §3.2-B）
  *
- * 仓库根 package.json 为 "type": "module"，1.2/js/modules/*.js 可被 Node
+ * 仓库根 package.json 为 "type": "module"，1.12/js/modules/*.js 可被 Node
  * 直接按 ESM 解析 —— 本测试同时证明该文件不依赖任何浏览器专属全局。
  */
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2', 'js', 'modules', 'time-format.js');
+const SRC = join(ROOT, APP_DIR, 'js', 'modules', 'time-format.js');
 
 let pass = 0, fail = 0;
 function ok(cond, name) {

@@ -32,7 +32,7 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: 'node scripts/serve.mjs 4180 1.2',
+    command: 'node scripts/serve.mjs 4180',
     url: 'http://localhost:4180/index.html',
     reuseExistingServer: !process.env.CI,
     timeout: 30_000,

@@ -1,5 +1,5 @@
 /* ai-ingest.css — AI 拆题面板样式（v1.12 S5）
-   全部走 1.2/css/tokens.css 的设计令牌，不硬编码色值；
+   全部走 1.12/css/tokens.css 的设计令牌，不硬编码色值；
    暗色模式由 theme-dark.css 覆盖同名令牌自动生效。 */
 
 .ai-panel {

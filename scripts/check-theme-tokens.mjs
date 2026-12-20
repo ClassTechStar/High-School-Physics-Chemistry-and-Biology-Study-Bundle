@@ -21,13 +21,14 @@
 import { readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 // 可选命令行参数指定被检文件（默认仓库内 theme-dark.css）；
 // 便于对篡改副本做反向验证（门禁必须能抓住回退）
 const FILE = process.argv[2]
   ? resolve(process.argv[2])
-  : resolve(ROOT, '1.2/css/theme-dark.css');
+  : resolve(ROOT, APP_DIR + '/css/theme-dark.css');
 
 let pass = 0, fail = 0;
 function ok(cond, msg) {

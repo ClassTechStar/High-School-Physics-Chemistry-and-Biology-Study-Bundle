@@ -2,7 +2,7 @@
  * serve.mjs — 零依赖 Node 静态服务器（node:http + node:fs）
  *
  * 用法：node scripts/serve.mjs [port] [dir]
- *   port 默认 8000，dir 默认 1.2（相对当前工作目录）
+ *   port 默认 8000，dir 默认当前版本对应的前台目录（1.<主>.<次>，相对当前工作目录）
  *
  * 取代原 `python -m http.server` 方案：开发机没有 Python 也能起服务，
  * 同时作为 Playwright E2E 的 webServer（CI 与本地同构）。
@@ -11,6 +11,7 @@ import http from 'node:http';
 import { createReadStream, promises as fs } from 'node:fs';
 import { join, normalize, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -98,7 +99,7 @@ export function createStaticServer(root) {
 const isMain = process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import.meta.url));
 if (isMain) {
   const port = Number(process.argv[2]) || 8000;
-  const root = resolve(process.argv[3] || '1.2');
+  const root = resolve(process.argv[3] || APP_DIR);
   const server = createStaticServer(root);
   server.listen(port, () => {
     console.log(`serving ${root} at http://localhost:${port}/`);

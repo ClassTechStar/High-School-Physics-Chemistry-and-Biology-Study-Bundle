@@ -16,7 +16,7 @@
  *
  * 去重口径（key）：学科 + 规范化题干 + 规范化选项集 + 规范化材料（passage）
  * 保留策略：组内按「解析质量分」降序取第一；同分取出现更早的。
- * 副本去向：归档到 1.2/data/_archive/duplicates-<date>.json（归档而非删除，可追溯回滚）
+ * 副本去向：归档到 1.12/data/_archive/duplicates-<date>.json（归档而非删除，可追溯回滚）
  *
  * 用法：
  * node scripts/dedupe-by-content.mjs # dry-run，只报告不改文件
@@ -27,11 +27,12 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
-const BANK = join(ROOT, '1.2', 'data', 'exam-bank.json');
-const ARCHIVE_DIR = join(ROOT, '1.2', 'data', '_archive');
+const BANK = join(ROOT, APP_DIR, 'data', 'exam-bank.json');
+const ARCHIVE_DIR = join(ROOT, APP_DIR, 'data', '_archive');
 
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
 
@@ -218,7 +219,7 @@ function main() {
     writeFileSync(archFile, JSON.stringify({
         meta: {
             createdAt: new Date().toISOString(),
-            source: '1.2/data/exam-bank.json',
+            source: APP_DIR + '/data/exam-bank.json',
             sourceSha256Prefix: shaBefore,
             count: dups.length,
             note: '以下为按「学科+题干+选项集+材料」判定为完全重复的副本，已从主题库移出并归档'

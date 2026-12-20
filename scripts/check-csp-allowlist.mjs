@@ -4,9 +4,9 @@
  *
  * 背景（优化方案 §10）：CSP 的 connect-src 从裸 https: 收紧为白名单后，
  * 「白名单」就成了三处必须同步的字样：
- *   1. 1.2/data/csp-allowlist.json  —— 白名单的数据源；
- *   2. 1.2/index.html 的 meta CSP     —— 真正生效的 connect-src；
- *   3. 1.2/js/ai-providers.js 的运行时白名单（ALLOWED_ORIGINS / AI_ORIGINS）
+ *   1. 1.12/data/csp-allowlist.json  —— 白名单的数据源；
+ *   2. 1.12/index.html 的 meta CSP     —— 真正生效的 connect-src；
+ *   3. 1.12/js/ai-providers.js 的运行时白名单（ALLOWED_ORIGINS / AI_ORIGINS）
  *      —— 发起请求前的同步校验。
  * 三处只要有一处漏改，就会出现「配置了厂商但请求发不出去」或
  * 「白名单形同虚设」两种故障，且都不会报错。本门禁把它们钉在一起。
@@ -23,9 +23,10 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const WEB = join(ROOT, '1.2');
+const WEB = join(ROOT, APP_DIR);
 
 const ALLOWLIST_FILE = join(WEB, 'data', 'csp-allowlist.json');
 const INDEX_FILE = join(WEB, 'index.html');

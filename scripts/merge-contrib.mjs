@@ -4,7 +4,7 @@
  *
  * 用法：node scripts/merge-contrib.mjs <投稿文件> [更多文件...]
  * 前置：先跑 `node scripts/validate-contrib.mjs`（本脚本会再复核 id 唯一性）。
- * 动作：写入 1.2/data/exam/{subject}.json → 同步该科 total 与 index.json 的
+ * 动作：写入 1.12/data/exam/{subject}.json → 同步该科 total 与 index.json 的
  *      meta.totalQuestions → 投稿文件移入 contrib/merged/ 留档。
  * 合并后必须重跑 `npm run verify`（check:data 会三处交叉核对题量）。
  */
@@ -12,9 +12,10 @@ import { readFileSync, writeFileSync, mkdirSync, renameSync, existsSync } from '
 import { join, dirname, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { EXAM_SUBJECTS } from './lib/exam-bank.mjs';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const APP = join(ROOT, '1.2');
+const APP = join(ROOT, APP_DIR);
 const EXAM_DIR = join(APP, 'data', 'exam');
 const MERGED_DIR = join(ROOT, 'contrib', 'merged');
 

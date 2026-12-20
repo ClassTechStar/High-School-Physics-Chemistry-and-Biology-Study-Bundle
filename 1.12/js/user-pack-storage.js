@@ -12,7 +12,7 @@
 //                analysis, pairs[], items[], judgeMode, source, importedFrom,
 //                createdAt, masteryLevel }
 //   · localStorage 兜底键：hspcb.st.user_questions（经 window.HSPCBStore 命名空间访问，
-//     与 1.2/js/progress.js 的 HSPCBStore 共用一套「hspcb.st.」前缀约定）。
+//     与 1.12/js/progress.js 的 HSPCBStore 共用一套「hspcb.st.」前缀约定）。
 //
 // 用法：
 //   await HSPCBPackStore.open();

@@ -8,7 +8,7 @@
 //   - ?safe=1 或 settings.plugins.enabled=false 时全部跳过
 // 插件入口调用 window.HSPCBPlugin.register({id,name,version,apiVersion,setup})
 // setup(ctx) 收到 ctx：{ id, notify, bus, widgets, store }
-// 插件清单在 1.2/plugins/index.json 中登记（相对 1.2 根目录路径）。
+// 插件清单在 1.12/plugins/index.json 中登记（相对前台目录根路径）。
 // ============================================================
 window.HSPCBPlugins = (function () {
     'use strict';

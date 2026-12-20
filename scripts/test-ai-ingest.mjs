@@ -2,9 +2,9 @@
 /**
  * test-ai-ingest.mjs — AI 拆题纯函数单测（v1.12 S5）
  *
- * 直接 import 1.2/js/modules/ai-protocol.js 与 1.2/js/modules/ai-crypto.js
+ * 直接 import 1.12/js/modules/ai-protocol.js 与 1.12/js/modules/ai-crypto.js
  * （仓库根 package.json 为 type: module）。厂商预设是 classic script，
- * 用 node:vm 装载 1.2/js/ai-providers.js 同一份源码取 API（与浏览器行为一致）。
+ * 用 node:vm 装载 1.12/js/ai-providers.js 同一份源码取 API（与浏览器行为一致）。
  *
  * 覆盖：提示词分隔标注 / 严格 JSON 解析的各类非法输入 / 知识点命中 /
  *       厂商白名单校验 / AES-GCM 加解密往返。
@@ -14,6 +14,7 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import vm from 'node:vm';
 import { webcrypto } from 'node:crypto';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 // Node 18 没有把 WebCrypto 暴露成全局（globalThis.crypto 是 Node 19 才加的），
 // 而 CI 的 verify 矩阵覆盖 node 18/20/22。这里用 node:crypto 的 webcrypto
@@ -25,12 +26,12 @@ if (!globalThis.crypto || typeof globalThis.crypto.getRandomValues !== 'function
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const load = (rel) => import(pathToFileURL(join(ROOT, rel)).href);
 
-const P = await load('1.2/js/modules/ai-protocol.js');
-const C = await load('1.2/js/modules/ai-crypto.js');
+const P = await load(APP_DIR + '/js/modules/ai-protocol.js');
+const C = await load(APP_DIR + '/js/modules/ai-crypto.js');
 C.setCryptoProvider(globalThis.crypto); // Node 18 走注入，Node 19+ 与浏览器走全局
 
 /* 厂商预设（classic script，vm 装载） */
-const providerSrc = readFileSync(join(ROOT, '1.2', 'js', 'ai-providers.js'), 'utf8');
+const providerSrc = readFileSync(join(ROOT, APP_DIR, 'js', 'ai-providers.js'), 'utf8');
 const sandbox = { window: {}, URL: globalThis.URL, console: console };
 vm.createContext(sandbox);
 vm.runInContext(providerSrc, sandbox);

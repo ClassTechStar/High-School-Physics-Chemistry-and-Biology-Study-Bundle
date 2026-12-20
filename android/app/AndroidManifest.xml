@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.classtechstar.hspcb"
-    android:versionCode="19"
-    android:versionName="1.12.0">
+    android:versionCode="20"
+    android:versionName="1.12.1">
 
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
 
@@ -37,7 +37,7 @@
 
             <!-- v1.12 S4 分享入：系统「分享到本应用」。
                  MIME 白名单（text/plain、image/*、application/pdf）与 Web 侧
-                 1.2/manifest.json 的 share_target.mime_types 一一对应，
+                 1.12/manifest.json 的 share_target.mime_types 一一对应，
                  由 scripts/check-share-target.mjs 断言，两边不一致即失败。
                  注意：本壳是 WebView 资产域，拿不到 Intent extras，
                  文本分享的实际通路是「分享 → 打开网页 → URL 带参」

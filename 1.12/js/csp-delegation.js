@@ -1,7 +1,7 @@
 /**
  * csp-delegation.js —— d：JS 模板内联事件属性的统一委托中枢
  *
- * 背景：1.2/index.html 的 CSP 为 script-src 'self' 'unsafe-inline'。
+ * 背景：1.12/index.html 的 CSP 为 script-src 'self' 'unsafe-inline'。
  * 静态 HTML 的内联事件属性已于 c 清零，但 js/*.js 的字符串模板仍在生成
  * `onclick="NS.method(args)"` 形态的属性（浏览器解析 innerHTML 时会把它们编译成
  * 真实 DOM 属性，同样受 'unsafe-inline' 管辖）。本文件提供替代机制：

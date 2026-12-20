@@ -11,9 +11,10 @@ import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = resolve(ROOT, '1.2/css/theme-dark.css');
+const SRC = resolve(ROOT, APP_DIR + '/css/theme-dark.css');
 const GATE = resolve(ROOT, 'scripts/check-theme-tokens.mjs');
 const css = readFileSync(SRC, 'utf8');
 const NL = css.includes('\r\n') ? '\r\n' : '\n';

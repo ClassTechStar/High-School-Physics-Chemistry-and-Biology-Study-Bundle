@@ -4,8 +4,8 @@
 把 8.2MB 的 MiSans-Normal.ttf 裁剪为 woff2 子集，覆盖：
   1. ASCII 可打印字符 + 常用全角标点
   2. GB2312 全部汉字（一级 3,755 + 二级 3,008，共 6,763 字）
-  3. 仓库 1.2/ 下实际出现的全部字符（题面/解析/界面文案，防漏字）
-输出：1.2/fonts/MiSans-subset.woff2（font-display: swap + 预加载见 tokens.css / index.html）
+  3. 仓库 1.12/ 下实际出现的全部字符（题面/解析/界面文案，防漏字）
+输出：1.12/fonts/MiSans-subset.woff2（font-display: swap + 预加载见 tokens.css / index.html）
 
 依赖：pip install fonttools brotli
 用法：python3 scripts/build-font.py
@@ -17,9 +17,14 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC = ROOT / '1.2' / 'fonts' / 'MiSans-Normal.ttf'
-OUT = ROOT / '1.2' / 'fonts' / 'MiSans-subset.woff2'
-CHARS_TXT = ROOT / '1.2' / 'fonts' / '.subset-chars.txt'
+# 前台目录名跟随版本号：package.json 的 1.12.1 → 1.12（与 scripts/lib/app-dir.mjs 同规则）
+_pkg = json.loads((ROOT / 'package.json').read_text(encoding='utf-8'))
+_v = str(_pkg.get('version', '0.0.0')).split('.')
+APP_DIR = f"{_v[0]}.{_v[1] if len(_v) > 1 else '0'}"
+
+SRC = ROOT / APP_DIR / 'fonts' / 'MiSans-Normal.ttf'
+OUT = ROOT / APP_DIR / 'fonts' / 'MiSans-subset.woff2'
+CHARS_TXT = ROOT / APP_DIR / 'fonts' / '.subset-chars.txt'
 
 SCAN_EXT = {'.html', '.css', '.js', '.json', '.md', '.txt'}
 
@@ -39,7 +44,7 @@ def gb2312_chars():
 
 def repo_chars():
     out = set()
-    for p in (ROOT / '1.2').rglob('*'):
+    for p in (ROOT / APP_DIR).rglob('*'):
         if not p.is_file() or p.suffix.lower() not in SCAN_EXT:
             continue
         if p.name.startswith('.'):

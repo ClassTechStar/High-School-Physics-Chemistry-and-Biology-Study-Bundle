@@ -17,9 +17,10 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const APP = join(ROOT, '1.2');
+const APP = join(ROOT, APP_DIR);
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
 const SUBJECT_NAMES = { physics: '物理', chemistry: '化学', biology: '生物', math: '数学', chinese: '语文', english: '英语' };
 const WEAK_THRESHOLD = 3;

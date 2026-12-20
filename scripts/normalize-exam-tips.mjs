@@ -4,9 +4,10 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const DATA = join(ROOT, '1.2', 'data');
+const DATA = join(ROOT, APP_DIR, 'data');
 
 for (const subject of ['chinese', 'english', 'math', 'physics', 'chemistry', 'biology']) {
   const p = join(DATA, subject, 'knowledge.json');

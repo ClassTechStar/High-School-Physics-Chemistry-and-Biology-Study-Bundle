@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
  * test-mastery.mjs — 掌握度纯函数单测（v1.10 T16）
- * 直接 import 1.2/js/modules/mastery.js（仓库根 package.json 为 type: module）。
+ * 直接 import 1.12/js/modules/mastery.js（仓库根 package.json 为 type: module）。
  */
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2', 'js', 'modules', 'mastery.js');
+const SRC = join(ROOT, APP_DIR, 'js', 'modules', 'mastery.js');
 const M = await import(pathToFileURL(SRC).href);
 
 let pass = 0, fail = 0;

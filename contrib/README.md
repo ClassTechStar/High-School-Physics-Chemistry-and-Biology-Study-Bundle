@@ -28,7 +28,7 @@ contrib/
    脚本会做三层检查：JSON Schema 结构 → 与现有 1,198 题的 **id / 题干去重** →
    答案与选项域一致性。全部通过才允许合并。
 4. 提 PR（或 Issue 附 JSON）。维护者合并后由 `scripts/merge-contrib.mjs`
-   写入 `1.2/data/exam/{subject}.json` 并重跑全量门禁。
+   写入 `1.12/data/exam/{subject}.json` 并重跑全量门禁。
 
 ## 内容要求
 
@@ -39,7 +39,7 @@ contrib/
   （`check:data` 会交叉核对）。
 - **版权**：只提交你自行整理或已获授权的题目；题目原文版权归原命题机构。
   提交即表示同意以 **ODbL 1.0** 发布你贡献的编排与元数据
-  （见 [`../1.2/data/DATA-LICENSE`](../1.2/data/DATA-LICENSE)）。
+  （见 [`../1.12/data/DATA-LICENSE`](../1.12/data/DATA-LICENSE)）。
 
 ## 字段速查
 

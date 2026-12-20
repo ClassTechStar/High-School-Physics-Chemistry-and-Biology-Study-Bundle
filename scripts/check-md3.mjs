@@ -22,9 +22,10 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const WEB = join(ROOT, '1.2');
+const WEB = join(ROOT, APP_DIR);
 
 const problems = [];
 const fail = (msg) => problems.push(msg);

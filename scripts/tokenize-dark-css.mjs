@@ -22,10 +22,11 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const APPLY = process.argv.includes('--apply');
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const FILE = resolve(ROOT, '1.2/css/theme-dark.css');
+const FILE = resolve(ROOT, APP_DIR + '/css/theme-dark.css');
 
 const css = readFileSync(FILE, 'utf8');
 const NL = '\r\n';

@@ -60,13 +60,16 @@ jobs:
         run: npm run test:smoke
 
       # ---------- 门禁自举：证明这些门禁具备真实失败能力 ----------
+      # 前台目录名跟随版本号（1.<主>.<次>），自检里的路径一律用变量，避免改版本后自检静默失效
+      - name: 准备自检用前台目录名
+        run: echo "APP_DIR=$(node -p "require('./package.json').version.split('.').slice(0,2).join('.')")" >> "$GITHUB_ENV"
       - name: 自检 A · 碰撞扫描能否检出重名
         run: |
           set -e
-          printf '\nconst biologyMindMap = 1;\n' >> 1.2/js/app-physics.js
+          printf '\nconst biologyMindMap = 1;\n' >> $APP_DIR/js/app-physics.js
           rc=0
           npm run check:collisions >/dev/null 2>&1 || rc=1
-          git checkout -- 1.2/js/app-physics.js
+          git checkout -- $APP_DIR/js/app-physics.js
           if [ "$rc" = "0" ]; then
             echo "::error::碰撞扫描未能检出注入的重名声明 —— 门禁失效"
             exit 1
@@ -76,9 +79,9 @@ jobs:
       - name: 自检 B · 内容门禁能否检出解析/答案矛盾
         run: |
           set -e
-          cp 1.2/data/exam/physics.json /tmp/bank.bak
+          cp $APP_DIR/data/exam/physics.json /tmp/bank.bak
           node -e "
-            const fs=require('fs');const p='1.2/data/exam/physics.json';
+            const fs=require('fs');const p=process.env.APP_DIR+'/data/exam/physics.json';
             const b=JSON.parse(fs.readFileSync(p,'utf8'));
             const q=b.questions[0];
             const other='ABCD'.split('').filter(c=>c!==String(q.answer).toUpperCase())[0];
@@ -88,7 +91,7 @@ jobs:
           rc=0
           npm run check:data >/dev/null 2>&1 || rc=1
           npm run check:content >/dev/null 2>&1 || rc=1
-          cp /tmp/bank.bak 1.2/data/exam/physics.json
+          cp /tmp/bank.bak $APP_DIR/data/exam/physics.json
           if [ "$rc" = "0" ]; then
             echo "::error::解析/答案矛盾未被任何门禁检出 —— P0-1 防回归失效"
             exit 1
@@ -98,12 +101,12 @@ jobs:
       - name: 自检 C · 运行时门禁能否检出解析期捕获
         run: |
           set -e
-          # T3-4e 起 index.html 内联脚本已全部外置，syncModules 现居 1.2/js/main-init.js
+          # T3-4e 起 index.html 内联脚本已全部外置，syncModules 现居前台目录 js/main-init.js
           #（v1.8 P3 拆分后的非 defer 解析期脚本），注入目标随之迁移。注入后必须断言 probe 真实落盘，
           # 否则锚点漂移会让 replace 静默空转，把「自检装置失效」误报成「门禁失效」。
-          cp 1.2/js/main-init.js /tmp/main-inline.bak
+          cp $APP_DIR/js/main-init.js /tmp/main-inline.bak
           python3 - <<'PY'
-          p='1.2/js/main-init.js'
+          p=process.env.APP_DIR+'/js/main-init.js'
           s=open(p,encoding='utf-8').read()
           anchor='    function syncModules() {'
           if anchor not in s:
@@ -112,14 +115,14 @@ jobs:
                       'var PS_probe = window.PlatformSystem;\n'+anchor,1)
           open(p,'w',encoding='utf-8').write(s)
           PY
-          if ! grep -q 'var PS_probe = window.PlatformSystem;' 1.2/js/main-init.js; then
+          if ! grep -q 'var PS_probe = window.PlatformSystem;' $APP_DIR/js/main-init.js; then
             echo "::error::probe 注入未生效 —— 自检装置失效（锚点漂移）"
-            cp /tmp/main-inline.bak 1.2/js/main-init.js
+            cp /tmp/main-inline.bak $APP_DIR/js/main-init.js
             exit 1
           fi
           rc=0
           npm run check:runtime >/dev/null 2>&1 || rc=1
-          cp /tmp/main-inline.bak 1.2/js/main-init.js
+          cp /tmp/main-inline.bak $APP_DIR/js/main-init.js
           if [ "$rc" = "0" ]; then
             echo "::error::解析期捕获 defer 模块未被检出 —— P0-10 防回归失效"
             exit 1
@@ -132,9 +135,9 @@ jobs:
           # 与自检 A/B/C 同标准：注入一个不存在的锚点，check:anchors 必须失败。
           # 先断言 probe 真实落盘，避免注入锚点漂移导致 replace 空转、把
           # 「自检装置失效」误报成「门禁失效」。
-          cp 1.2/index.html /tmp/index-anchors.bak
+          cp $APP_DIR/index.html /tmp/index-anchors.bak
           python3 - <<'PY'
-          p = '1.2/index.html'
+          p = process.env.APP_DIR+'/index.html'
           s = open(p, encoding='utf-8').read()
           anchor = '<main>'
           if anchor not in s:
@@ -142,14 +145,14 @@ jobs:
           s = s.replace(anchor, anchor + '\n<a href="#gate-selftest-missing">自检注入</a>', 1)
           open(p, 'w', encoding='utf-8').write(s)
           PY
-          if ! grep -q 'gate-selftest-missing' 1.2/index.html; then
+          if ! grep -q 'gate-selftest-missing' $APP_DIR/index.html; then
             echo "::error::probe 注入未生效 —— 自检装置失效（锚点漂移）"
-            cp /tmp/index-anchors.bak 1.2/index.html
+            cp /tmp/index-anchors.bak $APP_DIR/index.html
             exit 1
           fi
           rc=0
           npm run check:anchors >/dev/null 2>&1 || rc=1
-          cp /tmp/index-anchors.bak 1.2/index.html
+          cp /tmp/index-anchors.bak $APP_DIR/index.html
           if [ "$rc" = "0" ]; then
             echo "::error::坏锚点未被检出 —— check:anchors 失效"
             exit 1

@@ -10,7 +10,7 @@ insert_final_newline = true
 trim_trailing_whitespace = true
 indent_style = space
 
-# 前端源码：4 空格（与 1.2/js、1.2/css 现状一致）
+# 前端源码：4 空格（与 1.12/js、1.12/css 现状一致）
 [*.{js,mjs,css,html}]
 indent_size = 4
 

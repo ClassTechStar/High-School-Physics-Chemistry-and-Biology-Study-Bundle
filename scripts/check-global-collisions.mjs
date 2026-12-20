@@ -15,9 +15,10 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const APP = join(ROOT, '1.2');
+const APP = join(ROOT, APP_DIR);
 
 // 已显式登记的合法 window 覆写（同一文件内自赋值、或刻意的聚合导出）
 const ALLOWED_WINDOW_WRITES = new Set([

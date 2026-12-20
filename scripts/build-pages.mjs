@@ -1,6 +1,6 @@
 /**
  * build-pages.mjs — Pages 发布期压缩（v1.8 P2）
- * 把 1.2/ 复制到 dist-pages/ 并对 .js/.css 做发布期压缩（esbuild，devDependency）：
+ * 把 1.12/ 复制到 dist-pages/ 并对 .js/.css 做发布期压缩（esbuild，devDependency）：
  *   · 只压产物，仓库始终保持源码形态（diff 可读、门禁可扫）
  *   · 非 bundle 的 transform 压缩不改名顶层标识符，跨脚本的 window 导出与全局函数引用安全
  *   · 压缩后逐文件 node --check 语法校验 + 抽查关键导出仍在，防压缩破坏运行时
@@ -12,9 +12,10 @@ import { createHash } from 'node:crypto';
 import { join, dirname, resolve, relative, sep, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { transform } from 'esbuild';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2');
+const SRC = join(ROOT, APP_DIR);
 const OUT = join(ROOT, 'dist-pages');
 
 function walk(dir, base = dir, out = []) {

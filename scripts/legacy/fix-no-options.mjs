@@ -15,8 +15,9 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 // （fix-phase-a-data 尤其会覆盖 PHY_2018_01 的已修答案键）。
 // 不带 --apply 时只打印摘要，不写任何文件。详见 ./README.md
 import { guard as __legacyGuard } from './legacy-guard.mjs';
+import { APP_DIR } from './lib/app-dir.mjs';
 if (!__legacyGuard('fix-no-options.mjs')) { /* dry-run：到此为止 */ } else {
-const BANK = resolve(ROOT, '1.2/data/exam-bank.json');
+const BANK = resolve(ROOT, APP_DIR + '/data/exam-bank.json');
 
 // id -> [A, B, C, D]
 const OPTIONS = {

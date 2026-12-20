@@ -17,7 +17,8 @@
 ## 2. 目录与角色
 
 ```
-1.2/                      站点根（部署产物）
+1.12/                      站点根（部署产物）——目录名跟随版本号：1.<主>.<次>
+│                           （v1.12.x → 1.12/），单一事实源 scripts/lib/app-dir.mjs
 ├── index.html            唯一入口，129 个 section
 ├── css/                  tokens(令牌) → style(基础) → theme-dark → responsive → 各功能页样式
 ├── js/                   见 §3 三层加载
@@ -104,7 +105,7 @@ e2e/                      Playwright 端到端测试
 
 ## 8. ES Module 渐进迁移（v1.9 §3.2-B）
 
-- **新代码默认 ESM**：放 `1.2/js/modules/`，用 `export`；引用其他模块用相对路径或 `@hspcb/` 前缀。
+- **新代码默认 ESM**：放 `1.12/js/modules/`，用 `export`；引用其他模块用相对路径或 `@hspcb/` 前缀。
 - **importmap 以外部文件引入**：`<script type="importmap" src="js/importmap.json">`。原因是 CSP `script-src 'self'` 会拦内联 importmap；外部 importmap 在 Chrome 128+ 生效，旧浏览器忽略它。
 - **因此新模块自身不得依赖裸说明符**：不支持外部 importmap 的环境里，`@hspcb/` 解析会失败；调用方一律用相对路径动态 `import()`（参考 `js/settings-center.js` 对 `modules/time-format.js` 的用法），失败时回退旧逻辑。
 - **旧 IIFE 维持现状**：ESM 顶层作用域不污染 `window`，与 IIFE 双向无干扰。`check:collisions` 继续只扫存量 IIFE。

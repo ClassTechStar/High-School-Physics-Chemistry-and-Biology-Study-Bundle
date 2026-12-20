@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 /**
  * test-share-service.mjs — 分享参数归一化纯函数单测（v1.12 S4）
- * 直接 import 1.2/js/modules/share-params.js（仓库根 package.json 为 type: module）。
+ * 直接 import 1.12/js/modules/share-params.js（仓库根 package.json 为 type: module）。
  * 浏览器端 js/share-service.js 动态 import 同一份文件，改这里等于改运行时。
  */
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2', 'js', 'modules', 'share-params.js');
+const SRC = join(ROOT, APP_DIR, 'js', 'modules', 'share-params.js');
 const M = await import(pathToFileURL(SRC).href);
 
 let pass = 0, fail = 0;

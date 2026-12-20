@@ -1,27 +1,27 @@
 # 数据契约（DATA-SCHEMA）
 
-改 `1.2/data/` 下任何 JSON 之前先读这一页。字段名拼错不会让 JSON 失效，
+改 `1.12/data/` 下任何 JSON 之前先读这一页。字段名拼错不会让 JSON 失效，
 却会让对应功能**静默丢数据**，而页面不会报错——这类问题靠肉眼 diff 很难发现。
 
 ## 1. 数据文件地图
 
 | 路径 | 作用 | 体量 |
 | --- | --- | --- |
-| `1.2/data/exam/index.json` | 题库清单：总题数、六科分类、年份范围 | ~1.7 KB |
-| `1.2/data/exam/{subject}.json` | 六科分文件题库（按科懒加载） | 单科 180–220 题 |
-| `1.2/data/{subject}/knowledge.json` | 知识点树：章节 → 专题 | 单科 160–200 专题 |
-| `1.2/data/english/vocab.json` | 高考 3500 词汇（音标/词性/短语/例句/场景） | 3500 词 |
-| `1.2/data/math/formulas.json` | 高中数学公式（推导/适用/易错） | 120 条 |
-| `1.2/data/shared/model-cards.json` | 题型模型卡（特征/步骤/陷阱/真题） | 60 张 |
-| `1.2/data/shared/confusions.json` | 易混概念对照（维度表/提示/例题） | 60 组 |
-| `1.2/data/chinese/virtual-words.json` | 文言虚词与用法 | 18 词 / 108 用法 |
-| `1.2/data/chinese/topics.json` | 语文专题（成语/仿写/压缩/95 实词） | 4 板块 / 165 条 |
-| `1.2/data/english/sentence-patterns.json` | 英语高分句型（用法/双例句/场景） | 60 条 |
-| `1.2/data/english/listening-scenes.json` | 听力高频场景词（音标/短语/陷阱） | 8 场景 / 121 词 |
-| `1.2/data/chemistry/equations.json` | 化学方程式大全（类型/条件/现象） | 186 条 |
-| `1.2/data/cross-subject.json` | 跨学科关联 | — |
-| `1.2/data/knowledgePoints-thesaurus.json` | 考点同义词表（搜索/归因用） | — |
-| `1.2/data/schedules/*.json` | 作息表（受 `check:schedule` 校验） | — |
+| `1.12/data/exam/index.json` | 题库清单：总题数、六科分类、年份范围 | ~1.7 KB |
+| `1.12/data/exam/{subject}.json` | 六科分文件题库（按科懒加载） | 单科 180–220 题 |
+| `1.12/data/{subject}/knowledge.json` | 知识点树：章节 → 专题 | 单科 160–200 专题 |
+| `1.12/data/english/vocab.json` | 高考 3500 词汇（音标/词性/短语/例句/场景） | 3500 词 |
+| `1.12/data/math/formulas.json` | 高中数学公式（推导/适用/易错） | 120 条 |
+| `1.12/data/shared/model-cards.json` | 题型模型卡（特征/步骤/陷阱/真题） | 60 张 |
+| `1.12/data/shared/confusions.json` | 易混概念对照（维度表/提示/例题） | 60 组 |
+| `1.12/data/chinese/virtual-words.json` | 文言虚词与用法 | 18 词 / 108 用法 |
+| `1.12/data/chinese/topics.json` | 语文专题（成语/仿写/压缩/95 实词） | 4 板块 / 165 条 |
+| `1.12/data/english/sentence-patterns.json` | 英语高分句型（用法/双例句/场景） | 60 条 |
+| `1.12/data/english/listening-scenes.json` | 听力高频场景词（音标/短语/陷阱） | 8 场景 / 121 词 |
+| `1.12/data/chemistry/equations.json` | 化学方程式大全（类型/条件/现象） | 186 条 |
+| `1.12/data/cross-subject.json` | 跨学科关联 | — |
+| `1.12/data/knowledgePoints-thesaurus.json` | 考点同义词表（搜索/归因用） | — |
+| `1.12/data/schedules/*.json` | 作息表（受 `check:schedule` 校验） | — |
 
 ## 2. 题库字段契约
 
@@ -67,7 +67,7 @@
 | `fill` | — | 字符串或同义数组 | 规范化后精确匹配 |
 | `subjective` | — | 参考答案文本 | **不自评**，由学生自评 |
 
-判题内核在 `1.2/js/modules/judge.js`（ESM 纯函数，Node 与浏览器共用一份）。
+判题内核在 `1.12/js/modules/judge.js`（ESM 纯函数，Node 与浏览器共用一份）。
 校验规则在 `scripts/validate-data.mjs`：
 
 - `qType` 必须在上述枚举内；
@@ -110,9 +110,9 @@ npm run analyze:types   # 题型分布与「可自动判分」占比
 
 改完还要注意两件事：
 
-1. **`1.2/sw.js` 的 `CACHE_NAME` 必须递增**，否则存量用户读到的是旧缓存。
+1. **`1.12/sw.js` 的 `CACHE_NAME` 必须递增**，否则存量用户读到的是旧缓存。
    `check:version` 会校验格式与头注释一致。
-2. **安卓资产副本**：仓库不再入库存副本，`build-apk.sh` 第 0 步从 `1.2/` 同步；
+2. **安卓资产副本**：仓库不再入库存副本，`build-apk.sh` 第 0 步从 `1.12/` 同步；
    `check:asset-sync` 会做同步演练比对，防止 APK 内容陈旧。
 
 ## 5. 已知陷阱
@@ -122,7 +122,7 @@ npm run analyze:types   # 题型分布与「可自动判分」占比
 | 中文/错拼字段名 | 字段静默失效，功能缺数据 | `check:data` 未知字段守卫 |
 | 选择题 answer 不在选项域 | 判分永远错 | `check:data` 答案域校验 |
 | 改数据不升 `CACHE_NAME` | 用户看到旧题 | `check:version` |
-| 改 `1.2/` 忘了同步安卓 | APK 内容陈旧 | `check:asset-sync` 演练 |
+| 改 `1.12/` 忘了同步安卓 | APK 内容陈旧 | `check:asset-sync` 演练 |
 | 页内锚点指向已合并的 section | 点击不滚动、控制台无报错 | `check:anchors` |
 | 跨页 `?goto=` 用了已改名的路由 | 打开停在首页 | `check:anchors` |
 | 给老题直接改 `type` 成英文枚举 | 列表筛选与展示全乱 | `type` 保持中文标签，新题型走 `qType` |

@@ -25,9 +25,10 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const BANK = join(ROOT, '1.2/data/exam-bank.json');
+const BANK = join(ROOT, APP_DIR + '/data/exam-bank.json');
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
 
 const argv = process.argv.slice(2);
@@ -59,7 +60,7 @@ const MANUAL_OVERRIDES = {
 
 function loadBankAtCommit(commit) {
   try {
-    const out = execFileSync('git', ['-C', ROOT, 'show', `${commit}:1.2/data/exam-bank.json`], {
+    const out = execFileSync('git', ['-C', ROOT, 'show', `${commit}:1.12/data/exam-bank.json`], {
       maxBuffer: 64 * 1024 * 1024,
     });
     return JSON.parse(out.toString('utf8'));

@@ -14,9 +14,10 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = join(ROOT, '1.2', 'js', 'gamification-system.js');
+const SRC = join(ROOT, APP_DIR, 'js', 'gamification-system.js');
 const src = readFileSync(SRC, 'utf8');
 
 const problems = [];

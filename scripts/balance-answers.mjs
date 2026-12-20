@@ -26,11 +26,12 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const APPLY = process.argv.includes('--apply');
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 // v1.8 起题库按学科拆分：data/exam/{subject}.json，逐科读写
-const EXAM_DIR = resolve(ROOT, '1.2/data/exam');
+const EXAM_DIR = resolve(ROOT, APP_DIR + '/data/exam');
 
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
 

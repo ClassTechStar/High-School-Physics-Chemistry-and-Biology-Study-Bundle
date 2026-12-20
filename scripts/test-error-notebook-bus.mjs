@@ -13,9 +13,10 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { APP_DIR } from './lib/app-dir.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const code = readFileSync(join(ROOT, '1.2', 'js', 'error-notebook.js'), 'utf8');
+const code = readFileSync(join(ROOT, APP_DIR, 'js', 'error-notebook.js'), 'utf8');
 
 let pass = 0, fail = 0;
 function ok(cond, msg) {
