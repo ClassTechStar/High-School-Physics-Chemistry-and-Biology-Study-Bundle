@@ -31,20 +31,60 @@
 | --- | --- | --- | --- |
 | `id` | ✅ | string | 全局唯一，形如 `PHY_2018_01` |
 | `year` | ✅ | number | 2018–2026 |
-| `type` | ✅ | string | 选择题 / 填空题 / 解答题 等 |
+| `type` | ✅ | string | 选择题 / 填空题 / 解答题 等（中文标签，**保持不动**） |
 | `difficulty` | ✅ | string | `easy` / `medium` / `hard` |
 | `points` | ✅ | number | 分值 |
 | `category` | ✅ | string | 必须属于该科 `categories` 数组 |
 | `question` | ✅ | string | 题干，可含 `\n` |
-| `answer` | ✅ | string \| string[] | 选择题为选项字母；答案域受校验 |
+| `answer` | ✅ | string | string[] | boolean | 选择题为选项字母；答案域受校验 |
 | `analysis` | ✅ | string | 解析。含选项字母引用时会校验是否与 answer 冲突 |
 | `knowledgePoints` | ⭕ | string[] | 考点名数组，用于错题归因与搜索 |
 | `options` | ⭕ | string[] | 选择题必填，2–6 项 |
 | `passage` | ⭕ | string | 语文/英语的阅读材料 |
+| `qType` | ⭕ | string | **v2 字段**：可交互题型，取值见 §2.1 |
+| `pairs` | ⭕ | Array | **v2 字段**：匹配题的 `[左,右]` 配对数组 |
+| `items` | ⭕ | string[] | **v2 字段**：排序题的可排序条目 |
+| `judgeMode` | ⭕ | string | **v2 字段**：填空判分模式，`exact`（默认）/ `corrections` |
+| `shuffle` | ⭕ | boolean | **v2 字段**：匹配题右列是否打乱显示 |
 
 **字段名是硬契约**。写中文键（如 `知识要点`）不会被 JSON 拒绝，但
 `knowledgePoints` 就变成 undefined：该题的考点关联、错题归因、搜索索引
 全部落空。`scripts/validate-data.mjs` 现在会对白名单外的字段报 `未知字段` 警告。
+
+### 2.1 v2 可交互题型（`qType`）
+
+> 优化方案 §5「数据契约 v2」。**旧字段 `type` 不动**——它仍是中文题型标签，
+> 负责展示与筛选；`qType` 只描述「这道题能不能自动判分、怎么交互」。
+> 缺省时按形状推断：有 ≥2 个选项 → `single_choice`，其余 → `subjective`。
+
+| qType | 需要的字段 | answer 形态 | 判分方式 |
+| --- | --- | --- | --- |
+| `single_choice` | `options` | `"A"` | 选项字母相等 |
+| `multiple_choice` | `options` | `["A","C"]` | 字母集合相等（漏选/多选均错） |
+| `true_false` | — | `true` / `false` | 布尔等价（兼容「正确/错误/T/F」） |
+| `matching` | `pairs` | 由 `pairs` 给出 | 逐对左→右全对 |
+| `ordering` | `items` | `[2,0,1,3]`（items 下标的全排列） | 排列完全一致 |
+| `fill` | — | 字符串或同义数组 | 规范化后精确匹配 |
+| `subjective` | — | 参考答案文本 | **不自评**，由学生自评 |
+
+判题内核在 `1.2/js/modules/judge.js`（ESM 纯函数，Node 与浏览器共用一份）。
+校验规则在 `scripts/validate-data.mjs`：
+
+- `qType` 必须在上述枚举内；
+- `multiple_choice`：`answer` 是 ≥2 个字母的数组，且每个字母都落在 `options` 域内；
+- `true_false`：`answer` 是布尔值或「正确/错误」；
+- `matching`：`pairs` ≥2 对，左右列各自不得重复，且左右各 ≥2 项；
+- `ordering`：`answer` 必须是 `items` 的**完整排列**（不重不漏）；
+- `fill`：`answer` 非空；`judgeMode=corrections` 时用于短文改错题。
+
+### 2.2 填空题判分模式
+
+| judgeMode | 适用 | 判分 |
+| --- | --- | --- |
+| `exact`（默认） | 数学填空、语法填空 | 规范化（全半角/LaTeX 分数/上下标/空白/标点）后精确匹配 |
+| `corrections` | 英语短文改错 | 参考答案形如 `them -> it; that -> what`，取箭头右侧为「应改成的词」，学生作答切词元后必须**全部命中** |
+
+规范化实现见 `judge.js` 的 `normalizeAnswer()`；改错判分见 `judgeCorrections()`。
 
 ## 3. 知识点结构
 
@@ -63,8 +103,9 @@
 ## 4. 改完数据必须跑
 
 ```bash
-npm run check:data      # 题库/知识点结构与质检（含未知字段守卫）
-npm run verify          # 全套 13 道门禁 + 单测 + 冒烟
+npm run check:data      # 题库/知识点结构与质检（含未知字段守卫 + v2 题型校验）
+npm run verify          # 全套门禁 + 单测 + 冒烟
+npm run analyze:types   # 题型分布与「可自动判分」占比
 ```
 
 改完还要注意两件事：
@@ -84,3 +125,6 @@ npm run verify          # 全套 13 道门禁 + 单测 + 冒烟
 | 改 `1.2/` 忘了同步安卓 | APK 内容陈旧 | `check:asset-sync` 演练 |
 | 页内锚点指向已合并的 section | 点击不滚动、控制台无报错 | `check:anchors` |
 | 跨页 `?goto=` 用了已改名的路由 | 打开停在首页 | `check:anchors` |
+| 给老题直接改 `type` 成英文枚举 | 列表筛选与展示全乱 | `type` 保持中文标签，新题型走 `qType` |
+| 多选题 answer 写了不在 options 的字母 | 永远判错 | `check:data` v2 校验 |
+| 匹配题左右列出现重复项 | 判分出现二义 | `check:data` v2 校验 |
