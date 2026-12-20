@@ -22,9 +22,13 @@
 
     function store() { return window.HSPCBStore || null; }
 
+    // 存储一律走 HSPCBStore（命名空间 hspcb.st.），不直接碰 localStorage。
+    // 存储抽象尚未就绪时退回进程内存，保证不抛错、不丢功能。
+    var memory = {};
+
     function readJSON(key, fallback) {
         try {
-            var raw = store() ? store().get(key) : localStorage.getItem(key);
+            var raw = store() ? store().get(key) : (Object.prototype.hasOwnProperty.call(memory, key) ? memory[key] : null);
             if (!raw) return fallback;
             var v = JSON.parse(raw);
             return v == null ? fallback : v;
@@ -33,8 +37,9 @@
 
     function writeJSON(key, value) {
         try {
-            if (store()) return store().set(key, JSON.stringify(value));
-            localStorage.setItem(key, JSON.stringify(value));
+            var s = JSON.stringify(value);
+            if (store()) return store().set(key, s);
+            memory[key] = s;
             return true;
         } catch (e) { return false; }
     }
