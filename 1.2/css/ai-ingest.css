@@ -1,0 +1,141 @@
+/* ai-ingest.css — AI 拆题面板样式（v1.12 S5）
+   全部走 1.2/css/tokens.css 的设计令牌，不硬编码色值；
+   暗色模式由 theme-dark.css 覆盖同名令牌自动生效。 */
+
+.ai-panel {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+}
+
+.ai-panel-title {
+    margin: 0 0 var(--space-sm);
+    font-size: 1.05rem;
+    color: var(--text-primary);
+}
+
+.ai-panel-note {
+    margin: 0 0 var(--space-md);
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+}
+
+.ai-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+}
+
+.ai-row label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.ai-row input[type="text"],
+.ai-row input[type="password"],
+.ai-row select {
+    flex: 1 1 220px;
+    min-width: 0;
+    padding: var(--space-xs) var(--space-sm);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+}
+
+.ai-row input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    accent-color: var(--primary);
+}
+
+.ai-row a {
+    font-size: 0.85rem;
+    color: var(--primary);
+}
+
+.ai-row-hidden {
+    display: none;
+}
+
+.ai-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: var(--space-sm);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    line-height: 1.6;
+    resize: vertical;
+}
+
+.ai-btn {
+    padding: var(--space-xs) var(--space-md);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-sm);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.ai-btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-white);
+}
+
+.ai-status {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.ai-status-ok {
+    color: var(--success);
+}
+
+.ai-status-error {
+    color: var(--danger);
+}
+
+.ai-result {
+    margin-top: var(--space-sm);
+    padding-top: var(--space-sm);
+    border-top: 1px solid var(--border-light);
+    font-size: 0.85rem;
+    color: var(--text-primary);
+}
+
+.ai-result-head {
+    margin: 0 0 var(--space-xs);
+    color: var(--text-primary);
+}
+
+.ai-result-list {
+    margin: 0 0 var(--space-xs);
+    padding-left: 1.2em;
+    color: var(--text-secondary);
+}
+
+.ai-result-list li {
+    margin-bottom: var(--space-xs);
+    line-height: 1.5;
+}
+
+.ai-result-note {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+}
