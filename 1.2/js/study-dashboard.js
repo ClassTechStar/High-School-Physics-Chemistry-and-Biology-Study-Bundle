@@ -302,6 +302,16 @@ window.studyDashboard = (function() {
         ctx.fillText(total + '\u9898', cx, cy + 16);
     }
 
+    // v1.12 S2：仪表盘顶部挂「每日目标」进度条（优化方案 §8.4）。
+    // 必须等 render() 里所有 innerHTML 写完再调用：innerHTML += 会重新解析整个容器，
+    // 把先前插入的节点连同其事件监听一起换掉，挂在前面会导致「保存」按钮点了没反应。
+    function mountGoalBar() {
+        if (!window.HSPCBDailyGoal || typeof HSPCBDailyGoal.mount !== 'function') return;
+        try {
+            HSPCBDailyGoal.mount(document.getElementById('study-dashboard-app'));
+        } catch (e) { console.warn('[daily-goal] 进度条挂载失败', e); }
+    }
+
     function render() {
         var container = document.getElementById('study-dashboard-app');
         if (!container) return;
@@ -345,6 +355,7 @@ window.studyDashboard = (function() {
             container.innerHTML += '<div data-style="text-align:center;padding:30px;background:#fefce8;border-radius:12px;border:2px dashed #facc15;">' +
                 '<div data-style="font-size:16px;color:#92400e;margin-bottom:8px;">\uD83D\uDCDA \u8FD8\u6CA1\u6709\u5B66\u4E60\u6570\u636E</div>' +
                 '<div data-style="font-size:13px;color:#a16207;">\u5F00\u59CB\u4F7F\u7528\u5DE5\u5177\u540E\uFF0C\u8FD9\u91CC\u5C06\u5C55\u793A\u4F60\u7684\u5B66\u4E60\u6570\u636E\u7EDF\u8BA1\u3002<br>\u53EF\u4EE5\u5148\u8BD5\u8BD5\u6A21\u62DF\u8003\u8BD5\u3001\u77E5\u8BC6\u95EF\u5173\u6216\u80CC\u8BF5\u6A21\u5F0F\uFF01</div></div>';
+            mountGoalBar();
             return;
         }
 
@@ -368,6 +379,7 @@ window.studyDashboard = (function() {
         }
         recentHtml += '</div>';
         container.innerHTML += recentHtml;
+        mountGoalBar();
 
         // Draw charts after DOM update
         setTimeout(function() {
