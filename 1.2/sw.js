@@ -54,6 +54,8 @@ var CORE_ASSETS = [
     'js/modules/mastery.js',
     'js/modules/text.js',
     'js/modules/sm2.js',
+    'js/modules/judge.js',
+    'js/judge-runtime.js',
     'js/data-sync.js',
     'js/settings-center.js',
     'js/automation.js',
