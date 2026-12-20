@@ -218,7 +218,99 @@ function contentFingerprint(q) {
 const QUESTION_FIELDS = new Set([
   'id', 'year', 'type', 'difficulty', 'points', 'category',
   'question', 'answer', 'analysis', 'knowledgePoints', 'options', 'passage',
+  // v2 题型契约（优化方案 §5.1）：type 保持中文标签不动，新题型走 qType
+  'qType', 'pairs', 'items', 'judgeMode', 'shuffle',
 ]);
+
+/** v2 可交互题型枚举（与 1.2/js/modules/judge.js 的 QUESTION_TYPES 一致）。 */
+const V2_TYPES = new Set([
+  'single_choice', 'multiple_choice', 'true_false', 'matching', 'ordering', 'fill', 'subjective',
+]);
+
+/**
+ * v2 题型契约校验。
+ * qType 决定这道题「能不能自动判分、怎么交互」，校验不通过会让
+ * 判题拿到越界下标 / 不在选项域的字母 → 永远判错。
+ */
+function validateQuestionV2(q, tag, id, rel) {
+  if (q.qType == null) return;
+  const t = String(q.qType);
+  if (!V2_TYPES.has(t)) {
+    error(rel, `${tag}: qType "${t}" 不在 v2 枚举内（${[...V2_TYPES].join('/')}）`, id);
+    return;
+  }
+  if (q.judgeMode != null && !['exact', 'corrections'].includes(String(q.judgeMode))) {
+    error(rel, `${tag}: judgeMode "${q.judgeMode}" 不合法（exact/corrections）`, id);
+  }
+  if (t === 'multiple_choice') {
+    if (!Array.isArray(q.answer) || q.answer.length < 2) {
+      error(rel, `${tag}: 多选题 answer 必须是 ≥2 个字母的数组`, id);
+    } else {
+      const letters = (Array.isArray(q.options) ? q.options : []).map((_, i) => String.fromCharCode(65 + i));
+      for (const a of q.answer) {
+        const s = String(a).trim().toUpperCase();
+        if (!/^[A-Z]$/.test(s)) {
+          error(rel, `${tag}: 多选题答案 "${a}" 不是单个字母`, id);
+        } else if (letters.length && !letters.includes(s)) {
+          error(rel, `${tag}: 多选题答案 "${s}" 不在选项域 ${letters.join('/')}`, id);
+        }
+      }
+    }
+  }
+  if (t === 'true_false') {
+    const a = q.answer;
+    const okBool = typeof a === 'boolean';
+    const okStr = typeof a === 'string' && /^(true|false|t|f|正确|错误|对|错|是|否)$/i.test(a.trim());
+    if (!okBool && !okStr) {
+      error(rel, `${tag}: 判断题 answer 必须是布尔值或「正确/错误」`, id);
+    }
+  }
+  if (t === 'matching') {
+    if (!Array.isArray(q.pairs) || q.pairs.length < 2) {
+      error(rel, `${tag}: 匹配题 pairs 至少 2 对`, id);
+    } else {
+      const L = new Set();
+      const R = new Set();
+      for (const p of q.pairs) {
+        if (!Array.isArray(p) || p.length !== 2) {
+          error(rel, `${tag}: 匹配题 pairs 每项必须是 [左,右] 二元组`, id);
+          continue;
+        }
+        if (L.has(p[0])) error(rel, `${tag}: 匹配题左列重复 "${p[0]}"`, id);
+        if (R.has(p[1])) error(rel, `${tag}: 匹配题右列重复 "${p[1]}"`, id);
+        L.add(p[0]);
+        R.add(p[1]);
+      }
+      if (L.size < 2 || R.size < 2) {
+        error(rel, `${tag}: 匹配题左右列各需 ≥2 项`, id);
+      }
+    }
+  }
+  if (t === 'ordering') {
+    if (!Array.isArray(q.items) || q.items.length < 2) {
+      error(rel, `${tag}: 排序题 items 至少 2 项`, id);
+    } else if (!Array.isArray(q.answer)) {
+      error(rel, `${tag}: 排序题 answer 必须是排列数组`, id);
+    } else {
+      const n = q.items.length;
+      const seen = new Set();
+      for (const i of q.answer) {
+        if (!Number.isInteger(i) || i < 0 || i >= n) {
+          error(rel, `${tag}: 排序题 answer 含越界下标 ${i}`, id);
+          continue;
+        }
+        if (seen.has(i)) error(rel, `${tag}: 排序题 answer 含重复下标 ${i}`, id);
+        seen.add(i);
+      }
+      if (seen.size !== n) {
+        error(rel, `${tag}: 排序题 answer 必须是 items 的完整排列`, id);
+      }
+    }
+  }
+  if (t === 'fill' && (q.answer == null || q.answer === '' || (Array.isArray(q.answer) && !q.answer.length))) {
+    error(rel, `${tag}: 填空题 answer 不能为空`, id);
+  }
+}
 
 function validateQuestion(q, subject, index, stats) {
   const id = q.id || `${subject}#${index}`;
@@ -230,6 +322,8 @@ function validateQuestion(q, subject, index, stats) {
         `${tag}: 未知字段 "${key}"（拼写错误会让该字段静默失效）`, id);
     }
   }
+
+  validateQuestionV2(q, tag, q.id, 'exam/' + subject + '.json');
 
   if (!isNonEmptyString(q.id)) error('exam/' + subject + '.json', `${tag}: 缺少 id`, id);
   if (!isNonEmptyString(q.question)) error('exam/' + subject + '.json', `${tag}: 题干为空`, id);
