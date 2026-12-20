@@ -12,6 +12,7 @@
     "check:data": "node scripts/validate-data.mjs",
     "check:data:json": "node scripts/validate-data.mjs --json",
     "analyze:types": "node scripts/analyze-question-types.mjs",
+    "check:qtypes": "node scripts/check-question-types.mjs",
     "analyze:types:samples": "node scripts/analyze-question-types.mjs --samples",
     "check:collisions": "node scripts/check-global-collisions.mjs",
     "test": "node scripts/test-progress.mjs && node scripts/test-cross-subject.mjs && node scripts/test-schedule.mjs && node scripts/test-sm2.mjs && node scripts/test-update-check.mjs && node scripts/test-import-transaction.mjs && node scripts/test-datasync.mjs && node scripts/test-chemistry-balancer.mjs && node scripts/test-esm-module.mjs && node scripts/test-mastery.mjs && node scripts/test-esm-batch2.mjs && node scripts/test-content-data.mjs && node scripts/test-error-notebook-bus.mjs && node scripts/test-judge.mjs",
