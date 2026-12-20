@@ -8,6 +8,13 @@
 //
 // 脚本装载说明：ai-providers.js 与 ai-ingest.js 由父会话在 index.html 里接线；
 // 本用例用 addScriptTag 装载同一份文件，因此不依赖接线顺序也能跑。
+//
+// 厂商响应为什么用「页内 fetch 桩」而不是 page.route：
+//   真实调用带 Authorization 头，浏览器会先发 CORS 预检（OPTIONS）。
+//   Playwright 的网络拦截在 Chromium/Firefox 能连带处理预检，WebKit 不会——
+//   预检直接打到真服务器（拿到 401），用例就变成了「测真网」。
+//   页内替换 window.fetch 只拦厂商域，其余请求（含 knowledge.json）照常走真网络，
+//   三内核行为一致，且用例零外部依赖。
 import { test, expect } from '@playwright/test';
 
 const SOURCE_TEXT = '牛顿第二定律指出，物体所受的合外力等于质量与加速度的乘积，合外力方向与加速度方向相同。'
@@ -20,6 +27,34 @@ async function bootAi(page) {
     await page.addScriptTag({ url: '/js/ai-providers.js' });
     await page.addScriptTag({ url: '/js/ai-ingest.js' });
     await page.waitForFunction(() => !!(window.HSPCBAIIngest && window.HSPCBAIProviders));
+}
+
+/**
+ * 用页内 fetch 桩替换厂商域的响应；其余 URL 走真实网络。
+ * @param {import('@playwright/test').Page} page
+ * @param {string} body 厂商返回的原始响应体
+ */
+async function stubProvider(page, body) {
+    await page.evaluate((payload) => {
+        window.__aiCalls = [];
+        const realFetch = window.fetch.bind(window);
+        window.fetch = function (input, init) {
+            const url = typeof input === 'string' ? input : ((input && input.url) || '');
+            if (/api\.deepseek\.com/.test(url)) {
+                window.__aiCalls.push({ url: url, method: (init && init.method) || 'GET' });
+                return Promise.resolve(new Response(payload, {
+                    status: 200,
+                    headers: { 'Content-Type': 'application/json' }
+                }));
+            }
+            return realFetch(input, init);
+        };
+    }, body);
+}
+
+/** 读取已发生的厂商调用次数。 */
+function providerCallCount(page) {
+    return page.evaluate(() => (window.__aiCalls || []).length);
 }
 
 /** 监听 ai:questions / exam:answered，并准备存储快照读取器。 */
@@ -47,62 +82,20 @@ async function readStorage(page) {
 }
 
 test('默认关闭：analyze() 不发起任何网络请求，也不产出题目', async ({ page }) => {
-    const calls = [];
-    await page.route(PROVIDER_MATCH, async (route) => {
-        calls.push(route.request().url());
-        await route.fulfill({
-            status: 200,
-            contentType: 'application/json',
-            body: JSON.stringify({ choices: [{ message: { content: '{"questions":[]}' } }] })
-        });
-    });
-
     await bootAi(page);
+    await stubProvider(page, JSON.stringify({ choices: [{ message: { content: '{"questions":[]}' } }] }));
     await installProbes(page);
 
     const res = await page.evaluate((text) => window.HSPCBAIIngest.analyze(text), SOURCE_TEXT);
     expect(res.ok).toBe(false);
     expect(res.error).toContain('未启用');
-    expect(calls.length).toBe(0);
+    expect(await providerCallCount(page)).toBe(0);
     expect(await page.evaluate(() => window.__aiEvents.length)).toBe(0);
 });
 
-test('设置面板：默认关闭、厂商五项齐全、能渲染出 Key 输入与开关', async ({ page }) => {
-    await bootAi(page);
-    const panel = await page.evaluate(() => {
-        const host = document.createElement('div');
-        host.id = 'ai-ingest-app';
-        document.body.appendChild(host);
-        window.HSPCBAIIngest.renderSettings(host);
-        return {
-            enabled: !!host.querySelector('#ai-enabled'),
-            enabledChecked: host.querySelector('#ai-enabled').checked,
-            consentChecked: host.querySelector('#ai-consent').checked,
-            providerCount: host.querySelectorAll('#ai-provider option').length,
-            hasKeyInput: !!host.querySelector('#ai-key'),
-            hasHelpLink: !!host.querySelector('#ai-key-help'),
-            helpHref: host.querySelector('#ai-key-help').getAttribute('href'),
-            hasTextarea: !!host.querySelector('#ai-source')
-        };
-    });
-    expect(panel.enabled).toBe(true);
-    expect(panel.enabledChecked).toBe(false);
-    expect(panel.consentChecked).toBe(false);
-    expect(panel.providerCount).toBe(5);
-    expect(panel.hasKeyInput).toBe(true);
-    expect(panel.hasHelpLink).toBe(true);
-    expect(panel.helpHref).toMatch(/^https:\/\//);
-    expect(panel.hasTextarea).toBe(true);
-});
-
 test('开启但未配置 Key / 未同意：给出明确提示且不发请求', async ({ page }) => {
-    const calls = [];
-    await page.route(PROVIDER_MATCH, async (route) => {
-        calls.push(route.request().url());
-        await route.fulfill({ status: 200, contentType: 'application/json', body: '{}' });
-    });
-
     await bootAi(page);
+    await stubProvider(page, '{}');
     await installProbes(page);
 
     // 只开开关、不勾同意
@@ -117,20 +110,15 @@ test('开启但未配置 Key / 未同意：给出明确提示且不发请求', a
     expect(noKey.ok).toBe(false);
     expect(noKey.error).toContain('API Key');
 
-    expect(calls.length).toBe(0);
+    expect(await providerCallCount(page)).toBe(0);
     expect(await page.evaluate(() => window.__aiEvents.length)).toBe(0);
 });
 
 test('厂商返回非法 JSON：严格校验拒绝，不广播 ai:questions，不写任何数据', async ({ page }) => {
-    await page.route(PROVIDER_MATCH, async (route) => {
-        await route.fulfill({
-            status: 200,
-            contentType: 'application/json',
-            body: JSON.stringify({ choices: [{ message: { content: '这不是 JSON，只是一段说明文字' } }] })
-        });
-    });
-
     await bootAi(page);
+    await stubProvider(page, JSON.stringify({
+        choices: [{ message: { content: '这不是 JSON，只是一段说明文字' } }]
+    }));
     await installProbes(page);
 
     await page.evaluate(async () => {
@@ -166,15 +154,10 @@ test('厂商返回合法 JSON：广播 ai:questions，且不写掌握度/错题�
         ]
     };
 
-    await page.route(PROVIDER_MATCH, async (route) => {
-        await route.fulfill({
-            status: 200,
-            contentType: 'application/json',
-            body: JSON.stringify({ choices: [{ message: { content: JSON.stringify(payload) } }] })
-        });
-    });
-
     await bootAi(page);
+    await stubProvider(page, JSON.stringify({
+        choices: [{ message: { content: JSON.stringify(payload) } }]
+    }));
     await installProbes(page);
 
     await page.evaluate(async () => {
@@ -202,4 +185,32 @@ test('厂商返回合法 JSON：广播 ai:questions，且不写掌握度/错题�
     expect(store.errorNotebook).toBeFalsy();
     expect(store.wrongMirror.length).toBe(0);
     expect(store.examHistory.length).toBe(0);
+});
+
+test('设置面板：默认关闭、厂商五项齐全、能渲染出 Key 输入与开关', async ({ page }) => {
+    await bootAi(page);
+    const panel = await page.evaluate(() => {
+        const host = document.createElement('div');
+        host.id = 'ai-ingest-app';
+        document.body.appendChild(host);
+        window.HSPCBAIIngest.renderSettings(host);
+        return {
+            enabled: !!host.querySelector('#ai-enabled'),
+            enabledChecked: host.querySelector('#ai-enabled').checked,
+            consentChecked: host.querySelector('#ai-consent').checked,
+            providerCount: host.querySelectorAll('#ai-provider option').length,
+            hasKeyInput: !!host.querySelector('#ai-key'),
+            hasHelpLink: !!host.querySelector('#ai-key-help'),
+            helpHref: host.querySelector('#ai-key-help').getAttribute('href'),
+            hasTextarea: !!host.querySelector('#ai-source')
+        };
+    });
+    expect(panel.enabled).toBe(true);
+    expect(panel.enabledChecked).toBe(false);
+    expect(panel.consentChecked).toBe(false);
+    expect(panel.providerCount).toBe(5);
+    expect(panel.hasKeyInput).toBe(true);
+    expect(panel.hasHelpLink).toBe(true);
+    expect(panel.helpHref).toMatch(/^https:\/\//);
+    expect(panel.hasTextarea).toBe(true);
 });
