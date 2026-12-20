@@ -30,7 +30,7 @@ APK 从 [GitHub Releases](https://github.com/ClassTechStar/High-School-Physics-C
 | [技术栈](#目录说明) | 纯静态 PWA：原生 HTML/CSS/JS + ESM 模块 + Playwright e2e，无后端、不收数据 |
 | [目录结构](#目录说明) | `1.2/` 前台、`scripts/` 门禁、`e2e/` 用例、`android/` 原生壳、`contrib/` 贡献题包 |
 | [快速开始](#怎么用) | 在线版 / 本地起服务 / PWA 安装 / 安卓 APK |
-| [配置](#平台能力右下角-️-设置中心) | 每日目标、主题、检查更新、AI 厂商与 Key、备份导出 |
+| [配置](#settings-center) | 每日目标、主题、检查更新、AI 厂商与 Key、备份导出 |
 | [下载](#怎么用) | GitHub Releases（在线版 + APK）、Gitee 回退 |
 
 ## 怎么用
@@ -62,6 +62,7 @@ python -m http.server 8000     # 然后打开 http://localhost:8000
 另外还有题库练习（1218 题，可按学科、章节、难度筛选，分页加载）、错题本、模拟考试、
 学习仪表盘和全局搜索。做错的题会按知识点归类，方便回头补漏。
 
+<a id="settings-center"></a>
 ### 平台能力（右下角 ⚙️ 设置中心）
 
 - **学习内容中心**：六科三级目录树（科目→章节→知识点）+ 面包屑与位置记忆；讲义四段式、
