@@ -106,7 +106,8 @@ jobs:
           # 否则锚点漂移会让 replace 静默空转，把「自检装置失效」误报成「门禁失效」。
           cp $APP_DIR/js/main-init.js /tmp/main-inline.bak
           python3 - <<'PY'
-          p=process.env.APP_DIR+'/js/main-init.js'
+          import os
+          p=os.environ['APP_DIR']+'/js/main-init.js'
           s=open(p,encoding='utf-8').read()
           anchor='    function syncModules() {'
           if anchor not in s:
@@ -137,7 +138,8 @@ jobs:
           # 「自检装置失效」误报成「门禁失效」。
           cp $APP_DIR/index.html /tmp/index-anchors.bak
           python3 - <<'PY'
-          p = process.env.APP_DIR+'/index.html'
+          import os
+          p = os.environ['APP_DIR'] + '/index.html'
           s = open(p, encoding='utf-8').read()
           anchor = '<main>'
           if anchor not in s:
