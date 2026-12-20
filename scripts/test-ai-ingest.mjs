@@ -13,12 +13,21 @@ import { readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import vm from 'node:vm';
+import { webcrypto } from 'node:crypto';
+
+// Node 18 没有把 WebCrypto 暴露成全局（globalThis.crypto 是 Node 19 才加的），
+// 而 CI 的 verify 矩阵覆盖 node 18/20/22。这里用 node:crypto 的 webcrypto
+// 注入给被测模块，等价于浏览器里本来就有的能力。
+if (!globalThis.crypto || typeof globalThis.crypto.getRandomValues !== 'function') {
+    globalThis.crypto = webcrypto;
+}
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const load = (rel) => import(pathToFileURL(join(ROOT, rel)).href);
 
 const P = await load('1.2/js/modules/ai-protocol.js');
 const C = await load('1.2/js/modules/ai-crypto.js');
+C.setCryptoProvider(globalThis.crypto); // Node 18 走注入，Node 19+ 与浏览器走全局
 
 /* 厂商预设（classic script，vm 装载） */
 const providerSrc = readFileSync(join(ROOT, '1.2', 'js', 'ai-providers.js'), 'utf8');

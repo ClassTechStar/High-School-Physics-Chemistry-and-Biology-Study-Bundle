@@ -4,7 +4,8 @@
 //   · Key 只在本机加密保存：设备本地派生密钥（PBKDF2），API Key 用 AES-GCM 加密后落盘；
 //   · 落盘的是密文，绝不落明文 Key；
 //   · 纯函数部分（deriveKey / encryptSecret / decryptSecret 的算法部分）可在 Node 下单测
-//     （Node 18+ 自带全局 crypto.subtle，与浏览器同为 WebCrypto）。
+//     （浏览器安全上下文必有全局 crypto.subtle；Node 19+ 亦有全局 crypto，
+//      Node 18 没有——需要由调用方 setCryptoProvider(webcrypto) 注入，见文件末尾）。
 //
 // 本文件不碰 DOM、不碰存储：只提供算法原语，存储策略由 js/ai-ingest.js 负责。
 //
@@ -34,18 +35,41 @@ export var SEED_LENGTH = 32;
 /** 当前环境是否可用 WebCrypto（安全上下文判定）。 */
 export function isCryptoAvailable() {
     try {
-        return !!(globalThis && globalThis.crypto && globalThis.crypto.subtle
-            && typeof globalThis.crypto.subtle.deriveKey === 'function');
+        var p = getCryptoProvider();
+        return !!(p && p.subtle && typeof p.subtle.deriveKey === 'function');
     } catch (e) {
         return false;
     }
 }
 
+/**
+ * WebCrypto 提供者。
+ * 浏览器里就是全局 crypto；Node 19+ 同样是全局 crypto；
+ * Node 18 没有全局 WebCrypto（globalThis.crypto 是 Node 19 才加的），
+ * 需要由调用方用 setCryptoProvider(node:crypto 的 webcrypto) 注入。
+ * 不在模块里静态 import 'node:crypto'——那会打断浏览器加载。
+ */
+var injectedProvider = null;
+
+/** 注入 WebCrypto 实现；传 null 恢复用全局。 */
+export function setCryptoProvider(provider) {
+    injectedProvider = provider || null;
+    return injectedProvider;
+}
+
+/** 取当前 WebCrypto 提供者；不可用时返回 null。 */
+export function getCryptoProvider() {
+    if (injectedProvider) return injectedProvider;
+    var g = (typeof globalThis !== 'undefined') ? globalThis.crypto : null;
+    return (g && typeof g.getRandomValues === 'function') ? g : null;
+}
+
 function getSubtle() {
-    if (!isCryptoAvailable()) {
+    var provider = getCryptoProvider();
+    if (!provider || !provider.subtle || typeof provider.subtle.deriveKey !== 'function') {
         throw new Error('当前环境不支持 WebCrypto（需要 https 或 localhost 安全上下文）');
     }
-    return globalThis.crypto.subtle;
+    return provider.subtle;
 }
 
 /** Uint8Array → base64（浏览器用 btoa，Node 用 Buffer）。 */
@@ -81,9 +105,9 @@ export function base64ToBytes(text) {
 export function randomBytes(length) {
     var len = length || IV_LENGTH;
     var out = new Uint8Array(len);
-    var g = globalThis.crypto;
-    if (g && typeof g.getRandomValues === 'function') {
-        g.getRandomValues(out);
+    var p = getCryptoProvider();
+    if (p && typeof p.getRandomValues === 'function') {
+        p.getRandomValues(out);
         return out;
     }
     throw new Error('当前环境没有安全随机数源');
