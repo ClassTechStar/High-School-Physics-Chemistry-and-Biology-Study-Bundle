@@ -21,6 +21,10 @@
 <link rel="stylesheet" href="css/content-hub.css">
 <!-- v1.12 S5：AI 拆题面板样式 -->
 <link rel="stylesheet" href="css/ai-ingest.css">
+<!-- v1.12 S2：随机挑战与每日目标 -->
+<link rel="stylesheet" href="css/random-challenge.css">
+<!-- v1.12 S3：我的题包 -->
+<link rel="stylesheet" href="css/user-pack.css">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -200,6 +204,8 @@
 <button class="tool-card" data-tool="study-dashboard"><div class="tool-icon" aria-hidden="true">学</div><h4>学习数据仪表盘</h4><p>学习时长、正确率趋势、科目分布</p><span class="tool-tag platform">数据</span></button>
 <button class="tool-card" data-tool="english-vocabulary"><div class="tool-icon" aria-hidden="true">英</div><h4>英语词汇记忆</h4><p>120高频词、单词卡片、选择题测试</p><span class="tool-tag english">英语</span></button>
 <button class="tool-card" data-tool="ai-ingest"><div class="tool-icon" aria-hidden="true">AI</div><h4>AI 拆题</h4><p>自带 Key，把资料按严格协议拆成可练的题包（默认关闭）</p><span class="tool-tag platform">可选</span></button>
+<button class="tool-card" data-tool="random-challenge"><div class="tool-icon" aria-hidden="true">🎯</div><h4>随机挑战</h4><p>一局 10 题，按薄弱知识点加权，离线可玩</p><span class="tool-tag exam">备考</span></button>
+<button class="tool-card" data-tool="user-pack"><div class="tool-icon" aria-hidden="true">🗂️</div><h4>我的题包</h4><p>手建、粘贴或导入题目，预览后收录，可导出贡献包</p><span class="tool-tag platform">自建</span></button>
 
 </div>
 <div class="tools-section mt-20">
@@ -581,6 +587,10 @@
 <section id="onboarding-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🛈 新手引导</h2></div><div id="onboarding-app"></div></section>
 <!-- v1.12 S5：AI 拆题（默认关闭，Key 只存本机） -->
 <section id="ai-ingest-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🤖 AI 拆题</h2></div><div id="ai-ingest-app"></div></section>
+<!-- v1.12 S2：随机挑战 -->
+<section id="random-challenge-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🎯 随机挑战</h2></div><div id="random-challenge-app"></div></section>
+<!-- v1.12 S3：我的题包（手建 / 粘贴 / 文件导入 / 预览入库 / 导出贡献包） -->
+<section id="user-pack-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🗂️ 我的题包</h2></div><div id="user-pack-app"></div></section>
 <!-- ===== V2/V3 INTERACTIVE MODULES ===== -->
 <section id="chem-lab-builder-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>🧪 实验装置拼装</h2></div><div id="chem-lab-builder-app"></div></section>
 <section id="physics-graph-lab-section" class="section"><div class="tool-header"><button class="back-btn" data-back="home">← 返回首页</button><h2>📐 物理图像实验室</h2></div><div id="physics-graph-lab-app"></div></section>
@@ -1647,6 +1657,14 @@
 <!-- v1.12 S5：AI 拆题（可选、默认关、用户自带 Key） -->
 <script src="js/ai-providers.js" defer></script>
 <script src="js/ai-ingest.js" defer></script>
+<!-- v1.12 S2：每日目标（订阅 exam:answered 统计今日进度） -->
+<script src="js/daily-goal.js" defer></script>
+<script src="js/random-challenge.js" defer></script>
+<!-- v1.12 S3/S4：我的题包（IndexedDB + localStorage 兜底）与分享服务 -->
+<script src="js/user-pack-storage.js"></script>
+<script src="js/user-pack.js"></script>
+<script src="js/storage-migration.js"></script>
+<script src="js/share-service.js" defer></script>
 <script src="js/progress.js"></script>
 <script src="js/csp-delegation.js"></script>
 <script defer src="js/tick-bus.js"></script>

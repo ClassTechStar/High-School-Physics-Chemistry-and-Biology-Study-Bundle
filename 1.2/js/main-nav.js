@@ -342,6 +342,16 @@
                     if(typeof onboarding!=='undefined'&&typeof onboarding.render==='function')onboarding.render();
                     else if(appEl)appEl.innerHTML='<div class="knowledge-section"><p>新手引导加载中...</p></div>';
                     break;
+                case 'user-pack':
+                    // v1.12 S3：我的题包（手建 / 导入 / 预览入库 / 导出贡献包）
+                    if(typeof HSPCBUserPack!=='undefined'&&typeof HSPCBUserPack.renderUserPack==='function')HSPCBUserPack.renderUserPack();
+                    else if(appEl)appEl.innerHTML='<div class="knowledge-section"><p>我的题包加载中...</p></div>';
+                    break;
+                case 'random-challenge':
+                    // v1.12 S2：随机挑战（跨科 10 题一局，薄弱知识点加权）
+                    if(typeof HSPCBRandomChallenge!=='undefined'&&typeof HSPCBRandomChallenge.open==='function')HSPCBRandomChallenge.open();
+                    else if(appEl)appEl.innerHTML='<div class="knowledge-section"><p>随机挑战加载中...</p></div>';
+                    break;
                 case 'ai-ingest':
                     // v1.12 S5：AI 拆题设置面板（可选功能，默认关闭）
                     if(typeof HSPCBAIIngest!=='undefined'&&typeof HSPCBAIIngest.renderSettings==='function')HSPCBAIIngest.renderSettings();
