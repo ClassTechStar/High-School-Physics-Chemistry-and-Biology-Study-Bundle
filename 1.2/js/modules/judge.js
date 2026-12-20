@@ -282,11 +282,13 @@ export function isAutoGradable(q, kind) {
     var k = kind || classifyQuestion(q);
     if (AUTO_GRADABLE_TYPES.indexOf(k) === -1) return false;
     if (k === 'fill') {
-        // 填空题只有在答案本身足够短、且题干确有空格时才交给规范化精确判
+        // 填空题只有在答案本身足够短、且确有空格时才交给规范化精确判。
+        // 空格标记既可能在题干（数学填空），也可能在材料里（英语语法填空）。
         var ans = q && q.answer;
         var text = Array.isArray(ans) ? ans.join('；') : String(ans == null ? '' : ans);
         if (text.length > 60) return false;
-        return countBlanks(q && q.question) > 0;
+        if (String((q && q.judgeMode) || '') === 'corrections') return true;
+        return countBlanks(q && q.question) > 0 || countBlanks(q && q.passage) > 0;
     }
     if (k === 'single_choice' || k === 'multiple_choice') return choiceList(q).length >= 2;
     if (k === 'true_false') return toBoolean(q && q.answer) !== null;
