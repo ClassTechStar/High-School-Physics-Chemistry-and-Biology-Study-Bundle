@@ -80,6 +80,8 @@ window.HSPCBMastery = (function () {
     function applyAnswer(payload) {
         // 主观题待自评：不计入正确率；自评补发的 fromSelfAssess 事件只用于错题本，不重复计作答
         if (!payload || payload.pending || payload.fromSelfAssess) return;
+        // v1.12 S3：「我的题包」是用户自己的题，不进官方掌握度统计（错题本照收）
+        if (payload.source === 'user-pack' || payload.userPack === true) return;
         var subject = payload.subject || 'general';
         var points = pointsOf(payload, payload.category);
         var now = Date.now();
@@ -113,7 +115,11 @@ window.HSPCBMastery = (function () {
 
     function handle(kind, payload) {
         if (!ready) { pending.push([kind, payload]); return; }
-        if (kind === 'answer') applyAnswer(payload);
+        if (kind === 'answer') {
+            // v1.12 S3：user-pack 直接跳过，连 commit() 都不触发（不写 mastery.history）
+            if (payload && (payload.source === 'user-pack' || payload.userPack === true)) return;
+            applyAnswer(payload);
+        }
         else applyReview(payload);
         commit();
     }
