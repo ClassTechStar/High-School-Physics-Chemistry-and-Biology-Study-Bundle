@@ -1001,7 +1001,8 @@
         "现在完成时",
         "动词时态",
         "主谓一致"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2018_27",
@@ -1018,7 +1019,9 @@
         "代词指代",
         "名词性从句",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2019_28",
@@ -1126,7 +1129,8 @@
         "过去分词",
         "被动语态",
         "非谓语动词"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2019_33",
@@ -1143,7 +1147,9 @@
         "形容词辨析",
         "ed/ing形容词",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2019_34",
@@ -1266,7 +1272,8 @@
         "形容词最高级",
         "比较等级",
         "语法填空"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2020_40",
@@ -1283,7 +1290,9 @@
         "副词修饰形容词",
         "非限制性定语从句",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2020_41",
@@ -1407,7 +1416,8 @@
         "定语从句",
         "关系代词",
         "语法填空"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2021_47",
@@ -1424,7 +1434,9 @@
         "副词修饰动词",
         "主谓一致",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2021_48",
@@ -1548,7 +1560,8 @@
         "过去分词",
         "固定搭配",
         "非谓语动词"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2022_54",
@@ -1565,7 +1578,9 @@
         "名词复数",
         "固定搭配",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2022_55",
@@ -1688,7 +1703,8 @@
         "情态动词",
         "禁止表达",
         "语法填空"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_61",
@@ -1705,7 +1721,9 @@
         "不定式用法",
         "代词指代",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2023_62",
@@ -1806,7 +1824,8 @@
         "倒装句",
         "部分倒装",
         "语法填空"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2024_67",
@@ -1823,7 +1842,9 @@
         "主谓一致",
         "定语从句",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_68",
@@ -1947,7 +1968,8 @@
         "虚拟语气",
         "与现在事实相反",
         "语法填空"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2025_74",
@@ -1964,7 +1986,9 @@
         "情态动词后接动词原形",
         "并列结构",
         "短文改错"
-      ]
+      ],
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2026_75",
@@ -2072,7 +2096,8 @@
         "现在分词",
         "后置定语",
         "非谓语动词"
-      ]
+      ],
+      "qType": "fill"
     },
     {
       "id": "ENG_2026_80",
@@ -3014,7 +3039,8 @@
         "定语从句",
         "主谓一致"
       ],
-      "passage": "She is one of the students who ___ (be) from China."
+      "passage": "She is one of the students who ___ (be) from China.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2021_124",
@@ -3030,7 +3056,8 @@
         "语法填空",
         "介词+动名词"
       ],
-      "passage": "I'm looking forward to ___ (hear) from you soon."
+      "passage": "I'm looking forward to ___ (hear) from you soon.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2021_125",
@@ -3047,7 +3074,8 @@
         "非谓语动词",
         "过去分词"
       ],
-      "passage": "The book___ (write) in 1990 is still popular today."
+      "passage": "The book___ (write) in 1990 is still popular today.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2021_126",
@@ -3064,7 +3092,8 @@
         "非谓语动词",
         "不定式"
       ],
-      "passage": "___ (catch) the early bus, he got up at five this morning."
+      "passage": "___ (catch) the early bus, he got up at five this morning.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2022_127",
@@ -3080,7 +3109,8 @@
         "语法填空",
         "强调句"
       ],
-      "passage": "It was in the park___ I met my old friend yesterday."
+      "passage": "It was in the park___ I met my old friend yesterday.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2022_128",
@@ -3097,7 +3127,8 @@
         "时态",
         "宾语从句"
       ],
-      "passage": "The teacher told us that the earth ___ (go) around the sun."
+      "passage": "The teacher told us that the earth ___ (go) around the sun.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2022_129",
@@ -3114,7 +3145,8 @@
         "比较级",
         "冠词"
       ],
-      "passage": "He is___ taller of the two brothers."
+      "passage": "He is___ taller of the two brothers.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2022_130",
@@ -3131,7 +3163,8 @@
         "非谓语动词",
         "过去分词"
       ],
-      "passage": "___ (compare) with last year, our sales have increased by 20%."
+      "passage": "___ (compare) with last year, our sales have increased by 20%.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_131",
@@ -3147,7 +3180,8 @@
         "语法填空",
         "倒装句"
       ],
-      "passage": "Not until he came home___ he realize he had lost his keys."
+      "passage": "Not until he came home___ he realize he had lost his keys.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_132",
@@ -3163,7 +3197,8 @@
         "语法填空",
         "定语从句"
       ],
-      "passage": "This is the factory___ my father used to work ten years ago."
+      "passage": "This is the factory___ my father used to work ten years ago.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_133",
@@ -3179,7 +3214,8 @@
         "语法填空",
         "词形变化"
       ],
-      "passage": "There are many___ (different) between the two languages."
+      "passage": "There are many___ (different) between the two languages.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_134",
@@ -3195,7 +3231,8 @@
         "语法填空",
         "固定结构"
       ],
-      "passage": "I would rather___ (stay) at home than go out in the rain."
+      "passage": "I would rather___ (stay) at home than go out in the rain.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_135",
@@ -3211,7 +3248,9 @@
         "短文改错",
         "主谓一致"
       ],
-      "passage": "He don't like playing football with his friends after school."
+      "passage": "He don't like playing football with his friends after school.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2023_136",
@@ -3227,7 +3266,9 @@
         "短文改错",
         "主谓一致"
       ],
-      "passage": "There is many books on the shelf in the study."
+      "passage": "There is many books on the shelf in the study.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2023_137",
@@ -3243,7 +3284,9 @@
         "短文改错",
         "时态"
       ],
-      "passage": "I have seen him yesterday at the supermarket."
+      "passage": "I have seen him yesterday at the supermarket.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_138",
@@ -3259,7 +3302,9 @@
         "短文改错",
         "比较级"
       ],
-      "passage": "She is more taller than her sister who is in the same class."
+      "passage": "She is more taller than her sister who is in the same class.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_139",
@@ -3276,7 +3321,9 @@
         "虚拟语气",
         "suggest用法"
       ],
-      "passage": "He suggested me to take a rest because I looked tired."
+      "passage": "He suggested me to take a rest because I looked tired.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_140",
@@ -3292,7 +3339,9 @@
         "短文改错",
         "主谓一致"
       ],
-      "passage": "The number of students are increasing every year in our school."
+      "passage": "The number of students are increasing every year in our school.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_141",
@@ -3308,7 +3357,9 @@
         "短文改错",
         "倒装"
       ],
-      "passage": "Hardly I had arrived when the meeting began without me."
+      "passage": "Hardly I had arrived when the meeting began without me.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_142",
@@ -3324,7 +3375,9 @@
         "短文改错",
         "介词+动名词"
       ],
-      "passage": "I'm looking forward to see you again during the summer holiday."
+      "passage": "I'm looking forward to see you again during the summer holiday.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_143",
@@ -3340,7 +3393,9 @@
         "短文改错",
         "介词搭配"
       ],
-      "passage": "He is interested at English and reads English novels every day."
+      "passage": "He is interested at English and reads English novels every day.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2024_144",
@@ -3356,7 +3411,9 @@
         "短文改错",
         "主谓一致"
       ],
-      "passage": "Each of the students have a dictionary given by the teacher."
+      "passage": "Each of the students have a dictionary given by the teacher.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2025_145",
@@ -3372,7 +3429,9 @@
         "短文改错",
         "定语从句"
       ],
-      "passage": "The boy who parents are teachers studies hard every day."
+      "passage": "The boy who parents are teachers studies hard every day.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2025_146",
@@ -3388,7 +3447,9 @@
         "短文改错",
         "虚拟语气"
       ],
-      "passage": "It is necessary that he goes to school on time every day."
+      "passage": "It is necessary that he goes to school on time every day.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2025_147",
@@ -3404,7 +3465,9 @@
         "短文改错",
         "时态"
       ],
-      "passage": "I have been to Beijing in 2010 and visited the Great Wall."
+      "passage": "I have been to Beijing in 2010 and visited the Great Wall.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2025_148",
@@ -3420,7 +3483,9 @@
         "短文改错",
         "最高级"
       ],
-      "passage": "She is the most clever student in our class and always gets top marks."
+      "passage": "She is the most clever student in our class and always gets top marks.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2025_149",
@@ -3872,7 +3937,8 @@
         "语法填空",
         "词形变化"
       ],
-      "passage": "My father bought me a___ (use) car as a birthday gift."
+      "passage": "My father bought me a___ (use) car as a birthday gift.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2022_172",
@@ -3888,7 +3954,8 @@
         "语法填空",
         "时态"
       ],
-      "passage": "By the time he arrived, the train___ (leave)."
+      "passage": "By the time he arrived, the train___ (leave).",
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_173",
@@ -3904,7 +3971,8 @@
         "语法填空",
         "倒装"
       ],
-      "passage": "Only when you read between the lines___ you understand the true meaning of the poem."
+      "passage": "Only when you read between the lines___ you understand the true meaning of the poem.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2023_174",
@@ -3920,7 +3988,8 @@
         "语法填空",
         "定语从句"
       ],
-      "passage": "The reason___ he was late is that he missed the bus this morning."
+      "passage": "The reason___ he was late is that he missed the bus this morning.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2024_175",
@@ -3936,7 +4005,8 @@
         "语法填空",
         "名词性从句"
       ],
-      "passage": "___ made the teacher angry was that the boy told a lie in class."
+      "passage": "___ made the teacher angry was that the boy told a lie in class.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2024_176",
@@ -3952,7 +4022,8 @@
         "语法填空",
         "虚拟语气"
       ],
-      "passage": "If I___ (be) you, I would accept the offer without hesitation."
+      "passage": "If I___ (be) you, I would accept the offer without hesitation.",
+      "qType": "fill"
     },
     {
       "id": "ENG_2024_177",
@@ -4269,7 +4340,9 @@
         "短文改错",
         "介词+动名词"
       ],
-      "passage": "I'm looking forward to hear from you as soon as possible."
+      "passage": "I'm looking forward to hear from you as soon as possible.",
+      "qType": "fill",
+      "judgeMode": "corrections"
     },
     {
       "id": "ENG_2026_192",
