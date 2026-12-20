@@ -89,7 +89,7 @@
 
 | 项 | 结果 |
 | --- | --- |
-| `npm run verify`（26 道门禁 + 17 组单测 + 冒烟 77 项） | ✅ 全绿，exit 0 |
+| `npm run verify`（25 道门禁 + 18 组单测 + 冒烟 77 项） | ✅ 全绿，exit 0 |
 | `npm run test:e2e`（Chromium / Firefox / WebKit） | ✅ 171 用例通过（5.9 分钟） |
 | `npm run build:pages` 构建 | ✅ 174 个产物文件 |
 | 可自动判分题占比 | ✅ 88.9%（1261/1418，改造前 79.9%） |
