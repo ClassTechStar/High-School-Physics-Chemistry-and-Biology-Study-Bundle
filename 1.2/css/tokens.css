@@ -62,6 +62,13 @@
     --space-xl: 32px;
 
     /* 圆角 */
+    /* v1.12 S6：硬底边主按钮（可选样式，只用于「继续 / 下一题 / 收录」） */
+    --btn-hard-border-width: 2px;
+    --btn-hard-border-color: var(--primary-dark);
+    --btn-hard-radius: 6px;
+    --btn-hard-press-offset: 2px;
+    --btn-hard-press-duration: 50ms;
+
     --radius-sm: 4px;
     --radius-md: 8px;
     --radius-lg: 12px;

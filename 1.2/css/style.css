@@ -3712,3 +3712,20 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
 .hspcb-order-btn:hover { border-color: var(--primary-light); background: var(--primary-lighter); }
 .hspcb-order-btn:focus-visible { outline: 2px solid var(--primary-light); outline-offset: 1px; }
 
+
+/* v1.12 S6：硬底边主按钮（可选样式）
+   硬底边 + 按压位移；prefers-reduced-motion 下立即完成位移，不做过渡。
+   只用于「继续 / 下一题 / 收录」这类推进型动作，不改变整体 MD3 风格。 */
+.btn-hard {
+    border: var(--btn-hard-border-width) solid var(--btn-hard-border-color);
+    border-radius: var(--btn-hard-radius);
+    box-shadow: none;
+    transition: transform var(--btn-hard-press-duration) ease;
+}
+.btn-hard:hover { box-shadow: none; }
+.btn-hard:active { transform: translateY(var(--btn-hard-press-offset)); }
+@media (prefers-reduced-motion: reduce) {
+    .btn-hard { transition: none; }
+    .btn-hard:active { transform: none; }
+}
+
