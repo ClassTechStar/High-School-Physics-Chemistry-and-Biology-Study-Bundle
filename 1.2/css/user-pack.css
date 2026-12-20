@@ -1,0 +1,443 @@
+/* user-pack.css — 「我的题包」界面样式（v1.12 S3）
+ *
+ * 全部颜色/间距/圆角走 1.2/css/tokens.css 的设计令牌：
+ * 暗色模式由 theme-dark.css 在 [data-theme="dark"] 下重定义同一批令牌实现，
+ * 本文件不需要（也不应该）写任何硬编码色值或 data-style 覆盖。
+ */
+
+.up-shell {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    color: var(--text-primary);
+}
+
+.up-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: var(--space-sm);
+}
+
+.up-tab {
+    appearance: none;
+    border: 1px solid var(--border-light);
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    border-radius: var(--radius-sm);
+    padding: var(--space-xs) var(--space-md);
+    font-size: 0.95rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.up-tab:hover {
+    border-color: var(--primary);
+    color: var(--text-primary);
+}
+
+.up-tab.is-active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-white);
+}
+
+.up-banner {
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-secondary);
+    border-left: 3px solid var(--primary);
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.up-panel-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.up-lead {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.up-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.up-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.up-row > .up-field {
+    flex: 1 1 220px;
+}
+
+.up-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.up-label {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.up-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: var(--space-sm);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    font-family: inherit;
+    line-height: 1.5;
+}
+
+.up-input:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 1px;
+}
+
+.up-field[data-invalid="true"] .up-input {
+    border-color: var(--danger);
+}
+
+.up-hint {
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.up-msg {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.up-msg-error {
+    color: var(--danger);
+}
+
+.up-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.up-btn {
+    appearance: none;
+    border: 1px solid var(--border-light);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border-radius: var(--radius-sm);
+    padding: var(--space-xs) var(--space-md);
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.up-btn:hover {
+    border-color: var(--primary);
+}
+
+.up-btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-white);
+}
+
+.up-btn-danger {
+    border-color: var(--danger);
+    color: var(--danger);
+}
+
+.up-btn-mini {
+    padding: 2px var(--space-sm);
+    font-size: 0.8rem;
+}
+
+.up-empty {
+    margin: 0;
+    padding: var(--space-lg);
+    text-align: center;
+    color: var(--text-light);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+}
+
+.up-errors {
+    border: 1px solid var(--danger);
+    border-radius: var(--radius-sm);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-secondary);
+}
+
+.up-errors h4 {
+    margin: 0 0 var(--space-xs);
+    font-size: 0.9rem;
+    color: var(--danger);
+}
+
+.up-errors ul {
+    margin: 0;
+    padding-left: var(--space-lg);
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.up-preview-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-sm);
+}
+
+.up-preview-count {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-right: auto;
+}
+
+.up-preview-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.up-preview-item {
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: var(--space-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    background: var(--bg-primary);
+}
+
+.up-preview-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-sm);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.up-item-errors:empty {
+    display: none;
+}
+
+.up-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.up-list-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-primary);
+}
+
+.up-list-main {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.up-list-stem {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.up-list-meta {
+    margin-top: var(--space-xs);
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.up-list-actions {
+    display: flex;
+    gap: var(--space-sm);
+    flex-shrink: 0;
+}
+
+.up-practice-head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.up-practice-meta {
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.up-practice-stem {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+}
+
+.up-answer-box {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.up-option {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    padding: var(--space-sm);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    background: var(--bg-primary);
+    cursor: pointer;
+}
+
+.up-option-letter {
+    font-weight: 700;
+    color: var(--primary);
+    min-width: 1.2em;
+}
+
+.up-option-text {
+    color: var(--text-primary);
+    line-height: 1.5;
+}
+
+.up-match-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.up-match-left {
+    flex: 1 1 40%;
+    font-size: 0.95rem;
+}
+
+.up-match-select {
+    flex: 1 1 50%;
+}
+
+.up-order-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.up-order-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-sm);
+    background: var(--bg-primary);
+}
+
+.up-order-text {
+    flex: 1 1 auto;
+}
+
+.up-feedback {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+    background: var(--bg-secondary);
+}
+
+.up-feedback-ok {
+    border-left: 4px solid var(--success);
+}
+
+.up-feedback-bad {
+    border-left: 4px solid var(--danger);
+}
+
+.up-feedback-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.up-feedback-ok .up-feedback-title {
+    color: var(--success);
+}
+
+.up-feedback-bad .up-feedback-title {
+    color: var(--danger);
+}
+
+.up-feedback-line {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+}
+
+.up-feedback-analysis {
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: var(--text-primary);
+    padding-top: var(--space-xs);
+}
+
+.up-feedback-note {
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.up-toast {
+    position: fixed;
+    left: 50%;
+    bottom: var(--space-lg);
+    transform: translateX(-50%);
+    z-index: 9999;
+    padding: var(--space-sm) var(--space-lg);
+    border-radius: var(--radius-md);
+    background: var(--primary);
+    color: var(--text-white);
+    font-size: 0.9rem;
+    box-shadow: var(--shadow-md);
+}
+
+.up-toast-error {
+    background: var(--danger);
+}
