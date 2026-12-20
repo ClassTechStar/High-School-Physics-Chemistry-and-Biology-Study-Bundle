@@ -689,7 +689,10 @@ const examPracticeSystem = {
         const detailEl = document.getElementById('exam-detail');
         const listEl = document.getElementById('exam-list');
 
-        listEl.style.display = 'none';
+        // 列表容器是 renderExamDashboard 动态插入的：深层链接/程序化开题时可能还不存在，
+        // 直接访问 .style 会抛 TypeError（此处已做空值保护）。
+        if (listEl) listEl.style.display = 'none';
+        if (!detailEl) return;
         detailEl.style.display = 'block';
 
         const choices = this._choices(exam);
@@ -1263,8 +1266,10 @@ const examPracticeSystem = {
     },
 
     backToList() {
-        document.getElementById('exam-detail').style.display = 'none';
-        document.getElementById('exam-list').style.display = 'block';
+        var detailEl = document.getElementById('exam-detail');
+        var listEl = document.getElementById('exam-list');
+        if (detailEl) detailEl.style.display = 'none';
+        if (listEl) listEl.style.display = 'block';
     },
 
     startRandomQuiz() {
