@@ -36,7 +36,8 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "uniform-acceleration",
@@ -73,6 +74,14 @@
             "PHY_2018_01",
             "PHY_2025_01",
             "PHY_2025_24"
+          ],
+          "prerequisites": [
+            {
+              "id": "motion",
+              "strength": "hard",
+              "reason": "学习「匀变速直线运动」需要先掌握「运动的描述」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -106,7 +115,8 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "newton-laws",
@@ -137,7 +147,21 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "forces",
+              "strength": "hard",
+              "reason": "学习「牛顿运动定律」需要先掌握「相互作用与力」",
+              "source": "teacher"
+            },
+            {
+              "id": "uniform-acceleration",
+              "strength": "soft",
+              "reason": "学习「牛顿运动定律」需要先掌握「匀变速直线运动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "curvilinear-motion",
@@ -170,7 +194,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "hard",
+              "reason": "学习「曲线运动与平抛」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "circular-motion",
@@ -206,6 +238,14 @@
             "PHY_2020_10",
             "PHY_2026_02",
             "PHY_2025_27"
+          ],
+          "prerequisites": [
+            {
+              "id": "curvilinear-motion",
+              "strength": "hard",
+              "reason": "学习「圆周运动」需要先掌握「曲线运动与平抛」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -241,6 +281,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "PHY_2026_03"
+          ],
+          "prerequisites": [
+            {
+              "id": "circular-motion",
+              "strength": "hard",
+              "reason": "学习「万有引力与航天」需要先掌握「圆周运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -278,6 +326,14 @@
             "PHY_2020_03",
             "PHY_2021_04",
             "PHY_2025_06"
+          ],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "soft",
+              "reason": "学习「机械能」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -313,6 +369,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "PHY_2021_04"
+          ],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "soft",
+              "reason": "学习「动量」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -352,6 +416,14 @@
             "PHY_2020_03",
             "PHY_2026_26",
             "PHY_2023_205"
+          ],
+          "prerequisites": [
+            {
+              "id": "motion",
+              "strength": "soft",
+              "reason": "学习「力学实验与数据处理」需要先掌握「运动的描述」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -391,6 +463,14 @@
             "PHY_2018_30",
             "PHY_2025_01",
             "PHY_2025_24"
+          ],
+          "prerequisites": [
+            {
+              "id": "motion",
+              "strength": "hard",
+              "reason": "学习「运动图像与追及相遇问题」需要先掌握「运动的描述」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -429,6 +509,14 @@
           "relatedQuestions": [
             "PHY_2021_11",
             "PHY_2026_19"
+          ],
+          "prerequisites": [
+            {
+              "id": "forces",
+              "strength": "hard",
+              "reason": "学习「共点力平衡与动态平衡」需要先掌握「相互作用与力」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -467,6 +555,14 @@
             "PHY_2025_06",
             "PHY_2024_36",
             "PHY_2025_25"
+          ],
+          "prerequisites": [
+            {
+              "id": "uniform-acceleration",
+              "strength": "hard",
+              "reason": "学习「自由落体与竖直上抛」需要先掌握「匀变速直线运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -504,6 +600,14 @@
             "PHY_2019_31",
             "PHY_2025_24",
             "PHY_2018_30"
+          ],
+          "prerequisites": [
+            {
+              "id": "uniform-acceleration",
+              "strength": "hard",
+              "reason": "学习「匀变速直线运动的推论与比例关系」需要先掌握「匀变速直线运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -538,6 +642,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "PHY_2026_19"
+          ],
+          "prerequisites": [
+            {
+              "id": "forces",
+              "strength": "hard",
+              "reason": "学习「重力与弹力」需要先掌握「相互作用与力」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -574,6 +686,14 @@
             "PHY_2022_34",
             "PHY_2025_02",
             "PHY_2021_11"
+          ],
+          "prerequisites": [
+            {
+              "id": "gravity-elastic",
+              "strength": "hard",
+              "reason": "学习「摩擦力与最大静摩擦」需要先掌握「重力与弹力」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -606,7 +726,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "forces",
+              "strength": "hard",
+              "reason": "学习「力的合成与分解」需要先掌握「相互作用与力」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "force-analysis",
@@ -637,7 +765,21 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "force-synthesis",
+              "strength": "hard",
+              "reason": "学习「受力分析与整体法、隔离法」需要先掌握「力的合成与分解」",
+              "source": "teacher"
+            },
+            {
+              "id": "forces",
+              "strength": "soft",
+              "reason": "学习「受力分析与整体法、隔离法」需要先掌握「相互作用与力」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "overweight",
@@ -671,6 +813,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "PHY_2026_03"
+          ],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "hard",
+              "reason": "学习「超重与失重」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -703,7 +853,21 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "force-analysis",
+              "strength": "hard",
+              "reason": "学习「连接体问题」需要先掌握「受力分析与整体法、隔离法」",
+              "source": "teacher"
+            },
+            {
+              "id": "newton-laws",
+              "strength": "soft",
+              "reason": "学习「连接体问题」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "block-board",
@@ -735,7 +899,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "friction",
+              "strength": "hard",
+              "reason": "学习「板块模型」需要先掌握「摩擦力与最大静摩擦」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "instant-acceleration",
@@ -766,7 +938,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "hard",
+              "reason": "学习「瞬时加速度与弹簧突变」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "critical-extremum",
@@ -798,7 +978,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "hard",
+              "reason": "学习「临界与极值问题」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "dynamics-graph",
@@ -834,6 +1022,20 @@
             "PHY_2018_30",
             "PHY_2019_31",
             "PHY_2023_35"
+          ],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "hard",
+              "reason": "学习「动力学图像问题」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            },
+            {
+              "id": "motion-graphs",
+              "strength": "soft",
+              "reason": "学习「动力学图像问题」需要先掌握「运动图像与追及相遇问题」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -868,6 +1070,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "physics_2018_100"
+          ],
+          "prerequisites": [
+            {
+              "id": "motion",
+              "strength": "hard",
+              "reason": "学习「相对运动与参考系变换」需要先掌握「运动的描述」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -900,7 +1110,15 @@
             "计算题"
           ],
           "grade": "必修2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "curvilinear-motion",
+              "strength": "hard",
+              "reason": "学习「运动的合成与分解」需要先掌握「曲线运动与平抛」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "projectile-incline",
@@ -936,6 +1154,14 @@
           "relatedQuestions": [
             "PHY_2026_01",
             "PHY_2026_20"
+          ],
+          "prerequisites": [
+            {
+              "id": "curvilinear-motion",
+              "strength": "hard",
+              "reason": "学习「平抛运动的推论与斜面平抛」需要先掌握「曲线运动与平抛」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -969,7 +1195,15 @@
             "计算题"
           ],
           "grade": "必修2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "curvilinear-motion",
+              "strength": "hard",
+              "reason": "学习「斜抛运动」需要先掌握「曲线运动与平抛」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "vertical-circle",
@@ -1004,6 +1238,14 @@
           "relatedQuestions": [
             "PHY_2026_02",
             "PHY_2021_33"
+          ],
+          "prerequisites": [
+            {
+              "id": "circular-motion",
+              "strength": "hard",
+              "reason": "学习「竖直面内的圆周运动」需要先掌握「圆周运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1041,6 +1283,14 @@
             "PHY_2020_10",
             "PHY_2020_102",
             "PHY_2026_21"
+          ],
+          "prerequisites": [
+            {
+              "id": "circular-motion",
+              "strength": "hard",
+              "reason": "学习「圆锥摆与水平面圆周运动」需要先掌握「圆周运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1075,6 +1325,14 @@
           "grade": "必修2",
           "relatedQuestions": [
             "PHY_2026_03"
+          ],
+          "prerequisites": [
+            {
+              "id": "universal-gravitation",
+              "strength": "hard",
+              "reason": "学习「卫星变轨与宇宙速度」需要先掌握「万有引力与航天」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1107,7 +1365,15 @@
             "计算题"
           ],
           "grade": "必修2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "universal-gravitation",
+              "strength": "hard",
+              "reason": "学习「双星与多星系统」需要先掌握「万有引力与航天」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "work-power",
@@ -1140,7 +1406,15 @@
             "计算题"
           ],
           "grade": "必修2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "soft",
+              "reason": "学习「功与功率」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "kinetic-theorem",
@@ -1176,6 +1450,14 @@
             "PHY_2025_02",
             "PHY_2025_25",
             "PHY_2023_06"
+          ],
+          "prerequisites": [
+            {
+              "id": "work-power",
+              "strength": "hard",
+              "reason": "学习「动能定理」需要先掌握「功与功率」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1213,6 +1495,20 @@
             "PHY_2020_32",
             "PHY_2024_36",
             "PHY_2025_06"
+          ],
+          "prerequisites": [
+            {
+              "id": "kinetic-theorem",
+              "strength": "hard",
+              "reason": "学习「机械能守恒定律」需要先掌握「动能定理」",
+              "source": "teacher"
+            },
+            {
+              "id": "gravity-elastic",
+              "strength": "soft",
+              "reason": "学习「机械能守恒定律」需要先掌握「重力与弹力」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1246,7 +1542,15 @@
             "概念题"
           ],
           "grade": "必修2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "mech-energy-conservation",
+              "strength": "hard",
+              "reason": "学习「功能关系与能量守恒」需要先掌握「机械能守恒定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "variable-work",
@@ -1278,7 +1582,15 @@
             "计算题"
           ],
           "grade": "必修2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "work-power",
+              "strength": "hard",
+              "reason": "学习「变力做功与图像法求功」需要先掌握「功与功率」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "impulse",
@@ -1317,6 +1629,14 @@
             "PHY_2026_226",
             "PHY_2024_224",
             "PHY_2021_230"
+          ],
+          "prerequisites": [
+            {
+              "id": "momentum",
+              "strength": "hard",
+              "reason": "学习「动量定理与平均冲力」需要先掌握「动量」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1351,6 +1671,14 @@
           "relatedQuestions": [
             "physics_2018_227",
             "PHY_2018_39"
+          ],
+          "prerequisites": [
+            {
+              "id": "impulse",
+              "strength": "hard",
+              "reason": "学习「动量守恒定律」需要先掌握「动量定理与平均冲力」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1388,6 +1716,14 @@
             "physics_2019_228",
             "PHY_2020_229",
             "PHY_2021_04"
+          ],
+          "prerequisites": [
+            {
+              "id": "momentum-conservation",
+              "strength": "hard",
+              "reason": "学习「碰撞模型」需要先掌握「动量守恒定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1421,6 +1757,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "physics_2022_231"
+          ],
+          "prerequisites": [
+            {
+              "id": "momentum-conservation",
+              "strength": "hard",
+              "reason": "学习「反冲运动与火箭」需要先掌握「动量守恒定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1454,7 +1798,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "momentum-conservation",
+              "strength": "hard",
+              "reason": "学习「人船模型与微元法」需要先掌握「动量守恒定律」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -1495,6 +1847,14 @@
           "grade": "必修3",
           "relatedQuestions": [
             "CONTRIB_PHY_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "forces",
+              "strength": "soft",
+              "reason": "学习「静电场」需要先掌握「相互作用与力」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1529,7 +1889,8 @@
             "计算题"
           ],
           "grade": "必修3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "magnetic",
@@ -1562,7 +1923,8 @@
             "计算题"
           ],
           "grade": "必修3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "electromagnetic-induction",
@@ -1599,7 +1961,8 @@
             "PHY_2019_02",
             "PHY_2026_05",
             "PHY_2026_22"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "electrical-lab",
@@ -1638,6 +2001,14 @@
             "PHY_2026_30",
             "PHY_2023_150",
             "PHY_2025_30"
+          ],
+          "prerequisites": [
+            {
+              "id": "ohm-law",
+              "strength": "hard",
+              "reason": "学习「电学实验与器材选择」需要先掌握「部分电路欧姆定律与串并联」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1677,6 +2048,20 @@
             "PHY_2025_27",
             "PHY_2026_29",
             "PHY_2023_06"
+          ],
+          "prerequisites": [
+            {
+              "id": "charged-particle-magnetic",
+              "strength": "hard",
+              "reason": "学习「带电粒子在复合场中的运动」需要先掌握「带电粒子在匀强磁场中的运动」",
+              "source": "teacher"
+            },
+            {
+              "id": "charged-particle-field",
+              "strength": "soft",
+              "reason": "学习「带电粒子在复合场中的运动」需要先掌握「带电粒子在电场中的加速与偏转」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1716,6 +2101,14 @@
             "physics_2024_215",
             "physics_2025_216",
             "physics_2026_217"
+          ],
+          "prerequisites": [
+            {
+              "id": "alternating-current",
+              "strength": "hard",
+              "reason": "学习「电磁振荡与电磁波」需要先掌握「交变电流的产生与描述」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1755,6 +2148,14 @@
           "relatedQuestions": [
             "PHY_2025_27",
             "PHY_2026_29"
+          ],
+          "prerequisites": [
+            {
+              "id": "charged-particle-magnetic",
+              "strength": "hard",
+              "reason": "学习「有界磁场中的临界与多解问题」需要先掌握「带电粒子在匀强磁场中的运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1796,6 +2197,14 @@
           "relatedQuestions": [
             "PHY_2026_05",
             "PHY_2026_22"
+          ],
+          "prerequisites": [
+            {
+              "id": "faraday-law",
+              "strength": "hard",
+              "reason": "学习「电磁感应中的单双杆模型」需要先掌握「法拉第电磁感应定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1833,6 +2242,14 @@
             "PHY_2021_51",
             "PHY_2019_110",
             "CONTRIB_PHY_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "electrostatic",
+              "strength": "hard",
+              "reason": "学习「电场强度与场强叠加」需要先掌握「静电场」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1867,6 +2284,14 @@
           "relatedQuestions": [
             "PHY_2024_14",
             "PHY_2022_113"
+          ],
+          "prerequisites": [
+            {
+              "id": "electric-field",
+              "strength": "hard",
+              "reason": "学习「电场线与等势面」需要先掌握「电场强度与场强叠加」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1902,6 +2327,20 @@
             "PHY_2023_13",
             "PHY_2020_50",
             "PHY_2020_111"
+          ],
+          "prerequisites": [
+            {
+              "id": "forces",
+              "strength": "hard",
+              "reason": "学习「库仑定律」需要先掌握「相互作用与力」",
+              "source": "teacher"
+            },
+            {
+              "id": "electrostatic",
+              "strength": "soft",
+              "reason": "学习「库仑定律」需要先掌握「静电场」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1938,6 +2377,14 @@
           "relatedQuestions": [
             "PHY_2021_112",
             "PHY_2022_52"
+          ],
+          "prerequisites": [
+            {
+              "id": "electric-field",
+              "strength": "hard",
+              "reason": "学习「电势与电势差」需要先掌握「电场强度与场强叠加」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1975,6 +2422,14 @@
             "PHY_2023_53",
             "physics_2023_114",
             "PHY_2022_213"
+          ],
+          "prerequisites": [
+            {
+              "id": "electric-potential",
+              "strength": "hard",
+              "reason": "学习「电容器与电容」需要先掌握「电势与电势差」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2010,6 +2465,20 @@
           "grade": "必修3",
           "relatedQuestions": [
             "PHY_2023_06"
+          ],
+          "prerequisites": [
+            {
+              "id": "electric-field",
+              "strength": "hard",
+              "reason": "学习「带电粒子在电场中的加速与偏转」需要先掌握「电场强度与场强叠加」",
+              "source": "teacher"
+            },
+            {
+              "id": "newton-laws",
+              "strength": "soft",
+              "reason": "学习「带电粒子在电场中的加速与偏转」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2046,6 +2515,14 @@
           "relatedQuestions": [
             "PHY_2022_05",
             "physics_2024_115"
+          ],
+          "prerequisites": [
+            {
+              "id": "circuit",
+              "strength": "hard",
+              "reason": "学习「部分电路欧姆定律与串并联」需要先掌握「直流电路」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2081,6 +2558,14 @@
           "relatedQuestions": [
             "PHY_2022_05",
             "PHY_2026_30"
+          ],
+          "prerequisites": [
+            {
+              "id": "ohm-law",
+              "strength": "hard",
+              "reason": "学习「闭合电路欧姆定律」需要先掌握「部分电路欧姆定律与串并联」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2117,6 +2602,14 @@
           "relatedQuestions": [
             "PHY_2022_05",
             "physics_2026_117"
+          ],
+          "prerequisites": [
+            {
+              "id": "closed-circuit",
+              "strength": "hard",
+              "reason": "学习「电功率与电源效率」需要先掌握「闭合电路欧姆定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2153,6 +2646,14 @@
           "relatedQuestions": [
             "PHY_2025_26",
             "PHY_2023_62"
+          ],
+          "prerequisites": [
+            {
+              "id": "ohm-law",
+              "strength": "hard",
+              "reason": "学习「电阻定律与电阻率」需要先掌握「部分电路欧姆定律与串并联」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2185,7 +2686,15 @@
             "计算题"
           ],
           "grade": "必修3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "closed-circuit",
+              "strength": "hard",
+              "reason": "学习「电路动态分析」需要先掌握「闭合电路欧姆定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "capacitor-circuit",
@@ -2220,6 +2729,20 @@
           "relatedQuestions": [
             "PHY_2022_213",
             "PHY_2023_53"
+          ],
+          "prerequisites": [
+            {
+              "id": "capacitor",
+              "strength": "hard",
+              "reason": "学习「含容电路分析」需要先掌握「电容器与电容」",
+              "source": "teacher"
+            },
+            {
+              "id": "closed-circuit",
+              "strength": "soft",
+              "reason": "学习「含容电路分析」需要先掌握「闭合电路欧姆定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2255,6 +2778,14 @@
           "relatedQuestions": [
             "PHY_2023_150",
             "PHY_2024_151"
+          ],
+          "prerequisites": [
+            {
+              "id": "ohm-law",
+              "strength": "hard",
+              "reason": "学习「电表改装与电流表内外接」需要先掌握「部分电路欧姆定律与串并联」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2292,6 +2823,14 @@
             "PHY_2019_02",
             "physics_2024_124",
             "PHY_2025_125"
+          ],
+          "prerequisites": [
+            {
+              "id": "electromagnetic-induction",
+              "strength": "hard",
+              "reason": "学习「交变电流的产生与描述」需要先掌握「电磁感应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2331,6 +2870,14 @@
             "PHY_2026_23",
             "PHY_2020_59",
             "physics_2026_126"
+          ],
+          "prerequisites": [
+            {
+              "id": "alternating-current",
+              "strength": "hard",
+              "reason": "学习「变压器与远距离输电」需要先掌握「交变电流的产生与描述」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2365,6 +2912,20 @@
           "relatedQuestions": [
             "physics_2018_218",
             "PHY_2018_127"
+          ],
+          "prerequisites": [
+            {
+              "id": "em-oscillation",
+              "strength": "hard",
+              "reason": "学习「电磁波谱与电磁波的应用」需要先掌握「电磁振荡与电磁波」",
+              "source": "teacher"
+            },
+            {
+              "id": "wave-optics",
+              "strength": "soft",
+              "reason": "学习「电磁波谱与电磁波的应用」需要先掌握「波动光学」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2400,6 +2961,14 @@
             "physics_2019_210",
             "PHY_2020_211",
             "PHY_2021_212"
+          ],
+          "prerequisites": [
+            {
+              "id": "circuit",
+              "strength": "soft",
+              "reason": "学习「传感器与敏感元件」需要先掌握「直流电路」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2431,7 +3000,15 @@
             "概念题"
           ],
           "grade": "必修3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "electrostatic",
+              "strength": "hard",
+              "reason": "学习「静电现象与静电屏蔽」需要先掌握「静电场」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "magnetic-field",
@@ -2464,6 +3041,14 @@
           "grade": "必修3",
           "relatedQuestions": [
             "PHY_2018_118"
+          ],
+          "prerequisites": [
+            {
+              "id": "magnetic",
+              "strength": "hard",
+              "reason": "学习「磁场与磁感线」需要先掌握「磁场」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2499,6 +3084,20 @@
             "PHY_2026_04",
             "PHY_2024_54",
             "PHY_2019_119"
+          ],
+          "prerequisites": [
+            {
+              "id": "magnetic-field",
+              "strength": "hard",
+              "reason": "学习「安培定则与电流的磁场」需要先掌握「磁场与磁感线」",
+              "source": "teacher"
+            },
+            {
+              "id": "magnetic",
+              "strength": "soft",
+              "reason": "学习「安培定则与电流的磁场」需要先掌握「磁场」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2534,6 +3133,14 @@
           "relatedQuestions": [
             "PHY_2025_55",
             "PHY_2020_120"
+          ],
+          "prerequisites": [
+            {
+              "id": "ampere-rule",
+              "strength": "hard",
+              "reason": "学习「安培力与左手定则」需要先掌握「安培定则与电流的磁场」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2570,6 +3177,14 @@
             "PHY_2021_121",
             "PHY_2025_27",
             "PHY_2026_29"
+          ],
+          "prerequisites": [
+            {
+              "id": "magnetic-field",
+              "strength": "hard",
+              "reason": "学习「洛伦兹力」需要先掌握「磁场与磁感线」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2606,6 +3221,14 @@
           "relatedQuestions": [
             "PHY_2025_27",
             "PHY_2026_29"
+          ],
+          "prerequisites": [
+            {
+              "id": "lorentz-force",
+              "strength": "hard",
+              "reason": "学习「带电粒子在匀强磁场中的运动」需要先掌握「洛伦兹力」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2638,7 +3261,21 @@
             "计算题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "charged-particle-field",
+              "strength": "hard",
+              "reason": "学习「速度选择器与质谱仪」需要先掌握「带电粒子在电场中的加速与偏转」",
+              "source": "teacher"
+            },
+            {
+              "id": "lorentz-force",
+              "strength": "soft",
+              "reason": "学习「速度选择器与质谱仪」需要先掌握「洛伦兹力」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cyclotron",
@@ -2670,7 +3307,15 @@
             "计算题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "charged-particle-magnetic",
+              "strength": "hard",
+              "reason": "学习「回旋加速器」需要先掌握「带电粒子在匀强磁场中的运动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "faraday-law",
@@ -2706,6 +3351,20 @@
             "PHY_2026_22",
             "physics_2023_123",
             "PHY_2026_05"
+          ],
+          "prerequisites": [
+            {
+              "id": "electromagnetic-induction",
+              "strength": "hard",
+              "reason": "学习「法拉第电磁感应定律」需要先掌握「电磁感应」",
+              "source": "teacher"
+            },
+            {
+              "id": "magnetic",
+              "strength": "soft",
+              "reason": "学习「法拉第电磁感应定律」需要先掌握「磁场」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2740,6 +3399,14 @@
           "relatedQuestions": [
             "PHY_2026_56",
             "PHY_2018_57"
+          ],
+          "prerequisites": [
+            {
+              "id": "faraday-law",
+              "strength": "hard",
+              "reason": "学习「楞次定律与感应电流方向」需要先掌握「法拉第电磁感应定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2773,6 +3440,14 @@
           "grade": "选必2",
           "relatedQuestions": [
             "PHY_2023_214"
+          ],
+          "prerequisites": [
+            {
+              "id": "electromagnetic-induction",
+              "strength": "hard",
+              "reason": "学习「自感与涡流」需要先掌握「电磁感应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2805,7 +3480,21 @@
             "计算题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "faraday-law",
+              "strength": "hard",
+              "reason": "学习「电磁感应中的图像与电路问题」需要先掌握「法拉第电磁感应定律」",
+              "source": "teacher"
+            },
+            {
+              "id": "circuit-dynamic",
+              "strength": "soft",
+              "reason": "学习「电磁感应中的图像与电路问题」需要先掌握「电路动态分析」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "induction-energy",
@@ -2837,7 +3526,21 @@
             "计算题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "faraday-law",
+              "strength": "hard",
+              "reason": "学习「电磁感应中的能量转化」需要先掌握「法拉第电磁感应定律」",
+              "source": "teacher"
+            },
+            {
+              "id": "function-energy",
+              "strength": "soft",
+              "reason": "学习「电磁感应中的能量转化」需要先掌握「功能关系与能量守恒」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -2876,7 +3579,8 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "wave-optics",
@@ -2908,7 +3612,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "wave",
+              "strength": "soft",
+              "reason": "学习「波动光学」需要先掌握「机械波」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "reflection-mirror",
@@ -2939,7 +3651,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "geometrical-optics",
+              "strength": "hard",
+              "reason": "学习「光的反射与平面镜成像」需要先掌握「几何光学」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "refraction",
@@ -2975,6 +3695,14 @@
             "PHY_2025_05",
             "PHY_2020_41",
             "PHY_2018_200"
+          ],
+          "prerequisites": [
+            {
+              "id": "geometrical-optics",
+              "strength": "hard",
+              "reason": "学习「折射定律与折射率」需要先掌握「几何光学」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3006,7 +3734,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "refraction",
+              "strength": "hard",
+              "reason": "学习「全反射与光导纤维」需要先掌握「折射定律与折射率」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "lens-imaging",
@@ -3039,6 +3775,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "PHY_2021_42"
+          ],
+          "prerequisites": [
+            {
+              "id": "refraction",
+              "strength": "hard",
+              "reason": "学习「透镜成像与光学仪器」需要先掌握「折射定律与折射率」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3070,7 +3814,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "refraction",
+              "strength": "hard",
+              "reason": "学习「棱镜与光的色散」需要先掌握「折射定律与折射率」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "double-slit",
@@ -3106,6 +3858,20 @@
             "PHY_2022_43",
             "PHY_2020_129",
             "PHY_2026_24"
+          ],
+          "prerequisites": [
+            {
+              "id": "wave-optics",
+              "strength": "hard",
+              "reason": "学习「双缝干涉与条纹间距」需要先掌握「波动光学」",
+              "source": "teacher"
+            },
+            {
+              "id": "interference-diffraction",
+              "strength": "soft",
+              "reason": "学习「双缝干涉与条纹间距」需要先掌握「波的干涉与衍射」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3137,7 +3903,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "double-slit",
+              "strength": "hard",
+              "reason": "学习「薄膜干涉」需要先掌握「双缝干涉与条纹间距」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "diffraction",
@@ -3168,7 +3942,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "wave-optics",
+              "strength": "hard",
+              "reason": "学习「单缝衍射与衍射光栅」需要先掌握「波动光学」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "polarization",
@@ -3199,7 +3981,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "wave-optics",
+              "strength": "hard",
+              "reason": "学习「光的偏振」需要先掌握「波动光学」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "geometric-drawing",
@@ -3231,7 +4021,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "reflection-mirror",
+              "strength": "hard",
+              "reason": "学习「光路作图与视深视高」需要先掌握「光的反射与平面镜成像」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "light-propagation",
@@ -3264,6 +4062,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "PHY_2024_07"
+          ],
+          "prerequisites": [
+            {
+              "id": "geometrical-optics",
+              "strength": "hard",
+              "reason": "学习「光的直线传播与影」需要先掌握「几何光学」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3295,7 +4101,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "total-reflection",
+              "strength": "soft",
+              "reason": "学习「激光与光纤通信」需要先掌握「全反射与光导纤维」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -3338,7 +4152,8 @@
             "PHY_2021_60",
             "PHY_2022_61",
             "PHY_2023_62"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "thermodynamics-laws",
@@ -3374,6 +4189,14 @@
             "PHY_2018_30",
             "PHY_2019_31",
             "PHY_2020_32"
+          ],
+          "prerequisites": [
+            {
+              "id": "molecular-kinetic",
+              "strength": "hard",
+              "reason": "学习「热力学定律」需要先掌握「分子动理论与内能」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3413,7 +4236,8 @@
             "physics_2018_136",
             "physics_2019_137",
             "PHY_2019_49"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "brownian-motion",
@@ -3447,6 +4271,14 @@
           "relatedQuestions": [
             "physics_2019_137",
             "physics_2018_136"
+          ],
+          "prerequisites": [
+            {
+              "id": "molecular-kinetic",
+              "strength": "hard",
+              "reason": "学习「布朗运动与分子热运动」需要先掌握「分子动理论与内能」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3481,6 +4313,14 @@
           "relatedQuestions": [
             "PHY_2019_49",
             "physics_2021_139"
+          ],
+          "prerequisites": [
+            {
+              "id": "molecular-kinetic",
+              "strength": "hard",
+              "reason": "学习「分子间作用力与分子势能」需要先掌握「分子动理论与内能」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3516,6 +4356,14 @@
             "PHY_2020_138",
             "PHY_2018_48",
             "PHY_2023_250"
+          ],
+          "prerequisites": [
+            {
+              "id": "molecular-kinetic",
+              "strength": "hard",
+              "reason": "学习「温度、内能与分子平均动能」需要先掌握「分子动理论与内能」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3550,6 +4398,14 @@
           "relatedQuestions": [
             "PHY_2025_07",
             "PHY_2025_46"
+          ],
+          "prerequisites": [
+            {
+              "id": "气体",
+              "strength": "hard",
+              "reason": "学习「玻意耳定律与等温变化」需要先掌握「气体实验定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3582,7 +4438,15 @@
             "计算题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "气体",
+              "strength": "hard",
+              "reason": "学习「查理定律与盖—吕萨克定律」需要先掌握「气体实验定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "ideal-gas-equation",
@@ -3616,6 +4480,14 @@
           "relatedQuestions": [
             "PHY_2026_28",
             "PHY_2025_07"
+          ],
+          "prerequisites": [
+            {
+              "id": "boyle-law",
+              "strength": "hard",
+              "reason": "学习「理想气体状态方程」需要先掌握「玻意耳定律与等温变化」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3649,6 +4521,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "physics_2022_140"
+          ],
+          "prerequisites": [
+            {
+              "id": "molecular-kinetic",
+              "strength": "hard",
+              "reason": "学习「气体压强的微观解释」需要先掌握「分子动理论与内能」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3684,6 +4564,14 @@
           "relatedQuestions": [
             "PHY_2023_141",
             "PHY_2026_47"
+          ],
+          "prerequisites": [
+            {
+              "id": "thermodynamics-laws",
+              "strength": "hard",
+              "reason": "学习「热力学第一定律」需要先掌握「热力学定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3718,6 +4606,14 @@
           "relatedQuestions": [
             "physics_2024_142",
             "PHY_2025_143"
+          ],
+          "prerequisites": [
+            {
+              "id": "first-law",
+              "strength": "hard",
+              "reason": "学习「热力学第二定律与熵」需要先掌握「热力学第一定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3751,6 +4647,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "PHY_2025_08"
+          ],
+          "prerequisites": [
+            {
+              "id": "molecular-kinetic",
+              "strength": "soft",
+              "reason": "学习「物态变化与潜热」需要先掌握「分子动理论与内能」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3781,7 +4685,15 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "molecular-kinetic",
+              "strength": "soft",
+              "reason": "学习「固体、液体与液晶」需要先掌握「分子动理论与内能」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "saturated-vapor",
@@ -3812,7 +4724,15 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "phase-change",
+              "strength": "hard",
+              "reason": "学习「饱和汽与空气湿度」需要先掌握「物态变化与潜热」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "heat-engine",
@@ -3843,7 +4763,15 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "first-law",
+              "strength": "hard",
+              "reason": "学习「热机与热机效率」需要先掌握「热力学第一定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "energy-source",
@@ -3878,6 +4806,14 @@
             "physics_2024_242",
             "physics_2025_243",
             "physics_2021_248"
+          ],
+          "prerequisites": [
+            {
+              "id": "second-law",
+              "strength": "soft",
+              "reason": "学习「能量守恒与能源」需要先掌握「热力学第二定律与熵」",
+              "source": "teacher"
+            }
           ]
         }
       ]
@@ -3919,7 +4855,8 @@
           "grade": "综合",
           "relatedQuestions": [
             "PHY_2026_27"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "wave",
@@ -3953,7 +4890,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "shm",
+              "strength": "soft",
+              "reason": "学习「机械波」需要先掌握「简谐运动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "interference-diffraction",
@@ -3984,7 +4929,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "wave-superposition",
+              "strength": "hard",
+              "reason": "学习「波的干涉与衍射」需要先掌握「波的叠加原理与相干条件」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "shm-description",
@@ -4021,6 +4974,14 @@
             "PHY_2026_27",
             "PHY_2025_37",
             "PHY_2023_105"
+          ],
+          "prerequisites": [
+            {
+              "id": "shm",
+              "strength": "hard",
+              "reason": "学习「简谐运动的描述与图像」需要先掌握「简谐运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4054,6 +5015,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "physics_2022_104"
+          ],
+          "prerequisites": [
+            {
+              "id": "shm",
+              "strength": "hard",
+              "reason": "学习「简谐运动的能量与对称性」需要先掌握「简谐运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4089,6 +5058,20 @@
             "PHY_2024_106",
             "PHY_2023_205",
             "PHY_2024_206"
+          ],
+          "prerequisites": [
+            {
+              "id": "shm",
+              "strength": "hard",
+              "reason": "学习「单摆及其周期」需要先掌握「简谐运动」",
+              "source": "teacher"
+            },
+            {
+              "id": "shm-description",
+              "strength": "soft",
+              "reason": "学习「单摆及其周期」需要先掌握「简谐运动的描述与图像」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4125,6 +5108,14 @@
           "relatedQuestions": [
             "PHY_2025_37",
             "PHY_2023_105"
+          ],
+          "prerequisites": [
+            {
+              "id": "shm",
+              "strength": "hard",
+              "reason": "学习「弹簧振子与回复力」需要先掌握「简谐运动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4156,7 +5147,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "shm",
+              "strength": "hard",
+              "reason": "学习「阻尼振动与受迫振动」需要先掌握「简谐运动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "resonance",
@@ -4186,7 +5185,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "damped-forced",
+              "strength": "hard",
+              "reason": "学习「共振现象及其应用」需要先掌握「阻尼振动与受迫振动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "wave-formation",
@@ -4220,6 +5227,14 @@
           "relatedQuestions": [
             "PHY_2025_107",
             "PHY_2019_40"
+          ],
+          "prerequisites": [
+            {
+              "id": "wave",
+              "strength": "hard",
+              "reason": "学习「机械波的形成与传播」需要先掌握「机械波」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4251,7 +5266,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "wave-formation",
+              "strength": "hard",
+              "reason": "学习「波动图像与振动图像的综合」需要先掌握「机械波的形成与传播」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "wave-speed",
@@ -4283,7 +5306,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "wave-formation",
+              "strength": "hard",
+              "reason": "学习「波长、频率与波速的关系及多解」需要先掌握「机械波的形成与传播」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "wave-superposition",
@@ -4317,6 +5348,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "physics_2026_108"
+          ],
+          "prerequisites": [
+            {
+              "id": "wave",
+              "strength": "hard",
+              "reason": "学习「波的叠加原理与相干条件」需要先掌握「机械波」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4351,6 +5390,14 @@
           "relatedQuestions": [
             "PHY_2019_40",
             "physics_2018_109"
+          ],
+          "prerequisites": [
+            {
+              "id": "wave",
+              "strength": "soft",
+              "reason": "学习「声波、超声波与次声波」需要先掌握「机械波」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4382,7 +5429,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "wave-speed",
+              "strength": "hard",
+              "reason": "学习「多普勒效应」需要先掌握「波长、频率与波速的关系及多解」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -4425,7 +5480,8 @@
             "PHY_2024_07",
             "PHY_2025_29",
             "CONTRIB_PHY_03"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "wave-particle-duality",
@@ -4458,6 +5514,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "PHY_2026_24"
+          ],
+          "prerequisites": [
+            {
+              "id": "photoelectric",
+              "strength": "hard",
+              "reason": "学习「波粒二象性」需要先掌握「光电效应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4492,6 +5556,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "PHY_2025_28"
+          ],
+          "prerequisites": [
+            {
+              "id": "electrostatic",
+              "strength": "soft",
+              "reason": "学习「原子结构与玻尔理论」需要先掌握「静电场」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4526,7 +5598,8 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "t25",
@@ -4555,7 +5628,21 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "capacitor-circuit",
+              "strength": "hard",
+              "reason": "学习「电容器动态分析」需要先掌握「含容电路分析」",
+              "source": "teacher"
+            },
+            {
+              "id": "closed-circuit",
+              "strength": "soft",
+              "reason": "学习「电容器动态分析」需要先掌握「闭合电路欧姆定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "t26",
@@ -4585,7 +5672,21 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "transformer",
+              "strength": "hard",
+              "reason": "学习「交变电流与变压器」需要先掌握「变压器与远距离输电」",
+              "source": "teacher"
+            },
+            {
+              "id": "faraday-law",
+              "strength": "soft",
+              "reason": "学习「交变电流与变压器」需要先掌握「法拉第电磁感应定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "physics-history",
@@ -4622,7 +5723,8 @@
           "grade": "综合",
           "relatedQuestions": [
             "PHY_2023_132"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "photon",
@@ -4657,6 +5759,14 @@
           "relatedQuestions": [
             "PHY_2025_29",
             "PHY_2023_232"
+          ],
+          "prerequisites": [
+            {
+              "id": "photoelectric",
+              "strength": "hard",
+              "reason": "学习「光子说与光子能量」需要先掌握「光电效应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4694,6 +5804,14 @@
             "CONTRIB_PHY_03",
             "PHY_2023_44",
             "PHY_2024_07"
+          ],
+          "prerequisites": [
+            {
+              "id": "photoelectric",
+              "strength": "hard",
+              "reason": "学习「光电效应方程与图像」需要先掌握「光电效应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4727,6 +5845,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "PHY_2024_233"
+          ],
+          "prerequisites": [
+            {
+              "id": "wave-particle-duality",
+              "strength": "hard",
+              "reason": "学习「物质波与德布罗意波长」需要先掌握「波粒二象性」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4760,6 +5886,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "PHY_2025_234"
+          ],
+          "prerequisites": [
+            {
+              "id": "de-broglie",
+              "strength": "soft",
+              "reason": "学习「不确定性关系」需要先掌握「物质波与德布罗意波长」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4791,7 +5925,15 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "atomic-structure",
+              "strength": "hard",
+              "reason": "学习「原子的核式结构模型」需要先掌握「原子结构与玻尔理论」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "bohr-transition",
@@ -4827,6 +5969,14 @@
             "PHY_2023_132",
             "PHY_2025_28",
             "PHY_2024_133"
+          ],
+          "prerequisites": [
+            {
+              "id": "atomic-model",
+              "strength": "hard",
+              "reason": "学习「玻尔理论与能级跃迁」需要先掌握「原子的核式结构模型」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4860,6 +6010,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "PHY_2025_28"
+          ],
+          "prerequisites": [
+            {
+              "id": "bohr-transition",
+              "strength": "hard",
+              "reason": "学习「光谱与氢原子光谱」需要先掌握「玻尔理论与能级跃迁」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4894,6 +6052,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "PHY_2025_134"
+          ],
+          "prerequisites": [
+            {
+              "id": "nuclear-physics",
+              "strength": "hard",
+              "reason": "学习「天然放射性与衰变」需要先掌握「原子核与核反应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4927,6 +6093,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "PHY_2026_135"
+          ],
+          "prerequisites": [
+            {
+              "id": "radioactivity",
+              "strength": "hard",
+              "reason": "学习「半衰期与放射性同位素」需要先掌握「天然放射性与衰变」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4962,6 +6136,14 @@
           "relatedQuestions": [
             "PHY_2026_25",
             "PHY_2018_236"
+          ],
+          "prerequisites": [
+            {
+              "id": "nuclear-physics",
+              "strength": "hard",
+              "reason": "学习「核反应方程与核能」需要先掌握「原子核与核反应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4997,6 +6179,14 @@
           "relatedQuestions": [
             "PHY_2026_235",
             "PHY_2018_236"
+          ],
+          "prerequisites": [
+            {
+              "id": "nuclear-reaction",
+              "strength": "hard",
+              "reason": "学习「结合能与质量亏损」需要先掌握「核反应方程与核能」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5034,6 +6224,14 @@
             "PHY_2021_239",
             "PHY_2022_240",
             "PHY_2023_241"
+          ],
+          "prerequisites": [
+            {
+              "id": "binding-energy",
+              "strength": "hard",
+              "reason": "学习「裂变、聚变与核电站」需要先掌握「结合能与质量亏损」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5071,7 +6269,8 @@
             "PHY_2021_221",
             "PHY_2022_222",
             "PHY_2023_223"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "particle-physics",
@@ -5102,7 +6301,15 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "nuclear-physics",
+              "strength": "soft",
+              "reason": "学习「基本粒子与粒子物理」需要先掌握「原子核与核反应」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -5145,6 +6352,14 @@
             "PHY_2026_144",
             "PHY_2018_145",
             "PHY_2019_146"
+          ],
+          "prerequisites": [
+            {
+              "id": "motion",
+              "strength": "soft",
+              "reason": "学习「打点计时器与纸带数据处理」需要先掌握「运动的描述」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5177,7 +6392,15 @@
             "实验题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "newton-laws",
+              "strength": "hard",
+              "reason": "学习「验证牛顿第二定律」需要先掌握「牛顿运动定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "verify-energy",
@@ -5213,6 +6436,14 @@
             "PHY_2022_61",
             "PHY_2026_26",
             "physics_2020_147"
+          ],
+          "prerequisites": [
+            {
+              "id": "mech-energy-conservation",
+              "strength": "hard",
+              "reason": "学习「验证机械能守恒定律」需要先掌握「机械能守恒定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5246,6 +6477,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "PHY_2025_64"
+          ],
+          "prerequisites": [
+            {
+              "id": "curvilinear-motion",
+              "strength": "hard",
+              "reason": "学习「研究平抛运动」需要先掌握「曲线运动与平抛」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5280,6 +6519,14 @@
           "relatedQuestions": [
             "physics_2022_204",
             "PHY_2021_203"
+          ],
+          "prerequisites": [
+            {
+              "id": "momentum-conservation",
+              "strength": "hard",
+              "reason": "学习「验证动量守恒定律」需要先掌握「动量守恒定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5316,6 +6563,14 @@
             "physics_2021_148",
             "PHY_2023_150",
             "PHY_2024_151"
+          ],
+          "prerequisites": [
+            {
+              "id": "ohm-law",
+              "strength": "hard",
+              "reason": "学习「伏安法测电阻与电阻率」需要先掌握「部分电路欧姆定律与串并联」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5350,6 +6605,14 @@
           "relatedQuestions": [
             "PHY_2026_30",
             "PHY_2025_152"
+          ],
+          "prerequisites": [
+            {
+              "id": "closed-circuit",
+              "strength": "hard",
+              "reason": "学习「测定电源电动势与内阻」需要先掌握「闭合电路欧姆定律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5386,6 +6649,14 @@
             "PHY_2025_30",
             "PHY_2022_149",
             "physics_2018_209"
+          ],
+          "prerequisites": [
+            {
+              "id": "ohm-law",
+              "strength": "hard",
+              "reason": "学习「多用电表的使用」需要先掌握「部分电路欧姆定律与串并联」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5420,6 +6691,14 @@
           "relatedQuestions": [
             "PHY_2025_207",
             "PHY_2026_208"
+          ],
+          "prerequisites": [
+            {
+              "id": "ohm-law",
+              "strength": "hard",
+              "reason": "学习「描绘小灯泡伏安特性曲线」需要先掌握「部分电路欧姆定律与串并联」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5454,6 +6733,14 @@
           "relatedQuestions": [
             "PHY_2018_200",
             "PHY_2019_201"
+          ],
+          "prerequisites": [
+            {
+              "id": "refraction",
+              "strength": "hard",
+              "reason": "学习「测定玻璃的折射率」需要先掌握「折射定律与折射率」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5487,6 +6774,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "physics_2020_202"
+          ],
+          "prerequisites": [
+            {
+              "id": "double-slit",
+              "strength": "hard",
+              "reason": "学习「用双缝干涉测光的波长」需要先掌握「双缝干涉与条纹间距」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5521,6 +6816,14 @@
           "relatedQuestions": [
             "CONTRIB_PHY_04",
             "PHY_2020_03"
+          ],
+          "prerequisites": [
+            {
+              "id": "timer-experiment",
+              "strength": "soft",
+              "reason": "学习「实验误差分析与数据处理」需要先掌握「打点计时器与纸带数据处理」",
+              "source": "teacher"
+            }
           ]
         }
       ]

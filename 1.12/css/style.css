@@ -3795,3 +3795,27 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     outline-offset: 2px;
 }
 
+
+/* ── v1.13 第四轮：数学符号键盘 + 坐标图画板（exam 作答区） ── */
+.answer-tools { margin: 6px 0 2px; }
+.math-kb { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; margin: 6px 0; }
+.math-kb[hidden] { display: none; }
+.math-kb-key { min-height: 40px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: #0f172a; font-size: 15px; font-family: "Cambria Math", "Times New Roman", system-ui, sans-serif; cursor: pointer; touch-action: manipulation; }
+.math-kb-key:active { background: #dbeafe; }
+.math-kb-key.is-fn { background: #eef2ff; color: #1d4ed8; font-size: 13px; }
+.math-kb-toggle { margin: 4px 0; border: 1px solid #cbd5e1; background: #fff; color: #1d4ed8; border-radius: 8px; padding: 4px 10px; font-size: 12px; cursor: pointer; }
+.graph-board { margin-top: 10px; }
+.graph-board-canvas { width: 100%; max-width: 560px; height: auto; border: 1px solid #e2e8f0; border-radius: 10px; touch-action: none; display: block; margin: 0 auto; background: #fff; cursor: crosshair; }
+.graph-board-reset { margin-top: 6px; border: 1px solid #cbd5e1; background: #fff; color: #475569; border-radius: 8px; padding: 4px 10px; font-size: 12px; cursor: pointer; }
+.graph-board-note { color: #64748b; font-size: 12px; line-height: 1.7; margin: 6px 0 0; }
+@media (max-width: 520px) {
+  .math-kb { grid-template-columns: repeat(5, 1fr); }
+  .math-kb-key { min-height: 44px; font-size: 16px; }
+}
+[data-theme="dark"] .math-kb { background: #111a2b; border-color: #1f2a3d; }
+[data-theme="dark"] .math-kb-key { background: #0b1220; color: #e5e7eb; border-color: #334155; }
+[data-theme="dark"] .math-kb-key:active { background: #1e293b; }
+[data-theme="dark"] .math-kb-key.is-fn { background: #1e293b; color: #93c5fd; }
+[data-theme="dark"] .math-kb-toggle,
+[data-theme="dark"] .graph-board-reset { background: #111a2b; color: #93c5fd; border-color: #334155; }
+[data-theme="dark"] .graph-board-note { color: #94a3b8; }

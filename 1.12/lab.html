@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实验台 · 物理能量账本与分子 3D</title>
+<link rel="stylesheet" href="css/lab.css">
+<meta name="description" content="高中物化生学习大礼包 · 实验台：12 个物理模型（能量账本 + 理论值）、12 个分子的 3D 球棍模型、边玩边学入口。">
+</head>
+<body class="lab-body">
+<main class="lab-wrap">
+  <div class="lab-head">
+    <h1>实验台</h1>
+    <a href="index.html">← 返回学习主页</a>
+    <a href="play-to-learn.html">边玩边学 →</a>
+  </div>
+  <p class="lab-sub">物理面板：12 个经典模型，定步长模拟 + 能量账本（E − Wnc 应为水平线）+ 理论值回归。
+    分子面板：12 个分子，优先用本地 3Dmol.js（WebGL）渲染，WebGL 不可用时回退 Canvas 2D。</p>
+
+  <div class="lab-tabs" role="tablist">
+    <button class="lab-tab is-active" data-lab-tab="physics" role="tab">物理能量账本</button>
+    <button class="lab-tab" data-lab-tab="molecules" role="tab">分子 3D</button>
+    <button class="lab-tab" data-lab-tab="games" role="tab">知识点游戏</button>
+  </div>
+
+  <section data-lab-panel="physics">
+    <div class="lab-card">
+      <div class="lab-row">
+        <label>模型<select id="lab-model"></select></label>
+        <button class="lab-btn" id="lab-run">重新计算</button>
+      </div>
+      <div class="lab-row" id="lab-params"></div>
+      <div id="lab-anim"></div>
+      <div id="lab-out"></div>
+    </div>
+  </section>
+
+  <section data-lab-panel="molecules" hidden>
+    <div class="lab-card">
+      <div class="lab-row">
+        <label>分子<select id="lab-molecule"></select></label>
+        <button class="lab-btn ghost" data-mol-style="stick">球棍</button>
+        <button class="lab-btn ghost" data-mol-style="sphere">空间填充</button>
+        <button class="lab-btn ghost" data-mol-style="surface">加表面</button>
+      </div>
+      <div id="lab-mol-view"></div>
+      <div id="lab-mol-out"></div>
+      <div class="lab-row lab-pdb-row">
+        <label>在线加载 PDB（4 位 ID）<input id="lab-pdb-id" type="text" maxlength="4" placeholder="如 1CRN" autocomplete="off" spellcheck="false"></label>
+        <button class="lab-btn ghost" id="lab-pdb-load">加载</button>
+      </div>
+      <p class="lab-note" id="lab-pdb-note">需联网：从 RCSB PDB 拉取公开结构（files.rcsb.org）。离线时不发送任何请求。</p>
+      <div id="lab-pdb-view"></div>
+    </div>
+  </section>
+
+  <section data-lab-panel="games" hidden>
+    <div class="lab-card">
+      <h3>知识点小游戏</h3>
+      <p class="lab-note">游戏清单来自 <code>games/registry.json</code>：每个游戏单独一个页面，用后即走，不嵌入第三方。</p>
+      <ul class="lab-list">
+        <li><a href="games/projectile-delivery/index.html">力学快递：调整发射角与初速，把包裹投进窗口</a></li>
+        <li><a href="games/redox-race/index.html">配平闯关：限时配平氧化还原方程式</a></li>
+      </ul>
+      <p class="lab-note">更多资源（PhET、GeoGebra、Desmos 等）见 <a href="play-to-learn.html">边玩边学</a>。</p>
+    </div>
+  </section>
+
+  <p class="lab-foot">全部计算在本地完成，不上传任何数据。分子坐标为理想化几何，仅用于看形状与键连关系。</p>
+</main>
+<script src="vendor/3dmol/3Dmol-min.js" defer></script>
+<script type="module" src="js/lab.js"></script>
+</body>
+</html>

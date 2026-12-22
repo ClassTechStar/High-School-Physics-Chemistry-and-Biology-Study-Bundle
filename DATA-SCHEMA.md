@@ -42,6 +42,14 @@
 | `options` | ⭕ | string[] | 选择题必填，2–6 项 |
 | `passage` | ⭕ | string | 语文/英语的阅读材料 |
 | `qType` | ⭕ | string | **v2 字段**：可交互题型，取值见 §2.1 |
+| `grade` | ⭕ | string | **v1.13 字段**：`S/A/B/C/D`，分级依据见 `gradeSource` / `gradeBasis`（§2.3） |
+| `gradeSource` | ⭕ | string | **v1.13 字段**：分级来源，当前统一 `rule-v1`（规则预筛，非人工审校） |
+| `gradeBasis` | ⭕ | string[] | **v1.13 字段**：逐维打分说明，含 `science:未核` / `citation:未核` 两项 |
+| `source` | ⭕ | object | **v1.13 字段**：`{ kind: original\|adapted\|verbatim\|unverified, note? }` |
+| `contentHash` | ⭕ | string | **v1.13 字段**：`sha256:<hex>`，题干+选项集合+答案的内容寻址指纹 |
+| `verify` | ⭕ | string | **v1.13 字段**：可选验算表达式（答案审计用），见 §2.4 |
+| `audits` | ⭕ | Array | **v1.13 字段**：`{ by, at, verdict }` 审计记录 |
+| `image` | ⭕ | object | **v1.13 字段**：`{ file, caption?, source?, license?, credit? }` |
 | `pairs` | ⭕ | Array | **v2 字段**：匹配题的 `[左,右]` 配对数组 |
 | `items` | ⭕ | string[] | **v2 字段**：排序题的可排序条目 |
 | `judgeMode` | ⭕ | string | **v2 字段**：填空判分模式，`exact`（默认）/ `corrections` |
@@ -86,6 +94,39 @@
 
 规范化实现见 `judge.js` 的 `normalizeAnswer()`；改错判分见 `judgeCorrections()`。
 
+### 2.3 题库分级与来源（v1.13，方案 §14）
+
+分级是**规则预筛**，不是人工审校。`scripts/grade-questions.mjs` 只机检四维
+（格式合规 / 解析完备 / 干扰项 / 难度标定），因此：
+
+- 只会产出 **B（待人工复核）** 与 **C（应重修）**；**S/A 需要双人复核，当前为 0**；
+- `source.kind` 统一写 `unverified`，表示「字段已就位、出处与许可待逐题登记」，
+  不假装已核过版权；登记流程见 `docs/内容来源与授权清单.md`；
+- `contentHash` 用来做「同内容多 ID」核算，`check:governance` 会重算并与落库值比对。
+
+```bash
+npm run check:governance   # 门禁：每题都有 grade/source/contentHash，且 hash 与内容一致
+node scripts/grade-questions.mjs   # 重算并写回（改了题干/答案后必须重跑）
+```
+
+### 2.4 答案审计（方案 §14.2）
+
+`verify` 是可选的验算表达式，例如 `"F=ma;10-0.2*2*10=2*a"` 这类「算式两边相等」的写法。
+`scripts/lib/verify-expr.mjs` 提供受限求值器（只允许数字、四则运算、括号与比较），
+`check:data` 对带 `verify` 的题会算一遍并核对。**当前 0 题带 verify**（需要逐题人工写算式），
+这一项是基础设施先到位、内容后补。
+
+### 2.5 四类结构化题型（v1.13，方案 §10.2）
+
+| qType | 判分内核 | 必填字段 | 说明 |
+| --- | --- | --- | --- |
+| `numeric` | `modules/judge-numeric.js` | `answer`（数字）+ `tolerance` | 容差 `{type: percent|absolute, value}`；`unit` 可选，`unitRequired` 默认 false |
+| `expression` | `modules/judge-expression.js` | `answer` + `accept`（≥2 个等价形式） | 6 个固定代入点比较，不做 CAS；单变量 `x` |
+| `number_line` | `modules/judge-numberline.js` | `answer`（不等式串或区间数组） | 开闭必须一致；`x>2` 与 `x≥2` 不是同一集合 |
+| `coordinate_graph` | `modules/judge-graph.js` | `answer`（元素数组） | `point{x,y}` / `line{a,b,c}` / `function{expr}`；点容差默认 0.08 |
+
+共同约束：判分只信确定性；`lint:qtype` 会检查「数值题有 tolerance / 表达式 accept ≥2 / 数轴端点合法 / 坐标图元素合法」；
+作答区都是文本输入（坐标图按 `(x,y)` / `a,b,c` / `y=expr` 逐行填），移动端数学键盘未做。
 ## 3. 知识点结构
 
 ```jsonc
@@ -99,6 +140,37 @@
   "testPapers": []
 }
 ```
+
+### 3.1 先修边（v1.13，方案 §6.1）
+
+```jsonc
+// data/{subject}/knowledge.json → chapters[].topics[] 新增：
+{
+  "id": "kinetic-theorem",
+  "prerequisites": [
+    { "id": "work-power", "strength": "hard", "reason": "学习「动能定理」需要先掌握「功与功率」", "source": "teacher" }
+  ]
+}
+```
+
+| 字段 | 取值 | 说明 |
+| --- | --- | --- |
+| `id` | 本科专题 id | 必须存在、不得指向自身 |
+| `strength` | `hard` / `soft` | hard = 不会就学不了；soft = 有帮助 |
+| `reason` | 非空 | 诊断回溯时展示「为什么先学这个」 |
+| `source` | `teacher` / `textbook` / `inferred` | 只有 teacher 可直接进图谱；inferred 只作建议 |
+
+约束（`check:data` 硬校验）：
+
+- `prerequisites[].id` 必须是本科真实专题，**不得自环**；
+- 全图必须**无环**（DFS 检测），有环直接红；
+- `strength` 越界、`reason` 为空都会报错。
+
+`check:graph` 另查覆盖率：物理/化学/生物三科「有先修的专题占比 ≥ 60%、hard 边 ≥ 30 条、
+最长先修链 ≥ 2 层」；数学/语文/英语当前为报告项（方案 §20：先做物化生必修部分）。
+
+覆盖情况（v1.12.2）：物理 92%（hard 129）、化学 90%（hard 126）、生物 94%（hard 133），
+合计 479 条边。
 
 ## 4. 改完数据必须跑
 

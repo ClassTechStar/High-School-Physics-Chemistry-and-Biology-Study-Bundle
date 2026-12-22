@@ -1,6 +1,6 @@
 {
   "name": "化学",
-  "total": 244,
+  "total": 246,
   "categories": [
     "工艺流程",
     "实验探究",
@@ -29,7 +29,19 @@
         "氧化还原反应",
         "化学平衡",
         "化学计算"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:36ae6d16fb123618f5cad3cd0a7a325b6820ff94a9d1c19077c9a12da9b61610"
     },
     {
       "id": "CHEM_2019_02",
@@ -52,7 +64,19 @@
         "控制变量法",
         "活化分子理论",
         "硫代硫酸钠分解反应"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e14b94d1b17382fda8e834f87010d4f5cf09c857fc4a3e3fc13628011f9c0867"
     },
     {
       "id": "CHEM_2020_03",
@@ -75,7 +99,19 @@
         "官能团性质",
         "同分异构体书写",
         "核磁共振氢谱"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4d3b0b759217c88ccb179368733237276d9201c02f6ff741729a5542d2cff4a5"
     },
     {
       "id": "CHEM_2021_04",
@@ -98,7 +134,19 @@
         "离子浓度比较",
         "溶度积常数",
         "弱电解质电离"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:de1c38ea0e7d77343b59e78a65f8e85c98217dde9488d8e173e351a4ed0ff119"
     },
     {
       "id": "CHEM_2022_05",
@@ -121,7 +169,19 @@
         "金属冶炼",
         "物质分离提纯",
         "工业流程分析"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:387cd78c0b69060e965994d44cf941cf5c0500061621974e8577ca7106239cb0"
     },
     {
       "id": "CHEM_2023_06",
@@ -144,7 +204,19 @@
         "稀释规律",
         "沉淀溶解平衡",
         "酸碱中和"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a29f6c2686cc0898894dc423df348972fa9e5e3b03c5f807a5fe46fb6e0b315e"
     },
     {
       "id": "CHEM_2024_07",
@@ -167,7 +239,19 @@
         "卤代烃消去反应",
         "缩聚反应",
         "官能团转化"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6e043974dcfbd39f7ed26f3f4b9e3fc99cc7031928c1dc47c69fa310d28f30c0"
     },
     {
       "id": "CHEM_2018_08",
@@ -187,7 +271,20 @@
       "analysis": "蒸馏水只含H₂O一种物质，是纯净物；其他都是混合物",
       "knowledgePoints": [
         "纯净物与混合物"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7883c18f8f32881a2d4ae65db59bb1704ee046dfc2021382642c52c2c49a2601"
     },
     {
       "id": "CHEM_2019_09",
@@ -207,7 +304,20 @@
       "analysis": "铁生锈生成新物质Fe₂O₃·xH₂O属于化学变化；其他都只是状态变化无新物质生成",
       "knowledgePoints": [
         "化学变化"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0c221971bf7edadec868a794a7a4af79e5ed49fc5521daedc9130d2dc78ef1a9"
     },
     {
       "id": "CHEM_2020_10",
@@ -227,7 +337,20 @@
       "analysis": "Cu是金属元素；Si、P、A是非金属元素",
       "knowledgePoints": [
         "元素分类"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(20字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c41c254ea5f40fa43bc4dc7d04826acf03125030424ff6f936674b9d86ba5291"
     },
     {
       "id": "CHEM_2021_11",
@@ -247,7 +370,20 @@
       "analysis": "NaCl由Na⁺和Cl⁻通过离子键结合；其他都是共价化合物",
       "knowledgePoints": [
         "化学键"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:38a058d034f49476c3351551f1538d276ea8e8677db2fb48183fa5fcc2920570"
     },
     {
       "id": "CHEM_2022_12",
@@ -267,7 +403,20 @@
       "analysis": "B中Na元素化合价由0→+1，Cl元素由0→-1，属于氧化还原反应；其他无化合价变化",
       "knowledgePoints": [
         "氧化还原反应"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(42字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6b3fde960469a658d3b17cabdc7c50860a701126055569e80141c236f085c2a2"
     },
     {
       "id": "CHEM_2023_13",
@@ -287,7 +436,20 @@
       "analysis": "钠的密度比水小（0.97 g/cm³），会浮在水面上，其他均正确",
       "knowledgePoints": [
         "钠的性质"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:96a95870dd1878e8c53bb08c026fb929dcf49d406e9e3ab0ebf5fa36b4df9f3c"
     },
     {
       "id": "CHEM_2024_14",
@@ -307,7 +469,20 @@
       "analysis": "C错：生成Fe₃O₄；B错：生成FeCl₂；A对；D错：生成FeS",
       "knowledgePoints": [
         "铁的化合物"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(33字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3198242ab82d27ddc9ac94f2e958b7d6a106f30d4db89fc279bba89919096064"
     },
     {
       "id": "CHEM_2025_01",
@@ -327,7 +502,20 @@
       "analysis": "A错：氦是单原子分子，He；C错：铜离子Cu²⁺；B错：氯化铁FeCl₃",
       "knowledgePoints": [
         "化学用语"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(36字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cd2d7aae38f0291161a14ea1679f906f821b48212222751b4d80a3e41866752a"
     },
     {
       "id": "CHEM_2025_02",
@@ -347,7 +535,20 @@
       "analysis": "化学平衡的本质特征是v正=v逆≠0，反应物和生成物浓度保持不变",
       "knowledgePoints": [
         "化学平衡"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d7fa5322f7b04a984e8a8517a5e0e25b4dbf9cfc987a77f2b3f87484860fabcd"
     },
     {
       "id": "CHEM_2025_03",
@@ -367,7 +568,19 @@
       "analysis": "温度升高时，平衡总是向吸热反应的方向移动，因为这样可以抵消温度升高带来的影响。\n\n放热反应升温时平衡会移向逆反应方向，与题意相反；熵增与否取决于反应前后气体分子数的变化，与温度效应没有必然联系；没有热效应的反应升温时平衡不发生移动。",
       "knowledgePoints": [
         "化学平衡移动"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ba3629e33ef952948b3bab72938ad464b1ba2282740aee265e139b21e66f2dcc"
     },
     {
       "id": "CHEM_2025_04",
@@ -387,7 +600,20 @@
       "analysis": "NaOH消耗H⁺，c(H⁺)减小，平衡正向移动，电离度增大；K只与温度有关不变",
       "knowledgePoints": [
         "电离平衡"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:16eda2b42622fd76ad8a15cde55bdecd03e345c0afb7f9d5f02b8e5dd4031618"
     },
     {
       "id": "CHEM_2025_05",
@@ -407,7 +633,20 @@
       "analysis": "NH₄Cl是强酸弱碱盐，水解呈酸性pH<7；NaCl中性；Na₂CO₃和CH₃COONa水解呈碱性",
       "knowledgePoints": [
         "盐类水解"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(49字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5bddb7945989cd26ffa33c4eb01a6b08e740185b37f138db7507b19e6887e3d4"
     },
     {
       "id": "CHEM_2025_06",
@@ -427,7 +666,20 @@
       "analysis": "CH₃OH（甲醇）含-OH连在饱和碳上属醇；CH₃OCH₃是醚；其他是醛、酸",
       "knowledgePoints": [
         "有机物分类"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(38字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:14fc485656acc847901602af101d2ec3ff8363d13cdd07ee6e656db2f094933f"
     },
     {
       "id": "CHEM_2025_07",
@@ -447,7 +699,20 @@
       "analysis": "CH₂=CH₂ + Br₂ → CH₂BrCH₂Br，碳碳双键断裂加Br原子，是加成反应",
       "knowledgePoints": [
         "加成反应"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(44字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2dcad417091f42fceac9dd88448d1ab48f8c28e295b1726740a99fde36abf8ff"
     },
     {
       "id": "CHEM_2025_08",
@@ -467,7 +732,19 @@
       "analysis": "葡萄糖的分子式为C₆H₁₂O₆，不能再水解成更简单的糖，属于单糖。\n\n蔗糖、麦芽糖水解后生成两种单糖，是二糖；淀粉和纤维素由许多单糖缩合而成，是多糖；油脂是高级脂肪酸甘油酯，属于酯类而不是糖类。",
       "knowledgePoints": [
         "糖类"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:02cb9d01fec65b58d4ccd998513d1c069d6f7dccaae28a46170cc5874e4dd725"
     },
     {
       "id": "CHEM_2026_01",
@@ -487,7 +764,20 @@
       "analysis": "浓硫酸是酸性干燥剂，不能干燥碱性气体NH₃",
       "knowledgePoints": [
         "气体的干燥"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(21字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e2bbd64e792a12d9840ceed37134d3fd9c710a966c68a1369e621784bdee1e70"
     },
     {
       "id": "CHEM_2026_02",
@@ -507,7 +797,20 @@
       "analysis": "2Cl₂ + 2Ca(OH)₂ → Ca(ClO)₂ + CaCl₂ + 2H₂O",
       "knowledgePoints": [
         "氯气的性质"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(41字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bdf84186c2845d89f2ecddfb8fd5469041ab09395e766e9ce2edb4a4ad4a75fc"
     },
     {
       "id": "CHEM_2026_03",
@@ -527,7 +830,19 @@
       "analysis": "原电池靠较活泼金属失电子提供电子流：活泼金属作负极，发生氧化反应；较不活泼的金属或导电非金属作正极，发生还原反应。\n\n正极、负极是原电池的专用称谓，阴极、阳极用于电解池，把电解池的电极名称套到原电池上属于概念混淆。",
       "knowledgePoints": [
         "原电池"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fe592d5a5233c3cf5462a407d0b51841acebe41186c24c68e85687413b3b1305"
     },
     {
       "id": "CHEM_2026_04",
@@ -547,7 +862,20 @@
       "analysis": "阴极是阳离子放电：Cu²⁺+2e⁻→Cu，析出Cu；阳极Cl⁻放电：2Cl⁻-2e⁻→Cl₂↑",
       "knowledgePoints": [
         "电解原理"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(47字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f8ed196c93c9d73bae1bcb39962e6e26cfabab0f42e47d6c15ce1dcfdfd02617"
     },
     {
       "id": "CHEM_2026_05",
@@ -567,7 +895,20 @@
       "analysis": "苯易发生取代反应（如硝化），加成反应较难（需特定条件如加氢）",
       "knowledgePoints": [
         "苯的性质"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f751beca061355ba6b3216bd4e690b6f172d06490ab966ca6125e37f0d5b6850"
     },
     {
       "id": "CHEM_2018_30",
@@ -588,7 +929,19 @@
       "knowledgePoints": [
         "基本概念",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:dff750c684c57cb93b68cb6097f67f58e6b8604e2a23396a6802fa9fe464ab5a"
     },
     {
       "id": "CHEM_2019_31",
@@ -609,7 +962,19 @@
       "knowledgePoints": [
         "基本概念",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:14d0f216bf8410177a18de1d1b0b0c7f5d2485ea3c0be7de14d2ea273bb067c8"
     },
     {
       "id": "CHEM_2020_32",
@@ -630,7 +995,20 @@
       "knowledgePoints": [
         "基本概念",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(71字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:14763c6ac8796e7a22815f2c1a4cc9a2735cc3dc776f2ffb64bd09e6b4fc2c82"
     },
     {
       "id": "CHEM_2021_33",
@@ -651,7 +1029,19 @@
       "knowledgePoints": [
         "基本概念",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d4029c8d6748ca2f1da68ed475f24eb927599d496f926bf72a402da4a57cd08b"
     },
     {
       "id": "CHEM_2022_34",
@@ -672,7 +1062,19 @@
       "knowledgePoints": [
         "基本概念",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6b82ec7a6c96b36ea9f8cde4d7c050ba0148a8257a9f79eb49f1f85e3f2f7825"
     },
     {
       "id": "CHEM_2023_35",
@@ -693,7 +1095,19 @@
       "knowledgePoints": [
         "基本概念",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:64f3dc817b8a1d1b4184ff28038229c4599ec35923af1874cc79b87835e26657"
     },
     {
       "id": "CHEM_2024_36",
@@ -714,7 +1128,20 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(74字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:729f9d244c04baf1213c5e130d88ccd40da88f12e6a6e18bee0200d55ac87bcf"
     },
     {
       "id": "CHEM_2025_37",
@@ -735,7 +1162,19 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4d2927c57e3b5b5e44ffaa6847ab8836b6601d7953f21b2e5b947e48347ec3be"
     },
     {
       "id": "CHEM_2026_38",
@@ -756,7 +1195,19 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1d9e49143607f40f4be28335e79713d1000e2f46371ad7776ff64ea0ba138237"
     },
     {
       "id": "CHEM_2018_39",
@@ -777,7 +1228,19 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d3ea50e35b32bdca2b19a422d3c5d3f6e81f567e8bb299aceef71f2f37b8a816"
     },
     {
       "id": "CHEM_2019_40",
@@ -798,7 +1261,19 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:26af0b9b751a41ec36da964e3aa278ad6553370032f82d24b110eeb879129967"
     },
     {
       "id": "CHEM_2020_41",
@@ -819,7 +1294,19 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ece7bd1dd5eedaaae4ff62900a00c97e22ca351062ce53f090f37b768b827f13"
     },
     {
       "id": "CHEM_2021_42",
@@ -840,7 +1327,19 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3d3e4b1540ab45db223b22138b0616bd2296d0c6234b309ac5c8b93383c561a7"
     },
     {
       "id": "CHEM_2022_43",
@@ -861,7 +1360,20 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(73字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:93997623eb82b57716b42c1edc802fd6eb61900fa09c7438b3a177d5f7fc9a0e"
     },
     {
       "id": "CHEM_2023_44",
@@ -882,7 +1394,19 @@
       "knowledgePoints": [
         "反应原理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:73c8de49401663fd25470fa477acfd3c7396302d2d087891af3f7b52f7738fec"
     },
     {
       "id": "CHEM_2024_45",
@@ -903,7 +1427,19 @@
       "knowledgePoints": [
         "元素化合物",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5c43953e890829dbaf41b03214d2f5d38c416a0dc2a05d1280671021c72efca5"
     },
     {
       "id": "CHEM_2025_46",
@@ -924,7 +1460,19 @@
       "knowledgePoints": [
         "元素化合物",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1203a4b910c3396ceb04dc73a731785fd6c4f8391b985a0350e4f3392f57c649"
     },
     {
       "id": "CHEM_2026_47",
@@ -945,7 +1493,19 @@
       "knowledgePoints": [
         "元素化合物",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a8f0a89512c0f73f04b2e6858bcc734918cd3ea8ed1a682d0b1e882f6eac2541"
     },
     {
       "id": "CHEM_2018_48",
@@ -966,7 +1526,19 @@
       "knowledgePoints": [
         "元素化合物",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1c0198cd2d27878f9a9f3fb59ea74b869bcb1e80e61c53be7f5eb3795096732f"
     },
     {
       "id": "CHEM_2019_49",
@@ -987,7 +1559,19 @@
       "knowledgePoints": [
         "元素化合物",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:593b498a7a6be16799b3b1e44206a36db0fce18eec8d1cccb093851051a66946"
     },
     {
       "id": "CHEM_2020_50",
@@ -1008,7 +1592,19 @@
       "knowledgePoints": [
         "元素化合物",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:29b62bc3f2f6219ddacdf2d29cf96ccdfa8a3c668cf89aeb211ccf1427ffbee7"
     },
     {
       "id": "CHEM_2021_51",
@@ -1029,7 +1625,19 @@
       "knowledgePoints": [
         "元素化合物",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5bbfd1f49fdd61796e0dd2b5cebec38ad8bf70f33d741e85b9c8cf49e7f16dee"
     },
     {
       "id": "CHEM_2022_52",
@@ -1050,7 +1658,19 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:10b6b0b666ef9e84f97c6fc6543a0a72d9bf851af09867abf6296df86bc425e9"
     },
     {
       "id": "CHEM_2023_53",
@@ -1071,7 +1691,19 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c622672991454a4bb8f97944c7685da8d55fcda0d285f289a7a4fe6e4ca518f1"
     },
     {
       "id": "CHEM_2024_54",
@@ -1092,7 +1724,19 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:34368af883878c3b0c36b441d234775bf1b1753e936b5a04282075a44d6ff4a2"
     },
     {
       "id": "CHEM_2025_55",
@@ -1113,7 +1757,19 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:82a097e6f8be4b7ee83d94eca31f2a1f08076e94c52625779db4fa1e77885088"
     },
     {
       "id": "CHEM_2026_56",
@@ -1134,7 +1790,20 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(70字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8b3dcbffb356bbf9ff8e4347308ae141b61204f2933e893e202354413a12119f"
     },
     {
       "id": "CHEM_2018_57",
@@ -1155,7 +1824,19 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6fca6d730db5f362a41e0807f9c50d12a027235ffb1e619c4e6b6124ce4ddd14"
     },
     {
       "id": "CHEM_2019_58",
@@ -1176,7 +1857,19 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:06df6dd05f97fa98fa168910683cbc45447c963d16c0119deb780b1c2e7e86bd"
     },
     {
       "id": "CHEM_2020_59",
@@ -1197,7 +1890,19 @@
       "knowledgePoints": [
         "有机化学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:317948c70c26b92d33d64e63396c3bafa11937aa93c1483fafc6bbab4e14dfeb"
     },
     {
       "id": "CHEM_2021_60",
@@ -1218,7 +1923,20 @@
       "knowledgePoints": [
         "化学实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(78字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:25d6d71418589db83f08042f81be076db0a61c7e11ee7ae692203c67654f35f6"
     },
     {
       "id": "CHEM_2022_61",
@@ -1239,7 +1957,19 @@
       "knowledgePoints": [
         "化学实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3aa7aa1d97100c8ac6a2056a13f0bf5ec617b607a90dfc793a34c02ecc2f76d4"
     },
     {
       "id": "CHEM_2023_62",
@@ -1260,7 +1990,19 @@
       "knowledgePoints": [
         "化学实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f08deb5877f8318db440ccc8d36e26592aa5253504728ff4f44b8b97ebb64505"
     },
     {
       "id": "CHEM_2024_63",
@@ -1281,7 +2023,19 @@
       "knowledgePoints": [
         "化学实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6dc2d1a083bbc64b021bab09efdfc7f1d42861eaa199272982ccb5a869a2bddf"
     },
     {
       "id": "CHEM_2025_64",
@@ -1302,7 +2056,19 @@
       "knowledgePoints": [
         "化学实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2218f1ee314ad0399250ee9ca4c72785f50453b6ed7878955027c8f48337c982"
     },
     {
       "id": "chemistry_2018_100",
@@ -1323,7 +2089,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7cd7c30f233574f307914c743a42cf94c9164b23e6c2020624af11ff703c186d"
     },
     {
       "id": "chemistry_2019_101",
@@ -1344,7 +2122,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5f5ef0efb8b66a546cbc6ba869ad065fd22aa8bdb1bdd4ddc62abb7be9d6fc7f"
     },
     {
       "id": "chemistry_2022_104",
@@ -1365,7 +2155,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a1dc81ac84fa2e3469773312992c958955c8c7d74648a3f6a8bd495baa7ace4a"
     },
     {
       "id": "chemistry_2023_105",
@@ -1386,7 +2188,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0b21c6ac03c3d0271b1bfc7cf760220f9e5fbd061e1362719af30aea504fece1"
     },
     {
       "id": "chemistry_2024_106",
@@ -1407,7 +2221,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5f18f56b837264c2c68f43469b9a66ce4234f11f10f864040e706780b86a7e95"
     },
     {
       "id": "chemistry_2025_107",
@@ -1428,7 +2254,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a17dedaffa52bdf2ab40ac8d9d8f96d0e5861841d6fb58bf06d22c231a12795b"
     },
     {
       "id": "chemistry_2018_109",
@@ -1449,7 +2287,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:05c1758fea105b9ceff8fa2df97cebb5f123ec4547608e286f0be5287ce2fa2c"
     },
     {
       "id": "chemistry_2019_110",
@@ -1470,7 +2320,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3450abe3a78e6df89ca6b3f419d758d83ed3df24da13d848c2b995eb98126d8f"
     },
     {
       "id": "chemistry_2020_111",
@@ -1491,7 +2353,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7cc69d24eb0ae0b9541db538fec6683f237e7977b1eb31d876b980ad3a922a2a"
     },
     {
       "id": "chemistry_2021_112",
@@ -1512,7 +2386,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5d00147281b51138c6d104e5128a2dd601cb3a3718d2a267e06a22f7d8aa0638"
     },
     {
       "id": "chemistry_2022_113",
@@ -1533,7 +2419,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a34373f3eaddec729fa37297cbab4ad57959c8b5d6f592465d11a34bd7720176"
     },
     {
       "id": "chemistry_2024_115",
@@ -1554,7 +2452,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1b5318f471539face8f667b075133ec40c3e509e1d1410f6ee16347601b38557"
     },
     {
       "id": "chemistry_2025_116",
@@ -1575,7 +2485,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ef3fa2d918e8a0c29dde342e620485416f9b721095c10804711cac1f30180aed"
     },
     {
       "id": "chemistry_2018_118",
@@ -1596,7 +2518,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0912a40a82ee2c466613f42723a9165106d086c019ef39f346dd1ce324ffc377"
     },
     {
       "id": "chemistry_2019_119",
@@ -1617,7 +2551,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:51d224b7693e1f65c1e9e13525dcae53ba564a7687fb73ccd7e0a75552b3baa1"
     },
     {
       "id": "chemistry_2020_120",
@@ -1638,7 +2584,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f7515ea2ebfa369e82d7c1974bae50f5005d40584e3c00243f51541260051f8d"
     },
     {
       "id": "chemistry_2021_121",
@@ -1659,7 +2617,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:74adfdf667cf60e0c049b41eafd1837f52f19102b9c01d37b9f303d878d3924d"
     },
     {
       "id": "chemistry_2022_122",
@@ -1680,7 +2650,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:853d080540a9d94fdb00649658c7c8ba17e3fa9109ebd7b45db17cfb6aaf5fae"
     },
     {
       "id": "chemistry_2023_123",
@@ -1701,7 +2683,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e070a87f52781c1ce4f581ef4da4cdb79dfaed8ff119aa013d2d72ddeca9ac48"
     },
     {
       "id": "chemistry_2024_124",
@@ -1722,7 +2716,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2ad62395495b870b93ad2b5a3f84987f06e96601ec731f5eff5129ff435a444f"
     },
     {
       "id": "chemistry_2025_125",
@@ -1743,7 +2749,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:933c19deebe703176c0eeb927217ae2945c28cf89bd274f090a996b72458ed16"
     },
     {
       "id": "chemistry_2026_126",
@@ -1764,7 +2782,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e2c8d6d9262fe36d3ba134298e3e7033a0cc1397bb18230a3fb2e5d50a0bc77c"
     },
     {
       "id": "chemistry_2018_127",
@@ -1785,7 +2815,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:81656d17ed79412af62391a3a929976192d12e4e2aad7334746df598f6385665"
     },
     {
       "id": "chemistry_2019_128",
@@ -1806,7 +2848,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f985bf95ef7879adbaa3b4e9a4c227ede83f170385af75ed3ac255b365a5b5cb"
     },
     {
       "id": "chemistry_2022_131",
@@ -1827,7 +2881,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f147fc4c948fee46ea4f03dbea5d9c24d91ad30e7dfa47dbf0255828daebdd09"
     },
     {
       "id": "chemistry_2023_132",
@@ -1848,7 +2914,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3b87e53e92d7b0b512f925c284a30be73b9d9fb94969d1e9677b850b4dbaf0a4"
     },
     {
       "id": "chemistry_2024_133",
@@ -1869,7 +2947,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:48342ba855c44b7a85f23978bd441f8ee2e504589e168d393b29b457bb164bd4"
     },
     {
       "id": "chemistry_2025_134",
@@ -1890,7 +2980,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8e930ddb5e30d41ef48e0f3ef4b510f796cd756a3eacf6f69eae1b0a746c1b9a"
     },
     {
       "id": "chemistry_2026_135",
@@ -1911,7 +3013,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7f768b8f22fdbd5bd2b8c605ca1e873adc8b523d11a7ce782b9eef6e311f3ca3"
     },
     {
       "id": "chemistry_2018_136",
@@ -1932,7 +3046,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a6771288d9fa1da917ec699c1195090d578831c978309d777fd08b1c37752c75"
     },
     {
       "id": "chemistry_2019_137",
@@ -1953,7 +3079,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:973fc1d181fee4c00f3f088048d828582e3f3eff1a3476290447bae511f10fe3"
     },
     {
       "id": "chemistry_2020_138",
@@ -1974,7 +3112,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:60211414d30cb7307b79633d01b5a53e2e7489e6b29d25af9e5b5e687c81685d"
     },
     {
       "id": "chemistry_2021_139",
@@ -1995,7 +3145,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:311e1c592a371de98b694203698fe2e7dedc7fb17bcb7f6ea0beba571b260125"
     },
     {
       "id": "chemistry_2022_140",
@@ -2016,7 +3178,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2ec07f8bb9578e313cbd9c7e6d0a1802c590341cf7968a381e4db6571ee62d95"
     },
     {
       "id": "chemistry_2023_141",
@@ -2037,7 +3211,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:325e17113fcacbd577ea13d8079e7c379df9c2050322d61b89afe6b7398c88ec"
     },
     {
       "id": "chemistry_2024_142",
@@ -2058,7 +3244,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:506003b6e500b1cc9d8a712df9a3677a4483f87aa0b21a86955a2db72d3dd4f4"
     },
     {
       "id": "chemistry_2025_143",
@@ -2079,7 +3277,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:53953c463ee3842e6ce0852fe7023f78ce398f193c88be6b0f894162fcba0a1c"
     },
     {
       "id": "chemistry_2026_144",
@@ -2100,7 +3310,19 @@
       "knowledgePoints": [
         "有机化学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:640efc9c9f8efb7f4b243cae4b97699d3924cd906d786e5cb3d10e86008e7f78"
     },
     {
       "id": "chemistry_2018_145",
@@ -2121,7 +3343,19 @@
       "knowledgePoints": [
         "化学实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5d059dbff64ecbf4f3938a5fa0cfa309de0ba3c11b156419b106cbde3f298b70"
     },
     {
       "id": "chemistry_2019_146",
@@ -2142,7 +3376,19 @@
       "knowledgePoints": [
         "化学实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b67a56da083294035e1ac631c0f9e3e0ffa24f94284c8bd879e52c4b1bfb70fd"
     },
     {
       "id": "chemistry_2020_147",
@@ -2163,7 +3409,19 @@
       "knowledgePoints": [
         "化学实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:304d5d6c7a45dc0794781bc0e86fae69f5b57f0d5089afc4ab8e6c9b5a634ae5"
     },
     {
       "id": "chemistry_2021_148",
@@ -2184,7 +3442,19 @@
       "knowledgePoints": [
         "化学实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b9345692d6f8c95232f2e9d18cf31ad3f09fcccfae028460bd978912c80e6e2b"
     },
     {
       "id": "chemistry_2022_149",
@@ -2205,7 +3475,19 @@
       "knowledgePoints": [
         "化学实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ddfb94a70ea5667bda16e10315b2029e7a65e98e54fa59590348f1f1257fc9e0"
     },
     {
       "id": "chemistry_2023_150",
@@ -2226,7 +3508,19 @@
       "knowledgePoints": [
         "化学实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8f336724c8cf2ff36f903394cefd3091c1304c49da167b6f1ebf6426f4efbe36"
     },
     {
       "id": "chemistry_2024_151",
@@ -2247,7 +3541,19 @@
       "knowledgePoints": [
         "化学实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:da53e31fd687c85bd391c0c6a422efecdeae49034ee90ab05ec63cf7ae2c5c0b"
     },
     {
       "id": "chemistry_2018_200",
@@ -2268,7 +3574,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:92316e1a389b2f3314d2312b2942c60f12e60676a8c2ac2d398337d225e5677e"
     },
     {
       "id": "chemistry_2019_201",
@@ -2289,7 +3607,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:289f0223fcca6af55eed921fc93cc004fd970802a2c8a92e661f617ca4f87d7a"
     },
     {
       "id": "chemistry_2020_202",
@@ -2310,7 +3640,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3ed19c1296d1f61a6d107a50f437748c4bfe4ff46100b26b1d21ae1436652cda"
     },
     {
       "id": "chemistry_2023_205",
@@ -2331,7 +3673,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:088d57d842cc9e02834522e0755b1c6ccabb494e149b8dba33a1d1eaa11cbf9b"
     },
     {
       "id": "chemistry_2024_206",
@@ -2352,7 +3706,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8a51ca61b911d1dfd9a17546fc87b82a069f1b4c5cf3e8a005755b0d5a9de963"
     },
     {
       "id": "chemistry_2025_207",
@@ -2373,7 +3739,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c81f7ced5b2866c69b599bf065bb7ca5310a28c91d6cb1562d8c475f0a41ebe6"
     },
     {
       "id": "chemistry_2026_208",
@@ -2394,7 +3772,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8a3df69bd77951f34372c4667bd4ad138fc2b4aa5d8e56670ca7efa733f2a43b"
     },
     {
       "id": "chemistry_2018_209",
@@ -2415,7 +3805,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5457587abe7eb4c0968ec76b2ce7e16c70d604f3024ce4c342240a0512a20418"
     },
     {
       "id": "chemistry_2019_210",
@@ -2436,7 +3838,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c0c8663451cf9359b7d60acbf3e63e3e11e4f2b8f19dc5e5cdbaceff6a9c6500"
     },
     {
       "id": "chemistry_2020_211",
@@ -2457,7 +3871,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8faf0f4ff5dd5401166136cf7e1a760171028db1e546aed885d72a198b1587ca"
     },
     {
       "id": "chemistry_2021_212",
@@ -2478,7 +3904,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0b981760cde33ea61d64cc877647d22034d51db0ac871b048ce0d9621c07392e"
     },
     {
       "id": "chemistry_2022_213",
@@ -2499,7 +3937,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:22de8b3d4a6da8e5fe3bfbc642fde15f6bf3f5ba99e245c2be2bc7b698a97e28"
     },
     {
       "id": "chemistry_2023_214",
@@ -2520,7 +3970,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c5ed83ffec70285a55677ffc373a871c73255aa31e7c91b238611a12eece7db3"
     },
     {
       "id": "chemistry_2024_215",
@@ -2541,7 +4003,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fbef51cb7f79a35f493d2e77572ee502e099aca153568e2972942a2bace4eecd"
     },
     {
       "id": "chemistry_2025_216",
@@ -2562,7 +4036,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:64e8612a9697d07e28281c1d75a1dcdff87f11ad6aa7b46a97bf751f25ed4ba0"
     },
     {
       "id": "chemistry_2026_217",
@@ -2583,7 +4069,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:74e96b373b036498cbb4a5cf64252931a57c9fed68d01981afbcbea5943e9985"
     },
     {
       "id": "chemistry_2018_218",
@@ -2604,7 +4102,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c887f7df2693ceaff085aabbede6bf9cad0b63475ab43dc3cfc7399486ee2012"
     },
     {
       "id": "chemistry_2019_219",
@@ -2625,7 +4135,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:00468474646ba410c604631062f665f939bc98ca5fe0df07afa05db19e00ec9a"
     },
     {
       "id": "chemistry_2020_220",
@@ -2646,7 +4168,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:819cda637d1be7521c99278551cca82b2ebb8bdb26990f697df9c205bf51f5fe"
     },
     {
       "id": "chemistry_2021_221",
@@ -2667,7 +4201,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4336a7e0f5d09d8e2a4c9d6b0c716bf566cdd855d19fb42a0afc79b94d002a24"
     },
     {
       "id": "chemistry_2022_222",
@@ -2688,7 +4234,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e9f32d6002d7228f9ec7c11758ff172d5bc3e71f7e89ad4f5baa2994e60bbc7d"
     },
     {
       "id": "chemistry_2023_223",
@@ -2709,7 +4267,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:07d0ae39c0980ca2c9e3ec9d706030dea068d9a4a0510d919db3e1d018882a19"
     },
     {
       "id": "chemistry_2024_224",
@@ -2730,7 +4300,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:76924bee6a63154bb6ad24741110a9e3adca8522449afa5094b0ae935b2368ae"
     },
     {
       "id": "chemistry_2025_225",
@@ -2751,7 +4333,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3ca22595e5f72a4d15209cb7d131aeb41a35c1a9c85d6afa79a5d92fa141e86b"
     },
     {
       "id": "chemistry_2026_226",
@@ -2772,7 +4366,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9820984204ce00ed9508d1be6bc1f77f36e689a6cd821ee1400d53348dcada8e"
     },
     {
       "id": "chemistry_2018_227",
@@ -2793,7 +4399,19 @@
       "knowledgePoints": [
         "有机化学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:149050e8db9ed9d748095a5cd16e7efc3c34aba4be972bdf894208007dde151d"
     },
     {
       "id": "chemistry_2019_228",
@@ -2814,7 +4432,19 @@
       "knowledgePoints": [
         "化学实验",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7f60db6d2b24dba97dac49189282202e1993f2c3963388736542d839e39cf288"
     },
     {
       "id": "chemistry_2020_229",
@@ -2835,7 +4465,19 @@
       "knowledgePoints": [
         "化学实验",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:44c1e6864ebdeef99f8f8e130cc82be501ddceba3c3e84a2dc47a37926d23f4f"
     },
     {
       "id": "chemistry_2021_230",
@@ -2856,7 +4498,19 @@
       "knowledgePoints": [
         "化学实验",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c622b74c3cde3bdb2f6c3273c810ed91b9d723830baddfc84c3d3156e8b35f99"
     },
     {
       "id": "chemistry_2022_231",
@@ -2877,7 +4531,19 @@
       "knowledgePoints": [
         "化学实验",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9af1d5d0b0187e78ee0d7d6e66e4040dbb2c181c6d54c0c4d680222cdcd35a8d"
     },
     {
       "id": "chemistry_2023_232",
@@ -2898,7 +4564,19 @@
       "knowledgePoints": [
         "化学实验",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:70c9f4ee429f0ed3885ab9fa3bad80c557404eb4a01fff9207d65d4e433dd8b5"
     },
     {
       "id": "chemistry_2024_233",
@@ -2919,7 +4597,19 @@
       "knowledgePoints": [
         "化学实验",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:935dc7a13ca0a31a8bd3d141afcd2517a4c2d0fd074f867ddd882564a4d11cd9"
     },
     {
       "id": "chemistry_2025_234",
@@ -2940,7 +4630,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bbae17d6bb276da2f8ceba5b9108a70aa214fb3369276682fd2faf01caa5bcbc"
     },
     {
       "id": "chemistry_2026_235",
@@ -2961,7 +4663,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f306efc6bf84cbaaa96d3c03dce1c7cec0a88e95d0048860c6ed65f08a140eed"
     },
     {
       "id": "chemistry_2018_236",
@@ -2982,7 +4696,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7d5bc3711f1297623ed4143399d73946ec2a1a9440ed018d2b8c92a18522dcaa"
     },
     {
       "id": "chemistry_2019_237",
@@ -3003,7 +4729,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6d1d83e1e7e87c8711ccc0f6435f6067414a2388fcfaaed84258ee41a1d0035c"
     },
     {
       "id": "chemistry_2020_238",
@@ -3024,7 +4762,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bd3eb292b61e26344037611bd171f4945d53fec5cdad10a4c08a4f33ade7c5c8"
     },
     {
       "id": "chemistry_2021_239",
@@ -3045,7 +4795,19 @@
       "knowledgePoints": [
         "反应原理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4b206b29f35b4b66ed146a3b214cf9aaa3d1505c0b6c0419f328094282fa95df"
     },
     {
       "id": "chemistry_2022_240",
@@ -3066,7 +4828,19 @@
       "knowledgePoints": [
         "基本概念",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cf670bec3c4f0291e4973f68cd572921f8a254d9e0577b87d95dcf408674fde0"
     },
     {
       "id": "chemistry_2023_241",
@@ -3087,7 +4861,19 @@
       "knowledgePoints": [
         "基本概念",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5efc33920d70c48b30a6b648cc17c6c83f8d5b6a4b804ae1cb721e97b9300a7b"
     },
     {
       "id": "chemistry_2024_242",
@@ -3108,7 +4894,19 @@
       "knowledgePoints": [
         "基本概念",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:142f0a684d8bde484ca5dadbedb7aabe33384a8aeca8cf153c2fcdb144a8f8ef"
     },
     {
       "id": "chemistry_2025_243",
@@ -3129,7 +4927,19 @@
       "knowledgePoints": [
         "基本概念",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8625f545ec8c3b81a1b3253d90d0614e280e3e5c167ae8a4a75103a6f2281ac4"
     },
     {
       "id": "chemistry_2026_244",
@@ -3150,7 +4960,19 @@
       "knowledgePoints": [
         "基本概念",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cb3ddcb5442de60efbc6ec2f31652f1d8482a18c4e07e8b843f4910594bf1d85"
     },
     {
       "id": "chemistry_2018_245",
@@ -3171,7 +4993,19 @@
       "knowledgePoints": [
         "基本概念",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7e84361aa14e9ab0f8613c00b7702b6b6bf3cd4cb0cd5315d40adef910ad1f3b"
     },
     {
       "id": "chemistry_2019_246",
@@ -3192,7 +5026,19 @@
       "knowledgePoints": [
         "基本概念",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6f643ab2296d5745a80e414cc922a30c207508c35fed73c3ded57a40cd004bc4"
     },
     {
       "id": "chemistry_2020_247",
@@ -3213,7 +5059,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e9fd9e9480f79cae8fc10de99b5bbce35e1e0f9e64c016ba9b5f697fca7f20f1"
     },
     {
       "id": "chemistry_2021_248",
@@ -3234,7 +5092,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:21e1594ff385750f0831f46f046b97ea6bf1bd05df6ab717db0d3c5afa42b209"
     },
     {
       "id": "chemistry_2022_249",
@@ -3255,7 +5125,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6b0f158197ae4154d105ebb64ae877ecb10e3e41659be7c170713e3a6010ecd4"
     },
     {
       "id": "CHEM_2025_23",
@@ -3276,7 +5158,20 @@
       "knowledgePoints": [
         "物质的量",
         "气体摩尔体积"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(21字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fbe1495d980d332ae1667cce9d9f2dcc3ae554adf417a62959fb7ff2c5135fcc"
     },
     {
       "id": "CHEM_2025_24",
@@ -3296,7 +5191,20 @@
       "analysis": "A产生CO₂；C产生Fe(OH)₃沉淀；D产生AgCl沉淀",
       "knowledgePoints": [
         "离子共存"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:aa10d51aaa4eef1c58bd28089834bc8bbdbf4572041811ce8c55f59f72244e23"
     },
     {
       "id": "CHEM_2025_25",
@@ -3317,7 +5225,20 @@
       "knowledgePoints": [
         "化学平衡",
         "勒夏特列原理"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(37字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d1b38714debab48291f5f23154baf80acc7fb7cc4a8f0c9e704f0d80fa3c4ba6"
     },
     {
       "id": "CHEM_2025_26",
@@ -3338,7 +5259,20 @@
       "knowledgePoints": [
         "电解池",
         "电解规律"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(54字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:59416adf76043ca5a1faae9e3529367df449021e37581e31c04097b694394676"
     },
     {
       "id": "CHEM_2025_27",
@@ -3359,7 +5293,20 @@
       "knowledgePoints": [
         "醛基",
         "银镜反应"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7aa66a7ffd64a2e0c0e08da4f5a1a8a65162a4f186fb03a5bbd33ab0f2373b57"
     },
     {
       "id": "CHEM_2025_29",
@@ -3379,7 +5326,20 @@
       "analysis": "钠燃烧生成淡黄色Na₂O₂；钠保存在煤油中",
       "knowledgePoints": [
         "钠及其化合物"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(21字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:32ee26d8f707a70eedf9f206b46c3656f7454e735c734ff4028f6906e433ba95"
     },
     {
       "id": "CHEM_2025_30",
@@ -3400,7 +5360,20 @@
       "knowledgePoints": [
         "同素异形体",
         "同位素"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:90c192438d0c635bdc8d83ecb20d1de8f8f357907951a5a807b3cc1d8365c5a1"
     },
     {
       "id": "CHEM_2026_19",
@@ -3421,7 +5394,20 @@
       "knowledgePoints": [
         "物质的量",
         "气体摩尔体积"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(23字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:693442250ecd36b677d74eb4f2875bb56f243584d7af07fdb53df26f41423a95"
     },
     {
       "id": "CHEM_2026_20",
@@ -3441,7 +5427,20 @@
       "analysis": "C中有元素化合价变化：Na(0→+1)，H(+1→0)",
       "knowledgePoints": [
         "氧化还原反应"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(27字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f51473e3d8f3060750ccde3f4de9af3b3e7fd32cb49ebc2a27dba586ab984807"
     },
     {
       "id": "CHEM_2026_21",
@@ -3461,7 +5460,20 @@
       "analysis": "压强只对有气体参与的反应有影响，固体反应不受压强影响",
       "knowledgePoints": [
         "化学反应速率"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ce623c9193c8e91b138f3b6da207979d06e7d3fd493afcbf4d8ce45f14ea8a3d"
     },
     {
       "id": "CHEM_2026_22",
@@ -3481,7 +5493,20 @@
       "analysis": "pH=-lg[H⁺]=-lg(0.1)=1",
       "knowledgePoints": [
         "pH计算"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(21字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:61fc6e487ef9c958d17f4af36fc8a88d56d58685dbf4c3f48e15f1c7c0c3582a"
     },
     {
       "id": "CHEM_2026_23",
@@ -3502,7 +5527,20 @@
       "knowledgePoints": [
         "糖类",
         "有机物分类"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:aca1ae9cc1dbf40e5810db6e50b125b4044879ca459c0431fc9dd0a0624fba10"
     },
     {
       "id": "CHEM_2026_24",
@@ -3523,7 +5561,20 @@
       "knowledgePoints": [
         "烯烃",
         "加成反应"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(33字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4e64121be17167057550409409e31b98574ddd0ecea67a77162169835f4da308"
     },
     {
       "id": "CHEM_2026_25",
@@ -3544,7 +5595,20 @@
       "knowledgePoints": [
         "浓硫酸",
         "气体干燥"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(49字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1cfd369f4d763974191ef65a422ac9e628206c16afa2644f930f225d67567f60"
     },
     {
       "id": "CHEM_2026_26",
@@ -3564,7 +5628,20 @@
       "analysis": "铁有+2和+3价；铁与Cl₂反应生成FeCl₃；Fe(OH)₂白色→灰绿→红褐色",
       "knowledgePoints": [
         "铁及其化合物"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0644fcc5efaca2ee9ae6dd2a6aa5bcb875fbc186770f5dbf4fd0143bda3a0cad"
     },
     {
       "id": "CHEM_2026_27",
@@ -3585,7 +5662,20 @@
       "knowledgePoints": [
         "溶液配制",
         "实验仪器"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(43字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5dc21682da20a0eeaf150a340e8f8537a1810110266af7ca023fed3821a04798"
     },
     {
       "id": "CHEM_2026_28",
@@ -3606,7 +5696,20 @@
       "knowledgePoints": [
         "原电池",
         "电极反应"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3efb3822e2f42e3e6fd0f33177951d42ed7b4e061583cfcc2f72c60f6510157f"
     },
     {
       "id": "CHEM_2026_29",
@@ -3626,7 +5729,20 @@
       "analysis": "NH₄Cl是强酸弱碱盐，NH₄⁺水解使溶液显酸性",
       "knowledgePoints": [
         "盐类水解"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:803be59cd454719e0c1007dd8620cd531b9cdbe21c041a0a1f137377eda83d60"
     },
     {
       "id": "CHEM_2026_30",
@@ -3647,7 +5763,20 @@
       "knowledgePoints": [
         "实验基本操作",
         "安全"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cc2f02028c1a1bfb6814ec91eda051ca1191753cad05f29014749be80bdf4ec0"
     },
     {
       "id": "CHEM_2020_102",
@@ -3668,7 +5797,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0d72220d7c6fa82c607959b023a10058a3353736a1546ac951b72500c54b687b"
     },
     {
       "id": "CHEM_2021_103",
@@ -3689,7 +5830,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f091624a1db4593ea03932eb1e53d50a92f78bf0ee645197e030dca0c1779f33"
     },
     {
       "id": "CHEM_2026_108",
@@ -3710,7 +5863,19 @@
       "knowledgePoints": [
         "基本概念",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3e5e496f1ed65cb3a8e0a5a2ab2ba51c20c2a7b97bb4f11f2db2731553baf644"
     },
     {
       "id": "CHEM_2023_114",
@@ -3731,7 +5896,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5e19d266bf703c22a0abe2ac2752e6bda206b5c6b8cc03f80ad5239452c79484"
     },
     {
       "id": "CHEM_2026_117",
@@ -3752,7 +5929,19 @@
       "knowledgePoints": [
         "反应原理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b4498ab2045e18aad313f9e0ad8e3cf9b3c108c0962e01365e19fb2f1c747a1b"
     },
     {
       "id": "CHEM_2020_129",
@@ -3773,7 +5962,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4e3651391de0bf652f3cbda653e31ccb1fe86e1a4af94a70db3fee3cd3578e18"
     },
     {
       "id": "CHEM_2021_130",
@@ -3794,7 +5995,19 @@
       "knowledgePoints": [
         "元素化合物",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0ab64305f5d4becb7763360a9431cb958c30a94f306e3d5cc33b5e7c60e29b16"
     },
     {
       "id": "CHEM_2021_203",
@@ -3815,7 +6028,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:15c94f986db90f1184f94692926328036c8979769a81731bc6bf0cc024eae890"
     },
     {
       "id": "CHEM_2022_204",
@@ -3836,7 +6061,19 @@
       "knowledgePoints": [
         "元素化合物",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:caec6fb9bf5666e735b0b15fc05e82dcca0b5955252eed5d43f59d376aea29a7"
     },
     {
       "id": "CONTRIB_CHE_01",
@@ -3858,7 +6095,20 @@
         "元素周期律",
         "金属性",
         "同周期递变"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(53字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ba6abeaff6783f7db4a35adae9f44c63b0ad6645ce1cb1fffc1a422e5e8477c5"
     },
     {
       "id": "CONTRIB_CHE_02",
@@ -3879,7 +6129,20 @@
       "knowledgePoints": [
         "物质的量",
         "气体摩尔体积"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(48字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:af1776a443c6574ec094f1c1bdce125cfd6a945c35032115f0bc9ffcad4ffa23"
     },
     {
       "id": "CONTRIB_CHE_03",
@@ -3901,7 +6164,20 @@
         "氧化还原反应",
         "还原剂",
         "电子转移"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(41字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:98b08d8a708ecc87e5d0a21360a52df12b17ace08aa20da6817f22107985eccd"
     },
     {
       "id": "CONTRIB_CHE_04",
@@ -3923,7 +6199,20 @@
         "基本实验操作",
         "浓硫酸稀释",
         "实验安全"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(60字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:13f316da55813b08740cb84297e8c5d95cf64bd6ddd4b9aed15973e1fcf79bda"
     },
     {
       "id": "INT_MC_008",
@@ -3948,7 +6237,19 @@
         "反应原理",
         "综合应用"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:95a49ba725db5507a19787c14a80f4c074f1d26d50b282c639d45735339911a6"
     },
     {
       "id": "INT_MC_014",
@@ -3972,7 +6273,19 @@
       "knowledgePoints": [
         "化学键"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:233641de393dc06626a3f172b054299318b2ada8c766fe97a405a14fbe364987"
     },
     {
       "id": "INT_MC_016",
@@ -3996,7 +6309,19 @@
       "knowledgePoints": [
         "化学平衡"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bca5903b9bee9882e6525b68a3ae61e409cc9a8b3366c2c9e1821de24f1b1f22"
     },
     {
       "id": "INT_MC_020",
@@ -4021,7 +6346,19 @@
         "基本概念",
         "综合应用"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:de7f7b2437bfceb7da1e125061c7dda0d376368015161e180a4cd0e17f3e3254"
     },
     {
       "id": "INT_MC_025",
@@ -4048,7 +6385,19 @@
         "溶度积常数",
         "弱电解质电离"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:988b049d011481937a3b56684c278f3b234ac7528a9d0e3a3139d91aaa16a16b"
     },
     {
       "id": "INT_MC_029",
@@ -4072,7 +6421,19 @@
       "knowledgePoints": [
         "原电池"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:98a04fd616609d5976ee3f0b47e7373cd5b88f421714f677dfd6e670012aa2a0"
     },
     {
       "id": "INT_MC_031",
@@ -4099,7 +6460,19 @@
         "缩聚反应",
         "官能团转化"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:208711e4b7359327201e0b25107d846ceeeb0a6a6007184d2e3290b0611d7d68"
     },
     {
       "id": "INT_MC_033",
@@ -4126,7 +6499,19 @@
         "沉淀溶解平衡",
         "酸碱中和"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:32c1f528fd0424e2f43b5540df0fcf022dd669c5b085b85065d2577536f13f44"
     },
     {
       "id": "INT_MC_037",
@@ -4151,7 +6536,19 @@
         "基本概念",
         "综合应用"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e9e2a5bada52f16ca712ca843fa2dd689cc14224e34089209ee17c7c5db7ef5c"
     },
     {
       "id": "INT_MC_042",
@@ -4176,7 +6573,19 @@
         "原电池",
         "电极反应"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9ae728cefe2b44a68384a6491bbd210b29c82f87bdf4bb4ca7a01547e120ded9"
     },
     {
       "id": "INT_MC_044",
@@ -4203,7 +6612,19 @@
         "溶度积常数",
         "弱电解质电离"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:49a00b15fadf47c263175ac677c40899bcde0b1a278bd21b9dbf2fb6103cc9e3"
     },
     {
       "id": "INT_MC_045",
@@ -4228,7 +6649,19 @@
         "溶液配制",
         "实验仪器"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d65f1c474328d26dffb795daa0a863266f3ab779ffcc8f7260306a836d10f19f"
     },
     {
       "id": "INT_MC_047",
@@ -4253,7 +6686,19 @@
         "烯烃",
         "加成反应"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3d234a09f4b48af33714d901c02ff06ba423900615ac17ebccf37c36918defa7"
     },
     {
       "id": "INT_MC_049",
@@ -4280,7 +6725,19 @@
         "同分异构体书写",
         "核磁共振氢谱"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9ecd088f643d4169743e6881b23b0a86f41af3d909b14ba40a3ca7c98d84a008"
     },
     {
       "id": "INT_MC_051",
@@ -4307,7 +6764,19 @@
         "物质分离提纯",
         "工业流程分析"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:09769be6b618973369a87a4499ba5ec5a875611605f16910d674258dfe87ccb1"
     },
     {
       "id": "INT_MC_055",
@@ -4331,7 +6800,19 @@
       "knowledgePoints": [
         "化学平衡移动"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7250fcfb3c2b1c35ac3ea50dbf9fa83dd3d7772f68338c737d5e0d68fc1ba15d"
     },
     {
       "id": "INT_MC_056",
@@ -4358,7 +6839,19 @@
         "缩聚反应",
         "官能团转化"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ad976602dd560249e62cb31bf21e040af18c94f93d010b5a2e50ff29d1a759cc"
     },
     {
       "id": "INT_MC_058",
@@ -4383,7 +6876,19 @@
         "同素异形体",
         "同位素"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0842ac70c3f389028eaf3f352c2ac74c1c777596f10b5d15e126b7fc082c2bd9"
     },
     {
       "id": "INT_TF_008",
@@ -4403,7 +6908,20 @@
         "反应原理",
         "综合应用"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:189d5be71f7862844c2e08a5cf3d9a7cad8bf47bd38b9faba207d1fccdf4cec5"
     },
     {
       "id": "INT_TF_014",
@@ -4422,7 +6940,20 @@
       "knowledgePoints": [
         "化学键"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2a3cd821e900cb2010f70ccd876bb93e9058d96a0358f2ad444cbc99b1f6cbcd"
     },
     {
       "id": "INT_TF_016",
@@ -4441,7 +6972,20 @@
       "knowledgePoints": [
         "化学平衡"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7285889fb1ffae138e835496ebcd675380fe96a67bdbbc75c6934ff6ae3313d0"
     },
     {
       "id": "INT_TF_020",
@@ -4461,7 +7005,20 @@
         "基本概念",
         "综合应用"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5d4e4b3523962cfb72a333410d6e3583c83a0406b92ff8c993f980a0c332628c"
     },
     {
       "id": "INT_TF_025",
@@ -4483,7 +7040,20 @@
         "溶度积常数",
         "弱电解质电离"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:aae30a10cb842a2f010d62eedfc6f0af11614355e995c027aa3a1055a0733334"
     },
     {
       "id": "INT_TF_029",
@@ -4502,7 +7072,20 @@
       "knowledgePoints": [
         "原电池"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4d908fa3b45c40c0fd4469d32557fcc995373d4695998c20692438f30d96aa4e"
     },
     {
       "id": "INT_TF_031",
@@ -4524,7 +7107,20 @@
         "缩聚反应",
         "官能团转化"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d957183ac5554753fb1693cd8cd94dd2888cefcd89952ed000ff51deb4e13598"
     },
     {
       "id": "INT_TF_033",
@@ -4546,7 +7142,20 @@
         "沉淀溶解平衡",
         "酸碱中和"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4efc8f8b50a10d0a5b37d306e3f0cd772225b64e67a9e56acf82a90b49b0ebe1"
     },
     {
       "id": "INT_TF_037",
@@ -4566,7 +7175,20 @@
         "基本概念",
         "综合应用"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:17c219663ffe5ff5b6cd160d41746ef992a57473f679e072faae1d4146157825"
     },
     {
       "id": "INT_TF_042",
@@ -4586,7 +7208,20 @@
         "原电池",
         "电极反应"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:41202ba4653932b5519dcae0d6e44be2b72cedf028b26174508c26c415982502"
     },
     {
       "id": "INT_TF_044",
@@ -4608,7 +7243,20 @@
         "溶度积常数",
         "弱电解质电离"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8f6241eb8584d82418982fe5c0c7db3a4ec1f162cacd6f65a810c2c5ccb9dd23"
     },
     {
       "id": "INT_TF_045",
@@ -4628,7 +7276,20 @@
         "溶液配制",
         "实验仪器"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b927fba5846e9410f0a85d34f833c34e27338749a2d8325106a4dc843479cf71"
     },
     {
       "id": "INT_TF_047",
@@ -4648,7 +7309,20 @@
         "烯烃",
         "加成反应"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ef054770f200597e8aa8cc8bfc6468279858f3daf539fbd0df1070cdd7f01694"
     },
     {
       "id": "INT_TF_049",
@@ -4670,7 +7344,20 @@
         "同分异构体书写",
         "核磁共振氢谱"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a8fb4d0ea5b4ee39142f9c49d39d05b08e7edf0b5a8430811c3db8cfe7dc916f"
     },
     {
       "id": "INT_TF_051",
@@ -4692,7 +7379,20 @@
         "物质分离提纯",
         "工业流程分析"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:eb3fbff179abb210d919c377579e1237d7c9fdf9f81ab5807d2ba087c89d553e"
     },
     {
       "id": "INT_TF_055",
@@ -4711,7 +7411,20 @@
       "knowledgePoints": [
         "化学平衡移动"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:35ffdcfaddfee14d6064ed66fe81dca63a8e936b460f081581a2bc7f02cca117"
     },
     {
       "id": "INT_TF_056",
@@ -4733,7 +7446,20 @@
         "缩聚反应",
         "官能团转化"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:232ea5e9b8f319f76977e9a7c3143d168372728442437868890241586788a673"
     },
     {
       "id": "INT_TF_058",
@@ -4753,7 +7479,20 @@
         "同素异形体",
         "同位素"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8beacbc80f9e2e368150879f38c2e85cdb8f381e935a4d9dec3bff6e4fdb0003"
     },
     {
       "id": "INT_MT_009",
@@ -4801,7 +7540,19 @@
       "knowledgePoints": [
         "化学键"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:13505b818f274634ea845d4a5c78e10db1a23d86f84004d9b8df7649377eb5d0"
     },
     {
       "id": "INT_MT_010",
@@ -4850,7 +7601,19 @@
         "同素异形体",
         "同位素"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:867b5b4f72c64525c3b8d05b6b301386f0fd4b08e372e9383f49344cdbedcae8"
     },
     {
       "id": "INT_MT_011",
@@ -4899,7 +7662,19 @@
         "烯烃",
         "加成反应"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a1ea78136dfc3d5b8f4e023b9fa8faae2ccf96b46efff139f9b34411b2d89e31"
     },
     {
       "id": "INT_MT_012",
@@ -4950,7 +7725,19 @@
         "沉淀溶解平衡",
         "酸碱中和"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1e1d78b656605df319b4f58e40d1c6310b8340e45304b8db3258ebea7008cc10"
     },
     {
       "id": "INT_MT_013",
@@ -4998,7 +7785,19 @@
       "knowledgePoints": [
         "化学平衡"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bbea0a9e033ff5bc10e55703b77ca79a67d30aafdb5a8a95484020a41cd0f488"
     },
     {
       "id": "INT_MT_014",
@@ -5049,7 +7848,19 @@
         "缩聚反应",
         "官能团转化"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bbe1db726b8eb26e099cdf57278e97d3eccb034b75aad7dd0a043cfe3b783dfa"
     },
     {
       "id": "INT_OR_006",
@@ -5084,7 +7895,19 @@
         "物质分离提纯",
         "工业流程分析"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cf0e4434f7af4382c510972c521e010108b7aff990324e246672b4582e8027cc"
     },
     {
       "id": "INT_OR_007",
@@ -5119,7 +7942,19 @@
         "沉淀溶解平衡",
         "酸碱中和"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3d5a3370e1be4f6a6b64c30a56550aa0a04da7d3452971d5ab620ca345432877"
     },
     {
       "id": "INT_OR_008",
@@ -5151,7 +7986,19 @@
       "knowledgePoints": [
         "原电池"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3fcddd0e0c44e1849605279b38bcddf819cce09168077cf93ad74791213c59ff"
     },
     {
       "id": "INT_OR_009",
@@ -5189,7 +8036,19 @@
         "同分异构体书写",
         "核磁共振氢谱"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d8742e4dd946991ff9d6660be263e9fb910c8b392e1e0a04d2124093ffbad503"
     },
     {
       "id": "INT_OR_010",
@@ -5224,7 +8083,19 @@
         "活化分子理论",
         "硫代硫酸钠分解反应"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:11024f54c3dc558246198a4ef1c0f9f4fefe57f2814affaf7465184de13c49af"
     },
     {
       "id": "INT_OR_025",
@@ -5256,7 +8127,19 @@
       "knowledgePoints": [
         "离子共存"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:44af5f46270846ba7687051949774c6702f584ed1b2d91776ec3819a5c789fdd"
     },
     {
       "id": "INT_OR_026",
@@ -5289,7 +8172,19 @@
         "物质的量",
         "气体摩尔体积"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1c7bc5e674851deb5921fffb91c6ad8ffe1657953b3c392c2b1c1babb9645852"
     },
     {
       "id": "INT_OR_027",
@@ -5324,7 +8219,19 @@
         "沉淀溶解平衡",
         "酸碱中和"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6d4a5b2ee8df1800ac2a6e9a51b0c9c8ac3b242738cc0c89595ae4fca4657d73"
     },
     {
       "id": "INT_OR_028",
@@ -5357,7 +8264,19 @@
         "元素化合物",
         "高频考点"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3fed3e81c66f1b67043eb832aff90ca298461c77c2c1dd24dfb5ba86a601bd50"
     },
     {
       "id": "INT_OR_029",
@@ -5390,7 +8309,19 @@
         "醛基",
         "银镜反应"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a29ec7f11c354e813ae3b2e7176862f675776d14d1deaadb6aca7c7e16e671df"
     },
     {
       "id": "INT_OR_044",
@@ -5423,7 +8354,19 @@
         "化学平衡",
         "勒夏特列原理"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5f653be5bfa640fea16c45ffd6c75f4113ffd8d17d258af649895875c007abd5"
     },
     {
       "id": "INT_OR_045",
@@ -5459,7 +8402,19 @@
         "原电池",
         "电极反应"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1a5792b657d564934de201f56dc71c5cd911b7c2e979919fe5e40f1a4fa6381a"
     },
     {
       "id": "INT_OR_046",
@@ -5494,7 +8449,19 @@
         "溶度积常数",
         "弱电解质电离"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:57774d8b5763a680d2453c72c9be7bff79bc1b82e9109cf5967a15fe47611398"
     },
     {
       "id": "INT_OR_047",
@@ -5529,7 +8496,19 @@
         "缩聚反应",
         "官能团转化"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a0867fc3311f8fe43804eeac9bac20a06773970a707a34e9181c924157a07996"
     },
     {
       "id": "INT_OR_048",
@@ -5564,7 +8543,86 @@
         "活化分子理论",
         "硫代硫酸钠分解反应"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5680c0183cee7fb5862cc14c9ed43a3e7f5b61cfdce963912d5693f95811e199"
+    },
+    {
+      "id": "CHEM_2026_91",
+      "year": 2026,
+      "type": "填空题",
+      "difficulty": "easy",
+      "points": 4,
+      "category": "原理综合",
+      "question": "标准状况下，0.5 mol 理想气体的体积是多少（单位 L）？",
+      "answer": 11.2,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 1
+      },
+      "unit": "L",
+      "analysis": "标准状况下气体摩尔体积约 22.4 L/mol，V = n·Vm = 0.5 × 22.4 = 11.2 L。",
+      "knowledgePoints": [
+        "物质的量",
+        "气体摩尔体积"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(55字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5d94d4a9014134dfa73b1e3b5b31cb79cdfaa6a6b2dc2ded1a261b98c023941f"
+    },
+    {
+      "id": "CHEM_2026_92",
+      "year": 2026,
+      "type": "填空题",
+      "difficulty": "easy",
+      "points": 4,
+      "category": "原理综合",
+      "question": "250 mL 溶液中含有 0.05 mol 溶质，求该溶液的物质的量浓度（单位 mol/L）。",
+      "answer": 0.2,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 1
+      },
+      "unit": "mol/L",
+      "analysis": "c = n/V = 0.05 mol ÷ 0.25 L = 0.2 mol/L。体积要先换算成升。",
+      "knowledgePoints": [
+        "物质的量浓度"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(49字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0b5dbc715cecb6319f9fadc5e5c8ef90bc01fae4ce4276853c164e130ef2cd0a"
     }
   ]
 }

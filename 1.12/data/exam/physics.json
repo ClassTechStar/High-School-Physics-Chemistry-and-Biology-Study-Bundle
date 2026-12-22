@@ -1,6 +1,6 @@
 {
   "name": "物理",
-  "total": 246,
+  "total": 250,
   "categories": [
     "力学",
     "电磁学",
@@ -28,7 +28,19 @@
         "牛顿第二定律",
         "匀变速直线运动",
         "摩擦力"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:115f606dd6988d42162480b6a2b4c7c9c25c35bd7c36089ee608db28b9fdb855"
     },
     {
       "id": "PHY_2019_02",
@@ -50,7 +62,19 @@
         "交变电流",
         "法拉第电磁感应定律",
         "正弦式交变电流"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a2b896370a46ad6d920d8f516d2f24a02d18f5b8f876996e0ecd6910653b82f5"
     },
     {
       "id": "PHY_2020_03",
@@ -72,7 +96,19 @@
         "机械能守恒定律",
         "实验误差分析",
         "打点计时器使用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8e39f3053831ceaf74a3e8bfa1848aa6a36878649bc4ab8054b471aadd62d118"
     },
     {
       "id": "PHY_2021_04",
@@ -95,7 +131,19 @@
         "弹性碰撞",
         "动量守恒",
         "能量守恒"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d0407d8b2fe1d2f0df252b068887dce6d78676f08e0acd311480372fcac341bb"
     },
     {
       "id": "PHY_2022_05",
@@ -117,7 +165,19 @@
         "闭合电路欧姆定律",
         "电功率",
         "串并联电路"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3d7cb574bb6592937fb386d4aa8e766ff5846e6681b5ed5f5123854bdb542472"
     },
     {
       "id": "PHY_2023_06",
@@ -139,7 +199,19 @@
         "带电粒子在电场中的运动",
         "类平抛运动",
         "动能定理"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4c89a9ecc59ddb9a407d67931121bb2abf504e45e63af1173a59e3eae079d348"
     },
     {
       "id": "PHY_2024_07",
@@ -162,7 +234,19 @@
         "光的折射",
         "双缝干涉",
         "光电效应"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:74f9ecbe18563efc20d024788957bc91d0b3ec6cabbd6c890598c4303bfebab4"
     },
     {
       "id": "PHY_2018_08",
@@ -182,7 +266,20 @@
       "analysis": "速度既有大小又有方向，是矢量；质量、时间和路程只有大小没有方向，是标量",
       "knowledgePoints": [
         "矢量与标量"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(35字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:73f6d5e6a3061fdc9465e363786e72d8fd7b3f95c775ffab3627f7f97c8d5e44"
     },
     {
       "id": "PHY_2019_09",
@@ -203,7 +300,20 @@
       "knowledgePoints": [
         "惯性",
         "牛顿第一定律"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e85629c26b977e41a7a6f0697c98af377330ee255bc67d487ebbbea102bf79f4"
     },
     {
       "id": "PHY_2020_10",
@@ -223,7 +333,20 @@
       "analysis": "匀速圆周运动速度方向时刻改变，是变速运动；加速度方向指向圆心时刻改变；合外力大小不变方向时刻改变；动能不变",
       "knowledgePoints": [
         "匀速圆周运动"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(53字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:58ee5e51ecda70a6d276e32fe75400a4cd25b6a34021bef7ab1f2fb6311e56bf"
     },
     {
       "id": "PHY_2021_11",
@@ -244,7 +367,19 @@
       "knowledgePoints": [
         "牛顿第一定律",
         "二力平衡"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ea5bd28f99abcb018ed7e929faed86ffff08ead70bb930a92ac6d563db01bcfa"
     },
     {
       "id": "PHY_2022_12",
@@ -265,7 +400,20 @@
       "knowledgePoints": [
         "牛顿第二定律",
         "摩擦力"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(41字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6f9bf3c36eb35c509c63f60dccf06dbf38c74860c9dd0ce8616f98bb98a74bb6"
     },
     {
       "id": "PHY_2023_13",
@@ -285,7 +433,20 @@
       "analysis": "由F=kq₁q₂/r²，距离变为2r，F'=F/4",
       "knowledgePoints": [
         "库仑定律"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9305bc3af5743b29d488198f0aada698e776b0fc1db516b2bf630c7337c5313f"
     },
     {
       "id": "PHY_2024_14",
@@ -305,7 +466,20 @@
       "analysis": "电场线是描述电场的假想曲线，起始于正电荷终止于负电荷，不相交，匀强电场中为平行直线",
       "knowledgePoints": [
         "电场线"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(41字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:283a569badc589d3cfa2f0a03d6e640248423199fa7de736375401c6f71404dc"
     },
     {
       "id": "PHY_2025_01",
@@ -325,7 +499,20 @@
       "analysis": "汽车停下时间t=v/a=10/2=5s，6s前已停。位移s=v²/(2a)=100/4=25m",
       "knowledgePoints": [
         "匀变速直线运动"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(47字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b5b350852b0ed68b9a24a1256e85d89a0ff160a3d3a561f50a4670b31c4a99b8"
     },
     {
       "id": "PHY_2025_02",
@@ -346,7 +533,20 @@
       "knowledgePoints": [
         "动能定理",
         "摩擦力"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(51字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e2406c33e0928a1218554c26fd895bee4340c62f9f1265368380b632dd035f88"
     },
     {
       "id": "PHY_2025_03",
@@ -366,7 +566,20 @@
       "analysis": "U₂=U₁n₂/n₁=220×1/2=110V",
       "knowledgePoints": [
         "变压器"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(23字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5657928bb46a290e6721e089d0811a2480fd2c167c542be99b584f986916f65b"
     },
     {
       "id": "PHY_2025_05",
@@ -386,7 +599,20 @@
       "analysis": "光在不同介质中频率和颜色不变，但波长λ=λ₀/n改变，传播速度v=c/n改变",
       "knowledgePoints": [
         "光的折射"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(38字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6aeee72c679eaa06813469eca2d018394b2a492aaae5cd1116d20783b29e0bc4"
     },
     {
       "id": "PHY_2025_06",
@@ -407,7 +633,20 @@
       "knowledgePoints": [
         "自由落体",
         "机械能守恒"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f7a69f90dc7ded6c8165d2dc068559e13c6e44635d1212ac888e7caec815c71c"
     },
     {
       "id": "PHY_2025_07",
@@ -428,7 +667,20 @@
       "knowledgePoints": [
         "理想气体状态方程",
         "玻意耳定律"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d584a5e4f21c8370f5fb3aa163a9de9fb553a249041edd1823032e13fc075d87"
     },
     {
       "id": "PHY_2025_08",
@@ -448,7 +700,20 @@
       "analysis": "熔化是固态变液态需要吸热；凝固、液化、凝华均放热",
       "knowledgePoints": [
         "物态变化"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:987bfa67be9950d50cf761eeacbb234a55f23ccf2d595998c72a37ca6ec85950"
     },
     {
       "id": "PHY_2026_01",
@@ -468,7 +733,20 @@
       "analysis": "平抛运动：水平方向不受力做匀速直线运动；竖直方向只受重力做自由落体",
       "knowledgePoints": [
         "平抛运动"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(33字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7e12acb382fea7469e2a1b3d604f5c90e8c4e72a3cbe80349356d1d8b5778a3e"
     },
     {
       "id": "PHY_2026_02",
@@ -489,7 +767,20 @@
       "knowledgePoints": [
         "圆周运动",
         "向心力"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(47字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:de94e17591e19d6f60c5e91bea31de5a3e76e82aa5af744f2301835ac0776340"
     },
     {
       "id": "PHY_2026_03",
@@ -510,7 +801,20 @@
       "knowledgePoints": [
         "万有引力",
         "失重"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(41字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c0df78344a55d2e4c83c3de5b7eb5ea03707e3839dd83be37066748046635afa"
     },
     {
       "id": "PHY_2026_04",
@@ -530,7 +834,20 @@
       "analysis": "用右手握住螺线管，四指弯曲方向为电流方向，大拇指所指方向即为螺线管内部磁感线方向",
       "knowledgePoints": [
         "安培定则"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c2adf0ea4562546a6213052e866889bf95cbd1bf11d0fd9c5b0edc4d1bf5867e"
     },
     {
       "id": "PHY_2026_05",
@@ -551,7 +868,20 @@
       "knowledgePoints": [
         "电磁感应",
         "动生电动势"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(20字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e81de4ecceb64f558166a19e2dd920eee5d7a1343d91d87f9cf9a9b8fff4cb9e"
     },
     {
       "id": "PHY_2018_30",
@@ -572,7 +902,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d3203b5caa2cb057acf12b0b7c4cb57595d03a4e1d41150153e47804bcb217c9"
     },
     {
       "id": "PHY_2019_31",
@@ -593,7 +935,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0d6185bfff5cddfa7ebc3fd1fa4675c105f37f2beeacd730a086cf9a3c99d8c4"
     },
     {
       "id": "PHY_2020_32",
@@ -614,7 +968,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8fc705fce7bd9c9007329e398b1479984fbfe770e0fe28d4335e02117a83e917"
     },
     {
       "id": "PHY_2021_33",
@@ -635,7 +1001,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:66d7f6cd19b8d0e2d33e8616cdac37b26d7a382c99079e0255e06c826d7ff104"
     },
     {
       "id": "PHY_2022_34",
@@ -656,7 +1034,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6637fff988e7230bbc88424f7d38b81f0788c7a35bda1e9a7c83a383f23630c8"
     },
     {
       "id": "PHY_2023_35",
@@ -677,7 +1067,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5ef563f7489b7a71dbe4f4d4531bcbdbed8bc72cd6c0962ffc24b4bf94ddbe36"
     },
     {
       "id": "PHY_2024_36",
@@ -698,7 +1100,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e72717ce788da2529834f7d3f20e6d695c33cf9d6e364628602f82e3afcafbc7"
     },
     {
       "id": "PHY_2025_37",
@@ -719,7 +1133,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fe904fa2033c16f1b206e61530085ba70d5b6db45bf1aebbb25e11f962e14e1e"
     },
     {
       "id": "PHY_2026_38",
@@ -740,7 +1166,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2b68c7c99894760b2e6acab23322a7e20cee48178fa5597bc3e3e7fa4fb93879"
     },
     {
       "id": "PHY_2018_39",
@@ -761,7 +1199,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:52b70fb4bbcc897e5737dd4c9907bbffeb91d2ace5b797a5b7a8dd1e87661174"
     },
     {
       "id": "PHY_2019_40",
@@ -782,7 +1232,19 @@
       "knowledgePoints": [
         "力学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ef0cda262bf0aa89af83f7ba15990956d856ecf614ae75ad3e99a46e47715a13"
     },
     {
       "id": "PHY_2020_41",
@@ -803,7 +1265,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5c969e9acd31c545b3dd7a2e0d5472da21eba082f0e9208533518c5f77bc73ba"
     },
     {
       "id": "PHY_2021_42",
@@ -824,7 +1298,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f0e88e5f8bf2865e66d023d7981bff972f902b9451483c78f0f0fa281b7a3730"
     },
     {
       "id": "PHY_2022_43",
@@ -845,7 +1331,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ad2ea158181634a41168663a31220eb42865733b1f91da296d1fafc58c087b0e"
     },
     {
       "id": "PHY_2023_44",
@@ -866,7 +1364,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5b15e78994263e6842068242815817a9df58fedd03e1108c639c7510a9c143ea"
     },
     {
       "id": "PHY_2024_45",
@@ -887,7 +1397,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6d6f7b1a95b9c8e4a378fb3dbc73aef63292e03b7837964d44695a63849c4629"
     },
     {
       "id": "PHY_2025_46",
@@ -908,7 +1430,19 @@
       "knowledgePoints": [
         "热学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:09bd0b33b31262b5a554d97e8af4403af05aaadd29cf0fa9aca614d23c013936"
     },
     {
       "id": "PHY_2026_47",
@@ -929,7 +1463,19 @@
       "knowledgePoints": [
         "热学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:76c2d04ab7aee082b23655374e1c8a2c94ef938d0d24ea201c7cd89d4e67af85"
     },
     {
       "id": "PHY_2018_48",
@@ -950,7 +1496,19 @@
       "knowledgePoints": [
         "热学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d15c7083c01d7db50817a3d4bcfc2ff06e08113e371e88a70e8444cdf1660d1d"
     },
     {
       "id": "PHY_2019_49",
@@ -971,7 +1529,19 @@
       "knowledgePoints": [
         "热学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6c3e9dfbeddad8a8802ec7d0f41dacf3bafa09b579ae989d11d79ce7bdff3480"
     },
     {
       "id": "PHY_2020_50",
@@ -992,7 +1562,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:dd06b5a977df2016475419d01ad5b46e0d33a9b46376656a12cfa4dd3b6dd2f9"
     },
     {
       "id": "PHY_2021_51",
@@ -1013,7 +1595,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d161a62c2dcd2166e6596229a589eb186379571712d42ad03c85beca26a30187"
     },
     {
       "id": "PHY_2022_52",
@@ -1034,7 +1628,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cc45102be2e2e633346833e6ea7564a1f859f45dea42695e34f4fa4ab1ef1183"
     },
     {
       "id": "PHY_2023_53",
@@ -1055,7 +1661,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:72151d69950361a400132bb0d8ea51f9329acfb599740edb95e6b6e282546090"
     },
     {
       "id": "PHY_2024_54",
@@ -1076,7 +1694,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7fb45f694e10c3d7f0ae36a753a361c8c60149f588dacc8a72c1313d54bf1ebe"
     },
     {
       "id": "PHY_2025_55",
@@ -1097,7 +1727,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e2f61d0b06c7e74ffcbfbe94c1fdbd00dee750af9570e43789e405e6de677a8e"
     },
     {
       "id": "PHY_2026_56",
@@ -1118,7 +1760,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8600bb9a5fb462fb88a1bb79cf646090af4b6635155b553dde9ed7d760e6830a"
     },
     {
       "id": "PHY_2018_57",
@@ -1139,7 +1793,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6bf7eaea521aa18940612e91b629723847977b865315686189a28279942ec27a"
     },
     {
       "id": "PHY_2019_58",
@@ -1160,7 +1826,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2be79e4aab085c93fa7c1f78f29a4c51579c8689f2d78b24c65612c8856caa3c"
     },
     {
       "id": "PHY_2020_59",
@@ -1181,7 +1859,19 @@
       "knowledgePoints": [
         "电磁学",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:821025488a0fcba6e49c41efb57059fb3d47893a1d6b7aa24192a812a6184d14"
     },
     {
       "id": "PHY_2021_60",
@@ -1202,7 +1892,19 @@
       "knowledgePoints": [
         "实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:505f0503781fcd975d33835f4df10da8910987c62ee7ef96548db91ec21f600f"
     },
     {
       "id": "PHY_2022_61",
@@ -1223,7 +1925,19 @@
       "knowledgePoints": [
         "实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:25247bd9bbf946d85a079148a060990ed304f6ee5497ce46181ca2eac482fc96"
     },
     {
       "id": "PHY_2023_62",
@@ -1244,7 +1958,19 @@
       "knowledgePoints": [
         "实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5323bee7214853a26e281091c0c347bd23ecb630e209638e5df3a2c4d0e016e3"
     },
     {
       "id": "PHY_2024_63",
@@ -1265,7 +1991,19 @@
       "knowledgePoints": [
         "实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1cc4b86df92f150606624ec6af718233416bf2244d83b7e4754a81bac5af8af3"
     },
     {
       "id": "PHY_2025_64",
@@ -1286,7 +2024,19 @@
       "knowledgePoints": [
         "实验",
         "基础概念"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7bef4d95d376401f4c89e5602998e1e42ef604cf2cb6b75a492d82c9114a612e"
     },
     {
       "id": "physics_2018_100",
@@ -1307,7 +2057,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:877729c5d5be74a3078c2fdf38b0be90f7f718bf7163557d5069c4936e3ac4e2"
     },
     {
       "id": "physics_2019_101",
@@ -1328,7 +2090,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:027c108689e31f49a7236caf406db037ec2c11ba5a3f0c0c3614b3be823bd95a"
     },
     {
       "id": "physics_2021_103",
@@ -1349,7 +2123,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6906665c8a3603a59325a57640c738d1c50922791b966268bfc9dc6a356ac3f6"
     },
     {
       "id": "physics_2022_104",
@@ -1370,7 +2156,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b1c2da57564ed25082a245bd1e061205db62bcab8c2861f712f3463345e7a9b3"
     },
     {
       "id": "physics_2026_108",
@@ -1391,7 +2189,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:dbbd7498ff713c71a95f3640974ee8c8bba373194bb0cba1ed58a1a9c1de1207"
     },
     {
       "id": "physics_2018_109",
@@ -1412,7 +2222,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:17cd0365aa8a20242de04b20fa097d7c5693e1b065318359e0c571bd22206447"
     },
     {
       "id": "physics_2023_114",
@@ -1433,7 +2255,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a8e9ae81391ba0096fb580800b3a678f5f76695a1e14defee9418a73d7c54191"
     },
     {
       "id": "physics_2024_115",
@@ -1454,7 +2288,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:85d4f8041d96e0db4b88c7136eee7c9b578d089acf468a697074c40ec9cf5f59"
     },
     {
       "id": "physics_2025_116",
@@ -1475,7 +2321,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1e3144b6ebb7cf10371cc42938b96e2176b10472ff0b4f0d6098c2f1fe45b89e"
     },
     {
       "id": "physics_2026_117",
@@ -1496,7 +2354,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2028326c97783b75cd08f43aa44bc659574e0c068d04157883b796db171f93ef"
     },
     {
       "id": "physics_2023_123",
@@ -1517,7 +2387,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c6e2fea124550e476f9ae88f5570eb412917e1863774be51c0b1781c39ad6cae"
     },
     {
       "id": "physics_2024_124",
@@ -1538,7 +2420,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:adca45f2e837911d89bafa75cc4c15ea3e4d6985d957f1bd18b8a209fdb879da"
     },
     {
       "id": "physics_2026_126",
@@ -1559,7 +2453,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:875426a2a44c0545d94e42446c4555de934a7f0d879ff78de07ed6fa85330399"
     },
     {
       "id": "physics_2019_128",
@@ -1580,7 +2486,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c69df1daeef193cc1494e041396e20b127cd2f01f2d1438ac235295c2218f249"
     },
     {
       "id": "physics_2022_131",
@@ -1601,7 +2519,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:de897a83a3aa147e1dd5e296e1f9ec90f36687bd157d1f939f49a991084140fb"
     },
     {
       "id": "physics_2018_136",
@@ -1622,7 +2552,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cbe72e2c311afb779fb5fb0c34a17b1d5b469028835bb14efa21620c242603ca"
     },
     {
       "id": "physics_2019_137",
@@ -1643,7 +2585,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0e82c1978447d7f4ee87b7f1f00b31e56c2e2f7df494d8268c7520d7147fbb7e"
     },
     {
       "id": "physics_2021_139",
@@ -1664,7 +2618,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:523fccd885a4d31f0b89ea97858a650b57c10b622c7654c1cdd620eede9683c6"
     },
     {
       "id": "physics_2022_140",
@@ -1685,7 +2651,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bfa95ad4f349c1b835165a2f7ab252c07110f0461af42cdb77ed9e0db0fa3dcd"
     },
     {
       "id": "physics_2024_142",
@@ -1706,7 +2684,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:69e8379081b7dd9f13a582510acb232562ffb0f14a6c455d9f4aa927ea06aa95"
     },
     {
       "id": "physics_2020_147",
@@ -1727,7 +2717,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:98ebbeb1b0d63cc5e01028046c4699ffcc14b35829b714f84e6581d62726ddfc"
     },
     {
       "id": "physics_2021_148",
@@ -1748,7 +2750,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:91c98b385c6520d2644d6e4bcef20a4dd9ccbac45fa2d4bec1c449074a25bfd4"
     },
     {
       "id": "physics_2020_202",
@@ -1769,7 +2783,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6f7de21a0f4b6d208b6437e4eb4db17f174917527d94151285ea17520cfcd211"
     },
     {
       "id": "physics_2022_204",
@@ -1790,7 +2816,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d80870a5fe68278df0c3acf0052f0fd240872130622a865fea8ea40e974b5a2a"
     },
     {
       "id": "physics_2018_209",
@@ -1811,7 +2849,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b6257dfbd459106d4499207f7b233c36f80d5c1ecefaed9eba96366ed9d24e67"
     },
     {
       "id": "physics_2019_210",
@@ -1832,7 +2882,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:42289dd80cbfd91b5c597e1efe78ff3b53df57bbb6e9049dd15bd29eeec779a9"
     },
     {
       "id": "physics_2024_215",
@@ -1853,7 +2915,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3200c7ca411d2df462be79c0cb22d4accaea27eaee71a78079915b28fecd1943"
     },
     {
       "id": "physics_2025_216",
@@ -1874,7 +2948,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b57303ea328a819e04c58852f1a386deddff188b68af1688b1de5768ea5b139e"
     },
     {
       "id": "physics_2026_217",
@@ -1895,7 +2981,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c3a44ed66d9507ca824c7830fcfa8b8e3bdcea5a4af00df7911b56d44bc14084"
     },
     {
       "id": "physics_2018_218",
@@ -1916,7 +3014,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:32d59c4386ccdad2b4a27d6fda686a645e29ef6e1171bb6eaf83d5ac7452e8db"
     },
     {
       "id": "physics_2019_219",
@@ -1937,7 +3047,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5d6fc669898596e2aada3fa0c764ec8b4d1674bf3d310e340826f69a3a57d847"
     },
     {
       "id": "physics_2020_220",
@@ -1958,7 +3080,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:260c52aef63a3715c2f6c176f61a8ab6c9ab6b34c4c92d1fef99ae95d3aeaa69"
     },
     {
       "id": "physics_2018_227",
@@ -1979,7 +3113,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:54b8c862999ada7f71e5b71bc8d0458c4f504676ae788f8d050398b8898f022d"
     },
     {
       "id": "physics_2019_228",
@@ -2000,7 +3146,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a6376ff24e9f8ca6ff0ea13a2bd8ea16b0ca2fb065ec3408f6a1d092e562a659"
     },
     {
       "id": "physics_2022_231",
@@ -2021,7 +3179,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:518a9c7c99609b491b68e3bc3a85c10b2c5d90c80fa3663b04bcad62056c1082"
     },
     {
       "id": "physics_2024_242",
@@ -2042,7 +3212,19 @@
       "knowledgePoints": [
         "能源",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b87e593939dde6f95981dea3dac1e7b4be577d7a2f1ab6ef80aee46b0b6d5d85"
     },
     {
       "id": "physics_2025_243",
@@ -2063,7 +3245,19 @@
       "knowledgePoints": [
         "能源",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:dd875256f64115def02e5b676c6c33990d5820843407c18edd31e0b4e05b4e21"
     },
     {
       "id": "physics_2026_244",
@@ -2084,7 +3278,19 @@
       "knowledgePoints": [
         "能源",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a6025a74da3944cc97d531c294250c4faa6c7226ee7e4fd331ade1795fb48991"
     },
     {
       "id": "physics_2018_245",
@@ -2105,7 +3311,19 @@
       "knowledgePoints": [
         "能源",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7e17c8279b20954a72963cc2be12538a332422807cc643b4d90a0b0601679567"
     },
     {
       "id": "physics_2021_248",
@@ -2126,7 +3344,19 @@
       "knowledgePoints": [
         "能源",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b23c2ea186915bc0dab955c3f83e3d0337eda5174d10cb1e02997ae6c8badea1"
     },
     {
       "id": "physics_2022_249",
@@ -2147,7 +3377,19 @@
       "knowledgePoints": [
         "热学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f58192d3154f087a97fc2f2b23a9d6b9707ade7ac7712cdaee26307b1f231488"
     },
     {
       "id": "PHY_2025_24",
@@ -2167,7 +3409,19 @@
       "analysis": "匀变速直线运动的速度公式 v=v₀+at，代入 v₀=2m/s、a=3m/s² 和 t=3s（第 3s 末对应 t=3s），得 v=2+3×3=11m/s。\n\nA 项 8m/s 对应 t=2s 时的速度，把「第 3s 末」读错；B 项 9m/s 只取 a·t=9，漏掉了初速度；D 项 12m/s 相当于把时间取成 4s，与题目「第 3s 末」的条件不符。",
       "knowledgePoints": [
         "匀变速直线运动"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c9daa3084e0a39d2c7e6dc748ebaf41a82a953d190876a9bed8325d70f41e971"
     },
     {
       "id": "PHY_2025_25",
@@ -2188,7 +3442,19 @@
       "knowledgePoints": [
         "机械能守恒",
         "动能"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:56787ad58ab61795457ab9dd237c076c1a6d94fa8de3b1a2f86c4ee94b540552"
     },
     {
       "id": "PHY_2025_26",
@@ -2208,7 +3474,20 @@
       "analysis": "对折后长度减半，截面积加倍，R'=ρ(L/2)/(2S)=R/4",
       "knowledgePoints": [
         "电阻定律"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:00d95921d88dc7ca8afc6c1acf0e4bc71663f11c32d60a235a3ef5c68f5ea325"
     },
     {
       "id": "PHY_2025_27",
@@ -2229,7 +3508,19 @@
       "knowledgePoints": [
         "洛伦兹力",
         "圆周运动"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fda3d9916ae5ba60c1ac11594f2c8d5bfa2722ed5d3f8f1e1e28391de710016f"
     },
     {
       "id": "PHY_2025_28",
@@ -2250,7 +3541,19 @@
       "knowledgePoints": [
         "玻尔理论",
         "能级跃迁"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:49d2ebbeb740a71fc24341181b0a08541ccd3bf9ba34e49058407e08e37c6370"
     },
     {
       "id": "PHY_2025_29",
@@ -2271,7 +3574,19 @@
       "knowledgePoints": [
         "光电效应",
         "光子"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8d6d442504ac8802d8ecf46ed860057842a0c25c4b14f830bc4493514325150b"
     },
     {
       "id": "PHY_2025_30",
@@ -2292,7 +3607,20 @@
       "knowledgePoints": [
         "多用电表",
         "电阻测量"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4cf43a13c91f2d5082991ea03785ddcbe2367becb2a3d04177f673eed64341e5"
     },
     {
       "id": "PHY_2026_19",
@@ -2312,7 +3640,20 @@
       "analysis": "力是物体对物体的作用，不接触也可有力（如万有引力、电磁力）",
       "knowledgePoints": [
         "力的概念"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:45c053242856557d7c631f64effbfd19dd40d0206e8185c6a60eac9ba2582bb6"
     },
     {
       "id": "PHY_2026_20",
@@ -2332,7 +3673,20 @@
       "analysis": "水平方向匀速：x=v₀t=10×1=10m",
       "knowledgePoints": [
         "平抛运动"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(21字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:48056c57c775f2df235ce510482edc0005f3ab99e4e11ecbf02844ab7071433e"
     },
     {
       "id": "PHY_2026_21",
@@ -2353,7 +3707,19 @@
       "knowledgePoints": [
         "圆周运动",
         "向心力"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0833d565bb06808495da9da4dceff14a2d99f29532f344cbba5bf40999ac212a"
     },
     {
       "id": "PHY_2026_22",
@@ -2374,7 +3740,19 @@
       "knowledgePoints": [
         "电磁感应",
         "法拉第定律"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:263060c6197aa62d8d7e6b46f86aa37a9bb7617ae5b6ca5b61d6b834cce5529c"
     },
     {
       "id": "PHY_2026_23",
@@ -2394,7 +3772,20 @@
       "analysis": "U₂=U₁×n₂/n₁=220×55/1100=11V",
       "knowledgePoints": [
         "变压器"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(27字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:00b668754866dccddfafa8bb7d4057c2f0472ae7fdde97d690f10112c26d6364"
     },
     {
       "id": "PHY_2026_24",
@@ -2415,7 +3806,19 @@
       "knowledgePoints": [
         "光的干涉",
         "波粒二象性"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:08c535e5a01e6aaa7236a5dfd92e947df3909b02357599431a6062dde75f023c"
     },
     {
       "id": "PHY_2026_25",
@@ -2436,7 +3839,20 @@
       "knowledgePoints": [
         "核裂变",
         "核反应方程"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1784f1c91dbaa7534928802f4bc4afad954f2f23eeb75d7402a9d19ff8103057"
     },
     {
       "id": "PHY_2026_26",
@@ -2457,7 +3873,20 @@
       "knowledgePoints": [
         "机械能守恒",
         "实验"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(23字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c6c08788738bab5aa12cdf5d50545cfbba1019cf06968c83e8926b514c18df76"
     },
     {
       "id": "PHY_2026_27",
@@ -2478,7 +3907,19 @@
       "knowledgePoints": [
         "简谐运动",
         "周期频率"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b0e35a12fe39482aa2de1d848e645830e36ee0833fc55e56d21efa1d91744204"
     },
     {
       "id": "PHY_2026_28",
@@ -2499,7 +3940,20 @@
       "knowledgePoints": [
         "理想气体状态方程",
         "热力学第一定律"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3b31346b3f931f0a47f02c641d485873c291489052a8257d79a0598762be88fa"
     },
     {
       "id": "PHY_2026_29",
@@ -2520,7 +3974,20 @@
       "knowledgePoints": [
         "洛伦兹力",
         "圆周运动"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:772689db8462dfb1530926bfb35594e3a7e636d9a9d67e9275b8e35ffea6b94f"
     },
     {
       "id": "PHY_2026_30",
@@ -2541,7 +4008,19 @@
       "knowledgePoints": [
         "闭合电路欧姆定律",
         "实验"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3487225112bcfb8b82fb2c939219ef907a6d133344ed35eaa07739c5b5985957"
     },
     {
       "id": "PHY_2020_102",
@@ -2562,7 +4041,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e64dfeb848d104162e285e4c6bf075d38516934889be642fb28885911dc94e34"
     },
     {
       "id": "PHY_2023_105",
@@ -2583,7 +4074,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:64cf9e3562ba3ddb2dd60370aff250eb5e77c1a7ed881412ec5ec30a8b686128"
     },
     {
       "id": "PHY_2024_106",
@@ -2604,7 +4107,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:02a266bbf2ade21bcd1e21c2568799a4cb2333f346af649bcd73b7527727e542"
     },
     {
       "id": "PHY_2025_107",
@@ -2625,7 +4140,19 @@
       "knowledgePoints": [
         "力学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f2b7e53e22cce1073c9d9b0920fd6875f7d203d2fc9f49f649daf9d85a3a745f"
     },
     {
       "id": "PHY_2019_110",
@@ -2646,7 +4173,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:23e14d392d989632fe18e70fdb0cb3a6d966f2bf85cd25da339b6ee63f8d175c"
     },
     {
       "id": "PHY_2020_111",
@@ -2667,7 +4206,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:236c1e72085185e7faabf7139f4f088af89c4d317b90480b3d0c326e89f9219b"
     },
     {
       "id": "PHY_2021_112",
@@ -2688,7 +4239,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:34cd445c8fbd9916cbec1355148ce49f66f91f48de89441325aa24502db07feb"
     },
     {
       "id": "PHY_2022_113",
@@ -2709,7 +4272,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3bfca0c5d5f8c3b894610cb7b968458bae7e79eef3fe2ee35c0de730af9df154"
     },
     {
       "id": "PHY_2018_118",
@@ -2730,7 +4305,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:536d82bec6a9627a0f3da96daf2930884cc2d5d4619c46e69d110163b5c177f9"
     },
     {
       "id": "PHY_2019_119",
@@ -2751,7 +4338,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:554e264a7bdd02e3cb183ec3acef45cbbd9716252ef5a09e2256f2e9adb6943f"
     },
     {
       "id": "PHY_2020_120",
@@ -2772,7 +4371,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0d32ea9bb81eee0c7c982798f98e9c2486604d6ae7b73ae06a99d532d1a6f1e1"
     },
     {
       "id": "PHY_2021_121",
@@ -2793,7 +4404,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:38d81f96925f163b53ad9134ebef75223830f5c5bf0944617b5603e81f7cdae4"
     },
     {
       "id": "PHY_2022_122",
@@ -2814,7 +4437,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:84f2dcb44ec91dc480fbdf462c86e6eaff5c83ee0183e38e966d9406e19da98c"
     },
     {
       "id": "PHY_2025_125",
@@ -2835,7 +4470,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:53b6685bb8e6db2b5029ab4f5e4042096017688c17852891b4af016171b82e42"
     },
     {
       "id": "PHY_2018_127",
@@ -2856,7 +4503,19 @@
       "knowledgePoints": [
         "电磁学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5d6006a876607f82cf07221883f524f36c3d8b7baf2e6e7d2a361285d5466bfd"
     },
     {
       "id": "PHY_2020_129",
@@ -2877,7 +4536,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:040b68ab61a74dd5b5f5af4f8505ea979bfd186b74c77507728b7f3bb396ed14"
     },
     {
       "id": "PHY_2021_130",
@@ -2898,7 +4569,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:15f90fdfa46ba74fd2db92f8ceaecfb9e501e4412a36c1ab137802019c784faa"
     },
     {
       "id": "PHY_2023_132",
@@ -2919,7 +4602,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d0dd7849a5891b75777ce76427abda9b8e9ab22ba7ecd9cb3e41216fc6201054"
     },
     {
       "id": "PHY_2024_133",
@@ -2940,7 +4635,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5110fcf3bb2b3592c42e0676fb2b1506330042c3b69640c8d34329ae9325f04c"
     },
     {
       "id": "PHY_2025_134",
@@ -2961,7 +4668,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:485f5960fef0d71025b332cea110e72967604c50634356fa0aa2ff38cdbed521"
     },
     {
       "id": "PHY_2026_135",
@@ -2982,7 +4701,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1b2da482bc9cea34e04ec7549ff62c61ac76b9bb73a5e1219ec08074bc02867b"
     },
     {
       "id": "PHY_2020_138",
@@ -3003,7 +4734,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:01be6874f5bbcd8022101e36b0299c28e8e550cc285612c5f86623585495d978"
     },
     {
       "id": "PHY_2023_141",
@@ -3024,7 +4767,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:15fb95f070bb3327ae9d49f35f56b1331e6a0fa5989a6178608521e78aa4f0d9"
     },
     {
       "id": "PHY_2025_143",
@@ -3045,7 +4800,19 @@
       "knowledgePoints": [
         "热学",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:11f0ee44c1d8f3e0a9de1da4e527921cfb6bf435375a202240f36d9c4229293e"
     },
     {
       "id": "PHY_2026_144",
@@ -3066,7 +4833,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4c0d4d3f9755ad65b806e4649e526b7eeee387d12ce12b41539a0e3f98769ffa"
     },
     {
       "id": "PHY_2018_145",
@@ -3087,7 +4866,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:147101012ae1b52c259c2b33373129092c6f2e3d345baa0cee878c2653ba86f9"
     },
     {
       "id": "PHY_2019_146",
@@ -3108,7 +4899,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d2c43d14e2f43445512968c2e66afb7b6265077e97282965dfb18c0543d45387"
     },
     {
       "id": "PHY_2022_149",
@@ -3129,7 +4932,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:aa4065a6485943ea8bc910d37c508d6491a3b43337a25263433bc9df177c9692"
     },
     {
       "id": "PHY_2023_150",
@@ -3150,7 +4965,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:db3b8d2a0d114fb36fe00eba1626b1c997e77483c8d1e8c89d7b2258da9864df"
     },
     {
       "id": "PHY_2024_151",
@@ -3171,7 +4998,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3ed73d4756397d88460c4c6f5174b6b1961eb75e809f44f642e7a5b5bca28a1d"
     },
     {
       "id": "PHY_2025_152",
@@ -3192,7 +5031,19 @@
       "knowledgePoints": [
         "实验",
         "综合应用"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9c220cc06d58f14c5d9d6809fe8354716b8e65308b07596d7c5ebe8b09624738"
     },
     {
       "id": "PHY_2018_200",
@@ -3213,7 +5064,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:36c1a59b939c7be6ecadb82e0a215a608d1c1771217641af515ab55bedc9cf0f"
     },
     {
       "id": "PHY_2019_201",
@@ -3234,7 +5097,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ad17a4bcdee375d7086477cbb8a1e21c495e93c3635953a7cf275a9b153809cd"
     },
     {
       "id": "PHY_2021_203",
@@ -3255,7 +5130,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:de27e25fd9938853a10015190ce7df464a1b405c3957c7c54e815e247760c6e9"
     },
     {
       "id": "PHY_2023_205",
@@ -3276,7 +5163,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2fe1a13a23ed6c15dad298b0142037853db508750c2f1d0661f7e61df68d278e"
     },
     {
       "id": "PHY_2024_206",
@@ -3297,7 +5196,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c3701bcab59ab7817dee41b2b9a6650288e2fe901190b2d88d8e595220fd2c0d"
     },
     {
       "id": "PHY_2025_207",
@@ -3318,7 +5229,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f6de4756c15114a1a927ee8350bf9a880c5ec1f54986b0876bff9e74e0c58bee"
     },
     {
       "id": "PHY_2026_208",
@@ -3339,7 +5262,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:19f35007b69a625c0cff05dcf95bced86dc7a04f68d63276559bb03386e12b27"
     },
     {
       "id": "PHY_2020_211",
@@ -3360,7 +5295,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c282de6a9f968753fe05850ede154b4d6d87d96af8cf5fe7af4e3e11fce8aaca"
     },
     {
       "id": "PHY_2021_212",
@@ -3381,7 +5328,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9398420dde47ce5e6a8e74a55e9aa18773d958791216b9298746ec58f1bdb399"
     },
     {
       "id": "PHY_2022_213",
@@ -3402,7 +5361,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:01e1d62a645e19c9a99d141d96282eb64aadf76e37d828c1758868e4582deda0"
     },
     {
       "id": "PHY_2023_214",
@@ -3423,7 +5394,19 @@
       "knowledgePoints": [
         "电磁学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:82d5691f1b9361379dde7d3dfb91775fa4268ea5e2ed040801fd61538a6f4bac"
     },
     {
       "id": "PHY_2021_221",
@@ -3444,7 +5427,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8a9ca7cf8f08cec4bc7df691990793b21385db6fd9005900cccf4dad15f39796"
     },
     {
       "id": "PHY_2022_222",
@@ -3465,7 +5460,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2231ca75a626f1570a225e086972b66ee683cccfea84ed67d13ff1fe4e7158a6"
     },
     {
       "id": "PHY_2023_223",
@@ -3486,7 +5493,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2e453e939d060a0f085a42b81f3c3b4f897dd00cf3fc8caa1ce8d9c86a51d1c6"
     },
     {
       "id": "PHY_2024_224",
@@ -3507,7 +5526,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f97a881205390f45c0fddeae53915435a018c61c8646e8b84ace64d9c0ac0fc3"
     },
     {
       "id": "PHY_2025_225",
@@ -3528,7 +5559,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0b8c9780cc5bbcab1d7542b55cf622448268cb6f3e11d7a161183d92c1925c44"
     },
     {
       "id": "PHY_2026_226",
@@ -3549,7 +5592,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:880fdf7f4e82263ec8f3379c1a86340c5f51cc8452e7c5b46cdf5b88695e2627"
     },
     {
       "id": "PHY_2020_229",
@@ -3570,7 +5625,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e11656daa533db4e67b75e6aefde029d29d6a97da4963bede1e6f05b8bca7649"
     },
     {
       "id": "PHY_2021_230",
@@ -3591,7 +5658,19 @@
       "knowledgePoints": [
         "力学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:637d01609db4b100a2f6aad28c770d8fc491da7d0a303f6a189e854d70ed3792"
     },
     {
       "id": "PHY_2023_232",
@@ -3612,7 +5691,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:868cf841296360a1d50649bfea768459ea991b32865fc4cf7d9df64fce1ff149"
     },
     {
       "id": "PHY_2024_233",
@@ -3633,7 +5724,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4e77d812db26c89722b21a65c4bf7c66824a91c36ed8f2462d7ff456ad6d893b"
     },
     {
       "id": "PHY_2025_234",
@@ -3654,7 +5757,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6e5537bf3c823ef265dd0c3ba98d2fe8d965bb0ec556a0fa45a91a766a230181"
     },
     {
       "id": "PHY_2026_235",
@@ -3675,7 +5790,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a64e2788e1f4aecef41302ef30129a643d64a704bfcd163de267748933087c8b"
     },
     {
       "id": "PHY_2018_236",
@@ -3696,7 +5823,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:443e180ba35b9d671354414d47b9e0e59d0a573330882093af888c86f2a55337"
     },
     {
       "id": "PHY_2019_237",
@@ -3717,7 +5856,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f13d8a8c08559e83495bb7591cf7e7a4d50925aca1cbc074302b189b4b4750c3"
     },
     {
       "id": "PHY_2020_238",
@@ -3738,7 +5889,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a9b97170db8af85e73fbf11bc271b9614a30a90b684d72e9d2e6d638f85e48bc"
     },
     {
       "id": "PHY_2021_239",
@@ -3759,7 +5922,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:569d1c18def6ae89e596fb284182bf3f42a572f37421ef742de9a3f49be3eb13"
     },
     {
       "id": "PHY_2022_240",
@@ -3780,7 +5955,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cf535a87e7d156ff6af2fb669acf413e31bf9455ac56dd31a02442b3e20aa729"
     },
     {
       "id": "PHY_2023_241",
@@ -3801,7 +5988,19 @@
       "knowledgePoints": [
         "光学与原子物理",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a4d6d20dc67c1b479946bfd46e8554b84801fb16736e8da8ee1f14144455077b"
     },
     {
       "id": "PHY_2019_246",
@@ -3822,7 +6021,19 @@
       "knowledgePoints": [
         "能源",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:07138a07e313599571d35926a8c9fb672f7fd1ad1124cbd370c5de867af0035c"
     },
     {
       "id": "PHY_2020_247",
@@ -3843,7 +6054,19 @@
       "knowledgePoints": [
         "能源",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6163a7eaeccd955d98c89526db524b6553d23b0ccc80b9ea292695b432cb49a2"
     },
     {
       "id": "PHY_2023_250",
@@ -3864,7 +6087,19 @@
       "knowledgePoints": [
         "热学",
         "高频考点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:051f123e53b4d4fa2814c9ddf1cabb3698ff5dd8322137be448b4825501cd8aa"
     },
     {
       "id": "CONTRIB_PHY_01",
@@ -3886,7 +6121,20 @@
         "圆周运动",
         "线速度",
         "角速度"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(53字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9f332ad249f7733982e8c9c1b574c51c31ce31e969fd540707d8f892a9dc9de6"
     },
     {
       "id": "CONTRIB_PHY_02",
@@ -3908,7 +6156,20 @@
         "静电场",
         "电场强度",
         "试探电荷"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(65字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:05174dcc236bad16bf393f51109b163db13d79ad55377f9eca344654479d949f"
     },
     {
       "id": "CONTRIB_PHY_03",
@@ -3930,7 +6191,20 @@
         "光电效应",
         "饱和光电流",
         "光强"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(62字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cdf1876f8c178c673398ce24e023bdf402e8a2dfff576930cb5ab2fcf07746ce"
     },
     {
       "id": "CONTRIB_PHY_04",
@@ -3952,7 +6226,20 @@
         "刻度尺读数",
         "估读",
         "实验数据处理"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(53字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b640ab8f6cf60920ea3a7733d6c108a1a31d8e2ced1ec503da2c9aef5f0c2204"
     },
     {
       "id": "INT_MC_001",
@@ -3977,7 +6264,19 @@
         "电磁感应",
         "法拉第定律"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ce5e699dd4a93f0dd9fb14ed1dbe302a9acf2f1a37ca7e60eb760893e89c2ce1"
     },
     {
       "id": "INT_MC_002",
@@ -4001,7 +6300,19 @@
       "knowledgePoints": [
         "光的折射"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:449a4af5c6754f496ba45d280c9c23beaa2dc3cee357c61131eb62feb3d3e553"
     },
     {
       "id": "INT_MC_003",
@@ -4026,7 +6337,19 @@
         "热学",
         "综合应用"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d4c77216756b7394129916985fb5c791319b335aa426bf3f8b19f1b188fe3190"
     },
     {
       "id": "INT_MC_007",
@@ -4051,7 +6374,19 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:95dc0ca1eb6abdfdef9baa374e0daf1aad8ec5ed564f0c679dc7b4325d4ff680"
     },
     {
       "id": "INT_MC_010",
@@ -4076,7 +6411,19 @@
         "闭合电路欧姆定律",
         "实验"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7ed4a7b998e6704188b199ca5916eefb44aedace6d4348c48c9d9996114601f8"
     },
     {
       "id": "INT_MC_011",
@@ -4101,7 +6448,19 @@
         "电磁学",
         "综合应用"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e46a63c7b44488be1881fb2232ab6733273a9951a1e7dc09980c65e8d94232ba"
     },
     {
       "id": "INT_MC_018",
@@ -4127,7 +6486,19 @@
         "实验误差分析",
         "打点计时器使用"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b869e90d283e98799f710656f55103e9385c6a5e2cf80db890739a90883befcb"
     },
     {
       "id": "INT_MC_024",
@@ -4152,7 +6523,19 @@
         "热学",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:32d4a636156de63b1d17e819852b5a993a7d24b0226d930b9f415837de17e2c7"
     },
     {
       "id": "INT_MC_027",
@@ -4177,7 +6560,19 @@
         "力学",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a4198d763cc732f384398d062401b5ed42ef48e05345f79085299af4ef1a6f07"
     },
     {
       "id": "INT_MC_028",
@@ -4202,7 +6597,19 @@
         "力学",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:50c2e05b6a8cdc787f3960fb654012045def2501abb59be4aed257d104f786a9"
     },
     {
       "id": "INT_MC_032",
@@ -4229,7 +6636,19 @@
         "动量守恒",
         "能量守恒"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:aed7b670f838f04724f4e30e22a1efc2c48f635a6b5d0fd9aec418785e487572"
     },
     {
       "id": "INT_MC_034",
@@ -4254,7 +6673,19 @@
         "电磁学",
         "综合应用"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:29d8ece3bada644bdc8685314f879ee1ad67fd9935d40e039d4ca72bc4ed17ea"
     },
     {
       "id": "INT_MC_038",
@@ -4279,7 +6710,19 @@
         "力学",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a223dce80d96f34ecb6f12b15be19a6d85b0853b21f22e2987a95d47d42d5c24"
     },
     {
       "id": "INT_MC_043",
@@ -4304,7 +6747,19 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5b310ae53a317a69a2fc7baafd3fc33de735ad5df110a5a9f6db3f58b570af83"
     },
     {
       "id": "INT_MC_050",
@@ -4329,7 +6784,19 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bbbdf808e2320bdad24c780c24d8ee41db221e94cd1921970e26ed016313a04e"
     },
     {
       "id": "INT_MC_052",
@@ -4354,7 +6821,19 @@
         "实验",
         "基础概念"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2356a634d1e31ca5ce888774974b66c10ef5e3c2afd0474a87c6aca938175f9c"
     },
     {
       "id": "INT_MC_054",
@@ -4379,7 +6858,19 @@
         "力学",
         "高频考点"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d7c0fbd60461844574d44806d1a3791df38bdce1005a0a96590c216dc2660c6d"
     },
     {
       "id": "INT_MC_057",
@@ -4403,7 +6894,19 @@
       "knowledgePoints": [
         "匀变速直线运动"
       ],
-      "qType": "multiple_choice"
+      "qType": "multiple_choice",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f0d1f789fe072ea4b488ac7d55e2f8ecf3eeaded7b066767eaf4847e379bf72d"
     },
     {
       "id": "INT_TF_001",
@@ -4423,7 +6926,20 @@
         "电磁感应",
         "法拉第定律"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c8a19ab0f9fc35e2f2651e7ddbace0bb4564126915778e4e0f935cf48198dacd"
     },
     {
       "id": "INT_TF_002",
@@ -4442,7 +6958,20 @@
       "knowledgePoints": [
         "光的折射"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:53ff268c89a8d2b08101bb1c844389d5d9ad4a59a2bc2fd71dc3dd0bfa3beebc"
     },
     {
       "id": "INT_TF_003",
@@ -4462,7 +6991,20 @@
         "热学",
         "综合应用"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:39892bd145d06eca505ea86273827df89704dbdf216ee490f5b770b991b0211a"
     },
     {
       "id": "INT_TF_007",
@@ -4482,7 +7024,20 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:204f7b8904262d3998cc752d7421b0dcd8447d2f279c128066d35e53e37da77f"
     },
     {
       "id": "INT_TF_010",
@@ -4502,7 +7057,20 @@
         "闭合电路欧姆定律",
         "实验"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:211016fff5158aed14cebbdc50212ba53a2d429d09314278e1f8322ad51c1aca"
     },
     {
       "id": "INT_TF_011",
@@ -4522,7 +7090,20 @@
         "电磁学",
         "综合应用"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a7b3af7084aac83d0b778bc9409308ecd5eaea096cf4f8ec42004659b44ad37d"
     },
     {
       "id": "INT_TF_018",
@@ -4543,7 +7124,20 @@
         "实验误差分析",
         "打点计时器使用"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1b914926425263220a5e055d4a0efbb9982a0e91a9dfd132f94db28e3a2b3132"
     },
     {
       "id": "INT_TF_024",
@@ -4563,7 +7157,20 @@
         "热学",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a889adb63b160f8203ea36d4c18b369a6fb647bafa77b02da2ed54dc93ae596c"
     },
     {
       "id": "INT_TF_027",
@@ -4583,7 +7190,20 @@
         "力学",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:00ffd5eac19caf6a302cec3a4f2a7eb312f1123e6e1618580ce59fe58661aff7"
     },
     {
       "id": "INT_TF_028",
@@ -4603,7 +7223,20 @@
         "力学",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7ff9856e125e6796d51aeaf20223aad94c076e45e76e833521f0b97b9957faf8"
     },
     {
       "id": "INT_TF_032",
@@ -4625,7 +7258,20 @@
         "动量守恒",
         "能量守恒"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ac9028c5834d98fe67f4c1a3fecfc366f50a9590d7a88a7c9093aa2060d82996"
     },
     {
       "id": "INT_TF_034",
@@ -4645,7 +7291,20 @@
         "电磁学",
         "综合应用"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fff827966d0bacd9efa0987a115f94ad19bf6575f61fa35577d9ee3ceb27cf3d"
     },
     {
       "id": "INT_TF_038",
@@ -4665,7 +7324,20 @@
         "力学",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:eebec246fb2a5f81ffc0d423ab40c82e983caef0a6d0a4c40d206a49f6d0a9a0"
     },
     {
       "id": "INT_TF_043",
@@ -4685,7 +7357,20 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2fedbca2897282c9798dcccbef6c5991a3e13f860a5774e23fc6357aa939c5b2"
     },
     {
       "id": "INT_TF_050",
@@ -4705,7 +7390,20 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6f3588a052ae285ccb6e92328f25a4acf7545c6358a1ad14fe86c0735e25a727"
     },
     {
       "id": "INT_TF_052",
@@ -4725,7 +7423,20 @@
         "实验",
         "基础概念"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:13eb2b18908a3d652633163bcdc5cfff1c355f2d996e97ae96510bc3b01c89df"
     },
     {
       "id": "INT_TF_054",
@@ -4745,7 +7456,20 @@
         "力学",
         "高频考点"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3ffe4b5a5b7908ac43d76b68831d51f0d37c5ab2c061e670bb5aeb362c5713c0"
     },
     {
       "id": "INT_TF_057",
@@ -4764,7 +7488,20 @@
       "knowledgePoints": [
         "匀变速直线运动"
       ],
-      "qType": "true_false"
+      "qType": "true_false",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "distractor:仅2项",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c76eff382c9fb14f712587cc50c52e34251b35c6b5aee3aa910e00a4ea610e93"
     },
     {
       "id": "INT_MT_015",
@@ -4812,7 +7549,19 @@
       "knowledgePoints": [
         "匀变速直线运动"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:07d23f78b6d8e2efe9a3b147529c445c8e1283f3e09d8b55e380558729106609"
     },
     {
       "id": "INT_MT_016",
@@ -4861,7 +7610,19 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:32d24b2dd0ddb33a25b21fbb12aac41c5a93c0d9b7c403614ef151df411624cb"
     },
     {
       "id": "INT_MT_017",
@@ -4910,7 +7671,19 @@
         "电磁感应",
         "法拉第定律"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c0a3f1d4f331f2dd1598e882c8a0ff7e9ea597e51dfc9b3080890ba2f190978f"
     },
     {
       "id": "INT_MT_018",
@@ -4959,7 +7732,19 @@
         "力学",
         "基础概念"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b0d82412510f163668fdcdffdef5c7f11d3936c151855b1eaa045067b9e250a5"
     },
     {
       "id": "INT_MT_019",
@@ -5008,7 +7793,19 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e088447eac31a42583baf4e37fbc93d28d4f748ab8f755c4ba8e5506d8a691f5"
     },
     {
       "id": "INT_MT_020",
@@ -5057,7 +7854,19 @@
         "力学",
         "基础概念"
       ],
-      "qType": "matching"
+      "qType": "matching",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e9ceeb8121d6c9daabec98984923b209b8553ca144332f7b63ca7469333a8ff8"
     },
     {
       "id": "INT_OR_001",
@@ -5092,7 +7901,19 @@
         "动量守恒",
         "能量守恒"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:dfc34792ae32dec22487fc71e8f5d8134053e49965b347a7e156cbf0afb47998"
     },
     {
       "id": "INT_OR_002",
@@ -5126,7 +7947,19 @@
         "类平抛运动",
         "动能定理"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:13ef67e61eb881095097b4cf56e6a14a25444e4ebf293fc6028d0d1b96dd7377"
     },
     {
       "id": "INT_OR_003",
@@ -5160,7 +7993,19 @@
         "匀变速直线运动",
         "摩擦力"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:54013e9757617f80cf17fcaa1dbd118f3e04611f2be23a91c1dc55fd68c8d4fd"
     },
     {
       "id": "INT_OR_004",
@@ -5193,7 +8038,19 @@
         "电磁学",
         "基础概念"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e73ead327190d58566e78cdb84a5ff8205a5189746028c4e7997155cb50c59d3"
     },
     {
       "id": "INT_OR_005",
@@ -5227,7 +8084,19 @@
         "实验误差分析",
         "打点计时器使用"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:480235ecbbd7354bc98334d4519afd681ec0e398b1c66307dbe78eb24291be4d"
     },
     {
       "id": "INT_OR_019",
@@ -5260,7 +8129,19 @@
         "力学",
         "基础概念"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:01f2ae1a70f72e73799aea4c9d301e4611933695a281b93df9c6acbfa4e45f75"
     },
     {
       "id": "INT_OR_020",
@@ -5293,7 +8174,19 @@
         "牛顿第二定律",
         "摩擦力"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:71d2102676dfd6c89aadd8216918d6e5ffa2de684db2911385dea9a478d836e8"
     },
     {
       "id": "INT_OR_021",
@@ -5325,7 +8218,19 @@
       "knowledgePoints": [
         "平抛运动"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:46c0e5fbeba887364a5369d26b8f7569bf893a887401d130e9495b26a56c9e10"
     },
     {
       "id": "INT_OR_022",
@@ -5358,7 +8263,19 @@
         "圆周运动",
         "向心力"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b9087ef7664da04aa80a6455dd25d59d9bee21be9eb9ec5a80f1b465c35091ac"
     },
     {
       "id": "INT_OR_023",
@@ -5391,7 +8308,19 @@
         "万有引力",
         "失重"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:efdef76e6fc41e89f9db4f2d620fb574dff6a5b7f9f77a3d3e51b85aac76a986"
     },
     {
       "id": "INT_OR_024",
@@ -5423,7 +8352,19 @@
       "knowledgePoints": [
         "变压器"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:473b19dad1e014ef11756ba846c669af4b2093f3a9ce1168aa9cb9a69ef7d2fd"
     },
     {
       "id": "INT_OR_039",
@@ -5455,7 +8396,19 @@
       "knowledgePoints": [
         "电场线"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e25f47d26052e5f9c0e5812d4134e885384ba8116cd1487a1e08e017e7dc95b6"
     },
     {
       "id": "INT_OR_040",
@@ -5488,7 +8441,19 @@
         "洛伦兹力",
         "圆周运动"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:db7e54a20a0cd0d91f5cb2e39773057caa26d66cd7446c5326f67233cf202356"
     },
     {
       "id": "INT_OR_041",
@@ -5520,7 +8485,19 @@
       "knowledgePoints": [
         "光的折射"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2c41ecf515ac6edf55a788c0b447bbd5c65fb11fca6be199578ce1e89daa53a3"
     },
     {
       "id": "INT_OR_042",
@@ -5553,7 +8530,19 @@
         "力学",
         "综合应用"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b365488ac3602706d7148f06152cfd00305a23c35e1bb97b67ce8f7d975b8461"
     },
     {
       "id": "INT_OR_043",
@@ -5586,7 +8575,154 @@
         "理想气体状态方程",
         "热力学第一定律"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:adbabff0fcfd1e0058d376fa1cb0b12c539cb305b14910b64ce30d16204f1329"
+    },
+    {
+      "id": "PHY_2026_91",
+      "year": 2026,
+      "type": "填空题",
+      "difficulty": "easy",
+      "points": 4,
+      "category": "力学",
+      "question": "一物体从静止开始做匀加速直线运动，加速度大小为 2 m/s²，求 5 s 末的速度（单位 m/s）。",
+      "answer": 10,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 1
+      },
+      "unit": "m/s",
+      "analysis": "由 v = at = 2 × 5 = 10 m/s。匀加速且初速度为零时，末速度等于加速度乘时间。",
+      "knowledgePoints": [
+        "匀变速直线运动",
+        "加速度"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(49字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d1b1b9abf6495232b1350b602a07ee3ba2f51503b9be033684f43eccd4838a77"
+    },
+    {
+      "id": "PHY_2026_92",
+      "year": 2026,
+      "type": "填空题",
+      "difficulty": "easy",
+      "points": 4,
+      "category": "力学",
+      "question": "质量 2 kg 的物体受到 6 N 的合外力，求加速度（单位 m/s²）。",
+      "answer": 3,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 1
+      },
+      "unit": "m/s^2",
+      "analysis": "由牛顿第二定律 F = ma 得 a = F/m = 6/2 = 3 m/s²。",
+      "knowledgePoints": [
+        "牛顿第二定律"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7347848df2b49a95ec5dd1424eb4405973fe1f94ecd7a354763496fbf7d475f6"
+    },
+    {
+      "id": "PHY_2026_93",
+      "year": 2026,
+      "type": "填空题",
+      "difficulty": "easy",
+      "points": 4,
+      "category": "电磁学",
+      "question": "阻值 10 Ω 的电阻两端电压为 6 V，求通过它的电流（单位 A）。",
+      "answer": 0.6,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 2
+      },
+      "unit": "A",
+      "analysis": "由欧姆定律 I = U/R = 6/10 = 0.6 A。注意单位是安培。",
+      "knowledgePoints": [
+        "欧姆定律",
+        "部分电路"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(37字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:22c288c73ed7614aa54b525e5adaed35b50873563a38e1f47815137a1d6c761a"
+    },
+    {
+      "id": "PHY_2026_94",
+      "year": 2026,
+      "type": "填空题",
+      "difficulty": "easy",
+      "points": 4,
+      "category": "力学",
+      "question": "劲度系数 200 N/m 的弹簧被拉长 0.1 m（在弹性限度内），求弹力大小（单位 N）。",
+      "answer": 20,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 1
+      },
+      "unit": "N",
+      "analysis": "由胡克定律 F = kx = 200 × 0.1 = 20 N。",
+      "knowledgePoints": [
+        "重力与弹力",
+        "胡克定律"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:244d2bd7a594df073e5accabb840f32a2e586ec4986fb07a94ccf8174c893d4d"
     }
   ]
 }

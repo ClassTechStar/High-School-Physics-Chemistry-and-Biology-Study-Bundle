@@ -21,15 +21,19 @@ const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 /* ─────────── 题型枚举 ─────────── */
 console.log('=== 题型枚举 ===');
-ok(J.QUESTION_TYPES.length === 7, 'qType 枚举共 7 类');
+ok(J.QUESTION_TYPES.length === 11, 'qType 枚举共 11 类（v1.13 增 numeric/expression/number_line/coordinate_graph）');
 ok(J.QUESTION_TYPES.indexOf('multiple_choice') !== -1
   && J.QUESTION_TYPES.indexOf('true_false') !== -1
   && J.QUESTION_TYPES.indexOf('matching') !== -1
   && J.QUESTION_TYPES.indexOf('ordering') !== -1
   && J.QUESTION_TYPES.indexOf('fill') !== -1
-  && J.QUESTION_TYPES.indexOf('subjective') !== -1, 'v2 四类新题型 + fill/subjective 均在枚举内');
-ok(J.AUTO_GRADABLE_TYPES.length === 6 && J.AUTO_GRADABLE_TYPES.indexOf('subjective') === -1,
-  '可自动判分题型 6 类，主观题不入列');
+  && J.QUESTION_TYPES.indexOf('subjective') !== -1
+  && J.QUESTION_TYPES.indexOf('numeric') !== -1
+  && J.QUESTION_TYPES.indexOf('expression') !== -1
+  && J.QUESTION_TYPES.indexOf('number_line') !== -1
+  && J.QUESTION_TYPES.indexOf('coordinate_graph') !== -1, 'v2 四类新题型 + fill/subjective + v1.13 四类结构化题型均在枚举内');
+ok(J.AUTO_GRADABLE_TYPES.length === 10 && J.AUTO_GRADABLE_TYPES.indexOf('subjective') === -1,
+  '可自动判分题型 10 类，主观题不入列');
 
 /* ─────────── classifyQuestion ─────────── */
 console.log('\n=== classifyQuestion ===');

@@ -1,0 +1,23 @@
+# llms.txt — 给 AI 代理的文档索引
+
+> 本项目是纯静态的高中六科学习工具（HTML/CSS/JS + ESM，无后端）。
+> 修改任何东西之前，按下面的顺序读。
+
+- AGENTS.md — 改代码前必读：技术栈承诺、目录、门禁、同提交更新规则、代理边界
+- DATA-SCHEMA.md — 数据契约：题库字段、题型（qType）、知识点与先修边、分级与来源
+- ARCHITECTURE.md — 脚本分层与加载顺序、全局命名空间、模块清单、门禁与测试地图
+- DESIGN-MD3.md — 设计令牌与组件规范
+- SECURITY.md — 威胁模型：更新链、签名、CSP、WebDAV、插件
+- docs/诊断规则.md — 两题诊断怎么判（四态、预算、回溯、稳定路径）
+- docs/真机检查清单.md — 发版前的人工验证清单（P0/P1）
+- docs/内容来源与授权清单.md — 代码 / 原创内容 / 第三方真题原卷三档授权边界
+- README.md — 面向用户的功能与使用说明
+
+## 关键命令
+
+- `npm run verify` — 全部 28 道门禁 + 22 组单测 + 冒烟
+- `node scripts/grade-questions.mjs` — 重算题库分级 / 来源 / contentHash
+- `npm run check:graph` — 先修图覆盖率与环检测
+- `npm run lint:qtype` — 四类新题型字段规则
+- `npm run check:games` — 游戏注册表与内容摘要
+- `npm run test:e2e` — Playwright 端到端

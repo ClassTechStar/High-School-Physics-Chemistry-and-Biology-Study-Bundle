@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project or its question bank in teaching or research, please cite it as below."
+title: "高中物化生语数英学习大礼包（High-School Physics Chemistry Biology Study Bundle）"
+abstract: "纯静态、可离线的高中六科学习工具：题库与可判分题型、错题本、FSRS 间隔重复、先修图与两题诊断、学习内容中心。"
+type: software
+license: CC-BY-NC-SA-4.0
+authors:
+  - name: "ClassTechStar"
+repository-code: "https://github.com/ClassTechStar/High-School-Physics-Chemistry-and-Biology-Study-Bundle"
+url: "https://classtechstar.github.io/High-School-Physics-Chemistry-and-Biology-Study-Bundle/"
+version: "1.12.2"
+date-released: "2026-12-22"
+keywords:
+  - education
+  - physics
+  - chemistry
+  - biology
+  - spaced-repetition
+  - offline-first

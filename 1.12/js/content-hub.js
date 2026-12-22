@@ -33,18 +33,43 @@ window.HSPCBContentHub = (function () {
         { key: 'cards', name: '🗂 模型卡 · 易混' },
         { key: 'library', name: '📚 专题库' },
         { key: 'map', name: '🕸 知识图谱' },
+        { key: 'diagnose', name: '🧪 诊断' },
         { key: 'print', name: '🖨 打印' }
     ];
 
     var knowledgeCache = {};
     var auxCache = null;
+    var bankCache = {};
     var state = {
         tab: 'tree', subject: 'physics', chapterId: null, topicId: null,
         expanded: {}, maskDeck: 'vocab', maskMode: 'blank',
         maskLimit: 60,
         cardSubject: 'all', flashKey: null, flashFlipped: false,
-        libraryTab: 'chinese'
+        libraryTab: 'chinese',
+        // v1.13：图谱双视图 + 诊断会话（会话只在内存里，不落盘）
+        mapView: 'radial', mapChapter: null
     };
+
+    /* v1.13 S1/S2/S4：三个 ESM 模块按需加载，模块未就绪时退回旧行为，
+       不在本文件维护第二份算法（与 js/modules/*.js 单一来源）。 */
+    var fsrsCore = null;
+    var preqCore = null;
+    var judgeCore = null;
+    var diag = null;
+
+    function loadCores() {
+        var base = document.baseURI;
+        function load(name, set) {
+            try {
+                import(new URL('js/modules/' + name, base).href).then(function (m) { set(m); }).catch(function () { /* 保留回退实现 */ });
+            } catch (e) { /* 不支持动态 import 的旧浏览器：回退 */ }
+        }
+        load('fsrs.js', function (m) { fsrsCore = m; });
+        load('prereq-graph.js', function (m) { preqCore = m; });
+        load('judge.js', function (m) { judgeCore = m; });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadCores);
+    else loadCores();
 
     /* ---------------- 基础工具 ---------------- */
 
@@ -549,14 +574,45 @@ window.HSPCBContentHub = (function () {
         return (items || []).filter(function (it) { return isFlashDue(it.key); }).length;
     }
 
+    var REVLOG_KEY = 'fsrs.revlog';
+    var REVLOG_MAX = 2000;
+
+    /** 取卡片并统一成 FSRS 卡（旧 SM-2 卡在这里迁移，不丢历史）。 */
+    function flashCardOf(key) {
+        var raw = flashStore()[key];
+        var now = Date.now();
+        if (!raw) return fsrsCore ? fsrsCore.initCard(now) : { ease: 2.5, interval: 0, due: now, reps: 0 };
+        if (fsrsCore) return fsrsCore.normalizeCard(raw, now);
+        return raw;
+    }
+
+    /** 复习日志（方案 §8.2 第 3 条）：结构化追加，≥1000 条后才谈个人参数训练。 */
+    function appendRevlog(key, log) {
+        var list = storeGet(REVLOG_KEY, []);
+        if (!Array.isArray(list)) list = [];
+        var entry = { cardId: key, grade: log.grade, ts: log.ts, elapsedDays: log.elapsedDays, scheduledDays: log.scheduledDays };
+        list.push(entry);
+        if (list.length > REVLOG_MAX) list = list.slice(-REVLOG_MAX);
+        storeSet(REVLOG_KEY, list);
+        return list.length;
+    }
+
+    function revlogCount() {
+        var list = storeGet(REVLOG_KEY, []);
+        return Array.isArray(list) ? list.length : 0;
+    }
+
     function renderFlashcard(items) {
         var cur = null;
         (items || []).some(function (it) { if (it.key === state.flashKey) { cur = it; return true; } return false; });
         if (!cur) cur = (items || [])[0];
         if (!cur) return '<p class="hub-empty">没有可闪卡条目。</p>';
         var flipped = !!state.flashFlipped;
+        var card = flashCardOf(cur.key);
+        var previews = fsrsCore ? fsrsCore.preview(card, Date.now()) : null;
         var html = '<div class="knowledge-card" data-style="max-width:620px;margin:0 auto;">';
-        html += '<div data-style="font-size:12px;color:#64748b;">闪卡 · 剩余到期 ' + flashDue(items) + ' 张</div>';
+        html += '<div data-style="font-size:12px;color:#64748b;">闪卡 · 剩余到期 ' + flashDue(items) + ' 张'
+            + (fsrsCore ? ' · FSRS 日志 ' + revlogCount() + ' 条' : ' · 调度器回退 SM-2') + '</div>';
         html += '<div data-style="font-size:18px;font-weight:600;margin:10px 0;">' + esc(cur.title) + '</div>';
         html += '<div data-style="font-size:15px;line-height:1.8;color:#0f172a;white-space:pre-wrap;min-height:72px;">'
             + esc(flipped ? cur.body : maskText(cur.body)) + '</div>';
@@ -565,12 +621,23 @@ window.HSPCBContentHub = (function () {
         }
         html += '<div data-style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">';
         if (!flipped) html += '<button class="btn btn-primary" data-flash-flip="1">翻面看答案</button>';
-        if (flipped) {
+        if (flipped && previews) {
+            // 四档评分：答前就能看到「选这档，下次什么时候再见」（方案 §8.2 第 2 条）
+            var grades = [['again', '忘了'], ['hard', '困难'], ['good', '记得'], ['easy', '轻松']];
+            previews.forEach(function (p, i) {
+                var g = grades[i];
+                var label = g[1] + ' · ' + fsrsCore.formatInterval(p.intervalDays);
+                html += '<button class="btn ' + (i === 2 ? 'btn-primary' : 'btn-secondary') + '" data-flash-grade="' + g[0]
+                    + '" title="下次间隔">' + esc(label) + '</button>';
+            });
+        } else if (flipped) {
             html += '<button class="btn btn-primary" data-flash-grade="1">✓ 记住了</button>'
                 + '<button class="btn btn-secondary" data-flash-grade="0">✗ 忘了</button>';
         }
         html += '<button class="btn btn-secondary" data-flash-exit="1">退出闪卡</button>';
-        html += '</div></div>';
+        html += '</div>';
+        html += '<div data-style="font-size:12px;color:#94a3b8;margin-top:8px;">四档间隔是 FSRS 模型算出的预测值，不是固定复习计划。</div>';
+        html += '</div>';
         return html;
     }
 
@@ -578,24 +645,44 @@ window.HSPCBContentHub = (function () {
         var flip = root.querySelector('[data-flash-flip]');
         if (flip) flip.addEventListener('click', function () { state.flashFlipped = true; saveState(); renderTab(); });
         root.querySelectorAll('[data-flash-grade]').forEach(function (b) {
-            b.addEventListener('click', function () { gradeFlash(items, b.getAttribute('data-flash-grade') === '1'); });
+            b.addEventListener('click', function () { gradeFlash(items, b.getAttribute('data-flash-grade')); });
         });
         var exit = root.querySelector('[data-flash-exit]');
         if (exit) exit.addEventListener('click', function () { state.flashKey = null; saveState(); renderTab(); });
     }
 
-    function gradeFlash(items, remembered) {
+    /** 兼容旧调用：'1' → good，'0' → again，其余按 FSRS 档位名。 */
+    function gradeValue(v) {
+        var s = String(v == null ? '' : v);
+        if (s === '1' || s === 'good') return 3;
+        if (s === '0' || s === 'again') return 1;
+        if (s === 'hard') return 2;
+        if (s === 'easy') return 4;
+        return 3;
+    }
+
+    function gradeFlash(items, grade) {
         var key = state.flashKey;
         var store = flashStore();
-        var card = store[key] || { ease: 2.5, interval: 0, due: Date.now(), reps: 0 };
-        var SR = window.HSPCBSpacedRepetition;
-        if (SR && SR.schedule) card = SR.schedule(card, remembered, Date.now());
-        else {
-            card.reps = remembered ? (card.reps || 0) + 1 : 0;
-            card.due = Date.now() + (remembered ? 86400000 : 600000);
+        var g = gradeValue(grade);
+        var now = Date.now();
+        if (fsrsCore) {
+            var res = fsrsCore.review(store[key] || fsrsCore.initCard(now), g, now);
+            store[key] = res.card;
+            storeSet(FLASH_KEY, store);
+            appendRevlog(key, res.log);
+        } else {
+            var remembered = g >= 3;
+            var card = store[key] || { ease: 2.5, interval: 0, due: now, reps: 0 };
+            var SR = window.HSPCBSpacedRepetition;
+            if (SR && SR.schedule) card = SR.schedule(card, remembered, now);
+            else {
+                card.reps = remembered ? (card.reps || 0) + 1 : 0;
+                card.due = now + (remembered ? 86400000 : 600000);
+            }
+            store[key] = card;
+            storeSet(FLASH_KEY, store);
         }
-        store[key] = card;
-        storeSet(FLASH_KEY, store);
         var next = items.filter(function (it) { return it.key !== key && isFlashDue(it.key); })[0]
             || items.filter(function (it) { return it.key !== key; })[0];
         state.flashKey = next ? next.key : null;
@@ -708,6 +795,7 @@ window.HSPCBContentHub = (function () {
         getKnowledge(state.subject).then(function (data) {
             if (!data) { root.innerHTML = '<p class="hub-empty">知识库加载失败。</p>'; return; }
             var chapters = data.chapters || [];
+            var view = (state.mapView === 'prereq' && preqCore) ? 'prereq' : 'radial';
             var scores = masteryMap();
             var W = 640, H = 440, CX = 320, CY = 220;
             var innerR = 92, outerR = 168;
@@ -740,10 +828,19 @@ window.HSPCBContentHub = (function () {
             svg += '</svg>';
 
             var html = tabBar(state.subject, 'data-map-subject', SUBJECTS.map(function (s) { return { key: s.key, name: s.zh }; }));
-            html += svg;
-            html += '<div data-style="font-size:12px;color:#64748b;margin:8px 0 4px;">'
-                + '● 薄弱(<40%) <span data-style="color:#ef4444;">红</span> · ● 已掌握(≥60%) <span data-style="color:#10b981;">绿</span> · ● 未练/一般 <span data-style="color:#2d5a63;">蓝</span>'
-                + ' · 点击节点打开讲义</div>';
+            html += '<div data-style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0;">'
+                + '<button class="btn ' + (view === 'radial' ? 'btn-primary' : 'btn-secondary') + '" data-map-view="radial">目录视图</button>'
+                + '<button class="btn ' + (view === 'prereq' ? 'btn-primary' : 'btn-secondary') + '" data-map-view="prereq">先修视图</button>'
+                + '<span data-style="font-size:12px;color:#64748b;">先修视图：实线 = 硬先修（不会就学不了）· 虚线 = 软先修（有帮助）</span></div>';
+            if (view === 'prereq' && preqCore) {
+                html += prereqViewHtml(data);
+            } else {
+                html += svg;
+                if (!preqCore) html += '<p data-style="font-size:12px;color:#94a3b8;margin-top:6px;">先修图模块未就绪，暂只显示目录视图。</p>';
+                html += '<div data-style="font-size:12px;color:#64748b;margin:8px 0 4px;">'
+                    + '● 薄弱(<40%) <span data-style="color:#ef4444;">红</span> · ● 已掌握(≥60%) <span data-style="color:#10b981;">绿</span> · ● 未练/一般 <span data-style="color:#2d5a63;">蓝</span>'
+                    + ' · 点击节点打开讲义</div>';
+            }
             root.innerHTML = html;
             root.querySelectorAll('[data-map-subject]').forEach(function (b) {
                 b.addEventListener('click', function () {
@@ -752,15 +849,497 @@ window.HSPCBContentHub = (function () {
                     saveState(); renderTab();
                 });
             });
+            root.querySelectorAll('[data-map-view]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.mapView = b.getAttribute('data-map-view');
+                    saveState(); renderTab();
+                });
+            });
+            root.querySelectorAll('[data-map-chapter]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.mapChapter = b.getAttribute('data-map-chapter');
+                    saveState(); renderTab();
+                });
+            });
             root.querySelectorAll('[data-map-topic]').forEach(function (c) {
                 c.addEventListener('click', function () {
+                    var id = c.getAttribute('data-map-topic');
                     state.tab = 'tree';
-                    state.topicId = c.getAttribute('data-map-topic');
+                    state.topicId = id;
                     state.chapterId = null;
                     saveState(); renderTab();
                 });
             });
         });
+    }
+
+    /* ---------------- 先修视图（v1.13 S1，方案 §6.3） ---------------- */
+
+    function nameOf(data, id) {
+        var out = '';
+        ((data && data.chapters) || []).some(function (ch) {
+            return (ch.topics || []).some(function (t) { if (t.id === id) { out = t.name; return true; } return false; });
+        });
+        return out || id;
+    }
+
+    /** 当前章 + 其跨章先修，按先修层横向排布；hard 实线、soft 虚线，薄弱节点红标。 */
+    function prereqViewHtml(data) {
+        var idx = preqCore.buildIndex(data);
+        var chapters = data.chapters || [];
+        var chapterId = state.mapChapter;
+        var chapter = null;
+        chapters.some(function (c) { if (c.id === chapterId) { chapter = c; return true; } return false; });
+        if (!chapter) chapter = chapters[0];
+        if (!chapter) return '<p class="hub-empty">该学科还没有章节数据。</p>';
+
+        var own = (chapter.topics || []).map(function (t) { return t.id; });
+        var ownSet = new Set(own);
+        var ext = [];
+        own.forEach(function (id) {
+            (idx.parents.get(id) || []).forEach(function (e) {
+                if (!ownSet.has(e.id) && ext.indexOf(e.id) === -1) ext.push(e.id);
+            });
+        });
+        var nodes = ext.concat(own);
+        var nodeSet = new Set(nodes);
+
+        var layer = new Map();
+        nodes.forEach(function (id) { layer.set(id, 0); });
+        preqCore.topoOrder(idx).forEach(function (id) {
+            if (!nodeSet.has(id)) return;
+            var max = -1;
+            (idx.parents.get(id) || []).forEach(function (e) {
+                if (nodeSet.has(e.id)) max = Math.max(max, layer.get(e.id));
+            });
+            layer.set(id, max + 1);
+        });
+
+        var byLayer = new Map();
+        nodes.forEach(function (id) {
+            var l = layer.get(id) || 0;
+            if (!byLayer.has(l)) byLayer.set(l, []);
+            byLayer.get(l).push(id);
+        });
+        byLayer.forEach(function (list) { list.sort(function (a, b) { return (idx.rank.get(a) || 0) - (idx.rank.get(b) || 0); }); });
+
+        var COL_W = 168, ROW_H = 44, PAD = 26;
+        var maxLayer = 0;
+        var maxCount = 1;
+        byLayer.forEach(function (list, l) { if (l > maxLayer) maxLayer = l; if (list.length > maxCount) maxCount = list.length; });
+        var W = PAD * 2 + (maxLayer + 1) * COL_W;
+        var H = PAD * 2 + maxCount * ROW_H;
+        var pos = new Map();
+        byLayer.forEach(function (list, l) {
+            list.forEach(function (id, i) {
+                pos.set(id, { x: PAD + l * COL_W + 26, y: PAD + 18 + i * ROW_H });
+            });
+        });
+
+        var scores = masteryMap();
+        var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(SUBJECT_ZH[state.subject] + chapter.name + '先修图') + '" data-style="width:100%;height:auto;max-height:520px;background:linear-gradient(90deg,#f8fafc,#eef6ff);border-radius:12px;">';
+        nodes.forEach(function (id) {
+            var to = pos.get(id);
+            (idx.parents.get(id) || []).forEach(function (e) {
+                if (!nodeSet.has(e.id)) return;
+                var from = pos.get(e.id);
+                if (!from || !to) return;
+                svg += '<line x1="' + from.x.toFixed(1) + '" y1="' + from.y.toFixed(1) + '" x2="' + to.x.toFixed(1) + '" y2="' + to.y.toFixed(1)
+                    + '" stroke="' + (e.strength === 'hard' ? '#94a3b8' : '#cbd5e1') + '" stroke-width="' + (e.strength === 'hard' ? 1.4 : 1)
+                    + '"' + (e.strength === 'hard' ? '' : ' stroke-dasharray="4 3"') + '></line>';
+            });
+        });
+        nodes.forEach(function (id) {
+            var p = pos.get(id);
+            var sc = scores[nameOf(data, id)];
+            var color = (sc > 0 && sc < 0.4) ? '#ef4444' : (sc >= 0.6 ? '#10b981' : '#2d5a63');
+            var nm = nameOf(data, id);
+            var short = nm.length > 7 ? nm.slice(0, 7) + '…' : nm;
+            svg += '<circle class="hub-node" data-map-topic="' + esc(id) + '" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1)
+                + '" r="5" fill="' + color + '" data-style="cursor:pointer;"><title>' + esc(nm) + (sc ? '（掌握度 ' + Math.round(sc * 100) + '%）' : '（未练）') + '</title></circle>';
+            svg += '<text x="' + (p.x + 9).toFixed(1) + '" y="' + (p.y + 4).toFixed(1) + '" font-size="10" fill="#334155">' + esc(short) + '</text>';
+        });
+        svg += '</svg>';
+
+        var stat = preqCore.coverageStats(idx);
+        var html = '<div data-style="display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px;">';
+        chapters.forEach(function (c) {
+            html += '<button class="btn ' + (c.id === chapter.id ? 'btn-primary' : 'btn-secondary') + '" data-map-chapter="' + esc(c.id) + '">'
+                + esc(c.name) + '</button>';
+        });
+        html += '</div>';
+        html += svg;
+        html += '<div data-style="font-size:12px;color:#64748b;margin-top:8px;">《' + esc(chapter.name) + '》' + own.length + ' 个专题'
+            + (ext.length ? '，含 ' + ext.length + ' 个跨章先修' : '')
+            + ' · 全科覆盖率 ' + Math.round(stat.coverage * 100) + '%（hard ' + stat.hard + ' / soft ' + stat.soft + '）'
+            + ' · ● 薄弱(<40%) 红 / ● 已掌握(≥60%) 绿 / ● 未练 蓝</div>';
+        html += '<div data-style="font-size:12px;color:#94a3b8;margin-top:4px;">先修关系来自人工标注（source=teacher），只作学习顺序线索。</div>';
+        return html;
+    }
+
+    /* ---------------- 诊断（v1.13 S2：两题规则，方案 §7.1/§7.4/§17） ---------------- */
+
+    var DIAG_KEY = 'content.diagnosisTasks';
+
+    function subjectBank(subject) {
+        if (bankCache[subject]) return Promise.resolve(bankCache[subject]);
+        return fetch('data/exam/' + subject + '.json')
+            .then(function (r) { return r.json(); })
+            .then(function (b) { bankCache[subject] = b.questions || []; return bankCache[subject]; })
+            .catch(function () { return []; });
+    }
+
+    /** 专题 → 可自动判分的题（按 knowledgePoints 与专题名双向包含匹配，≥2 字才算命中）。 */
+    function mapQuestions(qs, data, ids) {
+        var names = {};
+        ids.forEach(function (id) { names[id] = nameOf(data, id); });
+        var map = {};
+        ids.forEach(function (id) { map[id] = []; });
+        (qs || []).forEach(function (q) {
+            if (!judgeCore || !judgeCore.isAutoGradable(q)) return;
+            var kps = Array.isArray(q.knowledgePoints) ? q.knowledgePoints : [];
+            ids.forEach(function (id) {
+                var n = names[id];
+                if (!n || n.length < 2) return;
+                var hit = kps.some(function (k) {
+                    var s = String(k == null ? '' : k).trim();
+                    if (s.length < 2) return false;
+                    return s.indexOf(n) !== -1 || n.indexOf(s) !== -1;
+                });
+                if (hit) map[id].push(q);
+            });
+        });
+        return map;
+    }
+
+    function startDiagnosis(data, chapterId) {
+        var chapter = null;
+        (data.chapters || []).some(function (c) { if (c.id === chapterId) { chapter = c; return true; } return false; });
+        if (!chapter) return;
+        var ids = (chapter.topics || []).map(function (t) { return t.id; });
+        var idx = preqCore ? preqCore.buildIndex(data) : null;
+        var order = idx ? preqCore.topoOrder(idx).filter(function (id) { return ids.indexOf(id) !== -1; }) : ids.slice();
+        var st = diagCore.initState();
+        var budget = diagCore.budgetFor('chapter', ids.length);
+        diagCore.setBudget(st, budget);
+        diag = {
+            subject: state.subject,
+            chapterId: chapter.id,
+            order: order,
+            state: st,
+            idx: idx,
+            log: [],
+            asked: new Set(),
+            qmap: {},
+            current: null,
+            picked: [],
+            feedback: null,
+            skipped: [],
+            done: false,
+            budget: budget,
+            total: ids.length
+        };
+        subjectBank(state.subject).then(function (qs) {
+            if (!diag) return;
+            diag.qmap = mapQuestions(qs, data, order);
+            diagAdvance();
+            renderTab();
+        });
+    }
+
+    function diagAdvance() {
+        if (!diag) return;
+        var guard = 0;
+        while (diag.index < diag.order.length && guard < 600) {
+            guard += 1;
+            var tid = diag.order[diag.index];
+            var qs = (diag.qmap[tid] || []).filter(function (q) { return !diag.asked.has(q.id); });
+            if (!qs.length) {
+                if (diag.skipped.indexOf(tid) === -1) diag.skipped.push(tid);
+                diag.index += 1;
+                continue;
+            }
+            if (!diagCore.canAsk(diag.state)) { diag.done = true; return; }
+            var nq = diagCore.nextQuestion(diag.state, tid);
+            if (!nq) { diag.index += 1; continue; }
+            diag.asked.add(qs[0].id);
+            diag.current = { topicId: tid, q: qs[0] };
+            return;
+        }
+        diag.done = true;
+    }
+
+    function diagAnswer(correct, expected) {
+        var cur = diag && diag.current;
+        if (!cur) return;
+        var res = diagCore.applyAnswer(diag.state, cur.topicId, correct);
+        diag.log.push({ topicId: cur.topicId, qid: cur.q.id, correct: correct });
+        diag.feedback = { correct: correct, expected: expected, topic: nameOfCache(cur.topicId) };
+        diag.current = null;
+        diag.picked = [];
+        if (res.decided) diag.index += 1;
+        diagAdvance();
+        saveState();
+        renderTab();
+    }
+
+    var diagNames = {};
+    function nameOfCache(id) { return diagNames[id] || id; }
+
+    function renderDiagnose(root) {
+        getKnowledge(state.subject).then(function (data) {
+            if (!data) { root.innerHTML = '<p class="hub-empty">知识库加载失败。</p>'; return; }
+            if (diag && diag.subject !== state.subject) diag = null;
+            var chapters = data.chapters || [];
+            if (!chapters.length) { root.innerHTML = '<p class="hub-empty">该学科还没有章节数据。</p>'; return; }
+            diagNames = {};
+            chapters.forEach(function (ch) { (ch.topics || []).forEach(function (t) { diagNames[t.id] = t.name; }); });
+
+            var html = '';
+            html += '<div data-style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">'
+                + tabBar(state.subject, 'data-diag-subject', SUBJECTS.map(function (s) { return { key: s.key, name: s.zh }; })) + '</div>';
+
+            if (!diag) {
+                var chapterId = state.mapChapter;
+                var chosen = null;
+                chapters.some(function (c) { if (c.id === chapterId) { chosen = c; return true; } return false; });
+                if (!chosen) chosen = chapters[0];
+                var budget = diagCore.budgetFor('chapter', (chosen.topics || []).length);
+                html += '<div class="knowledge-card" data-style="max-width:760px;">';
+                html += '<div data-style="font-size:16px;font-weight:600;margin-bottom:6px;">两题诊断：先问一道，答错再问一道</div>';
+                html += '<div data-style="font-size:13px;color:#475569;line-height:1.8;">'
+                    + '规则：每个专题最多 2 题；首题答对 → 记为已掌握（可跳过它的先修）；首题答错 → 再问一道，'
+                    + '二答对记为「不稳」（不进回溯），二答错记为「薄弱」，沿硬先修回溯出该补的点。<br>'
+                    + '本轮预算最多 ' + budget + ' 题（整章 ' + (chosen.topics || []).length + ' 个专题 × 2，上限 60）。</div>';
+                html += '<div data-style="display:flex;gap:6px;flex-wrap:wrap;margin:10px 0;">';
+                chapters.forEach(function (c) {
+                    html += '<button class="btn ' + (c.id === chosen.id ? 'btn-primary' : 'btn-secondary') + '" data-diag-chapter="' + esc(c.id) + '">'
+                        + esc(c.name) + '（' + (c.topics || []).length + '）</button>';
+                });
+                html += '</div>';
+                html += '<button class="btn btn-primary" data-diag-start="1"' + (judgeCore ? '' : ' disabled') + '>开始诊断</button>';
+                if (!judgeCore) html += '<span data-style="font-size:12px;color:#94a3b8;margin-left:8px;">判题模块加载中…</span>';
+                html += '<div data-style="font-size:12px;color:#94a3b8;margin-top:10px;">诊断结果只依据你的作答序列；数字、分数、多答案做了规范化比较，判错可手动更正。诊断是线索，不是结论。</div>';
+                html += '</div>';
+            } else if (!diag.done) {
+                html += diagQuestionHtml();
+            } else {
+                html += diagResultHtml(data);
+            }
+            root.innerHTML = html;
+
+            root.querySelectorAll('[data-diag-subject]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.subject = b.getAttribute('data-diag-subject');
+                    state.mapChapter = null;
+                    diag = null;
+                    saveState(); renderTab();
+                });
+            });
+            root.querySelectorAll('[data-diag-chapter]').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    state.mapChapter = b.getAttribute('data-diag-chapter');
+                    saveState(); renderTab();
+                });
+            });
+            var start = root.querySelector('[data-diag-start]');
+            if (start) start.addEventListener('click', function () {
+                var cid = state.mapChapter;
+                var c0 = null;
+                chapters.some(function (c) { if (c.id === cid) { c0 = c; return true; } return false; });
+                startDiagnosis(data, (c0 || chapters[0]).id);
+                renderTab();
+            });
+            bindDiagnose(root);
+        });
+    }
+
+    function diagQuestionHtml() {
+        var cur = diag.current;
+        if (!cur) return '<p class="hub-empty">正在选题…</p>';
+        var q = cur.q;
+        var kind = judgeCore.classifyQuestion(q);
+        var answered = diag.log.length;
+        var html = '<div class="knowledge-card" data-style="max-width:760px;">';
+        html += '<div data-style="font-size:12px;color:#64748b;">诊断中 · 已答 ' + answered + ' / 预算 ' + diag.budget
+            + ' · 目标专题「' + esc(diagNames[cur.topicId] || cur.topicId) + '」</div>';
+        if (diag.feedback) {
+            html += '<div data-style="font-size:13px;margin-top:6px;color:' + (diag.feedback.correct ? '#047857' : '#b91c1c') + ';">'
+                + '上一题（' + esc(diag.feedback.topic) + '）：' + (diag.feedback.correct ? '答对' : '答错')
+                + (diag.feedback.expected ? ' · 正确答案：' + esc(String(diag.feedback.expected)) : '') + '</div>';
+        }
+        html += '<div data-style="font-size:15px;line-height:1.85;margin:10px 0;white-space:pre-wrap;">' + esc(q.question || '') + '</div>';
+        if (Array.isArray(q.options) && q.options.length >= 2) {
+            if (kind === 'multiple_choice') {
+                q.options.forEach(function (o, i) {
+                    var letter = String.fromCharCode(65 + i);
+                    var picked = diag.picked.indexOf(letter) !== -1;
+                    html += '<button class="btn ' + (picked ? 'btn-primary' : 'btn-secondary') + '" data-diag-opt="' + letter + '" data-style="display:block;text-align:left;margin:6px 0;width:100%;">'
+                        + letter + '. ' + esc(o) + '</button>';
+                });
+                html += '<button class="btn btn-primary" data-diag-submit="1" data-style="margin-top:8px;">提交多选（已选 ' + diag.picked.length + ' 项）</button>';
+            } else {
+                q.options.forEach(function (o, i) {
+                    var letter = String.fromCharCode(65 + i);
+                    html += '<button class="btn btn-secondary" data-diag-opt="' + letter + '" data-style="display:block;text-align:left;margin:6px 0;width:100%;">'
+                        + letter + '. ' + esc(o) + '</button>';
+                });
+            }
+        } else if (kind === 'true_false') {
+            html += '<button class="btn btn-secondary" data-diag-bool="1" data-style="margin-right:8px;">正确</button>'
+                + '<button class="btn btn-secondary" data-diag-bool="0">错误</button>';
+        } else {
+            html += '<input class="hub-note-input" data-diag-input="1" placeholder="填答案（数字/分数/短语）" data-style="width:100%;margin:6px 0;">'
+                + '<button class="btn btn-primary" data-diag-submit="1" data-style="margin-top:6px;">提交</button>';
+        }
+        html += '<div data-style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">'
+            + '<button class="btn btn-secondary" data-diag-stop="1">结束并看结果</button>'
+            + '<button class="btn btn-secondary" data-diag-reset="1">重新开始</button></div>';
+        html += '<div data-style="font-size:12px;color:#94a3b8;margin-top:8px;">判题只信确定性：选择题比对字母，填空题做规范化（全半角/LaTeX 分数/空白）后精确匹配；主观题不进诊断。</div>';
+        html += '</div>';
+        return html;
+    }
+
+    function diagSubmit(response) {
+        var q = diag.current && diag.current.q;
+        if (!q) return;
+        var res = judgeCore.judgeQuestion(q, response);
+        var expected = res.expected;
+        var correct = res.correct;
+        diagAnswer(correct, expected);
+    }
+
+    function bindDiagnose(root) {
+        if (!judgeCore) return;
+        root.querySelectorAll('[data-diag-opt]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var letter = b.getAttribute('data-diag-opt');
+                var kind = judgeCore.classifyQuestion(diag.current.q);
+                if (kind === 'multiple_choice') {
+                    var at = diag.picked.indexOf(letter);
+                    if (at === -1) diag.picked.push(letter); else diag.picked.splice(at, 1);
+                    renderTab();
+                    return;
+                }
+                diagSubmit(letter);
+            });
+        });
+        root.querySelectorAll('[data-diag-bool]').forEach(function (b) {
+            b.addEventListener('click', function () { diagSubmit(b.getAttribute('data-diag-bool') === '1'); });
+        });
+        root.querySelectorAll('[data-diag-submit]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var kind = judgeCore.classifyQuestion(diag.current.q);
+                if (kind === 'multiple_choice') {
+                    if (!diag.picked.length) { alert('请先选择至少一个选项'); return; }
+                    diagSubmit(diag.picked.slice());
+                    return;
+                }
+                var input = root.querySelector('[data-diag-input]');
+                diagSubmit(input ? input.value : '');
+            });
+        });
+        var stop = root.querySelector('[data-diag-stop]');
+        if (stop) stop.addEventListener('click', function () { if (diag) { diag.done = true; diag.current = null; renderTab(); } });
+        root.querySelectorAll('[data-diag-reset]').forEach(function (b) {
+            b.addEventListener('click', function () { diag = null; renderTab(); });
+        });
+        root.querySelectorAll('[data-diag-task]').forEach(function (b) {
+            b.addEventListener('click', function () {
+                var id = b.getAttribute('data-diag-task');
+                var tasks = storeGet(DIAG_KEY, []);
+                if (!Array.isArray(tasks)) tasks = [];
+                tasks.forEach(function (t) { if (t.id === id) t.done = !t.done; });
+                storeSet(DIAG_KEY, tasks);
+                renderTab();
+            });
+        });
+        var add = root.querySelector('[data-diag-addtask]');
+        if (add) add.addEventListener('click', function () { addDiagnosisTasks(); renderTab(); });
+    }
+
+    function diagColumn(title, ids, color) {
+        var html = '<div class="knowledge-card" data-style="margin:0;">';
+        html += '<div data-style="font-size:13px;font-weight:600;color:' + color + ';">' + title + ' × ' + ids.length + '</div>';
+        html += '<ul data-style="margin:6px 0 0;padding-left:18px;font-size:13px;line-height:1.7;">';
+        ids.slice(0, 24).forEach(function (id) {
+            html += '<li>' + esc(diagNames[id] || id) + '</li>';
+        });
+        if (ids.length > 24) html += '<li data-style="color:#94a3b8;">… 还有 ' + (ids.length - 24) + ' 个</li>';
+        if (!ids.length) html += '<li data-style="color:#94a3b8;list-style:none;">（无）</li>';
+        html += '</ul></div>';
+        return html;
+    }
+
+    function addDiagnosisTasks() {
+        if (!diag) return;
+        var sum = diagCore.summarize(diag.state, diag.order);
+        var path = diag.idx ? diagCore.planPath(diag.state, diag.idx, sum.weak.concat(sum.shaky)) : [];
+        var source = path.length ? path : sum.weak.concat(sum.shaky);
+        var tasks = [];
+        source.slice(0, 3).forEach(function (id) {
+            tasks.push({ id: id, name: diagNames[id] || id, done: false, at: new Date().toISOString() });
+        });
+        storeSet(DIAG_KEY, tasks);
+    }
+
+    function diagResultHtml(data) {
+        var sum = diagCore.summarize(diag.state, diag.order);
+        var path = diag.idx ? diagCore.planPath(diag.state, diag.idx, sum.weak.concat(sum.shaky)) : [];
+        var tasks = storeGet(DIAG_KEY, []);
+        if (!Array.isArray(tasks)) tasks = [];
+        var html = '<div class="knowledge-card" data-style="max-width:860px;">';
+        html += '<div data-style="font-size:16px;font-weight:600;">诊断结果 · ' + esc(SUBJECT_ZH[state.subject] || '') + '</div>';
+        html += '<div data-style="font-size:12px;color:#64748b;margin-top:4px;">已答 ' + diag.log.length + ' 题'
+            + '（预算 ' + diag.budget + '）· 专题 ' + diag.total + ' 个'
+            + (diag.log.length ? ' · 答对 ' + diag.log.filter(function (x) { return x.correct; }).length + ' 题' : '')
+            + '</div>';
+        html += '<div data-style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0;">'
+            + diagColumn('薄弱', sum.weak, '#b91c1c')
+            + diagColumn('不稳', sum.shaky, '#b45309')
+            + diagColumn('未测', sum.unknown, '#475569')
+            + diagColumn('已掌握', sum.mastered, '#047857')
+            + '</div>';
+
+        if (path.length) {
+            html += '<div data-style="font-size:13px;font-weight:600;margin-top:10px;">建议路径（先修在前，已掌握的可跳过）</div>';
+            html += '<ol data-style="margin:6px 0 0;padding-left:20px;font-size:13px;line-height:1.8;">';
+            path.slice(0, 12).forEach(function (id) {
+                var node = diag.idx ? preqCore.describeNode(diag.idx, id) : null;
+                var why = node && node.prerequisites.length ? node.prerequisites[0].reason : '';
+                html += '<li>' + esc(diagNames[id] || id)
+                    + (why ? ' <span data-style="color:#94a3b8;font-size:12px;">（' + esc(why) + '）</span>' : '') + '</li>';
+            });
+            if (path.length > 12) html += '<li data-style="color:#94a3b8;">… 还有 ' + (path.length - 12) + ' 个</li>';
+            html += '</ol>';
+            html += '<button class="btn btn-primary" data-diag-addtask="1" data-style="margin-top:8px;">把前 3 项加入今日待办</button>';
+        }
+
+        if (tasks.length) {
+            html += '<div data-style="margin-top:14px;font-size:13px;font-weight:600;">今日待办（点一下打勾）</div>';
+            html += '<ul data-style="margin:6px 0 0;padding-left:0;list-style:none;font-size:13px;line-height:1.9;">';
+            tasks.forEach(function (t) {
+                html += '<li><button class="btn ' + (t.done ? 'btn-primary' : 'btn-secondary') + '" data-diag-task="' + esc(t.id) + '">'
+                    + (t.done ? '✓ ' : '○ ') + esc(t.name) + '</button></li>';
+            });
+            html += '</ul>';
+        }
+
+        var weakest = sum.weak.concat(sum.shaky)[0];
+        if (weakest && diag.idx) {
+            var back = diagCore.backtrack(diag.state, weakest, diag.idx, 3);
+            if (back.length) {
+                html += '<div data-style="font-size:12px;color:#92400e;margin-top:10px;">先补提示：' + esc(diagNames[weakest] || weakest)
+                    + ' 薄弱，建议先看 → ' + back.map(function (id) { return '<button class="btn btn-secondary" data-qid-jump="' + esc(id) + '">' + esc(diagNames[id] || id) + '</button>'; }).join(' ') + '</div>';
+            }
+        }
+
+        html += '<div data-style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">'
+            + '<button class="btn btn-secondary" data-diag-reset="1">换一章再测</button></div>';
+        html += '<div data-style="font-size:12px;color:#94a3b8;margin-top:10px;">诊断是线索，不是结论：判题是近似判断，答错一道不代表不会；'
+            + '未测专题保持「未测」，不当作不会。结果只依赖作答序列，同样作答得到同样路径。</div>';
+        html += '</div>';
+        return html;
     }
 
     /* ---------------- 打印 ---------------- */
@@ -1117,6 +1696,7 @@ window.HSPCBContentHub = (function () {
         else if (tab === 'cards') renderCards(body);
         else if (tab === 'library') renderLibrary(body);
         else if (tab === 'map') renderMap(body);
+        else if (tab === 'diagnose') renderDiagnose(body);
         else renderPrint(body);
         host.querySelectorAll('[data-hub-tab]').forEach(function (b) {
             b.className = 'btn ' + (b.getAttribute('data-hub-tab') === tab ? 'btn-primary' : 'btn-secondary');

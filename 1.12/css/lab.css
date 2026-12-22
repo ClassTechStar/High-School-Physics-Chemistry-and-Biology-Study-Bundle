@@ -1,0 +1,46 @@
+/* lab.css — 实验台页面样式（v1.13） */
+:root { color-scheme: light dark; }
+body.lab-body { margin: 0; font-family: "MiSans", "PingFang SC", system-ui, sans-serif; background: #f6f8fb; color: #111827; }
+.lab-wrap { max-width: 1040px; margin: 0 auto; padding: 24px 16px 56px; }
+.lab-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.lab-head h1 { font-size: 22px; margin: 0; }
+.lab-head a { color: #1d4ed8; text-decoration: none; font-size: 14px; }
+.lab-sub { color: #475569; font-size: 13px; margin: 0 0 16px; line-height: 1.7; }
+.lab-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.lab-tab { border: 1px solid #cbd5e1; background: #fff; color: #0f172a; border-radius: 999px; padding: 6px 14px; cursor: pointer; font-size: 14px; }
+.lab-tab.is-active { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+.lab-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 2px rgba(15,23,42,.04); }
+.lab-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; margin-bottom: 12px; }
+.lab-row label, .lab-param { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #475569; }
+.lab-row select, .lab-param input { padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; min-width: 120px; }
+.lab-btn { border: 1px solid #1d4ed8; background: #1d4ed8; color: #fff; border-radius: 8px; padding: 7px 14px; font-size: 14px; cursor: pointer; }
+.lab-btn.ghost { background: #fff; color: #1d4ed8; }
+.lab-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 10px 0; }
+.lab-table th, .lab-table td { border-bottom: 1px solid #e2e8f0; padding: 6px 4px; text-align: right; }
+.lab-table th:first-child, .lab-table td:first-child { text-align: left; }
+.lab-list { margin: 6px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.8; }
+.lab-ok { color: #047857; font-size: 13px; }
+.lab-warn { color: #b45309; font-size: 13px; }
+.lab-note { color: #64748b; font-size: 12px; line-height: 1.7; margin: 6px 0 0; }
+#lab-mol-view { min-height: 420px; display: flex; justify-content: center; align-items: center; background: #f8fafc; border-radius: 12px; overflow: hidden; }
+.chem3d-canvas { width: 100%; height: auto; max-width: 640px; touch-action: none; }
+.lab-foot { color: #94a3b8; font-size: 12px; margin-top: 8px; }
+@media (prefers-color-scheme: dark) {
+  body.lab-body { background: #0b1220; color: #e5e7eb; }
+  .lab-card { background: #111a2b; border-color: #1f2a3d; }
+  .lab-tab { background: #111a2b; color: #e5e7eb; border-color: #334155; }
+  .lab-row select, .lab-param input { background: #0b1220; color: #e5e7eb; border-color: #334155; }
+  #lab-mol-view { background: #0b1220; }
+  .lab-table th, .lab-table td { border-color: #1f2a3d; }
+}
+
+/* ── v1.13 第四轮：物理动画 + PDB 在线加载 ── */
+#lab-anim { display: flex; justify-content: center; margin: 4px 0 12px; }
+.physics-anim-canvas { width: 100%; max-width: 620px; height: auto; border-radius: 12px; border: 1px solid #e2e8f0; background: #fff; touch-action: manipulation; }
+.lab-pdb-row label input { padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; min-width: 140px; letter-spacing: 1px; text-transform: uppercase; }
+#lab-pdb-view { min-height: 280px; display: flex; justify-content: center; align-items: center; background: #f8fafc; border-radius: 12px; margin-top: 8px; overflow: hidden; }
+@media (prefers-color-scheme: dark) {
+  .physics-anim-canvas { background: #0b1220; border-color: #1f2a3d; }
+  #lab-pdb-view { background: #0b1220; }
+  .lab-pdb-row label input { background: #0b1220; color: #e5e7eb; border-color: #334155; }
+}

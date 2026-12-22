@@ -1,6 +1,6 @@
 {
   "name": "hspcb-study-bundle",
-  "version": "1.12.1",
+  "version": "1.12.2",
   "private": true,
   "description": "高中物化生语数英学习大礼包 — 六科知识点、题库与错题本（纯静态，可离线）",
   "type": "module",
@@ -23,9 +23,9 @@
     "test:challenge-picker": "node scripts/test-challenge-picker.mjs",
     "analyze:types:samples": "node scripts/analyze-question-types.mjs --samples",
     "check:collisions": "node scripts/check-global-collisions.mjs",
-    "test": "node scripts/test-progress.mjs && node scripts/test-cross-subject.mjs && node scripts/test-schedule.mjs && node scripts/test-sm2.mjs && node scripts/test-update-check.mjs && node scripts/test-import-transaction.mjs && node scripts/test-datasync.mjs && node scripts/test-chemistry-balancer.mjs && node scripts/test-esm-module.mjs && node scripts/test-mastery.mjs && node scripts/test-esm-batch2.mjs && node scripts/test-content-data.mjs && node scripts/test-error-notebook-bus.mjs && node scripts/test-judge.mjs && node scripts/test-ai-ingest.mjs && node scripts/test-challenge-picker.mjs && node scripts/test-user-pack.mjs && node scripts/test-share-service.mjs",
+    "test": "node scripts/test-progress.mjs && node scripts/test-cross-subject.mjs && node scripts/test-schedule.mjs && node scripts/test-sm2.mjs && node scripts/test-update-check.mjs && node scripts/test-import-transaction.mjs && node scripts/test-datasync.mjs && node scripts/test-chemistry-balancer.mjs && node scripts/test-esm-module.mjs && node scripts/test-mastery.mjs && node scripts/test-esm-batch2.mjs && node scripts/test-content-data.mjs && node scripts/test-error-notebook-bus.mjs && node scripts/test-judge.mjs && node scripts/test-ai-ingest.mjs && node scripts/test-challenge-picker.mjs && node scripts/test-user-pack.mjs && node scripts/test-share-service.mjs && node scripts/test-prereq-graph.mjs && node scripts/test-diagnosis.mjs && node scripts/test-fsrs.mjs && node scripts/test-error-loop.mjs && node scripts/test-verify-expr.mjs && node scripts/test-judge-qtypes.mjs && node scripts/test-physics.mjs",
     "test:smoke": "node scripts/smoke-app.mjs",
-    "verify": "npm run check:version && npm run check:data && npm run check:qtypes && npm run check:vocab && npm run check:formulas && npm run check:cards && npm run check:coverage-scan && npm run check:library && npm run check:collisions && npm run check:theme && npm run check:csp && npm run check:csp-allowlist && npm run check:render-safety && npm run check:schedule && npm run check:lint && npm run check:content && npm run check:anchors && npm run check:md3 && npm run check:update-security && npm run check:contrib && npm run check:ai-ingest && npm run check:share-target && npm run check:achievements && npm run check:runtime && npm run check:asset-sync && npm run test && npm run test:smoke",
+    "verify": "npm run check:version && npm run check:data && npm run check:qtypes && npm run lint:qtype && npm run check:vocab && npm run check:formulas && npm run check:cards && npm run check:coverage-scan && npm run check:library && npm run check:collisions && npm run check:theme && npm run check:csp && npm run check:csp-allowlist && npm run check:render-safety && npm run check:schedule && npm run check:lint && npm run check:content && npm run check:anchors && npm run check:md3 && npm run check:update-security && npm run check:contrib && npm run check:ai-ingest && npm run check:share-target && npm run check:achievements && npm run check:runtime && npm run check:graph && npm run check:governance && npm run check:asset-sync && npm run check:claims && npm run check:games && npm run test && npm run test:ui-modules && npm run test:smoke",
     "check:runtime": "node scripts/runtime-defer-check.mjs",
     "check:asset-sync": "node scripts/check-asset-sync.mjs",
     "check:lint": "node scripts/check-lint.mjs",
@@ -44,7 +44,20 @@
     "check:coverage-scan": "node scripts/check-coverage-scan.mjs",
     "check:library": "node scripts/check-library.mjs",
     "check:coverage": "node scripts/coverage-report.mjs --strict",
-    "coverage": "node scripts/coverage-report.mjs"
+    "coverage": "node scripts/coverage-report.mjs",
+    "check:graph": "node scripts/check-graph.mjs",
+    "check:governance": "node scripts/grade-questions.mjs --check",
+    "test:prereq-graph": "node scripts/test-prereq-graph.mjs",
+    "test:diagnosis": "node scripts/test-diagnosis.mjs",
+    "test:fsrs": "node scripts/test-fsrs.mjs",
+    "test:error-loop": "node scripts/test-error-loop.mjs",
+    "check:claims": "node scripts/check-claims.mjs",
+    "test:verify-expr": "node scripts/test-verify-expr.mjs",
+    "lint:qtype": "node scripts/check-question-type-lint.mjs",
+    "check:games": "node scripts/check-games.mjs",
+    "test:physics": "node scripts/test-physics.mjs",
+    "test:judge-qtypes": "node scripts/test-judge-qtypes.mjs",
+    "test:ui-modules": "node scripts/test-ui-modules.mjs"
   },
   "engines": {
     "node": ">=18"

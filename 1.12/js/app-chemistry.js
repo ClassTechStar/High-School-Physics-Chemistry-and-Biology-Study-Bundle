@@ -733,6 +733,7 @@ function renderChemistryBalancer() {
                 <div class="visualization">
                     <div class="molecule-visual" id="molecule-visual"></div>
                 </div>
+                <p class="info-box"><a href="lab.html?tab=molecules">🧪 3D 看一眼</a>：在实验台的分子库里看球棍模型（3Dmol / WebGL，不可用时回退 Canvas）。</p>
             </div>
 
             <div class="app-section">

@@ -13,6 +13,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadExamBank } from './lib/exam-bank.mjs';
+import { verifyAnswer } from './lib/verify-expr.mjs';
 import { APP_DIR } from './lib/app-dir.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -110,6 +111,59 @@ function validateKnowledge(subject) {
     });
   });
 
+  /* v1.13 S1：先修边校验（优化方案 §6.4）
+       · prerequisites[].id 必须存在、不得指向自身；
+       · strength 只取 hard / soft；reason 必填（诊断回溯的理由来源）；
+       · 全图必须无环 —— 有环时拓扑序与路径会退化，必须在数据层拦住。 */
+  const edges = [];
+  const edgeProblems = [];
+  data.chapters.forEach((ch, ci) => {
+    (ch.topics || []).forEach((tp, ti) => {
+      if (tp.prerequisites == null) return;
+      if (!Array.isArray(tp.prerequisites)) {
+        error(rel, `chapters[${ci}].topics[${ti}].prerequisites 应为数组`, tp.id);
+        return;
+      }
+      tp.prerequisites.forEach((pre, pi) => {
+        const ptag = `chapters[${ci}].topics[${ti}].prerequisites[${pi}]`;
+        if (!pre || typeof pre !== 'object') { error(rel, `${ptag} 应为对象`, tp.id); return; }
+        if (!isNonEmptyString(pre.id)) { error(rel, `${ptag}.id 缺失`, tp.id); return; }
+        if (pre.id === tp.id) { error(rel, `${ptag} 指向自身（自环）`, tp.id); return; }
+        if (!topicIds.has(pre.id)) { error(rel, `${ptag}.id "${pre.id}" 不是本科专题`, tp.id); return; }
+        if (!['hard', 'soft'].includes(String(pre.strength))) {
+          error(rel, `${ptag}.strength "${pre.strength}" 不合法（hard/soft）`, tp.id);
+        }
+        if (!isNonEmptyString(pre.reason)) error(rel, `${ptag}.reason 为空（先修边必须写清理由）`, tp.id);
+        if (pre.source != null && !['teacher', 'textbook', 'inferred'].includes(String(pre.source))) {
+          warn(rel, `${ptag}.source "${pre.source}" 不在 teacher/textbook/inferred 内`, tp.id);
+        }
+        edges.push([pre.id, tp.id]);
+      });
+    });
+  });
+  if (edges.length) {
+    const adj = new Map();
+    for (const id of topicIds) adj.set(id, []);
+    for (const [parent, child] of edges) adj.get(parent).push(child);
+    const color = new Map();
+    const stack = [];
+    const walk = (u) => {
+      color.set(u, 1);
+      stack.push(u);
+      for (const v of adj.get(u) || []) {
+        const c = color.get(v) || 0;
+        if (c === 1) {
+          const at = stack.indexOf(v);
+          edgeProblems.push(stack.slice(at).concat(v).join(' → '));
+        } else if (c === 0) walk(v);
+      }
+      stack.pop();
+      color.set(u, 2);
+    };
+    for (const id of topicIds) if (!color.get(id)) walk(id);
+    for (const cyc of edgeProblems) error(rel, `先修图存在环：${cyc}`);
+  }
+
   if (!Array.isArray(data.experiments)) warn(rel, 'experiments 缺失或非数组');
   {
     const tp = data.testPapers;
@@ -120,7 +174,16 @@ function validateKnowledge(subject) {
     }
   }
 
-  return { topicIds, topicNames, topicCount, chapters: data.chapters.length };
+  const withPrereq = [...topicIds].filter((id) => {
+    for (const ch of data.chapters) {
+      for (const tp of ch.topics || []) {
+        if (tp.id === id) return Array.isArray(tp.prerequisites) && tp.prerequisites.length > 0;
+      }
+    }
+    return false;
+  }).length;
+
+  return { topicIds, topicNames, topicCount, chapters: data.chapters.length, edges: edges.length, withPrereq };
 }
 
 /* ───────────────────────── thesaurus ───────────────────────── */
@@ -221,11 +284,67 @@ const QUESTION_FIELDS = new Set([
   'question', 'answer', 'analysis', 'knowledgePoints', 'options', 'passage',
   // v2 题型契约（优化方案 §5.1）：type 保持中文标签不动，新题型走 qType
   'qType', 'pairs', 'items', 'judgeMode', 'shuffle',
+  // v1.13 方案 §10：数值/表达式/数轴/坐标图新题型的判分参数
+  'tolerance', 'unit', 'unitRequired', 'accept', 'vars',
+  // v1.13 S3 题库治理（方案 §14）：分级 / 来源 / 内容寻址 / 答案审计
+  'grade', 'gradeSource', 'gradeBasis', 'source', 'contentHash', 'verify', 'audits', 'image',
 ]);
+
+/** 题库分级枚举（方案 §14.1：S 金标 / A 留 / B 待改 / C 重修 / D 删）。 */
+const GRADES = new Set(['S', 'A', 'B', 'C', 'D']);
+
+/** 来源类型（方案 §14.3）：unverified 表示「字段已就位、出处待人工登记」。 */
+const SOURCE_KINDS = new Set(['original', 'adapted', 'verbatim', 'unverified']);
+
+/**
+ * v1.13 S3：题库治理字段校验。
+ * 分级/来源只校验「字段在不在、取值合不合法」，不替人判断科学正确性——
+ * 这正是方案 §14.2 的「答案审计前置」：自动校验只查结构。
+ */
+function validateGovernance(q, tag, id, rel) {
+  if (q.grade != null && !GRADES.has(String(q.grade))) {
+    error(rel, `${tag}: grade "${q.grade}" 不在 S/A/B/C/D 内`, id);
+  }
+  if (q.grade != null && !isNonEmptyString(q.gradeSource)) {
+    warn(rel, `${tag}: 有 grade 却没有 gradeSource（无法追溯分级依据）`, id);
+  }
+  if (q.source != null) {
+    if (typeof q.source !== 'object' || Array.isArray(q.source)) {
+      error(rel, `${tag}: source 应为 { kind, paper?, year?, url?, license? }`, id);
+    } else if (!SOURCE_KINDS.has(String(q.source.kind))) {
+      error(rel, `${tag}: source.kind "${q.source.kind}" 不在 original/adapted/verbatim/unverified 内`, id);
+    }
+  }
+  if (q.contentHash != null && !/^sha256:[0-9a-f]{16,64}$/.test(String(q.contentHash))) {
+    error(rel, `${tag}: contentHash 应为 sha256:<hex>`, id);
+  }
+  if (q.verify != null && !isNonEmptyString(q.verify)) {
+    warn(rel, `${tag}: verify 为空字符串，等于没有可验算表达式`, id);
+  }
+  if (q.audits != null) {
+    if (!Array.isArray(q.audits)) {
+      warn(rel, `${tag}: audits 应为数组`, id);
+    } else {
+      for (const a of q.audits) {
+        if (!a || !isNonEmptyString(a.by) || !isNonEmptyString(a.at)) {
+          warn(rel, `${tag}: audits 每条应有 by / at / verdict`, id);
+        }
+      }
+    }
+  }
+  if (q.image != null) {
+    if (typeof q.image !== 'object' || Array.isArray(q.image) || !isNonEmptyString(q.image.file)) {
+      error(rel, `${tag}: image 应为 { file, caption?, source?, license?, credit? }`, id);
+    } else if (q.image.source == null || q.image.license == null) {
+      warn(rel, `${tag}: 配图缺 source/license（方案 §14.3 要求许可可查）`, id);
+    }
+  }
+}
 
 /** v2 可交互题型枚举（与 1.12/js/modules/judge.js 的 QUESTION_TYPES 一致）。 */
 const V2_TYPES = new Set([
-  'single_choice', 'multiple_choice', 'true_false', 'matching', 'ordering', 'fill', 'subjective',
+  'single_choice', 'multiple_choice', 'true_false', 'matching', 'ordering', 'fill',
+  'numeric', 'expression', 'number_line', 'coordinate_graph', 'subjective',
 ]);
 
 /**
@@ -257,6 +376,53 @@ function validateQuestionV2(q, tag, id, rel) {
         }
       }
     }
+  }
+  if (t === 'numeric') {
+    const ans = typeof q.answer === 'number' ? q.answer : Number(String(q.answer).replace(/[,\s]/g, ''));
+    if (!isFinite(ans)) error(rel, `${tag}: 数值题 answer 必须是数字`, id);
+    if (q.tolerance == null) {
+      error(rel, `${tag}: 数值题必须有 tolerance（方案 §10.3 lint:qtype）`, id);
+    } else if (typeof q.tolerance === 'object') {
+      const tt = String(q.tolerance.type || '');
+      if (!['percent', 'absolute'].includes(tt)) error(rel, `${tag}: tolerance.type 必须是 percent/absolute`, id);
+      if (!(Number(q.tolerance.value) > 0)) error(rel, `${tag}: tolerance.value 必须 > 0`, id);
+    } else if (!(Number(q.tolerance) > 0)) {
+      error(rel, `${tag}: tolerance（数字）必须 > 0`, id);
+    }
+    if (q.unit != null && !isNonEmptyString(q.unit)) warn(rel, `${tag}: unit 为空字符串`, id);
+  }
+  if (t === 'expression') {
+    if (typeof q.answer !== 'string' || !q.answer.trim()) {
+      error(rel, `${tag}: 表达式题 answer 必须是非空字符串`, id);
+    }
+    if (q.accept != null && !isStringArray(q.accept)) warn(rel, `${tag}: accept 应为字符串数组`, id);
+    if (q.vars != null && (!Array.isArray(q.vars) || q.vars.length !== 1)) {
+      warn(rel, `${tag}: vars 目前只支持 1 个变量`, id);
+    }
+  }
+  if (t === 'number_line') {
+    const okStr = typeof q.answer === 'string' && q.answer.trim();
+    const okArr = Array.isArray(q.answer) && q.answer.length > 0;
+    if (!okStr && !okArr) error(rel, `${tag}: 数轴题 answer 必须是不等式字符串或区间数组`, id);
+  }
+  if (t === 'coordinate_graph') {
+    if (!Array.isArray(q.answer) || !q.answer.length) {
+      error(rel, `${tag}: 坐标图题 answer 必须是元素数组`, id);
+    } else {
+      for (const item of q.answer) {
+        const kind = item && item.kind;
+        if (!['point', 'line', 'function'].includes(String(kind))) {
+          error(rel, `${tag}: 坐标图元素 kind 必须是 point/line/function`, id);
+        } else if (kind === 'point' && (!isFinite(Number(item.x)) || !isFinite(Number(item.y)))) {
+          error(rel, `${tag}: point 需要数字 x / y`, id);
+        } else if (kind === 'line' && [item.a, item.b, item.c].some((v) => !isFinite(Number(v)))) {
+          error(rel, `${tag}: line 需要数字 a / b / c`, id);
+        } else if (kind === 'function' && !isNonEmptyString(item.expr)) {
+          error(rel, `${tag}: function 需要 expr`, id);
+        }
+      }
+    }
+    if (q.tolerance != null && !(Number(q.tolerance) > 0)) warn(rel, `${tag}: 坐标图 tolerance 应为正数`, id);
   }
   if (t === 'true_false') {
     const a = q.answer;
@@ -325,13 +491,20 @@ function validateQuestion(q, subject, index, stats) {
   }
 
   validateQuestionV2(q, tag, q.id, 'exam/' + subject + '.json');
+  validateGovernance(q, tag, q.id, 'exam/' + subject + '.json');
+  if (q.verify != null) {
+    const r = verifyAnswer(q.verify, q.answer);
+    if (!r.ok) error('exam/' + subject + '.json', `${tag}: verify 验算不通过（${r.reason}）`, q.id);
+  }
 
   if (!isNonEmptyString(q.id)) error('exam/' + subject + '.json', `${tag}: 缺少 id`, id);
   if (!isNonEmptyString(q.question)) error('exam/' + subject + '.json', `${tag}: 题干为空`, id);
   // answer 形态：字符串 / 字符串数组 / 布尔（v2 判断题用 true|false）
+  // 数值题/坐标图题的 answer 也可以是数字或结构化数组（v1.13 方案 §10）
   const answerOk = isNonEmptyString(q.answer)
     || (Array.isArray(q.answer) && q.answer.length > 0)
-    || typeof q.answer === 'boolean';
+    || typeof q.answer === 'boolean'
+    || (typeof q.answer === 'number' && isFinite(q.answer));
   if (!answerOk) {
     error('exam/' + subject + '.json', `${tag}: answer 缺失`, id);
   }

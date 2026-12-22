@@ -1,0 +1,29 @@
+{
+  "note": "边玩边学资源目录（单一来源）。方案 §12.1 原写 YAML，本仓库无任何运行时依赖，改用 JSON 并由 scripts/build-play-page.mjs 生成中英文页面。许可一栏：已核过的写具体协议，未核的写「待核」——不许把待核写成 CC。",
+  "paths": [
+    { "id": "newbie", "name": "高一新生", "nameEn": "Grade 10 starter", "desc": "先把现象看懂，再做题", "ids": ["phet", "geogebra", "desmos", "3dmol", "seterra"] },
+    { "id": "sprint", "name": "高三冲刺", "nameEn": "Grade 12 sprint", "desc": "限时练 + 错题回看", "ids": ["phet", "mafs", "idyll", "khan", "brilliant"] },
+    { "id": "parent", "name": "家长陪学", "nameEn": "Parents", "desc": "看得见、摸得着的演示", "ids": ["phet", "geogebra", "seterra"] },
+    { "id": "teacher", "name": "老师", "nameEn": "Teachers", "desc": "课堂投屏与作业布置", "ids": ["phet", "geogebra", "desmos", "mafs", "3dmol"] }
+  ],
+  "resources": [
+    { "id": "phet", "name": "PhET 互动仿真", "url": "https://phet.colorado.edu/", "urlZh": "https://phet.colorado.edu/zh_CN/", "kind": "sim", "zh": true, "subjects": ["physics", "chemistry", "biology", "math"], "kpIds": ["motion", "circuit", "gas", "dna-replication"], "offline": false, "license": "CC BY 4.0" },
+    { "id": "geogebra", "name": "GeoGebra", "url": "https://www.geogebra.org/", "urlZh": "https://www.geogebra.org/?lang=zh_CN", "kind": "tool", "zh": true, "subjects": ["math", "physics"], "kpIds": ["function", "conic"], "offline": false, "license": "待核" },
+    { "id": "desmos", "name": "Desmos 图形计算器", "url": "https://www.desmos.com/calculator", "urlZh": "https://www.desmos.com/calculator?lang=zh-CN", "kind": "tool", "zh": true, "subjects": ["math"], "kpIds": ["function"], "offline": false, "license": "待核" },
+    { "id": "3dmol", "name": "3Dmol.js 分子查看器", "url": "https://3dmol.org/", "urlZh": "", "kind": "tool", "zh": false, "subjects": ["chemistry", "biology"], "kpIds": ["chemical-bond", "protein-structure-function"], "offline": false, "license": "BSD-3-Clause" },
+    { "id": "mafs", "name": "Mafs 数学可视化", "url": "https://mafs.dev/", "urlZh": "", "kind": "tool", "zh": false, "subjects": ["math"], "kpIds": ["function", "trig"], "offline": false, "license": "MIT" },
+    { "id": "idyll", "name": "Idyll 叙事交互文档", "url": "https://idyll-lang.org/", "urlZh": "", "kind": "tool", "zh": false, "subjects": ["physics", "math"], "kpIds": [], "offline": false, "license": "MIT" },
+    { "id": "khan", "name": "Khan Academy 物理", "url": "https://www.khanacademy.org/science/physics", "urlZh": "https://zh.khanacademy.org/science/physics", "kind": "video", "zh": true, "subjects": ["physics"], "kpIds": ["newton-laws", "energy"], "offline": false, "license": "待核" },
+    { "id": "brilliant", "name": "Brilliant 互动练习", "url": "https://brilliant.org/", "urlZh": "", "kind": "game", "zh": false, "subjects": ["math", "physics"], "kpIds": [], "offline": false, "license": "待核" },
+    { "id": "seterra", "name": "Seterra 地理竞速", "url": "https://www.seterra.com/", "urlZh": "https://www.seterra.com/zh/", "kind": "game", "zh": true, "subjects": ["biology"], "kpIds": [], "offline": false, "license": "待核" },
+    { "id": "phetchem", "name": "PhET 化学仿真集", "url": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=chemistry", "urlZh": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=chemistry", "kind": "sim", "zh": true, "subjects": ["chemistry"], "kpIds": ["electrolytic", "equilibrium-state"], "offline": false, "license": "CC BY 4.0" },
+    { "id": "phetbio", "name": "PhET 生物仿真集", "url": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=biology", "urlZh": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=biology", "kind": "sim", "zh": true, "subjects": ["biology"], "kpIds": ["natural-selection"], "offline": false, "license": "CC BY 4.0" },
+    { "id": "phetmath", "name": "PhET 数学仿真集", "url": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=math", "urlZh": "https://phet.colorado.edu/zh_CN/simulations/filter?subjects=math", "kind": "sim", "zh": true, "subjects": ["math"], "kpIds": ["function"], "offline": false, "license": "CC BY 4.0" },
+    { "id": "molview", "name": "MolView 结构绘制", "url": "https://molview.org/", "urlZh": "", "kind": "tool", "zh": false, "subjects": ["chemistry"], "kpIds": ["organic-classification"], "offline": false, "license": "待核" },
+    { "id": "falstad", "name": "Falstad 电路仿真", "url": "https://www.falstad.com/circuit/", "urlZh": "", "kind": "sim", "zh": false, "subjects": ["physics"], "kpIds": ["closed-circuit", "capacitor"], "offline": true, "license": "待核" },
+    { "id": "olabs", "name": "OLabs 虚拟实验", "url": "https://www.olabs.edu.in/", "urlZh": "", "kind": "sim", "zh": false, "subjects": ["physics", "chemistry", "biology"], "kpIds": ["titration-experiment", "refractive-index"], "offline": false, "license": "待核" },
+    { "id": "nasa", "name": "NASA 系外行星探索", "url": "https://eyes.nasa.gov/", "urlZh": "https://eyes.nasa.gov/", "kind": "explorable", "zh": false, "subjects": ["physics"], "kpIds": ["universal-gravitation"], "offline": false, "license": "待核" },
+    { "id": "webbook", "name": "NIST 化学数据手册", "url": "https://webbook.nist.gov/chemistry/", "urlZh": "", "kind": "tool", "zh": false, "subjects": ["chemistry"], "kpIds": ["thermochemistry"], "offline": false, "license": "待核" },
+    { "id": "selfmade", "name": "本仓库实验台（自己做）", "url": "lab.html", "urlZh": "lab.html", "kind": "tool", "zh": true, "subjects": ["physics", "chemistry"], "kpIds": ["energy", "chemical-bond"], "offline": true, "license": "CC BY-NC-SA 4.0" }
+  ]
+}

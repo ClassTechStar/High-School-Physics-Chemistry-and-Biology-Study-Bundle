@@ -1,0 +1,16 @@
+.game-body{margin:0;font-family:"MiSans","PingFang SC",system-ui,sans-serif;background:#0b1220;color:#e5e7eb}
+.game-wrap{max-width:880px;margin:0 auto;padding:20px 14px 48px}
+.game-head{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}
+.game-head h1{font-size:20px;margin:0}
+.game-head a{color:#93c5fd;font-size:13px;text-decoration:none}
+.game-card{background:#111a2b;border:1px solid #1f2a3d;border-radius:14px;padding:14px;margin-bottom:12px}
+canvas{width:100%;height:auto;background:#0f172a;border-radius:10px;touch-action:none}
+.game-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0}
+label{font-size:13px;color:#cbd5e1;display:flex;flex-direction:column;gap:4px}
+input[type=range]{width:180px}
+.game-btn{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:8px 14px;font-size:14px;cursor:pointer}
+.game-btn.ghost{background:#1e293b;border:1px solid #334155}
+.game-msg{font-size:14px;line-height:1.7;margin:6px 0}
+.game-ok{color:#34d399}.game-bad{color:#f87171}.game-note{color:#94a3b8;font-size:12px;line-height:1.6}
+.eq{font-family:ui-monospace,Consolas,monospace;font-size:16px;line-height:2}
+.eq input{width:56px;text-align:center;background:#0b1220;color:#e5e7eb;border:1px solid #334155;border-radius:6px;padding:4px;margin:0 2px}

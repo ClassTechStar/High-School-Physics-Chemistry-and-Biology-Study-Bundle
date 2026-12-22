@@ -77,7 +77,7 @@
 | T5.4 | P2 | T3.4 | AI 拆题（可选、默认关、用户自带 Key、严格 JSON 协议） | ✅ | `check:ai-ingest` 绿；`test-ai-ingest` 90 例 |
 | T5.5 | P2 | T5.4 | 厂商预设 + Key 本地加密（WebCrypto AES-GCM） | ✅ | 同上 |
 
-### S6 工程卫生与收口（P1）— ✅ 完成
+### S6 工程卫生与收口（P1）— ✅ 完成（v1.12.x 第一轮）
 
 | 任务 | 优先级 | 依赖 | 内容 | 状态 | 验收证据 |
 | --- | --- | --- | --- | --- | --- |
@@ -85,11 +85,46 @@
 | T6.2 | P2 | — | `button.primary.hard` 令牌（硬底边、50ms 按压、尊重 reduced-motion） | ✅ | `--btn-hard-*` 令牌 + `.btn-hard`；`check:md3`/`check:theme` 放行 |
 | T6.3 | P1 | 全部 | README 六段式导航 + 版本与 SW 缓存号递增 | ✅ | v1.12.0 / `hspcb-v39`；`check:version` 绿 |
 
+### S7 第二轮：骨架补强（v1.12.2，方案第二轮 S1–S5/S10）— 部分完成
+
+| 任务 | 优先级 | 依赖 | 内容 | 状态 | 验收证据 |
+| --- | --- | --- | --- | --- | --- |
+| T7.1 | P0 | — | 物化生 479 条先修边（hard 388 / soft 91）写入 knowledge.json | ✅ | 覆盖率 92%/90%/94%；`check:graph` 绿 |
+| T7.2 | P0 | T7.1 | `modules/prereq-graph.js`（稳定拓扑序/祖先/分层/覆盖率） | ✅ | `test-prereq-graph` 32 例；10 条黄金路径稳定 |
+| T7.3 | P0 | T7.1 | `check:data` 先修边校验（存在/自环/环/strength/reason） | ✅ | 环检测报错路径已实测（3 处环修复后为 0） |
+| T7.4 | P0 | T7.2 | `modules/diagnosis.js` 两题规则 + 预算 + 回溯 + 路径 | ✅ | `test-diagnosis` 28 例 |
+| T7.5 | P1 | T7.4 | 内容中心「🧪 诊断」入口（三列结果 + 路径 + 今日待办） | ✅ | 代码路径已接入；**e2e 未新增**，待人工点检 |
+| T7.6 | P0 | — | `modules/fsrs.js`（FSRS-4.5 公式 + 四档 preview + 日志 + SM-2 迁移） | ✅ | `test-fsrs` 31 例；迁移 due 不提前 10/10 |
+| T7.7 | P1 | T7.6 | 闪卡四档按钮 + 答前预览 + `fsrs.revlog` | ✅ | 代码路径已接入；**e2e 未新增** |
+| T7.8 | P1 | — | 与 ts-fsrs 对拍（误差 ≤0.01 天） | ⬜ | 需开发依赖，未装；列为待验证 |
+| T7.9 | P0 | — | `modules/similarity.js` 重复题判定 + 数字闸门 | ✅ | `test-error-loop` 15 例判重 |
+| T7.10 | P1 | — | `modules/variation.js` 变式闭环 + 掌握概率 | ✅ | 同上（+0.2/−0.3/标熟） |
+| T7.11 | P1 | T7.9 | 错题本入口接重复判定 | ⬜ | 模块已就绪，`error-notebook.js` 调用点未改（避免动核心写入路径） |
+| T7.12 | P0 | — | 题库治理字段（grade/gradeSource/gradeBasis/source/contentHash） | ✅ | `check:governance` 绿（1418/1418） |
+| T7.13 | P1 | T7.12 | `check:claims` README 宣称值对账 | ✅ | 7 项断言绿 |
+| T7.14 | P2 | T7.12 | `verify` 验算求值器 + `check:data` 复核 | ✅ | `test-verify-expr` 17 例；当前 0 题带 verify |
+| T7.15 | P2 | — | AGENTS.md / llms.txt / CITATION.cff / 真机清单 / 授权清单 | ✅ | 文件已入库 |
+| T7.16 | P2 | — | 数学/语文/英语先修边 | ⬜ | 报告项，覆盖率 0% |
+| T7.17 | P2 | — | 3Dmol.js / 物理能量账本 / 新题型（数值/表达式/数轴/坐标图）/ 边玩边学 / 多档案 / lite | ⬜ | 方案 S6–S9，本轮未动 |
+
+### S8 第三轮：题型/物理/分子/边玩边学（v1.12.2 续）— 完成
+
+| 任务 | 优先级 | 内容 | 状态 | 验收证据 |
+| --- | --- | --- | --- | --- |
+| T8.1 | P0 | 四个判分内核 + judge.js 接线 | ✅ | test-judge-qtypes 60 例 |
+| T8.2 | P0 | 题库 20 道新题型样例题 | ✅ | lint:qtype 绿；check:data 绿 |
+| T8.3 | P1 | 考试页四类作答区 + 判分 | ✅ | e2e 未新增，lab.spec 覆盖实验台 |
+| T8.4 | P0 | 12 物理模型 + 能量账本 + 24 陷阱 | ✅ | test-physics 40 例 |
+| T8.5 | P1 | lab.html 实验台页面 | ✅ | lab.spec 2 例通过 |
+| T8.6 | P0 | 3Dmol 本地化 + 12 分子库 + Canvas 回退 | ✅ | vendor/3dmol（BSD-3）+ molecules.json |
+| T8.7 | P1 | 边玩边学目录 + 中英页面 | ✅ | 18 资源 / 4 路径 |
+| T8.8 | P1 | 游戏注册表 + 2 个可玩游戏 | ✅ | check:games 绿（含摘要） |
+| T8.9 | P2 | 数学键盘 / 拖拽作图 / PDB 在线加载 / 12 模型画布动画 | ✅ | test-ui-modules 35 例 + e2e/answer-tools 2 例 + lab.spec 动画断言 |
 ## 2. 全局验收（方案 §14）
 
 | 项 | 结果 |
 | --- | --- |
-| `npm run verify`（25 道门禁 + 18 组单测 + 冒烟 77 项） | ✅ 全绿，exit 0 |
+| `npm run verify`（28 道门禁 + 22 组单测 + 冒烟） | ✅ 全绿，exit 0 |
 | `npm run test:e2e`（Chromium / Firefox / WebKit） | ✅ 171 用例通过（5.9 分钟） |
 | `npm run build:pages` 构建 | ✅ 174 个产物文件 |
 | 可自动判分题占比 | ✅ 88.9%（1261/1418，改造前 79.9%） |
@@ -106,3 +141,8 @@
 | AI 拆题的厂商真实调用 | 无真实 API Key，未发起真实请求 | e2e 全部用页内 fetch 桩伪造响应 |
 | 200 道派生题的学科审校 | 机械派生，需学科教师抽查（方案 §15 风险项） | 答案唯一可判，但未人工审校 |
 | GitHub Release / APK 发布 | 需授权推 tag 与发版 | 版本号与产物已就绪，待发布动作 |
+| FSRS 与 ts-fsrs 对拍（方案 §8.3） | 需把 ts-fsrs 装成开发依赖（CI 体积） | 目前只验内部不变量，不能宣称「与参考实现一致」 |
+| 诊断 / 闪卡四档 / 先修视图的 e2e | 本轮以 Node 单测覆盖纯函数，未新增浏览器用例 | 交互路径待人工点检（见 docs/真机检查清单.md B2/H2） |
+| 错题本接重复判定（T7.11） | `error-notebook.js` 是核心写入路径，改动需单独回归 | 现在只在模块层有判重能力，入口尚未启用 |
+| 数学/语文/英语先修边 | 人工成本（约 500 条边） | `check:graph` 只对物化生设硬门槛 |
+| 带图题（目标 ≥30%） | 需逐张授权素材与 `image.license` 登记 | 当前 0 题，README 已如实写 |

@@ -40,7 +40,8 @@
             "CHEM_2025_23",
             "CHEM_2026_19",
             "CONTRIB_CHE_02"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "formula",
@@ -74,7 +75,8 @@
           "grade": "综合",
           "relatedQuestions": [
             "CHEM_2025_01"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "concentration-calc",
@@ -107,7 +109,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "物质的量",
+              "strength": "hard",
+              "reason": "学习「溶液浓度计算」需要先掌握「物质的量」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "avogadro-na",
@@ -146,6 +156,14 @@
             "CHEM_2025_23",
             "CHEM_2026_19",
             "CHEM_2020_102"
+          ],
+          "prerequisites": [
+            {
+              "id": "物质的量",
+              "strength": "hard",
+              "reason": "学习「阿伏加德罗常数与微粒数判断」需要先掌握「物质的量」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -185,6 +203,14 @@
             "CHEM_2020_102",
             "CHEM_2025_23",
             "CONTRIB_CHE_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "物质的量",
+              "strength": "hard",
+              "reason": "学习「摩尔质量与气体摩尔体积」需要先掌握「物质的量」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -221,6 +247,14 @@
           "relatedQuestions": [
             "CHEM_2025_23",
             "CHEM_2018_01"
+          ],
+          "prerequisites": [
+            {
+              "id": "equation-balancing",
+              "strength": "hard",
+              "reason": "学习「物质的量在化学方程式计算中的应用」需要先掌握「化学方程式书写与配平」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -253,7 +287,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "molar-mass-vm",
+              "strength": "hard",
+              "reason": "学习「平均摩尔质量与十字交叉法」需要先掌握「摩尔质量与气体摩尔体积」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "gas-density",
@@ -286,7 +328,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "molar-mass-vm",
+              "strength": "hard",
+              "reason": "学习「气体密度与相对密度计算」需要先掌握「摩尔质量与气体摩尔体积」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "matter-classification",
@@ -324,6 +374,14 @@
             "CHEM_2020_32",
             "CHEM_2018_30",
             "chemistry_2022_104"
+          ],
+          "prerequisites": [
+            {
+              "id": "formula",
+              "strength": "hard",
+              "reason": "学习「物质分类与物质的组成」需要先掌握「化学用语与物质分类」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -356,7 +414,15 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "matter-classification",
+              "strength": "hard",
+              "reason": "学习「分散系与胶体」需要先掌握「物质分类与物质的组成」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "chemical-formula",
@@ -390,6 +456,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2022_34"
+          ],
+          "prerequisites": [
+            {
+              "id": "formula",
+              "strength": "hard",
+              "reason": "学习「化学式、化合价与原子团」需要先掌握「化学用语与物质分类」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -423,6 +497,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2025_01"
+          ],
+          "prerequisites": [
+            {
+              "id": "chemical-formula",
+              "strength": "hard",
+              "reason": "学习「电子式与结构式的书写」需要先掌握「化学式、化合价与原子团」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -458,6 +540,14 @@
           "relatedQuestions": [
             "chemistry_2024_106",
             "CHEM_2025_01"
+          ],
+          "prerequisites": [
+            {
+              "id": "chemical-formula",
+              "strength": "hard",
+              "reason": "学习「化学方程式书写与配平」需要先掌握「化学式、化合价与原子团」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -496,6 +586,14 @@
             "chemistry_2025_243",
             "chemistry_2026_244",
             "chemistry_2018_245"
+          ],
+          "prerequisites": [
+            {
+              "id": "equation-balancing",
+              "strength": "hard",
+              "reason": "学习「四种基本反应类型」需要先掌握「化学方程式书写与配平」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -530,6 +628,14 @@
           "relatedQuestions": [
             "CHEM_2019_09",
             "CHEM_2019_31"
+          ],
+          "prerequisites": [
+            {
+              "id": "matter-classification",
+              "strength": "hard",
+              "reason": "学习「物理变化与化学变化的判断」需要先掌握「物质分类与物质的组成」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -565,6 +671,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "CHEM_2021_04"
+          ],
+          "prerequisites": [
+            {
+              "id": "物质的量",
+              "strength": "soft",
+              "reason": "学习「化学计算中的守恒法」需要先掌握「物质的量」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -597,7 +711,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "concentration-calc",
+              "strength": "hard",
+              "reason": "学习「溶解度、溶质质量分数与结晶」需要先掌握「溶液浓度计算」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "relative-atomic-mass",
@@ -631,6 +753,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2025_30"
+          ],
+          "prerequisites": [
+            {
+              "id": "物质的量",
+              "strength": "soft",
+              "reason": "学习「相对原子质量与同位素丰度」需要先掌握「物质的量」",
+              "source": "teacher"
+            }
           ]
         }
       ]
@@ -669,7 +799,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "electrolytic",
+              "strength": "hard",
+              "reason": "学习「离子反应」需要先掌握「电解质溶液」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "redox",
@@ -706,7 +844,8 @@
             "CHEM_2018_01",
             "CHEM_2022_05",
             "CHEM_2022_12"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "rate",
@@ -743,7 +882,8 @@
             "CHEM_2018_01",
             "CHEM_2025_02",
             "CHEM_2025_25"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "electrolytic",
@@ -775,7 +915,8 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "electrochemistry",
@@ -808,7 +949,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "redox",
+              "strength": "hard",
+              "reason": "学习「电化学」需要先掌握「氧化还原反应」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "thermochemistry",
@@ -846,7 +995,8 @@
           "relatedQuestions": [
             "CHEM_2025_03",
             "CHEM_2026_38"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "ion-concentration",
@@ -884,6 +1034,14 @@
           "relatedQuestions": [
             "CHEM_2021_04",
             "chemistry_2019_237"
+          ],
+          "prerequisites": [
+            {
+              "id": "salt-hydrolysis",
+              "strength": "hard",
+              "reason": "学习「离子浓度大小比较与三大守恒」需要先掌握「盐类水解的规律与应用」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -921,6 +1079,14 @@
             "chemistry_2021_239",
             "chemistry_2019_237",
             "chemistry_2020_238"
+          ],
+          "prerequisites": [
+            {
+              "id": "ionic",
+              "strength": "hard",
+              "reason": "学习「离子方程式的书写与正误判断」需要先掌握「离子反应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -959,6 +1125,14 @@
             "chemistry_2025_234",
             "chemistry_2026_235",
             "chemistry_2018_236"
+          ],
+          "prerequisites": [
+            {
+              "id": "ionic",
+              "strength": "hard",
+              "reason": "学习「离子共存问题」需要先掌握「离子反应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -996,6 +1170,14 @@
             "CHEM_2025_04",
             "CHEM_2020_41",
             "chemistry_2025_116"
+          ],
+          "prerequisites": [
+            {
+              "id": "electrolytic",
+              "strength": "hard",
+              "reason": "学习「强弱电解质与电离平衡」需要先掌握「电解质溶液」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1031,6 +1213,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "CHEM_2023_06"
+          ],
+          "prerequisites": [
+            {
+              "id": "ionization-equilibrium",
+              "strength": "hard",
+              "reason": "学习「电离平衡常数与电离度」需要先掌握「强弱电解质与电离平衡」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1067,6 +1257,14 @@
             "CHEM_2019_40",
             "CHEM_2026_117",
             "CHEM_2021_04"
+          ],
+          "prerequisites": [
+            {
+              "id": "ionization-equilibrium",
+              "strength": "hard",
+              "reason": "学习「水的电离与溶液的酸碱性」需要先掌握「强弱电解质与电离平衡」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1102,6 +1300,14 @@
           "relatedQuestions": [
             "CHEM_2026_22",
             "chemistry_2018_118"
+          ],
+          "prerequisites": [
+            {
+              "id": "water-ionization",
+              "strength": "hard",
+              "reason": "学习「pH 计算与溶液稀释规律」需要先掌握「水的电离与溶液的酸碱性」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1141,6 +1347,14 @@
             "CHEM_2026_29",
             "chemistry_2019_119",
             "chemistry_2018_200"
+          ],
+          "prerequisites": [
+            {
+              "id": "water-ionization",
+              "strength": "hard",
+              "reason": "学习「盐类水解的规律与应用」需要先掌握「水的电离与溶液的酸碱性」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1175,6 +1389,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "CHEM_2023_06"
+          ],
+          "prerequisites": [
+            {
+              "id": "ionization-equilibrium",
+              "strength": "hard",
+              "reason": "学习「沉淀溶解平衡与溶度积」需要先掌握「强弱电解质与电离平衡」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1207,7 +1429,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "ksp",
+              "strength": "hard",
+              "reason": "学习「溶度积的应用与沉淀转化」需要先掌握「沉淀溶解平衡与溶度积」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "rate-factors",
@@ -1245,6 +1475,14 @@
             "CHEM_2019_02",
             "chemistry_2020_111",
             "CHEM_2018_39"
+          ],
+          "prerequisites": [
+            {
+              "id": "rate",
+              "strength": "hard",
+              "reason": "学习「化学反应速率的影响因素」需要先掌握「化学反应速率与化学平衡」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1279,6 +1517,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "CHEM_2019_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "rate-factors",
+              "strength": "hard",
+              "reason": "学习「活化能与有效碰撞理论」需要先掌握「化学反应速率的影响因素」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1315,6 +1561,14 @@
             "CHEM_2025_02",
             "CHEM_2025_37",
             "chemistry_2021_112"
+          ],
+          "prerequisites": [
+            {
+              "id": "rate",
+              "strength": "hard",
+              "reason": "学习「化学平衡状态的判断」需要先掌握「化学反应速率与化学平衡」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1352,6 +1606,14 @@
             "CHEM_2025_25",
             "CHEM_2026_38",
             "CHEM_2023_114"
+          ],
+          "prerequisites": [
+            {
+              "id": "equilibrium-state",
+              "strength": "hard",
+              "reason": "学习「勒夏特列原理与平衡移动」需要先掌握「化学平衡状态的判断」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1385,7 +1647,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "le-chatelier",
+              "strength": "hard",
+              "reason": "学习「压强平衡常数与多重平衡」需要先掌握「勒夏特列原理与平衡移动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "equivalent-equilibrium",
@@ -1417,7 +1687,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "le-chatelier",
+              "strength": "hard",
+              "reason": "学习「等效平衡与平衡计算」需要先掌握「勒夏特列原理与平衡移动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "reaction-direction",
@@ -1449,7 +1727,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "thermochemistry",
+              "strength": "hard",
+              "reason": "学习「化学反应进行的方向」需要先掌握「反应热与盖斯定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "galvanic-cell",
@@ -1488,6 +1774,20 @@
             "CHEM_2022_43",
             "CHEM_2026_28",
             "chemistry_2020_120"
+          ],
+          "prerequisites": [
+            {
+              "id": "electrochemistry",
+              "strength": "hard",
+              "reason": "学习「原电池的工作原理」需要先掌握「电化学」",
+              "source": "teacher"
+            },
+            {
+              "id": "electrolytic",
+              "strength": "soft",
+              "reason": "学习「原电池的工作原理」需要先掌握「电解质溶液」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1521,7 +1821,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "galvanic-cell",
+              "strength": "hard",
+              "reason": "学习「化学电源与新型电池」需要先掌握「原电池的工作原理」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "electrolytic-cell",
@@ -1559,6 +1867,14 @@
             "CHEM_2023_44",
             "CHEM_2025_26",
             "chemistry_2021_121"
+          ],
+          "prerequisites": [
+            {
+              "id": "electrochemistry",
+              "strength": "hard",
+              "reason": "学习「电解池的工作原理」需要先掌握「电化学」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1591,7 +1907,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "electrolytic-cell",
+              "strength": "hard",
+              "reason": "学习「电解原理的应用」需要先掌握「电解池的工作原理」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "metal-corrosion",
@@ -1626,6 +1950,14 @@
           "grade": "选必1",
           "relatedQuestions": [
             "chemistry_2022_122"
+          ],
+          "prerequisites": [
+            {
+              "id": "electrolytic-cell",
+              "strength": "hard",
+              "reason": "学习「金属的腐蚀与防护」需要先掌握「电解池的工作原理」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1658,7 +1990,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "thermochemistry",
+              "strength": "hard",
+              "reason": "学习「燃烧热、中和热与能源利用」需要先掌握「反应热与盖斯定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "energy-diagram",
@@ -1690,7 +2030,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "thermochemistry",
+              "strength": "hard",
+              "reason": "学习「化学反应能量变化图象」需要先掌握「反应热与盖斯定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "industrial-condition",
@@ -1726,6 +2074,14 @@
             "CHEM_2018_01",
             "CHEM_2025_25",
             "chemistry_2024_215"
+          ],
+          "prerequisites": [
+            {
+              "id": "le-chatelier",
+              "strength": "hard",
+              "reason": "学习「化工生产条件的优化」需要先掌握「勒夏特列原理与平衡移动」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1758,7 +2114,15 @@
             "概念题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "le-chatelier",
+              "strength": "hard",
+              "reason": "学习「化学平衡图象分析」需要先掌握「勒夏特列原理与平衡移动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "redox-balancing",
@@ -1792,6 +2156,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2026_20"
+          ],
+          "prerequisites": [
+            {
+              "id": "electron-transfer",
+              "strength": "hard",
+              "reason": "学习「氧化还原反应方程式的配平」需要先掌握「电子转移与双线桥表示」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1830,6 +2202,14 @@
             "CHEM_2024_36",
             "chemistry_2018_109",
             "CONTRIB_CHE_03"
+          ],
+          "prerequisites": [
+            {
+              "id": "redox",
+              "strength": "hard",
+              "reason": "学习「氧化性与还原性强弱比较」需要先掌握「氧化还原反应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1866,6 +2246,14 @@
             "CHEM_2022_12",
             "chemistry_2019_246",
             "chemistry_2025_107"
+          ],
+          "prerequisites": [
+            {
+              "id": "redox",
+              "strength": "hard",
+              "reason": "学习「电子转移与双线桥表示」需要先掌握「氧化还原反应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1901,6 +2289,14 @@
           "relatedQuestions": [
             "CHEM_2026_108",
             "chemistry_2018_109"
+          ],
+          "prerequisites": [
+            {
+              "id": "redox",
+              "strength": "hard",
+              "reason": "学习「常见氧化剂与还原剂」需要先掌握「氧化还原反应」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -1933,7 +2329,15 @@
             "计算题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "galvanic-cell",
+              "strength": "hard",
+              "reason": "学习「电化学计算」需要先掌握「原电池的工作原理」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -1971,7 +2375,8 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "periodic-law",
@@ -2006,6 +2411,20 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CONTRIB_CHE_01"
+          ],
+          "prerequisites": [
+            {
+              "id": "periodic-table",
+              "strength": "hard",
+              "reason": "学习「元素周期律」需要先掌握「元素周期表的结构与分区」",
+              "source": "teacher"
+            },
+            {
+              "id": "electron-configuration",
+              "strength": "soft",
+              "reason": "学习「元素周期律」需要先掌握「原子核外电子排布与轨道表示式」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2041,6 +2460,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2021_11"
+          ],
+          "prerequisites": [
+            {
+              "id": "atomic-structure",
+              "strength": "hard",
+              "reason": "学习「化学键与分子结构」需要先掌握「原子结构」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2074,7 +2501,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "chemical-bond",
+              "strength": "hard",
+              "reason": "学习「分子间作用力与氢键」需要先掌握「化学键与分子结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "crystal-structure",
@@ -2112,6 +2547,14 @@
           "relatedQuestions": [
             "CHEM_2021_11",
             "CHEM_2025_30"
+          ],
+          "prerequisites": [
+            {
+              "id": "chemical-bond",
+              "strength": "hard",
+              "reason": "学习「晶体结构与性质」需要先掌握「化学键与分子结构」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2147,7 +2590,15 @@
             "概念题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "sigma-pi-bond",
+              "strength": "hard",
+              "reason": "学习「杂化轨道与配合物」需要先掌握「σ 键、π 键与大 π 键」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "electron-configuration",
@@ -2180,7 +2631,15 @@
             "概念题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "atomic-structure",
+              "strength": "hard",
+              "reason": "学习「原子核外电子排布与轨道表示式」需要先掌握「原子结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "periodic-table",
@@ -2215,6 +2674,14 @@
           "relatedQuestions": [
             "CHEM_2020_10",
             "CHEM_2021_33"
+          ],
+          "prerequisites": [
+            {
+              "id": "atomic-structure",
+              "strength": "hard",
+              "reason": "学习「元素周期表的结构与分区」需要先掌握「原子结构」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2249,6 +2716,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2025_30"
+          ],
+          "prerequisites": [
+            {
+              "id": "atomic-structure",
+              "strength": "hard",
+              "reason": "学习「同位素与同素异形体」需要先掌握「原子结构」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2283,6 +2758,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CONTRIB_CHE_01"
+          ],
+          "prerequisites": [
+            {
+              "id": "periodic-law",
+              "strength": "hard",
+              "reason": "学习「金属性与非金属性强弱的判断」需要先掌握「元素周期律」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2315,7 +2798,15 @@
             "计算题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "periodic-law",
+              "strength": "hard",
+              "reason": "学习「微粒半径与离子半径比较」需要先掌握「元素周期律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "sigma-pi-bond",
@@ -2349,6 +2840,14 @@
           "grade": "选必2",
           "relatedQuestions": [
             "chemistry_2025_134"
+          ],
+          "prerequisites": [
+            {
+              "id": "chemical-bond",
+              "strength": "hard",
+              "reason": "学习「σ 键、π 键与大 π 键」需要先掌握「化学键与分子结构」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2381,7 +2880,15 @@
             "概念题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "sigma-pi-bond",
+              "strength": "hard",
+              "reason": "学习「键参数与分子空间构型」需要先掌握「σ 键、π 键与大 π 键」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "molecular-polarity",
@@ -2413,7 +2920,15 @@
             "概念题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "bond-parameters",
+              "strength": "hard",
+              "reason": "学习「分子的极性与手性」需要先掌握「键参数与分子空间构型」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "metal-packing",
@@ -2445,7 +2960,15 @@
             "概念题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "crystal-structure",
+              "strength": "hard",
+              "reason": "学习「金属晶体的堆积方式」需要先掌握「晶体结构与性质」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "crystal-type-judge",
@@ -2481,6 +3004,14 @@
           "relatedQuestions": [
             "CHEM_2025_30",
             "CHEM_2021_11"
+          ],
+          "prerequisites": [
+            {
+              "id": "crystal-structure",
+              "strength": "hard",
+              "reason": "学习「晶体类型的判断与熔沸点比较」需要先掌握「晶体结构与性质」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2513,7 +3044,15 @@
             "计算题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "crystal-structure",
+              "strength": "hard",
+              "reason": "学习「晶胞分析与晶体密度计算」需要先掌握「晶体结构与性质」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "coordination-compound",
@@ -2546,7 +3085,15 @@
             "概念题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "hybrid-orbital",
+              "strength": "hard",
+              "reason": "学习「配合物的组成与性质」需要先掌握「杂化轨道与配合物」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "solubility-principle",
@@ -2578,7 +3125,15 @@
             "概念题"
           ],
           "grade": "选必2",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "intermolecular",
+              "strength": "soft",
+              "reason": "学习「相似相溶与物质溶解性」需要先掌握「分子间作用力与氢键」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "element-inference",
@@ -2613,6 +3168,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2025_30"
+          ],
+          "prerequisites": [
+            {
+              "id": "periodic-law",
+              "strength": "hard",
+              "reason": "学习「元素推断题的解题模型」需要先掌握「元素周期律」",
+              "source": "teacher"
+            }
           ]
         }
       ]
@@ -2651,7 +3214,8 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "magnesium-aluminum",
@@ -2684,7 +3248,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "metal-activity",
+              "strength": "soft",
+              "reason": "学习「镁铝及其化合物」需要先掌握「金属活动性顺序与金属通性」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "iron",
@@ -2719,7 +3291,8 @@
           "grade": "综合",
           "relatedQuestions": [
             "CHEM_2026_26"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "nonmetal-chlorine",
@@ -2751,7 +3324,8 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "nonmetal-sulfur",
@@ -2784,7 +3358,8 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "nonmetal-nitrogen",
@@ -2817,7 +3392,8 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "nonmetal-silicon",
@@ -2850,7 +3426,8 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "industrial-process",
@@ -2888,6 +3465,14 @@
           "relatedQuestions": [
             "CHEM_2018_01",
             "CHEM_2022_05"
+          ],
+          "prerequisites": [
+            {
+              "id": "metal-smelting",
+              "strength": "soft",
+              "reason": "学习「工业流程综合分析」需要先掌握「金属材料与金属冶炼」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2927,6 +3512,14 @@
             "CHEM_2026_02",
             "chemistry_2019_228",
             "CHEM_2020_59"
+          ],
+          "prerequisites": [
+            {
+              "id": "matter-classification",
+              "strength": "soft",
+              "reason": "学习「化学与传统文化、STSE」需要先掌握「物质分类与物质的组成」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -2968,6 +3561,14 @@
             "CHEM_2025_46",
             "CHEM_2024_45",
             "chemistry_2024_124"
+          ],
+          "prerequisites": [
+            {
+              "id": "alkali",
+              "strength": "hard",
+              "reason": "学习「焰色试验与钠的重要化合物」需要先掌握「碱金属（钠）」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3005,6 +3606,14 @@
           "relatedQuestions": [
             "CHEM_2023_13",
             "CHEM_2025_29"
+          ],
+          "prerequisites": [
+            {
+              "id": "alkali",
+              "strength": "hard",
+              "reason": "学习「碳酸钠与碳酸氢钠」需要先掌握「碱金属（钠）」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3041,6 +3650,14 @@
           "relatedQuestions": [
             "chemistry_2023_123",
             "chemistry_2021_248"
+          ],
+          "prerequisites": [
+            {
+              "id": "alkali",
+              "strength": "hard",
+              "reason": "学习「碱金属元素的性质递变」需要先掌握「碱金属（钠）」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3079,6 +3696,14 @@
           "relatedQuestions": [
             "chemistry_2025_125",
             "CHEM_2026_47"
+          ],
+          "prerequisites": [
+            {
+              "id": "magnesium-aluminum",
+              "strength": "hard",
+              "reason": "学习「铝及其化合物的两性」需要先掌握「镁铝及其化合物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3113,7 +3738,15 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "magnesium-aluminum",
+              "strength": "hard",
+              "reason": "学习「镁及其化合物」需要先掌握「镁铝及其化合物」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "iron-ions",
@@ -3154,6 +3787,14 @@
             "CHEM_2018_48",
             "CHEM_2021_203",
             "CHEM_2022_204"
+          ],
+          "prerequisites": [
+            {
+              "id": "iron",
+              "strength": "hard",
+              "reason": "学习「铁盐与亚铁盐的转化与检验」需要先掌握「铁及其化合物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3188,7 +3829,15 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "iron",
+              "strength": "hard",
+              "reason": "学习「铁的氧化物与氢氧化物」需要先掌握「铁及其化合物」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "copper",
@@ -3222,7 +3871,15 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "metal-activity",
+              "strength": "soft",
+              "reason": "学习「铜及其化合物」需要先掌握「金属活动性顺序与金属通性」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "metal-smelting",
@@ -3260,6 +3917,14 @@
             "CHEM_2022_05",
             "chemistry_2020_247",
             "chemistry_2022_249"
+          ],
+          "prerequisites": [
+            {
+              "id": "metal-activity",
+              "strength": "hard",
+              "reason": "学习「金属材料与金属冶炼」需要先掌握「金属活动性顺序与金属通性」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3297,6 +3962,14 @@
           "relatedQuestions": [
             "chemistry_2026_208",
             "CHEM_2026_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "nonmetal-chlorine",
+              "strength": "hard",
+              "reason": "学习「氯气的性质与实验室制法」需要先掌握「氯及其化合物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3334,6 +4007,14 @@
           "relatedQuestions": [
             "CHEM_2019_49",
             "CHEM_2026_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "nonmetal-chlorine",
+              "strength": "hard",
+              "reason": "学习「氯水成分与次氯酸的性质」需要先掌握「氯及其化合物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3368,7 +4049,15 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "nonmetal-chlorine",
+              "strength": "hard",
+              "reason": "学习「卤素单质的性质递变」需要先掌握「氯及其化合物」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "sulfur-dioxide",
@@ -3406,6 +4095,14 @@
           "relatedQuestions": [
             "chemistry_2019_210",
             "CHEM_2020_129"
+          ],
+          "prerequisites": [
+            {
+              "id": "nonmetal-sulfur",
+              "strength": "hard",
+              "reason": "学习「硫单质与二氧化硫的性质」需要先掌握「硫及其化合物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3446,6 +4143,14 @@
             "chemistry_2021_212",
             "CHEM_2020_50",
             "chemistry_2023_205"
+          ],
+          "prerequisites": [
+            {
+              "id": "sulfur-dioxide",
+              "strength": "hard",
+              "reason": "学习「硫酸的性质与硫酸工业」需要先掌握「硫单质与二氧化硫的性质」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3484,6 +4189,14 @@
           "relatedQuestions": [
             "chemistry_2022_213",
             "CHEM_2021_130"
+          ],
+          "prerequisites": [
+            {
+              "id": "nonmetal-nitrogen",
+              "strength": "hard",
+              "reason": "学习「氮气与氮的氧化物」需要先掌握「氮及其化合物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3521,6 +4234,14 @@
           "relatedQuestions": [
             "chemistry_2025_207",
             "chemistry_2022_213"
+          ],
+          "prerequisites": [
+            {
+              "id": "nitrogen-oxides",
+              "strength": "hard",
+              "reason": "学习「硝酸的性质与用途」需要先掌握「氮气与氮的氧化物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3560,6 +4281,14 @@
             "CHEM_2021_51",
             "chemistry_2023_214",
             "chemistry_2022_131"
+          ],
+          "prerequisites": [
+            {
+              "id": "nonmetal-nitrogen",
+              "strength": "hard",
+              "reason": "学习「氨与铵盐」需要先掌握「氮及其化合物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3593,7 +4322,15 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "ammonia-ammonium",
+              "strength": "soft",
+              "reason": "学习「氮的固定与氮循环」需要先掌握「氨与铵盐」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "silicon-materials",
@@ -3627,7 +4364,21 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "nonmetal-silicon",
+              "strength": "hard",
+              "reason": "学习「硅及硅酸盐材料」需要先掌握「硅及其化合物」",
+              "source": "teacher"
+            },
+            {
+              "id": "carbon-compounds",
+              "strength": "soft",
+              "reason": "学习「硅及硅酸盐材料」需要先掌握「碳及碳的化合物转化」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "carbon-compounds",
@@ -3662,7 +4413,15 @@
             "概念题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "nonmetal-silicon",
+              "strength": "soft",
+              "reason": "学习「碳及碳的化合物转化」需要先掌握「硅及其化合物」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "metal-activity",
@@ -3698,7 +4457,8 @@
           "relatedQuestions": [
             "chemistry_2023_123",
             "chemistry_2022_249"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "al-iron-triangle",
@@ -3732,7 +4492,21 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "aluminum-amphoteric",
+              "strength": "hard",
+              "reason": "学习「铝三角与铁三角的转化关系」需要先掌握「铝及其化合物的两性」",
+              "source": "teacher"
+            },
+            {
+              "id": "iron-ions",
+              "strength": "soft",
+              "reason": "学习「铝三角与铁三角的转化关系」需要先掌握「铁盐与亚铁盐的转化与检验」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "new-inorganic-materials",
@@ -3767,6 +4541,14 @@
           "grade": "必修1",
           "relatedQuestions": [
             "CHEM_2020_59"
+          ],
+          "prerequisites": [
+            {
+              "id": "silicon-materials",
+              "strength": "soft",
+              "reason": "学习「新型无机非金属材料」需要先掌握「硅及硅酸盐材料」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3800,7 +4582,15 @@
             "概念题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "al-iron-triangle",
+              "strength": "hard",
+              "reason": "学习「无机推断题的突破口」需要先掌握「铝三角与铁三角的转化关系」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "hou-process",
@@ -3833,7 +4623,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "sodium-carbonate",
+              "strength": "hard",
+              "reason": "学习「侯氏制碱法与纯碱工业」需要先掌握「碳酸钠与碳酸氢钠」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "inorganic-phenomena",
@@ -3866,7 +4664,15 @@
             "概念题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "nonmetal-chlorine",
+              "strength": "soft",
+              "reason": "学习「常见无机反应现象与颜色汇总」需要先掌握「氯及其化合物」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -3905,7 +4711,8 @@
             "计算题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": []
         },
         {
           "id": "hydrocarbon",
@@ -3941,6 +4748,20 @@
           "relatedQuestions": [
             "CHEM_2024_07",
             "CHEM_2026_24"
+          ],
+          "prerequisites": [
+            {
+              "id": "basic",
+              "strength": "hard",
+              "reason": "学习「烃」需要先掌握「有机物基础」",
+              "source": "teacher"
+            },
+            {
+              "id": "chemical-bond",
+              "strength": "soft",
+              "reason": "学习「烃」需要先掌握「化学键与分子结构」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -3973,7 +4794,21 @@
             "计算题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "hydrocarbon",
+              "strength": "hard",
+              "reason": "学习「烃的衍生物」需要先掌握「烃」",
+              "source": "teacher"
+            },
+            {
+              "id": "bond-parameters",
+              "strength": "soft",
+              "reason": "学习「烃的衍生物」需要先掌握「键参数与分子空间构型」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "biomolecules",
@@ -4009,6 +4844,20 @@
           "relatedQuestions": [
             "CHEM_2025_08",
             "CHEM_2026_23"
+          ],
+          "prerequisites": [
+            {
+              "id": "carbohydrate",
+              "strength": "hard",
+              "reason": "学习「生物大分子（糖类、油脂、蛋白质）」需要先掌握「糖类」",
+              "source": "teacher"
+            },
+            {
+              "id": "amino-acid-protein",
+              "strength": "soft",
+              "reason": "学习「生物大分子（糖类、油脂、蛋白质）」需要先掌握「氨基酸与蛋白质」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4045,6 +4894,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "CHEM_2020_03"
+          ],
+          "prerequisites": [
+            {
+              "id": "organic-classification",
+              "strength": "hard",
+              "reason": "学习「同分异构体与结构推断」需要先掌握「有机物的分类与官能团」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4082,6 +4939,14 @@
             "CHEM_2025_06",
             "CHEM_2024_54",
             "CHEM_2026_23"
+          ],
+          "prerequisites": [
+            {
+              "id": "basic",
+              "strength": "hard",
+              "reason": "学习「有机物的分类与官能团」需要先掌握「有机物基础」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4115,7 +4980,15 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "organic-classification",
+              "strength": "hard",
+              "reason": "学习「有机物的命名」需要先掌握「有机物的分类与官能团」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "alkane",
@@ -4151,6 +5024,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "chemistry_2018_218"
+          ],
+          "prerequisites": [
+            {
+              "id": "hydrocarbon",
+              "strength": "hard",
+              "reason": "学习「甲烷与烷烃」需要先掌握「烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4190,6 +5071,14 @@
             "CHEM_2026_24",
             "chemistry_2025_216",
             "chemistry_2023_132"
+          ],
+          "prerequisites": [
+            {
+              "id": "hydrocarbon",
+              "strength": "hard",
+              "reason": "学习「乙烯与烯烃」需要先掌握「烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4226,6 +5115,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "chemistry_2024_133"
+          ],
+          "prerequisites": [
+            {
+              "id": "hydrocarbon",
+              "strength": "hard",
+              "reason": "学习「乙炔与炔烃」需要先掌握「烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4264,6 +5161,14 @@
             "CHEM_2026_05",
             "chemistry_2025_134",
             "chemistry_2026_217"
+          ],
+          "prerequisites": [
+            {
+              "id": "hydrocarbon",
+              "strength": "hard",
+              "reason": "学习「苯及其同系物」需要先掌握「烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4297,7 +5202,15 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "alkane",
+              "strength": "hard",
+              "reason": "学习「化石燃料与石油的炼制」需要先掌握「甲烷与烷烃」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "halohydrocarbon",
@@ -4332,6 +5245,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "CHEM_2024_07"
+          ],
+          "prerequisites": [
+            {
+              "id": "hydrocarbon",
+              "strength": "hard",
+              "reason": "学习「卤代烃」需要先掌握「烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4368,6 +5289,20 @@
           "grade": "选必3",
           "relatedQuestions": [
             "chemistry_2026_135"
+          ],
+          "prerequisites": [
+            {
+              "id": "derivatives",
+              "strength": "hard",
+              "reason": "学习「醇类与乙醇」需要先掌握「烃的衍生物」",
+              "source": "teacher"
+            },
+            {
+              "id": "alkene",
+              "strength": "soft",
+              "reason": "学习「醇类与乙醇」需要先掌握「乙烯与烯烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4402,7 +5337,21 @@
             "概念题"
           ],
           "grade": "选必3",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "derivatives",
+              "strength": "hard",
+              "reason": "学习「酚类」需要先掌握「烃的衍生物」",
+              "source": "teacher"
+            },
+            {
+              "id": "benzene",
+              "strength": "soft",
+              "reason": "学习「酚类」需要先掌握「苯及其同系物」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "aldehyde-ketone",
@@ -4439,6 +5388,14 @@
           "relatedQuestions": [
             "CHEM_2025_27",
             "chemistry_2018_136"
+          ],
+          "prerequisites": [
+            {
+              "id": "alcohol",
+              "strength": "hard",
+              "reason": "学习「醛与酮」需要先掌握「醇类与乙醇」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4476,6 +5433,14 @@
           "relatedQuestions": [
             "CHEM_2025_55",
             "chemistry_2019_137"
+          ],
+          "prerequisites": [
+            {
+              "id": "aldehyde-ketone",
+              "strength": "hard",
+              "reason": "学习「羧酸与酯」需要先掌握「醛与酮」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4514,6 +5479,20 @@
             "chemistry_2019_219",
             "chemistry_2020_220",
             "chemistry_2021_221"
+          ],
+          "prerequisites": [
+            {
+              "id": "carboxylic-acid",
+              "strength": "hard",
+              "reason": "学习「酯化反应与酯的水解」需要先掌握「羧酸与酯」",
+              "source": "teacher"
+            },
+            {
+              "id": "alcohol",
+              "strength": "soft",
+              "reason": "学习「酯化反应与酯的水解」需要先掌握「醇类与乙醇」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4555,6 +5534,14 @@
             "chemistry_2024_224",
             "chemistry_2025_225",
             "chemistry_2022_140"
+          ],
+          "prerequisites": [
+            {
+              "id": "aldehyde-ketone",
+              "strength": "soft",
+              "reason": "学习「糖类」需要先掌握「醛与酮」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4592,6 +5579,14 @@
             "CHEM_2018_57",
             "chemistry_2022_222",
             "chemistry_2023_141"
+          ],
+          "prerequisites": [
+            {
+              "id": "carbohydrate",
+              "strength": "soft",
+              "reason": "学习「油脂」需要先掌握「糖类」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4630,6 +5625,14 @@
             "chemistry_2026_226",
             "chemistry_2026_144",
             "chemistry_2024_142"
+          ],
+          "prerequisites": [
+            {
+              "id": "carboxylic-acid",
+              "strength": "soft",
+              "reason": "学习「氨基酸与蛋白质」需要先掌握「羧酸与酯」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4667,6 +5670,14 @@
             "CHEM_2020_59",
             "chemistry_2025_143",
             "chemistry_2026_144"
+          ],
+          "prerequisites": [
+            {
+              "id": "alkene",
+              "strength": "soft",
+              "reason": "学习「合成高分子与加聚缩聚」需要先掌握「乙烯与烯烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4705,6 +5716,14 @@
             "CHEM_2025_07",
             "chemistry_2018_218",
             "CHEM_2026_24"
+          ],
+          "prerequisites": [
+            {
+              "id": "hydrocarbon",
+              "strength": "hard",
+              "reason": "学习「有机反应类型」需要先掌握「烃」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4741,6 +5760,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "CHEM_2025_27"
+          ],
+          "prerequisites": [
+            {
+              "id": "derivatives",
+              "strength": "hard",
+              "reason": "学习「有机物的检验与鉴别」需要先掌握「烃的衍生物」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -4776,6 +5803,14 @@
           "grade": "选必3",
           "relatedQuestions": [
             "CHEM_2020_03"
+          ],
+          "prerequisites": [
+            {
+              "id": "物质的量",
+              "strength": "soft",
+              "reason": "学习「有机化学计算」需要先掌握「物质的量」",
+              "source": "teacher"
+            }
           ]
         }
       ]
@@ -4816,7 +5851,8 @@
           "grade": "综合",
           "relatedQuestions": [
             "CONTRIB_CHE_04"
-          ]
+          ],
+          "prerequisites": []
         },
         {
           "id": "separating",
@@ -4848,7 +5884,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "basic-ops",
+              "strength": "hard",
+              "reason": "学习「物质的分离与提纯」需要先掌握「基本实验操作」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "identification",
@@ -4881,7 +5925,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "separating",
+              "strength": "soft",
+              "reason": "学习「物质的检验」需要先掌握「物质的分离与提纯」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "t27",
@@ -4909,7 +5961,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "kp-multiple-equilibrium",
+              "strength": "hard",
+              "reason": "学习「化学平衡常数与转化率」需要先掌握「压强平衡常数与多重平衡」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "t28",
@@ -4937,7 +5997,15 @@
             "计算题"
           ],
           "grade": "综合",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "carboxylic-acid",
+              "strength": "hard",
+              "reason": "学习「有机合成路线设计」需要先掌握「羧酸与酯」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "experiment-design",
@@ -4976,6 +6044,14 @@
             "CHEM_2019_02",
             "CHEM_2026_30",
             "chemistry_2022_231"
+          ],
+          "prerequisites": [
+            {
+              "id": "basic-ops",
+              "strength": "hard",
+              "reason": "学习「化学实验方案设计与评价」需要先掌握「基本实验操作」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5014,6 +6090,14 @@
           "relatedQuestions": [
             "CHEM_2026_01",
             "CHEM_2026_25"
+          ],
+          "prerequisites": [
+            {
+              "id": "basic-ops",
+              "strength": "hard",
+              "reason": "学习「常见气体的制备、净化与尾气处理」需要先掌握「基本实验操作」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5050,6 +6134,14 @@
           "relatedQuestions": [
             "chemistry_2019_146",
             "CHEM_2026_27"
+          ],
+          "prerequisites": [
+            {
+              "id": "basic-ops",
+              "strength": "hard",
+              "reason": "学习「常用化学仪器的用途与使用」需要先掌握「基本实验操作」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5087,6 +6179,14 @@
             "chemistry_2025_207",
             "CHEM_2022_204",
             "chemistry_2021_230"
+          ],
+          "prerequisites": [
+            {
+              "id": "basic-ops",
+              "strength": "hard",
+              "reason": "学习「化学试剂的存放与取用」需要先掌握「基本实验操作」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5124,6 +6224,14 @@
             "CHEM_2026_30",
             "CONTRIB_CHE_04",
             "chemistry_2018_145"
+          ],
+          "prerequisites": [
+            {
+              "id": "basic-ops",
+              "strength": "hard",
+              "reason": "学习「实验安全与事故处理」需要先掌握「基本实验操作」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5162,6 +6270,14 @@
             "CHEM_2022_61",
             "chemistry_2020_229",
             "chemistry_2023_232"
+          ],
+          "prerequisites": [
+            {
+              "id": "concentration-calc",
+              "strength": "hard",
+              "reason": "学习「一定物质的量浓度溶液的配制」需要先掌握「溶液浓度计算」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5195,7 +6311,15 @@
             "实验题"
           ],
           "grade": "选必1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "solution-preparation",
+              "strength": "hard",
+              "reason": "学习「酸碱中和滴定实验与误差分析」需要先掌握「一定物质的量浓度溶液的配制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "gas-generator",
@@ -5233,6 +6357,14 @@
             "CHEM_2026_25",
             "chemistry_2026_208",
             "CHEM_2021_51"
+          ],
+          "prerequisites": [
+            {
+              "id": "gas-preparation",
+              "strength": "hard",
+              "reason": "学习「气体制备装置的选择与连接」需要先掌握「常见气体的制备、净化与尾气处理」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5270,6 +6402,14 @@
             "CHEM_2026_01",
             "CHEM_2026_25",
             "chemistry_2024_206"
+          ],
+          "prerequisites": [
+            {
+              "id": "gas-preparation",
+              "strength": "hard",
+              "reason": "学习「气体的干燥与干燥剂选择」需要先掌握「常见气体的制备、净化与尾气处理」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5306,6 +6446,14 @@
           "relatedQuestions": [
             "chemistry_2023_214",
             "chemistry_2019_210"
+          ],
+          "prerequisites": [
+            {
+              "id": "identification",
+              "strength": "hard",
+              "reason": "学习「常见气体的检验方法」需要先掌握「物质的检验」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5342,6 +6490,14 @@
           "relatedQuestions": [
             "chemistry_2023_150",
             "chemistry_2022_231"
+          ],
+          "prerequisites": [
+            {
+              "id": "separating",
+              "strength": "hard",
+              "reason": "学习「除杂提纯方法的选择」需要先掌握「物质的分离与提纯」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5377,6 +6533,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "CHEM_2019_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "titration-experiment",
+              "strength": "hard",
+              "reason": "学习「定量实验与误差分析」需要先掌握「酸碱中和滴定实验与误差分析」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5412,6 +6576,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "CHEM_2019_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "quantitative-experiment",
+              "strength": "hard",
+              "reason": "学习「实验数据处理与图象分析」需要先掌握「定量实验与误差分析」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5447,6 +6619,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "CHEM_2019_02"
+          ],
+          "prerequisites": [
+            {
+              "id": "experiment-design",
+              "strength": "hard",
+              "reason": "学习「探究实验的设计与变量控制」需要先掌握「化学实验方案设计与评价」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5482,6 +6662,14 @@
           "grade": "综合",
           "relatedQuestions": [
             "CHEM_2022_05"
+          ],
+          "prerequisites": [
+            {
+              "id": "gas-generator",
+              "strength": "hard",
+              "reason": "学习「无机物制备综合实验」需要先掌握「气体制备装置的选择与连接」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5519,6 +6707,20 @@
             "CHEM_2024_63",
             "chemistry_2022_149",
             "chemistry_2022_231"
+          ],
+          "prerequisites": [
+            {
+              "id": "purification-methods",
+              "strength": "hard",
+              "reason": "学习「有机物的分离提纯操作」需要先掌握「除杂提纯方法的选择」",
+              "source": "teacher"
+            },
+            {
+              "id": "organic-identification",
+              "strength": "soft",
+              "reason": "学习「有机物的分离提纯操作」需要先掌握「有机物的检验与鉴别」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5552,7 +6754,15 @@
             "实验题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "gas-generator",
+              "strength": "hard",
+              "reason": "学习「装置气密性检查」需要先掌握「气体制备装置的选择与连接」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "indicator-paper",
@@ -5589,6 +6799,14 @@
             "CHEM_2021_60",
             "chemistry_2023_214",
             "CHEM_2023_62"
+          ],
+          "prerequisites": [
+            {
+              "id": "identification",
+              "strength": "soft",
+              "reason": "学习「试纸与指示剂的使用」需要先掌握「物质的检验」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5625,6 +6843,14 @@
           "relatedQuestions": [
             "CHEM_2026_30",
             "chemistry_2022_231"
+          ],
+          "prerequisites": [
+            {
+              "id": "experiment-design",
+              "strength": "hard",
+              "reason": "学习「实验方案的评价与改进」需要先掌握「化学实验方案设计与评价」",
+              "source": "teacher"
+            }
           ]
         },
         {
@@ -5658,7 +6884,15 @@
             "计算题"
           ],
           "grade": "必修1",
-          "relatedQuestions": []
+          "relatedQuestions": [],
+          "prerequisites": [
+            {
+              "id": "quantitative-experiment",
+              "strength": "hard",
+              "reason": "学习「结晶水合物中结晶水含量的测定」需要先掌握「定量实验与误差分析」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     }

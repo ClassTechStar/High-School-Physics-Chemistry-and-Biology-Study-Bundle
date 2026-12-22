@@ -32,7 +32,7 @@
 └── sw.js                 离线缓存（CACHE_NAME 发布期自动生成）
 android/                  原生壳（Java，UpdateManager 负责带校验的自动更新）
 contrib/                  题库投稿（JSON Schema + 示例）
-scripts/                  14 道门禁 + 单测 + 构建/发布工具
+scripts/                  30 道门禁 + 24 组单测 + 构建/发布工具
 e2e/                      Playwright 端到端测试
 ```
 
@@ -63,9 +63,9 @@ e2e/                      Playwright 端到端测试
 | `HSPCBProgress` | progress.js | 学习进度、错误记录、快照（`restoreSnapshot`） |
 | `HSPCBDatasync` | data-sync.js | 快照打包/导入导出/WebDAV（`buildBundle/applyBundle/webdavPut/webdavGet`） |
 | `HSPCBSchedule` | schedule-engine.js | 作息时段、单双周、假期覆写 |
-| `HSPCBSpacedRepetition` | spaced-repetition.js | SM-2：`initCard/schedule/isDue/dueLabel`（实现单一来源在 `modules/sm2.js`） |
+| `HSPCBSpacedRepetition` | spaced-repetition.js | SM-2 兼容层：`initCard/schedule/isDue/dueLabel`（单一来源 `modules/sm2.js`）；闪卡已改用 `modules/fsrs.js`，SM-2 保留作回退与对拍 |
 | `HSPCBMastery` | mastery-tracker.js | 掌握度与统一复习队列：`summary/queue/onReady`（公式在 `modules/mastery.js`） |
-| `HSPCBContentHub` | content-hub.js | 学习内容中心：目录树/讲义/收藏/遮罩闪卡/模型卡/易混/图谱/打印/专注模式 |
+| `HSPCBContentHub` | content-hub.js | 学习内容中心：目录树/讲义/收藏/遮罩闪卡（FSRS 四档）/模型卡/易混/图谱（目录+先修双视图）/两题诊断/打印/专注模式 |
 | `HSPCBUpdate` | update-check.js | 更新链：GitHub → raw → jsDelivr（Gitee 默认关闭）、SHA-256 透传 |
 | `HSPCBNotify` | notification-center.js | 应用内通知 |
 | `HSPCBSettingsUI` | settings-center.js | 设置中心（含数据同步卡） |
@@ -79,6 +79,29 @@ e2e/                      Playwright 端到端测试
 | `HSPCBDemo` | demo-mode.js | `?demo=1` 演示数据注入（注入后去掉 URL 参数） |
 
 新代码优先用 ES Module（§8）；确实需要全局时，命名一律 `HSPCB` 前缀，否则 `check:collisions` 会红。
+
+### 4.1 v1.13 新增的纯函数模块（Node 可单测）
+
+| 模块 | 职责 | 单一来源消费方 |
+|---|---|---|
+| `modules/prereq-graph.js` | 先修图索引、环检测、**稳定拓扑序**、祖先/后代、分层、覆盖率 | `content-hub.js` 先修视图、`check:graph`、`test-prereq-graph` |
+| `modules/diagnosis.js` | 两题规则状态机（四态）、预算、二错回溯、路径 | `content-hub.js` 诊断页、`test-diagnosis` |
+| `modules/fsrs.js` | FSRS-4.5 调度：`preview/review/migrateFromSm2` + 复习日志 | `content-hub.js` 闪卡、`test-fsrs` |
+| `modules/similarity.js` | 重复题判定：规范化 + 数字闸门 + Jaccard/SimHash | 错题入口、`test-error-loop` |
+| `modules/variation.js` | 变式判分闭环 → 规则式掌握概率（+0.2 / −0.3 / 标熟 0.9） | `test-error-loop` |
+| `modules/judge-numeric.js` 等四个 | 数值 / 表达式 / 数轴 / 坐标图判分（方案 §10） | `judge.js`、`lint:qtype`、`test-judge-qtypes` |
+| `modules/physics-models.js` | 12 个物理模型：解析解 + 定步长 + 期望值 | `lab.js`、`test-physics` |
+| `modules/energy-ledger.js` | 能量账本（E₀−Wnc=E，漂移 >1% 标红） | `lab.js`、`test-physics` |
+| `modules/physics-traps.js` | 24 条陷阱 + 按比例/模型的容错诊断 | `lab.js`、`test-physics` |
+| `modules/chem3d.js` | 分子 3D：3Dmol（WebGL）优先，Canvas 2D 回退；`renderPdb` 渲染外部 PDB 文本 | `lab.js` |
+| `modules/physics-anim.js` | 12 模型 Canvas 2D 动画（消费 `simulate({states:true})` 帧）+ 碰撞解析时间线 | `lab.js`、`test-ui-modules` |
+| `modules/math-keyboard.js` | 符号键盘：`insertText/backspace/applyKey` 纯函数 + `mount` | `app-exam.js`（动态 import）、`test-ui-modules` |
+| `modules/graph-board.js` | 坐标图画板：点/直线槽位 + 函数槽位实时曲线（320 点采样、断线处理） | `app-exam.js`（动态 import）、`test-ui-modules` |
+| `modules/math-expr.js` | 无 eval 的表达式解析/求值（数字、x、pi/e、四则、^、括号、11 个函数） | `graph-board.js` 曲线预览、`test-ui-modules` |
+| `modules/pdb.js` | PDB 在线加载：ID 校验、RCSB 拉取、超时/超限/失败可读文案 | `lab.js`、`test-ui-modules` |
+
+这些模块都**不碰 DOM、不碰存储**；界面侧只在 `content-hub.js` 里用动态 `import()` 取用，
+模块未就绪时回退旧行为（闪卡回退 SM-2、先修视图回退目录视图），不会白屏。
 
 ## 5. 数据层
 
@@ -132,8 +155,14 @@ e2e/                      Playwright 端到端测试
 | `check:update-security` | 更新链 17 项断言（校验、常量时间、Gitee 默认关闭等） |
 | `check:contrib` | 投稿 Schema + 去重 |
 | `check:runtime` | 浏览器语义复现脚本执行顺序（117 项） |
+| `check:graph` | 先修图：无环、物化生覆盖率 ≥60%、hard ≥30、最长链 ≥2 层 |
+| `check:governance` | 题库治理：每题有 grade/source/contentHash，且 hash 与内容一致 |
+| `check:claims` | README 宣称值（题量/自动判分/先修边/分级分布/带图题）与数据实况对账 |
+| `lint:qtype` | 四类新题型字段规则（tolerance / accept ≥2 / 端点 / 元素合法） |
+| `check:games` | 游戏注册表：入口与文件齐全、知识挂点存在、关卡数一致、内容摘要一致 |
+| `test:ui-modules` | 键盘插入/退格、画板序列化往返、PDB 失败路径、12 模型帧与碰撞时间线 |
 | `check:asset-sync` | 安卓资产与站点一致 |
-| `test` | 13 组单测（进度/跨科/作息/SM-2/更新链/导入事务/数据同步/配平器/ESM×2/掌握度/内容数据/错题本链路） |
+| `test` | 25 组单测（进度/跨科/作息/SM-2/更新链/导入事务/数据同步/配平器/ESM×2/掌握度/内容数据/错题本链路 + 先修图/诊断/FSRS/错题闭环） |
 | `test:smoke` | 假 DOM 冒烟（77 项） |
 | `test:e2e` | Playwright 41 用例（六科判分、错题本写入闭环、返回键、搜索、内容中心、键盘、模考计时） |
 

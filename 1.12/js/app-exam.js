@@ -833,6 +833,28 @@ const examPracticeSystem = {
                 </div>`;
         }
 
+        // v1.13 方案 §10.2：数值 / 表达式 / 数轴 / 坐标图（都用文本作答，判分内核在 modules/judge-*.js）
+        if (qKind === 'numeric') {
+            return this._textAnswerHtml('numeric', '🔢 数值作答',
+                '只填数值（可带单位，如 10 m/s）；系统按题目容差判分。',
+                exam.unit ? '答案单位：' + exam.unit : '单位可留空，但建议写上');
+        }
+        if (qKind === 'expression') {
+            return this._textAnswerHtml('expression', '🧮 表达式作答',
+                '写关于 x 的表达式（可用 ^ 表示乘方，如 x^2+1）；系统按固定点采样比较等价性。',
+                '例：x^2+1 / (x-2)(x+3)');
+        }
+        if (qKind === 'number_line') {
+            return this._textAnswerHtml('number_line', '📏 解集作答',
+                '写解集，如 x>2、-1≤x<3、x≤-1或x≥3；开闭区间必须写清 ≤ / <。',
+                '例：-2≤x<3');
+        }
+        if (qKind === 'coordinate_graph') {
+            return this._textAnswerHtml('coordinate_graph', '📈 坐标图作答',
+                '每行一个元素：点写 (x,y)；直线写 a,b,c（对应 ax+by+c=0）；函数写 y=表达式。',
+                '例：(2,-1) 或 1,-1,2 或 y=x^2');
+        }
+
         // 主观题（沿用改造前的结构）
         return `
                 <div class="subjective-box" data-kind="${subjKind}">
@@ -898,8 +920,29 @@ const examPracticeSystem = {
             </div>`;
     },
 
+    // 第四轮：符号键盘 + 坐标图画板。动态 import，失败时静默退回纯文本作答。
+    _mountAnswerTools() {
+        const box = document.querySelector('.subjective-box[data-kind]');
+        const input = document.getElementById('exam-subjective-input');
+        if (!box || !input) return;
+        const kind = box.getAttribute('data-kind');
+        if (kind !== 'numeric' && kind !== 'expression' && kind !== 'number_line' && kind !== 'coordinate_graph') return;
+        import(new URL('js/modules/math-keyboard.js', document.baseURI).href)
+            .then((m) => { if (m && typeof m.mount === 'function') m.mount(input, kind); })
+            .catch(() => { /* 极旧浏览器：保持纯文本输入 */ });
+        if (kind === 'coordinate_graph') {
+            const host = document.getElementById('exam-graph-board');
+            const exam = this.currentExam;
+            if (!host || !exam) return;
+            import(new URL('js/modules/graph-board.js', document.baseURI).href)
+                .then((m) => { if (m && typeof m.mount === 'function') m.mount(host, exam.answer, input); })
+                .catch(() => { /* 退回文本作答 */ });
+        }
+    },
+
     // 匹配/排序题的交互接线（不写内联事件属性，符合 CSP）
     _wireAnswerInteractions(exam, qKind) {
+        this._mountAnswerTools();
         if (qKind === 'ordering') {
             const list = document.getElementById('hspcb-order-list');
             if (!list) return;
@@ -947,6 +990,8 @@ const examPracticeSystem = {
             this._submitOrdering(exam, resultBox, analysisBox);
         } else if (qKind === 'fill') {
             this._submitFill(exam, resultBox, analysisBox);
+        } else if (qKind === 'numeric' || qKind === 'expression' || qKind === 'number_line' || qKind === 'coordinate_graph') {
+            this._submitStructured(exam, qKind, resultBox, analysisBox);
         } else if (this._isChoice(exam)) {
             this._submitChoiceAnswer(exam, resultBox, analysisBox);
         } else {
@@ -1112,6 +1157,55 @@ const examPracticeSystem = {
             .map(i => order[i]).filter(Boolean).join(' → ');
         this._renderJudgedResult(resultBox, analysisBox, result, judged,
             texts.join(' → '), expectedText, '');
+    },
+
+    // v1.13 四种结构化题型：统一文本作答 + 判分内核
+    _textAnswerHtml(kind, title, hint, placeholder) {
+        // 第四轮：结构化作答区的增强件（符号键盘 / 坐标图画板）单独挂载，
+        // 输入框仍是唯一数据源 —— 提交与判分路径不变。
+        const board = kind === 'coordinate_graph'
+            ? '<div class="graph-board" id="exam-graph-board"></div>' : '';
+        return `
+            <div class="subjective-box" data-kind="${kind}">
+                <h4>${title}</h4>
+                <p class="subjective-hint">${this._esc(hint)}</p>
+                <div class="answer-tools" id="exam-answer-tools"></div>
+                <input type="text" class="subjective-input" id="exam-subjective-input"
+                    inputmode="${kind === 'numeric' ? 'decimal' : 'text'}"
+                    autocomplete="off" autocapitalize="off" spellcheck="false"
+                    placeholder="${this._esc(placeholder)}">
+                ${board}
+            </div>`;
+    },
+    _submitStructured(exam, kind, resultBox, analysisBox) {
+        const core = this._judgeCore();
+        const input = document.getElementById('exam-subjective-input');
+        const raw = input ? input.value.trim() : '';
+        if (!raw) {
+            alert('请先填写你的答案！');
+            if (input) input.focus();
+            return;
+        }
+        let response = raw;
+        if (kind === 'coordinate_graph') {
+            const parsed = core && core.parseGraphInput ? core.parseGraphInput(raw, exam.answer) : null;
+            if (!parsed || parsed.error) {
+                alert('坐标图作答格式无法识别：' + (parsed && parsed.error ? parsed.error : '请按提示填写'));
+                return;
+            }
+            response = parsed.items;
+        }
+        const judged = core
+            ? core.judgeQuestion(exam, response)
+            : { correct: false, expected: exam.answer, received: response };
+        const result = this.submitAnswer(exam.id, kind === 'coordinate_graph' ? raw : raw, {
+            isCorrect: judged.correct, pending: false
+        });
+        const expectedText = Array.isArray(judged.expected)
+            ? judged.expected.join('；')
+            : String(judged.expected == null ? exam.answer : judged.expected);
+        const hint = judged.reason && !judged.correct ? ('判定：' + judged.reason) : '';
+        this._renderJudgedResult(resultBox, analysisBox, result, judged, raw, expectedText, hint);
     },
 
     // 填空题：规范化自动判分；判错时保留自评兜底（等价写法未被收录的情况）

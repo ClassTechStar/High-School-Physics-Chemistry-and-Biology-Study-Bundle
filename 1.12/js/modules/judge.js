@@ -17,6 +17,13 @@
 //   · AI 判定永不写进掌握度/错题本（见 js/user-pack.js 的 AI 拆题通道）。
 
 /** v2 可交互题型枚举（qType 取值白名单）。 */
+import { judgeNumeric } from './judge-numeric.js';
+import { judgeExpression } from './judge-expression.js';
+import { judgeNumberLine } from './judge-numberline.js';
+import { judgeGraph, parseGraphInput } from './judge-graph.js';
+
+export { parseGraphInput };
+
 export var QUESTION_TYPES = [
     'single_choice',
     'multiple_choice',
@@ -24,6 +31,11 @@ export var QUESTION_TYPES = [
     'matching',
     'ordering',
     'fill',
+    // v1.13 方案 §10.2：数值 / 表达式 / 数轴 / 坐标图
+    'numeric',
+    'expression',
+    'number_line',
+    'coordinate_graph',
     'subjective'
 ];
 
@@ -34,7 +46,11 @@ export var AUTO_GRADABLE_TYPES = [
     'true_false',
     'matching',
     'ordering',
-    'fill'
+    'fill',
+    'numeric',
+    'expression',
+    'number_line',
+    'coordinate_graph'
 ];
 
 /** 题型中文标签（UI 展示用）。 */
@@ -45,6 +61,10 @@ var TYPE_LABELS = {
     matching: '匹配题',
     ordering: '排序题',
     fill: '填空题',
+    numeric: '数值输入题',
+    expression: '表达式题',
+    number_line: '数轴题',
+    coordinate_graph: '坐标图题',
     subjective: '主观题'
 };
 
@@ -274,6 +294,14 @@ export function classifyQuestion(q) {
     if (typeof q.answer === 'boolean') return 'true_false';
     if (Array.isArray(q.pairs) && q.pairs.length >= 2) return 'matching';
     if (Array.isArray(q.items) && q.items.length >= 2) return 'ordering';
+    // 形状推断只做「答案自身已足以判分」的情形，避免把主观题误升为可自动判分。
+    if (Array.isArray(q.answer) && q.answer.length && q.answer.every(function (x) {
+        return x && typeof x === 'object' && (x.kind === 'point' || x.kind === 'line' || x.kind === 'function');
+    })) return 'coordinate_graph';
+    if (Array.isArray(q.accept) && q.accept.length >= 2) return 'expression';
+    if (typeof q.answer === 'number' && q.tolerance != null) return 'numeric';
+    if (typeof q.answer === 'string' && typeof q.answer === 'string' && /^[x\d().+\-*/^≤≥<>或,，\s]+$/.test(q.answer)
+        && /x/.test(q.answer) && /[<>≤≥]/.test(q.answer)) return 'number_line';
     return 'subjective';
 }
 
@@ -294,6 +322,13 @@ export function isAutoGradable(q, kind) {
     if (k === 'true_false') return toBoolean(q && q.answer) !== null;
     if (k === 'matching') return Array.isArray(q && q.pairs) && q.pairs.length >= 2;
     if (k === 'ordering') return Array.isArray(q && q.items) && Array.isArray(q && q.answer);
+    if (k === 'numeric') {
+        var parsed = Number(String((q && q.answer) == null ? '' : q.answer).replace(/[,\s]/g, ''));
+        return isFinite(parsed);
+    }
+    if (k === 'expression') return typeof (q && q.answer) === 'string' && !!(q && q.answer).trim();
+    if (k === 'number_line') return (typeof (q && q.answer) === 'string' && !!(q && q.answer).trim()) || Array.isArray(q && q.answer);
+    if (k === 'coordinate_graph') return Array.isArray(q && q.answer) && q.answer.length > 0;
     return true;
 }
 
@@ -573,6 +608,18 @@ export function judgeQuestion(q, response) {
             result = String((q && q.judgeMode) || 'exact') === 'corrections'
                 ? judgeCorrections(response, q && q.answer)
                 : judgeFill(response, q && q.answer, q && q.question);
+            break;
+        case 'numeric':
+            result = judgeNumeric(response, q || {});
+            break;
+        case 'expression':
+            result = judgeExpression(response, q || {});
+            break;
+        case 'number_line':
+            result = judgeNumberLine(response, q || {});
+            break;
+        case 'coordinate_graph':
+            result = judgeGraph(response, q || {});
             break;
         default:
             result = { correct: false, reason: 'subjective', expected: q && q.answer, received: response };

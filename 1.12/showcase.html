@@ -49,6 +49,16 @@
     </div>
   </section>
 
+  <section class="sc-section" aria-labelledby="sc-qtypes">
+    <h2 id="sc-qtypes">题型橱窗（每种一例，可自动判分）</h2>
+    <div class="sc-grid">
+      <article class="sc-card"><h3>数值输入</h3><p>「质量 2 kg 受 6 N 合力，加速度？」→ 填 <strong>3</strong>（可带 m/s²），按 ±1% 容差判分。</p></article>
+      <article class="sc-card"><h3>表达式等价</h3><p>「化简 (x+1)² − 2x」→ 填 <strong>x^2+1</strong>；系统在 6 个固定点上比较等价性，不做 CAS。</p></article>
+      <article class="sc-card"><h3>数轴 / 解集</h3><p>「解 −3 ≤ 2x+1 &lt; 7」→ 填 <strong>-2≤x&lt;3</strong>；开闭必须一致，集合级比较。</p></article>
+      <article class="sc-card"><h3>坐标图</h3><p>「标出 y=x²−1 与 x 轴交点」→ 填 <strong>(-1,0); (1,0)</strong>；按距离阈值判分。</p></article>
+    </div>
+  </section>
+
   <section class="sc-section" aria-labelledby="sc-eng">
     <h2 id="sc-eng">工程与质量（评委可复现验证）</h2>
     <div class="sc-cols">

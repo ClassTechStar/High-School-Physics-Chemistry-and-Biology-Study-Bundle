@@ -49,7 +49,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "metabolism",
@@ -95,7 +96,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-structure",
+              "strength": "soft",
+              "reason": "学习「细胞代谢」需要先掌握「细胞的基本结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cell-division",
@@ -141,7 +150,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "prokaryotic-eukaryotic",
@@ -186,7 +196,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-structure",
+              "strength": "hard",
+              "reason": "学习「原核细胞与真核细胞」需要先掌握「细胞的基本结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "membrane-transport",
@@ -231,7 +249,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "membrane-structure-model",
+              "strength": "hard",
+              "reason": "学习「物质跨膜运输方式」需要先掌握「细胞膜的流动镶嵌模型」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cell-composition",
@@ -278,7 +304,8 @@
               "keyPoints[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "bio-experiment-method",
@@ -325,7 +352,15 @@
               "keyPoints[2]"
             ],
             "mode": "blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-structure",
+              "strength": "soft",
+              "reason": "学习「生物实验设计与科学探究」需要先掌握「细胞的基本结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cell-engineering",
@@ -369,7 +404,15 @@
               "keyPoints[3]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-differentiation-aging",
+              "strength": "hard",
+              "reason": "学习「细胞工程与胚胎工程」需要先掌握「细胞分化、衰老与凋亡」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "photo-measure",
@@ -416,7 +459,15 @@
               "keyPoints[4]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "net-photosynthesis",
+              "strength": "hard",
+              "reason": "学习「光合作用与细胞呼吸的定量测定」需要先掌握「净光合与光合呼吸关系」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "water-inorganic-salt",
@@ -461,7 +512,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-composition",
+              "strength": "hard",
+              "reason": "学习「水与无机盐的作用」需要先掌握「细胞的分子组成」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "sugar-lipid",
@@ -506,7 +565,15 @@
             ],
             "mode": "blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-composition",
+              "strength": "hard",
+              "reason": "学习「糖类与脂质的种类和功能」需要先掌握「细胞的分子组成」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "protein-structure-function",
@@ -551,7 +618,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-composition",
+              "strength": "hard",
+              "reason": "学习「蛋白质的结构与功能」需要先掌握「细胞的分子组成」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "nucleic-acid-composition",
@@ -596,7 +671,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-composition",
+              "strength": "hard",
+              "reason": "学习「核酸的组成与功能」需要先掌握「细胞的分子组成」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "biomolecule-identification",
@@ -641,7 +724,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "sugar-lipid",
+              "strength": "hard",
+              "reason": "学习「生物组织中化合物的鉴定」需要先掌握「糖类与脂质的种类和功能」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "membrane-structure-model",
@@ -686,7 +777,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-structure",
+              "strength": "hard",
+              "reason": "学习「细胞膜的流动镶嵌模型」需要先掌握「细胞的基本结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "membrane-glycocalyx",
@@ -731,7 +830,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "membrane-structure-model",
+              "strength": "hard",
+              "reason": "学习「细胞膜糖被与细胞识别」需要先掌握「细胞膜的流动镶嵌模型」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "organelle-cooperation",
@@ -776,7 +883,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-structure",
+              "strength": "hard",
+              "reason": "学习「细胞器的分工与协作」需要先掌握「细胞的基本结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "chloroplast-mitochondrion",
@@ -821,7 +936,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "organelle-cooperation",
+              "strength": "hard",
+              "reason": "学习「叶绿体与线粒体的结构与功能」需要先掌握「细胞器的分工与协作」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "lysosome-vacuole",
@@ -866,7 +989,15 @@
             ],
             "mode": "blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "organelle-cooperation",
+              "strength": "hard",
+              "reason": "学习「溶酶体与液泡的功能」需要先掌握「细胞器的分工与协作」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cytoskeleton-nucleus",
@@ -911,7 +1042,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "organelle-cooperation",
+              "strength": "hard",
+              "reason": "学习「细胞骨架与细胞核的结构」需要先掌握「细胞器的分工与协作」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "ribosome-translation",
@@ -956,7 +1095,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "organelle-cooperation",
+              "strength": "hard",
+              "reason": "学习「核糖体与蛋白质的合成加工」需要先掌握「细胞器的分工与协作」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "membrane-system-secretion",
@@ -1001,7 +1148,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "organelle-cooperation",
+              "strength": "hard",
+              "reason": "学习「生物膜系统与分泌蛋白运输」需要先掌握「细胞器的分工与协作」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "organelle-isolation",
@@ -1046,7 +1201,15 @@
             ],
             "mode": "blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "organelle-cooperation",
+              "strength": "soft",
+              "reason": "学习「细胞器的分离与观察方法」需要先掌握「细胞器的分工与协作」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "enzyme-nature-properties",
@@ -1091,7 +1254,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "metabolism",
+              "strength": "hard",
+              "reason": "学习「酶的本质与特性」需要先掌握「细胞代谢」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "enzyme-activity-factors",
@@ -1136,7 +1307,15 @@
             ],
             "mode": "blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "enzyme-nature-properties",
+              "strength": "hard",
+              "reason": "学习「影响酶活性的因素」需要先掌握「酶的本质与特性」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "atp-structure-function",
@@ -1181,7 +1360,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "metabolism",
+              "strength": "hard",
+              "reason": "学习「ATP的结构与功能」需要先掌握「细胞代谢」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "aerobic-respiration",
@@ -1226,7 +1413,21 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "metabolism",
+              "strength": "hard",
+              "reason": "学习「有氧呼吸的阶段与产物」需要先掌握「细胞代谢」",
+              "source": "teacher"
+            },
+            {
+              "id": "chloroplast-mitochondrion",
+              "strength": "soft",
+              "reason": "学习「有氧呼吸的阶段与产物」需要先掌握「叶绿体与线粒体的结构与功能」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "anaerobic-respiration",
@@ -1271,7 +1472,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "aerobic-respiration",
+              "strength": "hard",
+              "reason": "学习「无氧呼吸与发酵」需要先掌握「有氧呼吸的阶段与产物」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "photosynthesis-light-reaction",
@@ -1316,7 +1525,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "chloroplast-mitochondrion",
+              "strength": "hard",
+              "reason": "学习「光合作用的光反应」需要先掌握「叶绿体与线粒体的结构与功能」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "photosynthesis-carbon-reaction",
@@ -1361,7 +1578,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "photosynthesis-light-reaction",
+              "strength": "hard",
+              "reason": "学习「光合作用的暗反应」需要先掌握「光合作用的光反应」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "photosynthesis-influence",
@@ -1406,7 +1631,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "photosynthesis-carbon-reaction",
+              "strength": "hard",
+              "reason": "学习「影响光合作用的因素」需要先掌握「光合作用的暗反应」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "net-photosynthesis",
@@ -1451,7 +1684,21 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "aerobic-respiration",
+              "strength": "hard",
+              "reason": "学习「净光合与光合呼吸关系」需要先掌握「有氧呼吸的阶段与产物」",
+              "source": "teacher"
+            },
+            {
+              "id": "photosynthesis-light-reaction",
+              "strength": "soft",
+              "reason": "学习「净光合与光合呼吸关系」需要先掌握「光合作用的光反应」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "osmosis-plasmolysis",
@@ -1496,7 +1743,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "membrane-transport",
+              "strength": "hard",
+              "reason": "学习「渗透作用与质壁分离」需要先掌握「物质跨膜运输方式」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "active-transport-vesicle",
@@ -1541,7 +1796,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "membrane-transport",
+              "strength": "hard",
+              "reason": "学习「主动运输与胞吞胞吐」需要先掌握「物质跨膜运输方式」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cell-cycle-mitosis",
@@ -1586,7 +1849,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-division",
+              "strength": "hard",
+              "reason": "学习「细胞周期与有丝分裂」需要先掌握「细胞分裂」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cell-differentiation-aging",
@@ -1631,7 +1902,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-cycle-mitosis",
+              "strength": "hard",
+              "reason": "学习「细胞分化、衰老与凋亡」需要先掌握「细胞周期与有丝分裂」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "cell-cancer-stem",
@@ -1676,7 +1955,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "cell"
+          "chapter": "cell",
+          "prerequisites": [
+            {
+              "id": "cell-differentiation-aging",
+              "strength": "hard",
+              "reason": "学习「细胞癌变与干细胞」需要先掌握「细胞分化、衰老与凋亡」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -1728,7 +2015,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "dna",
@@ -1774,7 +2062,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "variation",
@@ -1820,7 +2109,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-mutation",
+              "strength": "soft",
+              "reason": "学习「生物变异」需要先掌握「基因突变」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "sex-linked-inheritance",
@@ -1866,7 +2163,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "sex-determination",
+              "strength": "hard",
+              "reason": "学习「伴性遗传」需要先掌握「性别决定与性染色体异常」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "gene-engineering",
@@ -1911,7 +2216,21 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-recombination",
+              "strength": "hard",
+              "reason": "学习「基因工程与应用」需要先掌握「基因重组」",
+              "source": "teacher"
+            },
+            {
+              "id": "dna-structure",
+              "strength": "soft",
+              "reason": "学习「基因工程与应用」需要先掌握「DNA双螺旋结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "microbiology",
@@ -1957,7 +2276,15 @@
               "keyPoints[6]"
             ],
             "mode": "blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-structure",
+              "strength": "soft",
+              "reason": "学习「微生物的培养与发酵工程」需要先掌握「细胞的基本结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "breeding",
@@ -2004,7 +2331,8 @@
               "keyPoints[3]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "virus",
@@ -2052,7 +2380,15 @@
               "keyPoints[5]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "central-dogma",
+              "strength": "hard",
+              "reason": "学习「病毒的结构、增殖与传染病防控」需要先掌握「中心法则与遗传信息流」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "inheritance-special",
@@ -2097,7 +2433,15 @@
               "keyPoints[3]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "free-combination",
+              "strength": "hard",
+              "reason": "学习「遗传规律的特殊比例与异常分离」需要先掌握「自由组合定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "biotech-safety",
@@ -2135,7 +2479,15 @@
               "keyPoints[5]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-engineering",
+              "strength": "hard",
+              "reason": "学习「生物技术的安全性与伦理」需要先掌握「基因工程与应用」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "meiosis-process",
@@ -2180,7 +2532,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "cell-cycle-mitosis",
+              "strength": "hard",
+              "reason": "学习「减数分裂的过程」需要先掌握「细胞周期与有丝分裂」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "gametogenesis",
@@ -2225,7 +2585,15 @@
             ],
             "mode": "blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "meiosis-process",
+              "strength": "hard",
+              "reason": "学习「配子的形成与受精作用」需要先掌握「减数分裂的过程」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "chromosome-morphology",
@@ -2270,7 +2638,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "cell-cycle-mitosis",
+              "strength": "hard",
+              "reason": "学习「染色体的形态与核型」需要先掌握「细胞周期与有丝分裂」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "chromosome-number-variation",
@@ -2315,7 +2691,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "variation",
+              "strength": "hard",
+              "reason": "学习「染色体数目变异与多倍体」需要先掌握「生物变异」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "chromosome-structure-variation",
@@ -2360,7 +2744,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "variation",
+              "strength": "soft",
+              "reason": "学习「染色体结构变异」需要先掌握「生物变异」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "gene-mutation",
@@ -2405,7 +2797,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "dna-replication",
+              "strength": "hard",
+              "reason": "学习「基因突变」需要先掌握「DNA的半保留复制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "gene-recombination",
@@ -2450,7 +2850,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "meiosis-process",
+              "strength": "hard",
+              "reason": "学习「基因重组」需要先掌握「减数分裂的过程」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "dna-structure",
@@ -2495,7 +2903,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "dna",
+              "strength": "hard",
+              "reason": "学习「DNA双螺旋结构」需要先掌握「DNA与基因」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "dna-replication",
@@ -2540,7 +2956,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "dna-structure",
+              "strength": "hard",
+              "reason": "学习「DNA的半保留复制」需要先掌握「DNA双螺旋结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "dna-transcription",
@@ -2585,7 +3009,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "dna-structure",
+              "strength": "hard",
+              "reason": "学习「转录」需要先掌握「DNA双螺旋结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "translation-codon",
@@ -2630,7 +3062,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "dna-transcription",
+              "strength": "hard",
+              "reason": "学习「翻译与密码子」需要先掌握「转录」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "gene-expression-regulation",
@@ -2675,7 +3115,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "translation-codon",
+              "strength": "hard",
+              "reason": "学习「基因表达调控与表观遗传」需要先掌握「翻译与密码子」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "central-dogma",
@@ -2720,7 +3168,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "dna-replication",
+              "strength": "hard",
+              "reason": "学习「中心法则与遗传信息流」需要先掌握「DNA的半保留复制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "dna-extraction",
@@ -2765,7 +3221,15 @@
             ],
             "mode": "blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "dna-structure",
+              "strength": "hard",
+              "reason": "学习「DNA的粗提取与鉴定」需要先掌握「DNA双螺旋结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "genotype-phenotype",
@@ -2810,7 +3274,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "mendel",
+              "strength": "hard",
+              "reason": "学习「基因型与表现型」需要先掌握「孟德尔遗传定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "segregation-ratio",
@@ -2855,7 +3327,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "mendel",
+              "strength": "hard",
+              "reason": "学习「分离定律与配子概率」需要先掌握「孟德尔遗传定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "free-combination",
@@ -2900,7 +3380,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "mendel",
+              "strength": "hard",
+              "reason": "学习「自由组合定律」需要先掌握「孟德尔遗传定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "testcross-analysis",
@@ -2945,7 +3433,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "segregation-ratio",
+              "strength": "hard",
+              "reason": "学习「测交与概率推断」需要先掌握「分离定律与配子概率」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "linked-genes",
@@ -2990,7 +3486,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "free-combination",
+              "strength": "hard",
+              "reason": "学习「基因连锁与交换」需要先掌握「自由组合定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "pedigree-analysis",
@@ -3035,7 +3539,21 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "segregation-ratio",
+              "strength": "hard",
+              "reason": "学习「系谱图判定遗传方式」需要先掌握「分离定律与配子概率」",
+              "source": "teacher"
+            },
+            {
+              "id": "sex-linked-inheritance",
+              "strength": "soft",
+              "reason": "学习「系谱图判定遗传方式」需要先掌握「伴性遗传」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "human-genetics",
@@ -3080,7 +3598,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "pedigree-analysis",
+              "strength": "hard",
+              "reason": "学习「人类遗传病与优生」需要先掌握「系谱图判定遗传方式」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "mutation-mechanism",
@@ -3125,7 +3651,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "gene-mutation",
+              "strength": "hard",
+              "reason": "学习「可遗传变异的三种来源辨析」需要先掌握「基因突变」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "haploid-diploid",
@@ -3170,7 +3704,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "chromosome-number-variation",
+              "strength": "hard",
+              "reason": "学习「单倍体与染色体组判定」需要先掌握「染色体数目变异与多倍体」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "ratio-deviation",
@@ -3215,7 +3757,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "free-combination",
+              "strength": "hard",
+              "reason": "学习「致死现象与配子败育」需要先掌握「自由组合定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "quantitative-inheritance",
@@ -3260,7 +3810,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "free-combination",
+              "strength": "soft",
+              "reason": "学习「数量性状与多基因遗传」需要先掌握「自由组合定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "sex-determination",
@@ -3305,7 +3863,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "chromosome-morphology",
+              "strength": "hard",
+              "reason": "学习「性别决定与性染色体异常」需要先掌握「染色体的形态与核型」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "genetic-experiment-design",
@@ -3350,7 +3916,15 @@
             ],
             "mode": "blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "testcross-analysis",
+              "strength": "hard",
+              "reason": "学习「遗传学实验设计与假说演绎」需要先掌握「测交与概率推断」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "mutation-breeding",
@@ -3395,7 +3969,15 @@
             ],
             "mode": "flip"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "gene-mutation",
+              "strength": "hard",
+              "reason": "学习「诱变育种」需要先掌握「基因突变」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "hybrid-breeding",
@@ -3440,7 +4022,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "free-combination",
+              "strength": "hard",
+              "reason": "学习「杂交育种与回交」需要先掌握「自由组合定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "polyploid-breeding",
@@ -3485,7 +4075,15 @@
             ],
             "mode": "fill-blank"
           },
-          "chapter": "genetics"
+          "chapter": "genetics",
+          "prerequisites": [
+            {
+              "id": "chromosome-number-variation",
+              "strength": "hard",
+              "reason": "学习「多倍体与单倍体育种」需要先掌握「染色体数目变异与多倍体」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -3540,7 +4138,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "population-gene-frequency",
+              "strength": "soft",
+              "reason": "学习「现代生物进化理论」需要先掌握「种群基因频率与基因库」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "ecosystem",
@@ -3590,7 +4196,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "speciation",
@@ -3635,7 +4242,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "isolation-mechanism",
+              "strength": "hard",
+              "reason": "学习「物种形成与隔离」需要先掌握「地理隔离与生殖隔离辨析」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "biodiversity",
@@ -3682,7 +4297,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem",
+              "strength": "hard",
+              "reason": "学习「生物多样性」需要先掌握「生态系统」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -3727,7 +4350,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "evolution",
+              "strength": "hard",
+              "reason": "学习「达尔文自然选择学说」需要先掌握「现代生物进化理论」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -3772,7 +4403,15 @@
               "keyPoints[3]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "mendel",
+              "strength": "hard",
+              "reason": "学习「种群基因频率与基因库」需要先掌握「孟德尔遗传定律」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -3817,7 +4456,15 @@
               "formulas[0]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "evolution",
+              "strength": "hard",
+              "reason": "学习「生物进化的证据」需要先掌握「现代生物进化理论」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -3862,7 +4509,21 @@
               "keyPoints[5]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "darwin-natural-selection",
+              "strength": "hard",
+              "reason": "学习「协同进化」需要先掌握「达尔文自然选择学说」",
+              "source": "teacher"
+            },
+            {
+              "id": "species-relationship",
+              "strength": "soft",
+              "reason": "学习「协同进化」需要先掌握「种间关系」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -3907,7 +4568,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "evolution",
+              "strength": "hard",
+              "reason": "学习「地理隔离与生殖隔离辨析」需要先掌握「现代生物进化理论」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -3952,7 +4621,15 @@
               "formulas[0]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "evolution",
+              "strength": "hard",
+              "reason": "学习「物种与种群的概念」需要先掌握「现代生物进化理论」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -3997,7 +4674,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "population-gene-frequency",
+              "strength": "hard",
+              "reason": "学习「遗传平衡与基因频率计算」需要先掌握「种群基因频率与基因库」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -4042,7 +4727,15 @@
               "formulas[1]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "darwin-natural-selection",
+              "strength": "hard",
+              "reason": "学习「适应的普遍性与相对性」需要先掌握「达尔文自然选择学说」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -4087,7 +4780,15 @@
               "keyPoints[4]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "biodiversity",
+              "strength": "hard",
+              "reason": "学习「生物多样性的层次与价值」需要先掌握「生物多样性」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -4132,7 +4833,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "biodiversity",
+              "strength": "hard",
+              "reason": "学习「生物多样性保护措施」需要先掌握「生物多样性」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -4177,7 +4886,15 @@
               "formulas[0]"
             ],
             "mode": "blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "evolution",
+              "strength": "soft",
+              "reason": "学习「生命的起源与化学进化」需要先掌握「现代生物进化理论」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -4222,7 +4939,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "evolution-evidence",
+              "strength": "hard",
+              "reason": "学习「化石与生物进化历程」需要先掌握「生物进化的证据」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -4267,7 +4992,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "darwin-natural-selection",
+              "strength": "hard",
+              "reason": "学习「抗药性与选择压力」需要先掌握「达尔文自然选择学说」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "evolution",
@@ -4312,7 +5045,15 @@
               "formulas[0]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "evolution-evidence",
+              "strength": "hard",
+              "reason": "学习「人类的起源与进化」需要先掌握「生物进化的证据」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -4362,7 +5103,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "animal-regulation",
@@ -4408,7 +5150,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neural-regulation",
+              "strength": "hard",
+              "reason": "学习「动物生命活动调节」需要先掌握「神经调节机制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "neural-regulation",
@@ -4455,7 +5205,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "hormonal-regulation",
@@ -4500,7 +5251,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neural-regulation",
+              "strength": "soft",
+              "reason": "学习「体液调节与激素」需要先掌握「神经调节机制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4545,7 +5304,15 @@
               "keyPoints[3]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neural-regulation",
+              "strength": "hard",
+              "reason": "学习「反射与反射弧」需要先掌握「神经调节机制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4590,7 +5357,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neural-regulation",
+              "strength": "hard",
+              "reason": "学习「神经冲动产生与传导」需要先掌握「神经调节机制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4635,7 +5410,15 @@
               "keyPoints[3]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "nerve-impulse",
+              "strength": "hard",
+              "reason": "学习「突触传递与神经递质」需要先掌握「神经冲动产生与传导」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4680,7 +5463,15 @@
               "formulas[1]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neural-regulation",
+              "strength": "hard",
+              "reason": "学习「大脑皮层与高级功能」需要先掌握「神经调节机制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4725,7 +5516,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "hormonal-regulation",
+              "strength": "hard",
+              "reason": "学习「激素的分级调节与反馈调节」需要先掌握「体液调节与激素」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4770,7 +5569,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "hormone-axis",
+              "strength": "hard",
+              "reason": "学习「甲状腺激素与胰岛素的作用」需要先掌握「激素的分级调节与反馈调节」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4815,7 +5622,15 @@
               "formulas[0]"
             ],
             "mode": "blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neural-regulation",
+              "strength": "soft",
+              "reason": "学习「神经调节与体液调节的关系」需要先掌握「神经调节机制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4860,7 +5675,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neuro-humoral",
+              "strength": "hard",
+              "reason": "学习「体温调节」需要先掌握「神经调节与体液调节的关系」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4905,7 +5728,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "neuro-humoral",
+              "strength": "hard",
+              "reason": "学习「水盐平衡与渗透压调节」需要先掌握「神经调节与体液调节的关系」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "physiology",
@@ -4950,7 +5781,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "regulation",
+              "strength": "hard",
+              "reason": "学习「生长素的发现与作用」需要先掌握「植物生命活动调节」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -5001,7 +5840,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "internal-environment",
+              "strength": "soft",
+              "reason": "学习「免疫调节」需要先掌握「内环境与稳态」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "plant-hormone",
@@ -5049,7 +5896,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "auxin-discovery",
+              "strength": "hard",
+              "reason": "学习「植物激素调节」需要先掌握「生长素的发现与作用」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "internal-environment",
@@ -5096,7 +5951,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-structure",
+              "strength": "soft",
+              "reason": "学习「内环境与稳态」需要先掌握「细胞的基本结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "blood-sugar-water-salt",
@@ -5141,7 +6004,21 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "blood-sugar-mechanism",
+              "strength": "hard",
+              "reason": "学习「血糖与水盐平衡调节」需要先掌握「血糖平衡的调节机制」",
+              "source": "teacher"
+            },
+            {
+              "id": "water-salt-balance",
+              "strength": "soft",
+              "reason": "学习「血糖与水盐平衡调节」需要先掌握「水盐平衡与渗透压调节」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5186,7 +6063,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "immune",
+              "strength": "hard",
+              "reason": "学习「非特异性免疫与免疫屏障」需要先掌握「免疫调节」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5231,7 +6116,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "innate-immunity",
+              "strength": "hard",
+              "reason": "学习「体液免疫的过程」需要先掌握「非特异性免疫与免疫屏障」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5276,7 +6169,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "innate-immunity",
+              "strength": "hard",
+              "reason": "学习「细胞免疫的过程」需要先掌握「非特异性免疫与免疫屏障」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5321,7 +6222,15 @@
               "keyPoints[4]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "humoral-immunity",
+              "strength": "hard",
+              "reason": "学习「免疫学应用与器官移植」需要先掌握「体液免疫的过程」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5366,7 +6275,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "internal-environment",
+              "strength": "hard",
+              "reason": "学习「内环境的组成与理化性质」需要先掌握「内环境与稳态」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5411,7 +6328,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "thyroid-insulin",
+              "strength": "hard",
+              "reason": "学习「血糖平衡的调节机制」需要先掌握「甲状腺激素与胰岛素的作用」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5456,7 +6381,15 @@
               "keyPoints[3]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "immune-application",
+              "strength": "soft",
+              "reason": "学习「过敏反应与自身免疫病」需要先掌握「免疫学应用与器官移植」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5501,7 +6434,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "immune-application",
+              "strength": "soft",
+              "reason": "学习「免疫缺陷病与免疫监视」需要先掌握「免疫学应用与器官移植」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5546,7 +6487,15 @@
               "keyPoints[3]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "internal-environment",
+              "strength": "soft",
+              "reason": "学习「兴奋剂、毒品与人体健康」需要先掌握「内环境与稳态」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "homeostasis",
@@ -5591,7 +6540,15 @@
               "formulas[2]"
             ],
             "mode": "blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "plant-hormone",
+              "strength": "hard",
+              "reason": "学习「其他植物激素与应用」需要先掌握「植物激素调节」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -5643,7 +6600,8 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": []
         },
         {
           "id": "ecosystem-cycle",
@@ -5693,7 +6651,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-structure",
+              "strength": "hard",
+              "reason": "学习「生态系统物质循环与能量流动」需要先掌握「生态系统的结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "ecosystem-structure",
@@ -5742,7 +6708,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem",
+              "strength": "hard",
+              "reason": "学习「生态系统的结构」需要先掌握「生态系统」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "ecosystem-stability",
@@ -5791,7 +6765,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-structure",
+              "strength": "hard",
+              "reason": "学习「生态系统的稳定性」需要先掌握「生态系统的结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "t27",
@@ -5823,7 +6805,15 @@
               "keyPoints[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "humoral-immunity",
+              "strength": "hard",
+              "reason": "学习「免疫调节与疫苗」需要先掌握「体液免疫的过程」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "t28",
@@ -5858,7 +6848,15 @@
               "keyPoints[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "energy-transfer-efficiency",
+              "strength": "hard",
+              "reason": "学习「生态系统能量流动计算」需要先掌握「能量传递效率与营养级分析」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "id": "info-transfer-ecoengineering",
@@ -5903,7 +6901,15 @@
               "keyPoints[4]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem",
+              "strength": "soft",
+              "reason": "学习「生态系统的信息传递与生态工程」需要先掌握「生态系统」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -5948,7 +6954,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "population-community",
+              "strength": "hard",
+              "reason": "学习「种群密度的调查方法」需要先掌握「种群与群落」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -5993,7 +7007,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "population-community",
+              "strength": "hard",
+              "reason": "学习「种群数量特征与年龄组成」需要先掌握「种群与群落」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6038,7 +7060,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "population-quantity-features",
+              "strength": "hard",
+              "reason": "学习「种群增长曲线与K值应用」需要先掌握「种群数量特征与年龄组成」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6083,7 +7113,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "population-community",
+              "strength": "hard",
+              "reason": "学习「群落的结构与空间特征」需要先掌握「种群与群落」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6128,7 +7166,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "community-structure",
+              "strength": "hard",
+              "reason": "学习「种间关系」需要先掌握「群落的结构与空间特征」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6173,7 +7219,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "community-structure",
+              "strength": "hard",
+              "reason": "学习「群落的演替」需要先掌握「群落的结构与空间特征」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6218,7 +7272,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-structure",
+              "strength": "hard",
+              "reason": "学习「食物链与食物网」需要先掌握「生态系统的结构」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6263,7 +7325,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "food-chain-web",
+              "strength": "hard",
+              "reason": "学习「能量传递效率与营养级分析」需要先掌握「食物链与食物网」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6308,7 +7378,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-cycle",
+              "strength": "hard",
+              "reason": "学习「碳循环与温室效应」需要先掌握「生态系统物质循环与能量流动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6353,7 +7431,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-cycle",
+              "strength": "hard",
+              "reason": "学习「氮循环与水体富营养化」需要先掌握「生态系统物质循环与能量流动」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6398,7 +7484,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "info-transfer-ecoengineering",
+              "strength": "hard",
+              "reason": "学习「信息传递的类型与农业应用」需要先掌握「生态系统的信息传递与生态工程」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6443,7 +7537,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-stability",
+              "strength": "hard",
+              "reason": "学习「抵抗力稳定性与恢复力稳定性」需要先掌握「生态系统的稳定性」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6488,7 +7590,15 @@
               "formulas[0]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-stability",
+              "strength": "hard",
+              "reason": "学习「生态工程的原理与应用」需要先掌握「生态系统的稳定性」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "ecology",
@@ -6533,7 +7643,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "ecosystem-cycle",
+              "strength": "hard",
+              "reason": "学习「环境污染与生物富集」需要先掌握「生态系统物质循环与能量流动」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     },
@@ -6584,7 +7702,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-engineering",
+              "strength": "hard",
+              "reason": "学习「基因工程的工具酶与载体」需要先掌握「基因工程与应用」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6629,7 +7755,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-engineering-tools",
+              "strength": "hard",
+              "reason": "学习「基因工程的基本操作程序」需要先掌握「基因工程的工具酶与载体」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6674,7 +7808,21 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-engineering-procedure",
+              "strength": "hard",
+              "reason": "学习「PCR技术与扩增」需要先掌握「基因工程的基本操作程序」",
+              "source": "teacher"
+            },
+            {
+              "id": "dna-replication",
+              "strength": "soft",
+              "reason": "学习「PCR技术与扩增」需要先掌握「DNA的半保留复制」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6719,7 +7867,15 @@
               "formulas[0]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-engineering-tools",
+              "strength": "hard",
+              "reason": "学习「基因编辑与CRISPR技术」需要先掌握「基因工程的工具酶与载体」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6764,7 +7920,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "gene-engineering-procedure",
+              "strength": "hard",
+              "reason": "学习「转基因生物的检测与安全评价」需要先掌握「基因工程的基本操作程序」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6809,7 +7973,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "protein-structure-function",
+              "strength": "hard",
+              "reason": "学习「蛋白质工程」需要先掌握「蛋白质的结构与功能」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6854,7 +8026,21 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "animal-cell-culture",
+              "strength": "hard",
+              "reason": "学习「单克隆抗体技术」需要先掌握「动物细胞培养」",
+              "source": "teacher"
+            },
+            {
+              "id": "humoral-immunity",
+              "strength": "soft",
+              "reason": "学习「单克隆抗体技术」需要先掌握「体液免疫的过程」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6899,7 +8085,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-differentiation-aging",
+              "strength": "hard",
+              "reason": "学习「植物组织培养」需要先掌握「细胞分化、衰老与凋亡」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6944,7 +8138,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "plant-tissue-culture",
+              "strength": "hard",
+              "reason": "学习「植物体细胞杂交」需要先掌握「植物组织培养」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -6989,7 +8191,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "cell-differentiation-aging",
+              "strength": "hard",
+              "reason": "学习「动物细胞培养」需要先掌握「细胞分化、衰老与凋亡」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -7034,7 +8244,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "animal-cell-culture",
+              "strength": "hard",
+              "reason": "学习「动物体细胞核移植与克隆」需要先掌握「动物细胞培养」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -7079,7 +8297,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "animal-cell-culture",
+              "strength": "hard",
+              "reason": "学习「胚胎移植与胚胎分割」需要先掌握「动物细胞培养」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -7124,7 +8350,15 @@
               "formulas[1]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "microbiology",
+              "strength": "hard",
+              "reason": "学习「微生物的实验室培养」需要先掌握「微生物的培养与发酵工程」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -7169,7 +8403,15 @@
               "formulas[0]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "microbial-culture",
+              "strength": "hard",
+              "reason": "学习「微生物的计数与分离」需要先掌握「微生物的实验室培养」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -7214,7 +8456,15 @@
               "formulas[2]"
             ],
             "mode": "fill-blank"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "microbial-culture",
+              "strength": "hard",
+              "reason": "学习「发酵条件控制与产品提取」需要先掌握「微生物的实验室培养」",
+              "source": "teacher"
+            }
+          ]
         },
         {
           "chapter": "bioengineering",
@@ -7259,7 +8509,15 @@
               "formulas[0]"
             ],
             "mode": "flip"
-          }
+          },
+          "prerequisites": [
+            {
+              "id": "pcr-technology",
+              "strength": "hard",
+              "reason": "学习「基因组测序与生物信息学」需要先掌握「PCR技术与扩增」",
+              "source": "teacher"
+            }
+          ]
         }
       ]
     }

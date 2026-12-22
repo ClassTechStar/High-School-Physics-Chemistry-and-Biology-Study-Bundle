@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>力学快递 · 抛体投递</title><link rel="stylesheet" href="game.css"></head>
+<body class="game-body"><main class="game-wrap">
+<div class="game-head"><h1>力学快递</h1><a href="../../lab.html">← 实验台</a><a href="../../play-to-learn.html">边玩边学</a></div>
+<div class="game-card">
+  <div class="game-row"><strong>第 <span id="game-level">1</span> / 5 关</strong>
+    <label>抛射角 θ<input id="game-angle" type="range" min="10" max="80" step="1" value="45"></label>
+    <label>初速 v₀<input id="game-speed" type="range" min="10" max="40" step="1" value="20"></label>
+    <button class="game-btn" id="game-fire">发射</button>
+    <button class="game-btn ghost" id="game-next">下一步讲解</button>
+    <button class="game-btn ghost" id="game-reset">重来</button>
+  </div>
+  <canvas id="game-canvas" width="880" height="420" aria-label="抛体轨迹画布"></canvas>
+  <div id="game-step"></div>
+  <div id="game-msg" class="game-msg"></div>
+  <p class="game-note">学习模式：四步揭示（搭场景 → 设问 → 引导公式 → 揭晓结论）。预设例题，不是从你的截图里识别题目。</p>
+</div>
+</main><script src="game.js"></script></body></html>

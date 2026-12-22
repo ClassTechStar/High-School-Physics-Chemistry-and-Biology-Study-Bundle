@@ -1,8 +1,8 @@
 // sw.js — HSPCB Service Worker
-// 版本: hspcb-v40（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
+// 版本: hspcb-v43（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
 // 策略: 预缓存核心资源 + 运行时缓存数据文件 + 旧缓存自动清理
 
-var CACHE_NAME = 'hspcb-v40';
+var CACHE_NAME = 'hspcb-v43';
 
 // 预缓存的核心资源（HTML/CSS/核心JS）
 // icons/ 下 4 个真实图标文件纳入预缓存（PWA 安装与离线启动需要，
@@ -54,6 +54,28 @@ var CORE_ASSETS = [
     'js/modules/mastery.js',
     'js/modules/text.js',
     'js/modules/sm2.js',
+    'js/modules/fsrs.js',
+    'js/modules/prereq-graph.js',
+    'js/modules/diagnosis.js',
+    'js/modules/similarity.js',
+    'js/modules/variation.js',
+    'js/modules/judge-numeric.js',
+    'js/modules/judge-expression.js',
+    'js/modules/judge-numberline.js',
+    'js/modules/judge-graph.js',
+    'js/modules/chem3d.js',
+    'js/modules/energy-ledger.js',
+    'js/modules/physics-models.js',
+    'js/modules/physics-traps.js',
+    'js/modules/physics-anim.js',
+    'js/modules/math-keyboard.js',
+    'js/modules/graph-board.js',
+    'js/modules/pdb.js',
+    'js/lab.js',
+    'css/lab.css',
+    'vendor/3dmol/3Dmol-min.js',
+    'lab.html',
+    'play-to-learn.html',
     'js/modules/judge.js',
     'js/judge-runtime.js',
     'js/modules/ai-protocol.js',

@@ -1,0 +1,43 @@
+{
+  "note": "知识点游戏注册表（方案 §12.2）。每个游戏是仓库内单页，不嵌第三方；digest 由 scripts/check-games.mjs --write 生成，防止游戏被悄悄改掉。",
+  "games": [
+    {
+      "id": "projectile-delivery",
+      "title": "力学快递（抛体投递）",
+      "path": "1.12/games/projectile-delivery/index.html",
+      "kpIds": [
+        "projectile-incline",
+        "curvilinear-motion"
+      ],
+      "subject": "physics",
+      "levels": 5,
+      "license": "CC BY-NC-SA 4.0",
+      "learningMode": "四步揭示",
+      "files": [
+        "index.html",
+        "game.js",
+        "game.css"
+      ],
+      "digest": "sha256:63a663c76a587de436bb16153fd8565d"
+    },
+    {
+      "id": "redox-race",
+      "title": "配平闯关（氧化还原）",
+      "path": "1.12/games/redox-race/index.html",
+      "kpIds": [
+        "electron-transfer",
+        "redox-balancing"
+      ],
+      "subject": "chemistry",
+      "levels": 6,
+      "license": "CC BY-NC-SA 4.0",
+      "learningMode": "限时闯关 + 元素原子数判分",
+      "files": [
+        "index.html",
+        "game.js",
+        "game.css"
+      ],
+      "digest": "sha256:01e884597f2b0e07c0c464bbe7b9491c"
+    }
+  ]
+}

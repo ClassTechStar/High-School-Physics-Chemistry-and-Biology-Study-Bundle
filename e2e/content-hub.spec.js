@@ -97,8 +97,18 @@ test('遮罩引擎：填空版/答案版切换 + 闪卡翻面与评分', async (
   await page.locator('#content-hub-app [data-flash-start]').click();
   await expect(page.locator('#content-hub-app [data-flash-flip]')).toBeVisible();
   await page.locator('#content-hub-app [data-flash-flip]').click();
-  await expect(page.locator('#content-hub-app [data-flash-grade="1"]')).toBeVisible();
-  await page.locator('#content-hub-app [data-flash-grade="1"]').click();
+  // v1.13：闪卡四档评分（忘了/困难/记得/轻松），答前预览各档下次间隔；
+  // FSRS 模块未就绪时回退旧的两档按钮（data-flash-grade="1"/"0"）。
+  const grades = page.locator('#content-hub-app [data-flash-grade]');
+  await expect(grades.first()).toBeVisible();
+  const gradeCount = await grades.count();
+  expect(gradeCount === 4 || gradeCount === 2).toBe(true);
+  if (gradeCount === 4) {
+    await expect(page.locator('#content-hub-app [data-flash-grade="again"]')).toBeVisible();
+    await expect(page.locator('#content-hub-app [data-flash-grade="easy"]')).toBeVisible();
+    await expect(page.locator('#content-hub-app [data-flash-grade="good"]')).toContainText('天');
+  }
+  await page.locator('#content-hub-app [data-flash-grade="good"], #content-hub-app [data-flash-grade="1"]').first().click();
   await expect(page.locator('#content-hub-app [data-flash-exit]')).toBeVisible();
 });
 

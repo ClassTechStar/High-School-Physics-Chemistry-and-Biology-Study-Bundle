@@ -1,6 +1,6 @@
 {
   "name": "数学",
-  "total": 216,
+  "total": 230,
   "categories": [
     "集合与逻辑",
     "函数与导数",
@@ -33,7 +33,20 @@
         "一元二次不等式",
         "对数函数定义域",
         "集合运算"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(45字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:10422d3a0f0f203fa99b11bbc9a1b0a13a0d27c7d8e66274f417ed798a999544"
     },
     {
       "id": "MATH_2022_02",
@@ -55,7 +68,19 @@
         "导数求极值",
         "闭区间最值",
         "三次函数"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2aca743444abf7fd3774e29708444a165a81640984dc5b73c50fb6c925af2618"
     },
     {
       "id": "MATH_2022_03",
@@ -76,7 +101,19 @@
       "knowledgePoints": [
         "同角三角函数关系",
         "两角和的正切公式"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:481799e418d5f04d76603761d3070da3fc81138acb18da3039484ea3785aeacf"
     },
     {
       "id": "MATH_2022_04",
@@ -97,7 +134,19 @@
       "knowledgePoints": [
         "等差数列前n项和",
         "等差数列性质"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:889004fe751d96ba11bb705494dcf428659b7a0d5179359b3b1c5c5225fb4077"
     },
     {
       "id": "MATH_2023_05",
@@ -119,7 +168,19 @@
         "椭圆标准方程",
         "弦长公式",
         "直线与椭圆位置关系"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e1170a97daba4822a1934e60c282bc4dec6c11681912ed72e50110464058f461"
     },
     {
       "id": "MATH_2023_06",
@@ -140,7 +201,20 @@
       "knowledgePoints": [
         "古典概型",
         "排列组合"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(69字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4a75bfbb7a7d1fa37a17f9540d5164f873dc32a2d4d510605155400ab0a75844"
     },
     {
       "id": "MATH_2023_07",
@@ -162,7 +236,19 @@
         "函数零点",
         "导数应用",
         "参数范围"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:51b31cf59530f95c3a5b13ebc4527404d4b54eb115d30753c6fa8b92e6bf0e92"
     },
     {
       "id": "MATH_2023_08",
@@ -183,7 +269,20 @@
       "knowledgePoints": [
         "全称量词",
         "命题否定"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(50字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8258ee58fabe66c29fbd71bbc0f323b774abe17a3f23aaa169a68b724f93ac2a"
     },
     {
       "id": "MATH_2024_09",
@@ -204,7 +303,20 @@
       "knowledgePoints": [
         "双曲线标准方程",
         "渐近线"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(66字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:32c5a223020e83dda6d235bba7bf01acdc5ed7f95d8c4e8a7300ef8b00147cc7"
     },
     {
       "id": "MATH_2024_10",
@@ -226,7 +338,19 @@
         "递推数列",
         "构造法求通项",
         "等比数列"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e849aa6eff9480ab6137162bccbddd3180b10fbe61d832402a20183c31b22b88"
     },
     {
       "id": "MATH_2024_11",
@@ -247,7 +371,20 @@
       "knowledgePoints": [
         "辅助角公式",
         "三角函数最值"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cbf62f7f4a57e34dd54fc395f463950f4dfacc58f2be7ef5acecc2e690601498"
     },
     {
       "id": "MATH_2024_12",
@@ -268,7 +405,20 @@
       "knowledgePoints": [
         "分层抽样",
         "抽样比例"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(35字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3d7b9d88dc2b0c9def6bed91942542bb37d6bd6704d3a2a03f6a4e73db397bc4"
     },
     {
       "id": "MATH_2025_13",
@@ -290,7 +440,20 @@
         "导数几何意义",
         "切线方程",
         "对数函数求导"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(71字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d8bb41b196b1cb3057ad2873095e6e9859dd13bb1b894802ab870e28d1b5bd9f"
     },
     {
       "id": "MATH_2025_14",
@@ -312,7 +475,19 @@
         "抛物线定义",
         "焦半径公式",
         "焦点弦性质"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a806dae6b204aee453c61ea4eeb3d9a456fc826cf7f1dc415463a2d6e3bcabbc"
     },
     {
       "id": "MATH_2025_15",
@@ -334,7 +509,19 @@
         "二项分布",
         "数学期望",
         "方差"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b6877579f887a82981b06605dccad8534a2cd4cc73d20f7f204604ce0e6b272d"
     },
     {
       "id": "MATH_2025_16",
@@ -351,7 +538,19 @@
         "导数与极值",
         "恒成立问题",
         "分离参数法"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4776df621e60a62a825395a10fef7ff2beacb70a5ab19e61e25415665ec6e232"
     },
     {
       "id": "MATH_2026_17",
@@ -373,7 +572,19 @@
         "充要条件",
         "充分不必要条件",
         "一元二次不等式"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4397c9ee85f0f5f0e43af56082fb33272befee8fe8940c854f7cec49ab271cdd"
     },
     {
       "id": "MATH_2026_18",
@@ -393,7 +604,20 @@
       "analysis": "a₄=a₁·q³=8, q³=8, q=2。a₇=a₁·q⁶=2⁶=64。",
       "knowledgePoints": [
         "等比数列通项公式"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(37字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6ead29fd4f444805be32a34bb1c8efb1e7b7e9d642063d14544f213dda53b3dc"
     },
     {
       "id": "MATH_2026_19",
@@ -411,7 +635,19 @@
         "离心率",
         "通径",
         "焦半径"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:294554c0bb2baaedca3caf136980c77c6c7bd225a4cb4a22d4aed88f9f407ae2"
     },
     {
       "id": "MATH_2026_20",
@@ -428,7 +664,19 @@
         "二项分布",
         "独立重复试验",
         "对立事件求概率"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5a50dbc9902411bf606c7bbb6d45da706e771242f2c5feb06ba3034b22ccab08"
     },
     {
       "id": "MATH_2018_21",
@@ -449,7 +697,20 @@
       "knowledgePoints": [
         "一元二次不等式",
         "集合交集运算"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(33字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:59de7ee438810e777a240c6318fa54bb574c408f72fdb7f5af59eb65e59cdaea"
     },
     {
       "id": "MATH_2018_22",
@@ -470,7 +731,20 @@
       "knowledgePoints": [
         "导数求极值",
         "闭区间最值"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(64字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:41a527ed35958a391e45d199b52fb933393c1553d1d2024f21eeb227c4af282e"
     },
     {
       "id": "MATH_2018_23",
@@ -491,7 +765,20 @@
       "knowledgePoints": [
         "二倍角公式",
         "同角三角函数关系"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a3779f897b832620728174cf1e2e51619c3a0533fbe70cfbd387cfd63f608486"
     },
     {
       "id": "MATH_2018_24",
@@ -508,7 +795,20 @@
         "等差数列通项",
         "公差"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(34字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:06605ccfa17f238b1b9c200f3461d2e46a19b39b9099ec62afca74889042d65b"
     },
     {
       "id": "MATH_2018_25",
@@ -525,7 +825,19 @@
         "空间向量",
         "异面直线所成角",
         "正方体"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:10651b66b7df6fc84cb878736d15da28c1a6c41f8bf5f6dc69719ed1194c9c82"
     },
     {
       "id": "MATH_2018_26",
@@ -542,7 +854,19 @@
         "抛物线焦点弦",
         "直线与抛物线",
         "定值问题"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5492a096ee436d9fb1bc4f94b2e360adb7c5786cb98f26a35e798efd6f7f6f1a"
     },
     {
       "id": "MATH_2018_27",
@@ -563,7 +887,20 @@
       "knowledgePoints": [
         "分层抽样",
         "比例计算"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ece0418c7a7440caa092fa543a07bc6d0cbf6a4eec35fc258248f9c4cbf3a7b8"
     },
     {
       "id": "MATH_2018_28",
@@ -584,7 +921,20 @@
       "knowledgePoints": [
         "向量数量积",
         "夹角公式"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e7817c53aa07383fad28ca47932fd9326486c8a231e57fe578cd9560d606b85f"
     },
     {
       "id": "MATH_2018_29",
@@ -601,7 +951,19 @@
         "基本不等式",
         "乘1法",
         "最大最小值"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bd4a3962a531a48fb2f2f63ded41fbd1a85d7e940be9ee1e9b51112c153fd42f"
     },
     {
       "id": "MATH_2019_30",
@@ -618,7 +980,20 @@
         "导数与单调性",
         "恒成立问题",
         "参数讨论"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(55字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:88b8a4808d21fb0b2415e94f53c6c11dd1bd573cc1096e3663fb42894e8e2bcb"
     },
     {
       "id": "MATH_2019_31",
@@ -639,7 +1014,19 @@
       "knowledgePoints": [
         "三角函数周期",
         "正弦型函数"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:404b027120ae79b3334e944c205a71d2570e6476c4d39f3212e128736c5d7d52"
     },
     {
       "id": "MATH_2019_32",
@@ -660,7 +1047,20 @@
       "knowledgePoints": [
         "等比数列通项",
         "公比"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(28字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f06a58f4ed0596815a1cfb7f36154e4400f6ca802c8ad2d44bfdcfccc0a42418"
     },
     {
       "id": "MATH_2019_33",
@@ -681,7 +1081,20 @@
       "knowledgePoints": [
         "线面平行",
         "直线位置关系"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2b4127f97be1e7b4ea1e361e870f64b66464c79e105778009b440fa8449abe01"
     },
     {
       "id": "MATH_2019_34",
@@ -698,7 +1111,20 @@
         "双曲线标准方程",
         "离心率",
         "渐近线"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(34字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:18904803384660823b95a0b8a19eafe93eb2ef90cc8e13e825cdeeccda001906"
     },
     {
       "id": "MATH_2019_35",
@@ -716,7 +1142,20 @@
         "对立事件",
         "概率计算"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5cd7959606a72bb8794e10bafedf8d308b55cb5981dad0f969ffd87359507de1"
     },
     {
       "id": "MATH_2019_36",
@@ -736,7 +1175,19 @@
       "analysis": "向量模长 |a|=√(x²+y²)，代入 (3,4) 得 √(9+16)=5。\n\nA 项 3 和 B 项 4 是把模长当成了某个坐标分量，D 项 7 是直接把 3+4 算了出来。",
       "knowledgePoints": [
         "向量模长"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3e5f2991cc20b89d111e46bb4f5ea6487859425206204dd8c0f3ad13b451c08a"
     },
     {
       "id": "MATH_2019_37",
@@ -753,7 +1204,20 @@
         "一元二次不等式",
         "因式分解"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b36da3c145d7d5ae742e6cfcf7ff976ade6212220ea9c1d6c3415d78a246d4d0"
     },
     {
       "id": "MATH_2019_38",
@@ -774,7 +1238,19 @@
       "knowledgePoints": [
         "全称命题否定",
         "存在量词"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5f369c76de856178da67afb5e370c8d11c6e286131738579968a78e3e8ebc959"
     },
     {
       "id": "MATH_2020_39",
@@ -795,7 +1271,20 @@
       "knowledgePoints": [
         "导数求极值",
         "对数函数"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(36字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7d9f5206dbc0948ac2db4d65c85e4b306e8f6fe2bf3be539d7d377d65065adca"
     },
     {
       "id": "MATH_2020_40",
@@ -812,7 +1301,20 @@
         "余弦定理",
         "解三角形"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d9c4969fa217cf71acef448684d4cb1ab86fa6c9eb2dc6504a366a5231e318d2"
     },
     {
       "id": "MATH_2020_41",
@@ -829,7 +1331,19 @@
         "数列递推",
         "等比数列",
         "裂项相消求和"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:617a90679fcefb4363fc57a04fe298847985cc093f981f6abdf7727a03da0cb7"
     },
     {
       "id": "MATH_2020_42",
@@ -850,7 +1364,20 @@
       "knowledgePoints": [
         "三视图",
         "三棱锥体积"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f0c83fd045c725e4683913315950275f0ae540c27721216a1e605a3820dc30d6"
     },
     {
       "id": "MATH_2020_43",
@@ -871,7 +1398,20 @@
       "knowledgePoints": [
         "椭圆性质",
         "离心率"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f6606ce273c0613ab6e5a40bad9db7f6a9ada128641ff1cbec3967f45c181920"
     },
     {
       "id": "MATH_2020_44",
@@ -888,7 +1428,19 @@
         "正态分布",
         "二项分布",
         "期望方差"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:818211df1eec09e8a045438d3e7407610e37b24f325b9309dc749e3c01156cec"
     },
     {
       "id": "MATH_2020_45",
@@ -905,7 +1457,20 @@
         "向量数量积",
         "夹角余弦"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ec5e918cfef5f6e01acc0e0afb9f730436033f8408554e9831b54f9dd8bb473c"
     },
     {
       "id": "MATH_2020_46",
@@ -926,7 +1491,20 @@
       "knowledgePoints": [
         "不等式性质",
         "对数函数单调性"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(23字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c105a3b0e72a1ecfe23c8f99a80ea5b177afa97842276b57cb6f6b01a273cc98"
     },
     {
       "id": "MATH_2020_47",
@@ -946,7 +1524,19 @@
       "analysis": "A=(-1,3)，B=[0,+∞)，两段在 [0,3) 上重叠，合并后是连续的 (-1,+∞)。\n\nA 项 [0,3) 只是 A 的一部分，漏掉 B 中大于 3 的部分；C 项把 -1 包进来了，A 中不含 -1；D 项漏掉 A 中 (-1,0) 这一段。",
       "knowledgePoints": [
         "集合并集运算"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6d2370160f54baf2441d3575322366fb2ad1d07c9297e1792266a6bb9a90c19b"
     },
     {
       "id": "MATH_2021_48",
@@ -967,7 +1557,20 @@
       "knowledgePoints": [
         "二次函数最值",
         "导数"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:39f3745f03b22d7e62291b27fe4f40a0edc223eddd94c184b3bc6c951e6d6c21"
     },
     {
       "id": "MATH_2021_49",
@@ -984,7 +1587,19 @@
         "正弦定理",
         "余弦定理",
         "基本不等式"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:683f447e79f6a2a774545c76273e1ecfe5fbd5a0a9fd8f71c15a30859ebc9b59"
     },
     {
       "id": "MATH_2021_50",
@@ -1005,7 +1620,19 @@
       "knowledgePoints": [
         "等差数列前n项和",
         "等差中项"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3a26581d40acfc9ea63bf1c5b23e3b7f0e59b0954f2ddfc128da39a8675de21e"
     },
     {
       "id": "MATH_2021_51",
@@ -1022,7 +1649,19 @@
         "线面平行",
         "线面角",
         "棱锥体积"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:202b7d34c5c2a93c5a9a72ff919821fca8a72bf4c085301544c6f6449079b4c6"
     },
     {
       "id": "MATH_2021_52",
@@ -1039,7 +1678,20 @@
         "圆的切线",
         "点到直线距离"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(46字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:effdf0672a1cbb7cfcfb94588e9ac4a0debafa711b8b0c027f222decb5a3aa32"
     },
     {
       "id": "MATH_2021_53",
@@ -1060,7 +1712,19 @@
       "knowledgePoints": [
         "古典概型",
         "列举法"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:592d2a707f688c29fa9ed04b17ce5516f712d76ba1cebce96eb6a128da732123"
     },
     {
       "id": "MATH_2021_54",
@@ -1077,7 +1741,20 @@
         "向量数量积",
         "二倍角公式",
         "三角函数值域"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(48字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1fd3d0b8a13483410a067a67b4220e3e23c525740510283bed98f716fc6f0c9b"
     },
     {
       "id": "MATH_2021_55",
@@ -1098,7 +1775,20 @@
       "knowledgePoints": [
         "基本不等式",
         "最大值"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ab55acd767b0a04e658d5ecb3f601196fbbda89d5f108cf36f727f8e1600d4d9"
     },
     {
       "id": "MATH_2021_56",
@@ -1119,7 +1809,20 @@
       "knowledgePoints": [
         "充分必要条件",
         "不等式"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5b089a41879bc620b0edc2a18282955a36f4f930fdb03f7b0b1d51caee4cf8d9"
     },
     {
       "id": "MATH_2022_57",
@@ -1136,7 +1839,20 @@
         "导数几何意义",
         "切线方程"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ac22ed51aeb813347bac08d772fe0fe5ea6bda0b14b2c73d185a4416df7b017b"
     },
     {
       "id": "MATH_2022_58",
@@ -1157,7 +1873,20 @@
       "knowledgePoints": [
         "二倍角公式",
         "降幂公式"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:13d37295ab9ef2ab0bb914286b46ff453c1b3102fe024c4e18d4f322039eec37"
     },
     {
       "id": "MATH_2022_59",
@@ -1174,7 +1903,20 @@
         "等比数列通项",
         "公比"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:37554b5cce2e2e808c2bcfa5ef910e44fc745d08d666ee8376da921a582d41b6"
     },
     {
       "id": "MATH_2022_60",
@@ -1194,7 +1936,20 @@
       "analysis": "4πR²=16π，R=2，V=4/3·π·8=32π/3。",
       "knowledgePoints": [
         "球的表面积与体积"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0974774e840853524d839eb375772425fa2c00bbe107f861e5ab9fad8141c7f7"
     },
     {
       "id": "MATH_2022_61",
@@ -1211,7 +1966,20 @@
         "椭圆方程",
         "弦长公式",
         "韦达定理"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(67字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:92ae7cb8b6bcd638c6a7ba83632c5d9ecc63a1e6e07b52427b1dc5480881f5f6"
     },
     {
       "id": "MATH_2022_62",
@@ -1232,7 +2000,20 @@
       "knowledgePoints": [
         "二项分布",
         "独立重复试验"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(36字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:031e5d02bd0a12795e75efb12803ababb4f706625bfdc8f9508dac6fbd8cc61f"
     },
     {
       "id": "MATH_2022_63",
@@ -1252,7 +2033,19 @@
       "analysis": "坐标形式的向量加法是分量对应相加：a+b=(1+1, 1+0)=(2,1)。\n\nB 项 (0,1) 错在把 1+1 当成了减法，C 项 (1,2) 是把两个分量的顺序颠倒了，D 项 (2,0) 是第二个分量算成了 1+(-1)。",
       "knowledgePoints": [
         "向量加法坐标运算"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a4d746bad19c0375a9b89af21d2ac8ab707f4237696571efbd44b61af54f6e53"
     },
     {
       "id": "MATH_2022_64",
@@ -1268,7 +2061,20 @@
       "knowledgePoints": [
         "绝对值不等式",
         "恒成立问题"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(47字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5cb1d383582bb90ff5cc4fc5bc4f31b1b7ac15b796dc1b0f919b75b9f2914c06"
     },
     {
       "id": "MATH_2022_65",
@@ -1289,7 +2095,20 @@
       "knowledgePoints": [
         "补集运算",
         "一元二次不等式"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(27字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ff44750bbad0a91f49ff3cebb4c6c469072bb346e3d4b0386c7eda7359da68cb"
     },
     {
       "id": "MATH_2023_66",
@@ -1306,7 +2125,20 @@
         "导数与单调性",
         "切线方程",
         "参数范围"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(70字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:14b16ccc902b975e0cba34503e786cd713e45032441a20a06914c408d0d01283"
     },
     {
       "id": "MATH_2023_68",
@@ -1322,7 +2154,20 @@
       "knowledgePoints": [
         "数列递推",
         "构造等比数列"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fa5771a8103bf55b4e8325687ec51295d0d9d9f77e26e2ec420436584969de36"
     },
     {
       "id": "MATH_2023_69",
@@ -1342,7 +2187,19 @@
       "analysis": "正三棱柱的底面是边长 2 的正三角形，面积 =(√3/4)·2²=√3；高为 2，体积 =√3·2=2√3。\n\nC 项 √3 漏乘了高，B 项 4√3 是底面积算成了 4，D 项 3√3 是错用了棱锥的体积公式。",
       "knowledgePoints": [
         "正三棱柱体积"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:856993cee76c153421ed5d7b42530a4154638289bd9308a94028fc827cd277c6"
     },
     {
       "id": "MATH_2023_70",
@@ -1362,7 +2219,20 @@
       "analysis": "2p=8,p=4，准线x=-p/2=-2。",
       "knowledgePoints": [
         "抛物线准线"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(21字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4ae49b0837d17fedaeaa57b1ea580318ada225a42895b9f0485b89ab0a6d4eab"
     },
     {
       "id": "MATH_2023_71",
@@ -1379,7 +2249,20 @@
         "频率分布直方图",
         "平均值",
         "古典概型"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(65字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:367a2ed4010534daaa684cf98e6ed2c7bfe294e695b320e618b684a3977f8e7f"
     },
     {
       "id": "MATH_2023_72",
@@ -1396,7 +2279,20 @@
         "向量数量积",
         "垂直条件"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(20字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:163855fe657160dedbea8cfc924b072a084134cb8a1ea81caf4f073aa0bc63ac"
     },
     {
       "id": "MATH_2023_73",
@@ -1416,7 +2312,19 @@
       "analysis": "2x-1>0 两边同加 1，再同除以正数 2（不等号方向不变），得 x>1/2。\n\nB 项 ≥ 把等号带进来了，C 项 1 是把常数项算成了 2，D 项方向反了。",
       "knowledgePoints": [
         "一元一次不等式"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:95b6ef0ce650bfd1815775dc61dc140a09df9a041753621d727f1139db7b8912"
     },
     {
       "id": "MATH_2023_74",
@@ -1433,7 +2341,20 @@
         "函数定义域",
         "集合交集"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:453920bc1224112a71dc144207bdbdbd6eb38790612864337c23459113816f2d"
     },
     {
       "id": "MATH_2024_75",
@@ -1454,7 +2375,19 @@
       "knowledgePoints": [
         "对数函数",
         "反函数"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2559fe878f9e8f589506051f5b3bd29d26cbd921db8ce1f781084f461429510b"
     },
     {
       "id": "MATH_2024_76",
@@ -1471,7 +2404,19 @@
         "辅助角公式",
         "二倍角公式",
         "三角方程"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0a99d1c705c6cf2751b2bc2b7d46222239cda45938a26018755513a1128d741e"
     },
     {
       "id": "MATH_2024_77",
@@ -1491,7 +2436,19 @@
       "analysis": "等差数列通项 aₙ=a₁+(n-1)d，代入得 a₅=2+4×3=14。\n\nA 项 11 是算成了 a₁+3d，B 项 12 是算成 2+2×5，D 项 17 是算成 2+5×3。",
       "knowledgePoints": [
         "等差数列通项"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1c8e9b9a1a7624d34bca6f27c2e4bea50a386c922da2b69d1ae5d41fe71c5f06"
     },
     {
       "id": "MATH_2024_78",
@@ -1508,7 +2465,19 @@
         "线面垂直",
         "空间向量",
         "点到面距离"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0d7b0d90a2393145f00c9a5bf692fd334bc7a6e47d6b69b5fbd340af0157b97a"
     },
     {
       "id": "MATH_2024_80",
@@ -1524,7 +2493,20 @@
       "knowledgePoints": [
         "古典概型"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(79字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:adc8a371b659c60de962eb4442eac74f211cc5f307ddd241e67e1365a03ef0aa"
     },
     {
       "id": "MATH_2024_81",
@@ -1546,7 +2528,19 @@
         "向量模长",
         "垂直",
         "数量积"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4ee5b48609abd5b15abed9ae79908f2a5f8ab11b7b7289b463586d82dcaef16f"
     },
     {
       "id": "MATH_2024_82",
@@ -1563,7 +2557,20 @@
         "基本不等式",
         "乘1法"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:59ffb26680765e042d79e970604f774116dc70fc52588b2ba170840509a4b63c"
     },
     {
       "id": "MATH_2024_83",
@@ -1580,7 +2587,20 @@
         "集合包含关系",
         "区间",
         "参数讨论"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(66字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4c8a04a979774df0529a6a45c507b6c0a52bac4a0efcb2d4bb428cab2343b810"
     },
     {
       "id": "MATH_2025_84",
@@ -1601,7 +2621,19 @@
       "knowledgePoints": [
         "指数函数",
         "定点"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:819f3fd97d43ccfd9d6e1bb98c176e3c3f8d5bdc7b5946f4a9230b6dd5bc53c7"
     },
     {
       "id": "MATH_2025_85",
@@ -1621,7 +2653,19 @@
       "analysis": "sin(π/3) 等于 60° 角的正弦值，特殊角中 sin60°=√3/2。\n\nA 项 1/2 是 sin30°（也等于 cos60°），C 项 √2/2 是 45° 的值，D 项 1 是 sin90°。",
       "knowledgePoints": [
         "特殊角三角函数"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:631bd58f6045a23be8261616cb1f8975eb9d613d3dbfc58090bc07a1a11ad9ff"
     },
     {
       "id": "MATH_2025_86",
@@ -1638,7 +2682,20 @@
         "等差数列通项",
         "前n项和",
         "不等式"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(79字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a5874f6e6d0c3ec348b5bbf92c0e03e41afa1be016b4f9208bf2023dedd5c87a"
     },
     {
       "id": "MATH_2025_87",
@@ -1654,7 +2711,20 @@
       "knowledgePoints": [
         "圆锥侧面积"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(77字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:88958267992e1a079e75d6b5378499d41c88dc836b521d4a8af8ca6514a7029f"
     },
     {
       "id": "MATH_2025_88",
@@ -1671,7 +2741,20 @@
         "直线与抛物线",
         "弦长",
         "中点"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(43字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7c4f5e750a0d24011a5687f983f43f24c887b1c2933aff28cf1d3a9a84d652e8"
     },
     {
       "id": "MATH_2025_89",
@@ -1691,7 +2774,19 @@
       "analysis": "二项分布 X~B(n,p) 的期望 E(X)=np，这里 n=10、p=0.4，所以 E(X)=4。\n\nA 项 2 相当于用了 p=0.2，D 项 2.4 其实是方差 np(1-p) 的值，C 项 6 是把方差当成了期望。",
       "knowledgePoints": [
         "二项分布期望"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3a23b28dbb43a2849b9b1cb7a1b4fa2930392f707d4f8399c057d0e86d05b1a9"
     },
     {
       "id": "MATH_2025_90",
@@ -1709,7 +2804,20 @@
         "向量模长",
         "数量积"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(44字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7d6b9fcfaf806909e1e63d085b75d093e8aa26317065f6134f4ee9107711b0a7"
     },
     {
       "id": "MATH_2025_91",
@@ -1730,7 +2838,19 @@
       "knowledgePoints": [
         "基本不等式",
         "最值"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4d5127b40fd96408d76f5d20ddaaed2a9317c85955c1e0bc670b4b56237b8e9e"
     },
     {
       "id": "MATH_2026_92",
@@ -1750,7 +2870,20 @@
       "analysis": "f'=3x²-3，f'<0时x∈(-1,1)。",
       "knowledgePoints": [
         "导数与单调性"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(23字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:152b26daaf291c2694f6645763cecda538fbc1026b5c7e877cef8d8f87ef582f"
     },
     {
       "id": "MATH_2026_93",
@@ -1767,7 +2900,20 @@
         "余弦函数最值",
         "整体代换"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(20字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1b39608b717fe330a69e7be0e655fc3d56b16b44564036745f8b9c2c0d43ef3e"
     },
     {
       "id": "MATH_2026_94",
@@ -1787,7 +2933,19 @@
       "analysis": "这是公差为 2 的等差数列，aₙ=1+(n-1)·2=2n-1，故 a₁₀=19。\n\nA 项 17 是算成了 a₉，B 项 18 是按 1+2×9 算的，D 项 21 是算成 2×10+1。",
       "knowledgePoints": [
         "等差数列通项"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:d0f68dd65ed6b36d5a37f3058f44e35c84a624849a4a16a0793d3f7a45639db5"
     },
     {
       "id": "MATH_2026_95",
@@ -1804,7 +2962,20 @@
         "线线垂直",
         "线面角",
         "棱锥体积"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(69字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:44060fdb4808489a148fa1c5fba6d3be77c92e4d48be1a8d09864e68c8d18ea7"
     },
     {
       "id": "MATH_2026_96",
@@ -1825,7 +2996,20 @@
       "knowledgePoints": [
         "椭圆性质",
         "焦距"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5ba624aa7a0eb8206d89f637d47d7b0bb574c481d10eb5c5d3a1cf7bcb7354c0"
     },
     {
       "id": "MATH_2026_97",
@@ -1842,7 +3026,19 @@
         "独立事件",
         "二项分布",
         "条件概率"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bcf7c1b97d2449823a23074c33736b1951d7cedd6415294d09d4f16514a6406b"
     },
     {
       "id": "MATH_2026_98",
@@ -1863,7 +3059,19 @@
       "knowledgePoints": [
         "单位向量",
         "同向"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0c30c687618630130c5a247751cc82db3678de89c9820cd49d8e1a3feca79b73"
     },
     {
       "id": "MATH_2026_99",
@@ -1883,7 +3091,20 @@
       "analysis": "a<b<0时|a|>|b|，故a²>b²。",
       "knowledgePoints": [
         "不等式性质"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(21字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:981f829943cd73dd9bb97c410644e73d511f10c578b89177148a5fbe695c0ed3"
     },
     {
       "id": "MATH_2026_100",
@@ -1901,7 +3122,20 @@
         "点集",
         "方程组"
       ],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(79字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8831df63acdb34f9e354f0c9b4f2d4a9df90c796b95032e18b7356504984aecf"
     },
     {
       "id": "MATH_2018_101",
@@ -1922,7 +3156,20 @@
         "(-1,1)",
         "[-1,1]",
         "(-∞,-1]∪[1,+∞)"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4c19b6518efdc74a873a43a58da75e1208b03baba1ea4f1d10d1e22f0588add0"
     },
     {
       "id": "MATH_2018_102",
@@ -1943,7 +3190,20 @@
         "y=sinx",
         "y=x³",
         "y=-1/x"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(54字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c0432891ead9191d5ebd53986477668d6fdeab4da9668db8aeb0922743888605"
     },
     {
       "id": "MATH_2018_103",
@@ -1964,7 +3224,20 @@
         "(-1,1)",
         "(1,+∞)",
         "(-∞,-1)∪(1,+∞)"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(43字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5936f4978a82dacbb3d1fbdf292cc01dbbd366788be18e98f27b9064e7131977"
     },
     {
       "id": "MATH_2018_104",
@@ -1985,7 +3258,20 @@
         "0",
         "1",
         "e"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f1e60253ebfd63cf5ac2e12ea24f47ca62f7250fb497e35bbbda8be57bf9a69d"
     },
     {
       "id": "MATH_2018_105",
@@ -2001,7 +3287,20 @@
         "指数函数求值"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(38字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:655e23c860a99385e88762c9a4b0c20d09df209092e9b2bc256a8ac0bbf924eb"
     },
     {
       "id": "MATH_2018_106",
@@ -2018,7 +3317,20 @@
         "切线方程"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(49字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:10e81f240082ddc2e7533e96cd6a51268339035667838b4c66e6618f6632b8c0"
     },
     {
       "id": "MATH_2018_107",
@@ -2035,7 +3347,20 @@
         "单调性",
         "最值"
       ],
-      "options": []
+      "options": [],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(67字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4de1cae6f8b5c7318d5e92f8e62c6e80a87ea72e615f0ed7074c21dce12171f9"
     },
     {
       "id": "MATH_2018_108",
@@ -2052,7 +3377,20 @@
         "恒成立问题",
         "参数讨论"
       ],
-      "options": []
+      "options": [],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(20字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7e9ec1031a350c0d273985736187908da5d47ce8b30388f671cd0f2a8fea8e76"
     },
     {
       "id": "MATH_2018_109",
@@ -2073,7 +3411,20 @@
         "1",
         "-1",
         "2"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(47字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0dab122f5bc0e26d4917f4e429601f08f1e0f8c7f49c10d4aae0acb8ac9fc85b"
     },
     {
       "id": "MATH_2018_110",
@@ -2094,7 +3445,20 @@
         "1",
         "e",
         "0"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:914cd10dbef226d220c9963dbecd5e900200a7556a1485048293edc06fa766dd"
     },
     {
       "id": "MATH_2018_111",
@@ -2114,7 +3478,20 @@
         "[2,4]",
         "(2,4)",
         "[2,4)"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:313cf1571ed4e98aa26c346841b1b07f1a76466788d747888328ae5aa8f5dab9"
     },
     {
       "id": "MATH_2019_112",
@@ -2135,7 +3512,20 @@
         "原点对称",
         "x 轴对称",
         "直线 y=x 对称"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bf1b1c4324a06dfa2983f7585cb2a736c3ab9f6a554cd0c5bca3866c93222271"
     },
     {
       "id": "MATH_2019_113",
@@ -2156,7 +3546,20 @@
         "0",
         "-1",
         "e"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(57字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8e02ef67840dbb795241b361c7228c8c2ba594221594bb475fda5f46afa30ccc"
     },
     {
       "id": "MATH_2019_114",
@@ -2173,7 +3576,20 @@
         "导数"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(61字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e7a44454172e4e62c3b527e79be96f65ee129fb3147c4c2ffcafd7e39d0c9d1d"
     },
     {
       "id": "MATH_2019_115",
@@ -2190,7 +3606,20 @@
         "恒成立",
         "切线"
       ],
-      "options": []
+      "options": [],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(42字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8873f27b3607bfd1d0c7eb1f35aee6221aedca7ed6aea805feaef459dddb6b32"
     },
     {
       "id": "MATH_2019_116",
@@ -2210,7 +3639,20 @@
         "(1,1+e)",
         "(0,1+e)",
         "(1,e)"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:41cdd15037181aa2174d5f41f1a18b13f185472dae2713b68a9b4facd96869b8"
     },
     {
       "id": "MATH_2019_117",
@@ -2231,7 +3673,20 @@
         "1",
         "0",
         "-1"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5202bab3191301cb9a9fbcfbd1f7427252d94531a2e5523a8d37a8594bdb920d"
     },
     {
       "id": "MATH_2019_118",
@@ -2251,7 +3706,20 @@
         "√3/2",
         "-1/2",
         "√2/2"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(33字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0ea0df2d9659b533a6d45efed6aeab10a44b615513b11e1c520a1b0f66ed54a2"
     },
     {
       "id": "MATH_2019_119",
@@ -2267,7 +3735,20 @@
         "二倍角公式"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:fa595c18298589d2972af019f91014a3b512a0d936b14b9e9355c2d263e5f902"
     },
     {
       "id": "MATH_2019_120",
@@ -2284,7 +3765,20 @@
         "零点问题",
         "参数范围"
       ],
-      "options": []
+      "options": [],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:728a4b4e45873c276b152ca6dbae39765339171cab519dabb249339e047889ea"
     },
     {
       "id": "MATH_2020_121",
@@ -2305,7 +3799,19 @@
         "π,1",
         "π,2",
         "2π,2"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0193413c209ee45776332da6aaa09dd445b680a406e1544a6e7da00d4f66971e"
     },
     {
       "id": "MATH_2020_122",
@@ -2325,7 +3831,20 @@
         "√7",
         "√13",
         "5"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b46e96453673f8c66ad13aa2b59288c61709ce13822c89a607aaf3f12d26cda8"
     },
     {
       "id": "MATH_2020_123",
@@ -2342,7 +3861,20 @@
         "正切"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(63字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4931ec4c1524e8a277cb8c13ab35ca65ebe9a6753fdfa8fe0fd184bcb7617f47"
     },
     {
       "id": "MATH_2020_124",
@@ -2359,7 +3891,20 @@
         "余弦定理",
         "解三角形"
       ],
-      "options": []
+      "options": [],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(78字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:68d7a4a1f425b3b4f8ceeb5595c4ec1c11351e3e6b0fc3ee3fe8fd64dc5b033d"
     },
     {
       "id": "MATH_2020_125",
@@ -2379,7 +3924,20 @@
         "√2/2",
         "-√3/2",
         "√3/2"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(28字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0312dcb6eb4a331a03b2e5c4ed47e2234185122e13c2ed74a668d9f9101eddeb"
     },
     {
       "id": "MATH_2020_126",
@@ -2399,7 +3957,20 @@
         "y=sin2x",
         "y=cos2x",
         "y=-sin2x"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:85b85b51e6d6d538471fcd9cf64e3fb7cb65d56556cfb19618c4ab47dd6aa925"
     },
     {
       "id": "MATH_2020_127",
@@ -2420,7 +3991,20 @@
         "3/5",
         "2/5",
         "4/3"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(36字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5b09a1ab83e0d06ffe659a22290be1cd5c48fc392caa9a6b8eb201ae9b5a287a"
     },
     {
       "id": "MATH_2020_128",
@@ -2437,7 +4021,19 @@
         "三角最值"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f2b5c8309788881688cb7cef013dd4e3a4361f56e733a1cc6d96d946aae20c38"
     },
     {
       "id": "MATH_2020_129",
@@ -2457,7 +4053,20 @@
         "9",
         "10",
         "12"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:338833d39cde6a6d3a9476c148f1cdcf840e7faf21842dfe6ddcb5c61abb45a2"
     },
     {
       "id": "MATH_2020_130",
@@ -2477,7 +4086,20 @@
         "6",
         "16",
         "8"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(77字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:223ea848764c16aad7a78152608cae4dcacfa3e42cf493d251cf60c75de8df38"
     },
     {
       "id": "MATH_2020_131",
@@ -2498,7 +4120,20 @@
         "90",
         "100",
         "180"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(45字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bbd3973eca4c1cd531cff7bbe293f622c5b0cdc665d63667a456943804e36b6d"
     },
     {
       "id": "MATH_2020_132",
@@ -2514,7 +4149,20 @@
         "递推数列"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:74455632d7f5b71cdb1e3d0b363699bf8ef197abc9e266301947c160443742dd"
     },
     {
       "id": "MATH_2020_133",
@@ -2530,7 +4178,19 @@
         "等比数列",
         "求和"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:88e078d23864a8214d48eb53f0900e1ba16634e4e84da115bbb7f73894da1ed7"
     },
     {
       "id": "MATH_2021_134",
@@ -2551,7 +4211,20 @@
         "3 条",
         "4 条",
         "6 条"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(20字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:38f57a8224866c3708913e0af1b0e283400ffdcc0b3c3a1c2171f12d69b1f378"
     },
     {
       "id": "MATH_2021_135",
@@ -2572,7 +4245,20 @@
         "24π",
         "36π",
         "48π"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(34字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:06f53a5fd86777ef27dd6a215f01c08b7dc28c117787711bcd8123c85d539819"
     },
     {
       "id": "MATH_2021_136",
@@ -2592,7 +4278,19 @@
         "π",
         "4π",
         "2π/3"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:03a1a70daa5d01e2ae6eff6fe6884e37a184cc81c90986195d9ef901ff07ff9f"
     },
     {
       "id": "MATH_2021_137",
@@ -2609,7 +4307,20 @@
         "体积"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(55字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:504f433d406626ea230167d058f3f1318b0b8e5b2b4c15f3c04fcaa0c7345c82"
     },
     {
       "id": "MATH_2021_138",
@@ -2625,7 +4336,19 @@
         "线面角",
         "棱锥体积"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b5c5c9ac1a67702da39df691917b3bd24e79a625918dddac16d7d1da052b6f88"
     },
     {
       "id": "MATH_2021_139",
@@ -2646,7 +4369,19 @@
         "√6/3",
         "√2/2",
         "0"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cf62c0014814e6675b24d8dc3ec700df719441584e679da1388ad891b77d0add"
     },
     {
       "id": "MATH_2021_140",
@@ -2666,7 +4401,20 @@
         "2π",
         "4π",
         "π/2"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(72字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f1f7118e4c763eca785ec2fe6d86cdca9ff6cada3e67bacf3e36ededc7c68f39"
     },
     {
       "id": "MATH_2021_141",
@@ -2683,7 +4431,19 @@
         "体积",
         "空间向量"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4c6326c3a8f2458cd23f45502f26ea78fb55d90bdd3379e33572319b30385f4c"
     },
     {
       "id": "MATH_2021_142",
@@ -2704,7 +4464,20 @@
         "3/5",
         "4/3",
         "3/4"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1984a68b6cf2b6c9b50004f93083421b3225a805a54ea1023d353be93fcbbd2d"
     },
     {
       "id": "MATH_2021_143",
@@ -2725,7 +4498,20 @@
         "y=±5/4 x",
         "y=±√5/2 x",
         "y=±√5/4 x"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:72b8ef7bfea38d6e5b4ffd229ec948ad13216dce0d746f7e0288302ecf38f7e0"
     },
     {
       "id": "MATH_2021_144",
@@ -2742,7 +4528,20 @@
         "定义"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(33字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e074b084f1e9ed0fa5afdd0a7cc0822785efee51374ed7013aa5df1e04bb0faa"
     },
     {
       "id": "MATH_2022_145",
@@ -2763,7 +4562,19 @@
         "x-y=0",
         "2x+y=3",
         "x=1"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8d86901f54f4388499c39246e07902093253f6b111c1bac75b49b5da7f3758c7"
     },
     {
       "id": "MATH_2022_146",
@@ -2784,7 +4595,19 @@
         "4",
         "6",
         "8"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ef30fb50c0e964ac16568a68ab3e498dfc82102418ed108794ce385cc16ce963"
     },
     {
       "id": "MATH_2022_147",
@@ -2802,7 +4625,19 @@
         "离心率"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:424ffa530c2c6b376ca51e10bc3f94c1b90aa87866c4e3a22f20f28beb9e1864"
     },
     {
       "id": "MATH_2022_148",
@@ -2819,7 +4654,19 @@
         "直线与椭圆",
         "弦长"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:29243ecdd254dc3164d353335dddb6898757f2343c6320597d0c1d410063d993"
     },
     {
       "id": "MATH_2022_149",
@@ -2840,7 +4687,20 @@
         "相离",
         "相切",
         "无法确定"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:14087cb665ee8dfc257613907c496768c6956b0a08bfffac4d382d2f706c023a"
     },
     {
       "id": "MATH_2022_150",
@@ -2860,7 +4720,20 @@
         "(2,4)",
         "(4,6)",
         "(1,1)"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(27字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:53ee84bd618421e97e4f4f25fae1511e4e8085c8e21ba0203c742f92122c4d48"
     },
     {
       "id": "MATH_2022_151",
@@ -2876,7 +4749,20 @@
         "抛物线焦点"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2a01f4adc13a998ed8712538c040ada170beeda6884eff558cb404a2cf702897"
     },
     {
       "id": "MATH_2022_152",
@@ -2896,7 +4782,20 @@
         "1/6",
         "1/9",
         "1/8"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:73f1d47b2c85f071458a395832dc78f1ad53d866eb161ba35514ee3f01f94d44"
     },
     {
       "id": "MATH_2022_153",
@@ -2917,7 +4816,20 @@
         "相等",
         "P(70<X<80)<P(X>90)",
         "无法比较"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(66字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:23be486c8ced5e04a1f90206b808c62b963dd4f3294899cee3a1dada188cc418"
     },
     {
       "id": "MATH_2022_154",
@@ -2938,7 +4850,20 @@
         "7/12",
         "1/2",
         "5/12"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(27字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bfa5660f97bc918483320d50acb095b4a2d8d49030cc90cd8fb5ae25bcb9f9ff"
     },
     {
       "id": "MATH_2022_155",
@@ -2954,7 +4879,20 @@
         "方差"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2ebbaaf2328d045ea95c0fd95f52e3bff61331db37c2563a3914b3d4e998dc04"
     },
     {
       "id": "MATH_2023_156",
@@ -2975,7 +4913,20 @@
         "5.1",
         "2.1",
         "4"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(34字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6f593395608fbd8f1072c6dcae7f851acb11495d202ceefcc9cee3a266448af7"
     },
     {
       "id": "MATH_2023_157",
@@ -2996,7 +4947,20 @@
         "2/5",
         "1/4",
         "1/10"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(27字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:95c25656d1073e06cfdd7cb40acf53b057b3a3915aa7b684bcef1234c714a88d"
     },
     {
       "id": "MATH_2023_158",
@@ -3013,7 +4977,20 @@
         "二项分布"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:69cac6ff8881c4232d1662a279591ff7dd2c2f2ded7927881661e10d3a97ecfe"
     },
     {
       "id": "MATH_2023_159",
@@ -3033,7 +5010,19 @@
         "25",
         "20",
         "15"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:bda94be1ad94ce30ff3fc6fbca0cd2d0baf816a66f6111ae43f9d9849315e47e"
     },
     {
       "id": "MATH_2023_160",
@@ -3049,7 +5038,19 @@
         "正态分布",
         "3σ原则"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e29ffeec9abfb2df0cf9466f5a6a8d8252ee23ee02ae8107bafb303413971909"
     },
     {
       "id": "MATH_2023_161",
@@ -3070,7 +5071,19 @@
         "4",
         "5",
         "6"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0b26c6aa25b1dc0bb8d48cac5502a796be4d7a4b23af04ef55e39991e4519195"
     },
     {
       "id": "MATH_2023_162",
@@ -3091,7 +5104,20 @@
         "120°",
         "150°",
         "135°"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:de7aec740340e8070b551cdfa0210280373d9443d35d962cde560422a0c06da5"
     },
     {
       "id": "MATH_2023_163",
@@ -3107,7 +5133,20 @@
         "向量加法"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(60字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ec61ed5210cddfa53203f0c1c65e71386e64c17a07333b6b7297c7374a193e70"
     },
     {
       "id": "MATH_2023_164",
@@ -3124,7 +5163,19 @@
         "数量积",
         "辅助角公式"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:286fd427368dfdade43a70d3bee8d20448ad192998465f2ae8320c6471f6938b"
     },
     {
       "id": "MATH_2023_165",
@@ -3144,7 +5195,19 @@
         "(-∞,2)∪(3,+∞)",
         "[2,3]",
         "空集"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:db0bf2f2ba7f2564349374fbb05a8cf42a42eb708e459655bb71086acb8ea07a"
     },
     {
       "id": "MATH_2023_166",
@@ -3160,7 +5223,20 @@
         "均值不等式"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(34字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:966c86d8e2f1d8d1c97817ad4b45c5841af6c2d2c58dc74a19e7a58eccc3d5d8"
     },
     {
       "id": "MATH_2024_167",
@@ -3177,7 +5253,19 @@
         "均值不等式",
         "证明"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e4ec066e1923c0f347cba8bd3d8c2dfe728915ecb33c7f04abda3283aec83283"
     },
     {
       "id": "MATH_2024_168",
@@ -3198,7 +5286,19 @@
         "3",
         "4",
         "5"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:08d549681bc1480f0056cce6976848381b6cd9f423faab238d9d07b0f8becc91"
     },
     {
       "id": "MATH_2024_169",
@@ -3219,7 +5319,20 @@
         "1",
         "-1",
         "0"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6fb8387c39e64deee26de40fd5ec285141763e707adc353567b8591225d73a1d"
     },
     {
       "id": "MATH_2024_170",
@@ -3240,7 +5353,20 @@
         "y=x",
         "y=x-1",
         "y=1"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8b36f31a46b58da3c43138c641af4a10e017733bc9a75e3b03be6ab44d24fe99"
     },
     {
       "id": "MATH_2024_171",
@@ -3257,7 +5383,20 @@
         "极值条件"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f959e378e0617944744385284718e1f334410cc2079cd4da72d815eb1670abf9"
     },
     {
       "id": "MATH_2024_172",
@@ -3274,7 +5413,20 @@
         "恒成立",
         "分离参数"
       ],
-      "options": []
+      "options": [],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(27字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ebb4fd218a49aa1009529cbc8c10504c10359f3ae1eed0e0e19feb2fa391711c"
     },
     {
       "id": "MATH_2024_173",
@@ -3294,7 +5446,19 @@
         "π",
         "π/2",
         "4π"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2ff2d76a2b61143c4c5690e12bb8229c5e6a6a9b7aa53381fcf5e14cbc2d81f5"
     },
     {
       "id": "MATH_2024_174",
@@ -3314,7 +5478,19 @@
         "45°",
         "60°",
         "90°"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e17d695e872149edf0e85ede59b7d62f7b69d7b5707b0e1c4e831a58f63752a6"
     },
     {
       "id": "MATH_2024_175",
@@ -3331,7 +5507,20 @@
         "象限符号"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(42字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:c00ab376f165266e011eaeef129d23c9c3325156d6e71b1254c45406ddd9f0a0"
     },
     {
       "id": "MATH_2024_176",
@@ -3348,7 +5537,19 @@
         "辅助角",
         "周期与值域"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a5364c4d75d778fa4e2498dd8c0260269771bd8f36eaf020751b96e77412e560"
     },
     {
       "id": "MATH_2024_177",
@@ -3369,7 +5570,20 @@
         "2√5/5",
         "√6/3",
         "1/2"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(43字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:86b7228e4ff30d472c205cafe51ca54fb6376abd3752725075aaac19ec5c771c"
     },
     {
       "id": "MATH_2025_178",
@@ -3390,7 +5604,20 @@
         "32π/3",
         "8π",
         "32π"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:10bce9d238ef834c3f07e54e303738decc4b664ca67b8cfe867fe8f3f44f1a39"
     },
     {
       "id": "MATH_2025_179",
@@ -3411,7 +5638,20 @@
         "√3π",
         "√3π/3",
         "2√3π/3"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3bad59bc788b0ffe41731190314905bf2facd200ce560128f484531669beb66c"
     },
     {
       "id": "MATH_2025_180",
@@ -3428,7 +5668,20 @@
         "正方体"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(70字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b87a24dba1a2a0e337fe55af7d319edd2b49a2050a7a22798735b4cfec75e637"
     },
     {
       "id": "MATH_2025_181",
@@ -3445,7 +5698,19 @@
         "二面角",
         "空间向量"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f901b61e9c36dd15ceb0c428669771d9c87cfd56c3583f8b705c8530785c9bf0"
     },
     {
       "id": "MATH_2025_182",
@@ -3466,7 +5731,20 @@
         "(±4,0)",
         "(±√7,0)",
         "(±5,0)"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:df33b516004e67329e2b248d23c9a6d029a0f9645ff52f1570a8adbad61bdee8"
     },
     {
       "id": "MATH_2025_183",
@@ -3487,7 +5765,20 @@
         "3",
         "2",
         "6"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(59字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4812edbade69242bbe5a36b333d0e6957e0e0438bdd51281a983948c0e7d1b4c"
     },
     {
       "id": "MATH_2025_184",
@@ -3504,7 +5795,20 @@
         "焦半径"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(29字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e6b8b257636ed18e4986410dc97b624e96f9b2c690a4cd043cadc5f5d3fb55c3"
     },
     {
       "id": "MATH_2025_185",
@@ -3520,7 +5824,19 @@
         "椭圆方程",
         "弦长范围"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:73410d63baa0d73ec650cc477f6809632b791e2076b5dad4dbed01af9a238e87"
     },
     {
       "id": "MATH_2025_186",
@@ -3541,7 +5857,20 @@
         "36",
         "45",
         "90"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(28字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f3fcf7e2395deb38e26ced876d926bcf583beb75317c0c6984fa84bbaadcdd62"
     },
     {
       "id": "MATH_2025_187",
@@ -3557,7 +5886,20 @@
         "等差数列求和"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:58cf28e17f929ef805c7a04499dbbce845088c16e696531a15983967166c6036"
     },
     {
       "id": "MATH_2025_188",
@@ -3574,7 +5916,19 @@
         "等比数列",
         "构造法"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a8b2466b1bf29c41c59f198e8921295e7a75fc9f5abd11a289ec63c99550bf5d"
     },
     {
       "id": "MATH_2026_189",
@@ -3594,7 +5948,20 @@
         "2/5",
         "3/5",
         "1/2"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(41字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:45da2aaad872297e2734cb974c5ccb08b946ec7cb1cee65e273899f0571a455f"
     },
     {
       "id": "MATH_2026_190",
@@ -3615,7 +5982,20 @@
         "2.5",
         "3",
         "3.5"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(24字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2e698172cdf386f9b0d2074f556e8336056b917bd6ecb4ab85c214c722d174b9"
     },
     {
       "id": "MATH_2026_191",
@@ -3631,7 +6011,20 @@
         "中位数"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:b096f7ecf31295e2bd851a81c5994d59bf24cedc6d9c9419e3a817f994d0e1d1"
     },
     {
       "id": "MATH_2026_192",
@@ -3648,7 +6041,19 @@
         "期望",
         "几何分布变体"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:f47d8d6ba5d86b5ea34dc961e742dd413409e8ccc98379f4c3057acc970480ed"
     },
     {
       "id": "MATH_2026_193",
@@ -3669,7 +6074,20 @@
         "√2",
         "2",
         "√5"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0945d03ef88fcb70513c5328ba2b14f52a0e365bd2120887f032fdb58646d1cf"
     },
     {
       "id": "MATH_2026_194",
@@ -3689,7 +6107,20 @@
         "(3/4,4/3)",
         "(-3/5,4/5)",
         "(4/5,3/5)"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ea7ba61134dce4b1bad1dc5caffc4bd9106109374dbed5a592f74bf894364a87"
     },
     {
       "id": "MATH_2026_195",
@@ -3706,7 +6137,19 @@
         "向量模",
         "三角恒等变换"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1686099df60ab0876bd770fc16364ef12bfc308d81c6cb467e5e291724fb8888"
     },
     {
       "id": "MATH_2026_197",
@@ -3723,7 +6166,19 @@
         "均值不等式"
       ],
       "options": [],
-      "qType": "fill"
+      "qType": "fill",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0b11b95b758c39fdc469c8d6e2549204e637ffa0844230fb646fba149d9703ca"
     },
     {
       "id": "MATH_2026_198",
@@ -3739,7 +6194,19 @@
         "均值不等式",
         "不等式证明"
       ],
-      "options": []
+      "options": [],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:796f5811aae6162b3bdb9f059578a86b5771b7d99e45569aabe474767083c0ed"
     },
     {
       "id": "MATH_2026_199",
@@ -3760,7 +6227,19 @@
         "-2",
         "2",
         "4"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cf2336804ac3ca8b8b861a9826e35a3f801ad0ad74aaab9cc2aa779e4846e072"
     },
     {
       "id": "MATH_2026_200",
@@ -3781,7 +6260,20 @@
         "第二象限",
         "第三象限",
         "第四象限"
-      ]
+      ],
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(63字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:926005626ec88f769e9233864ab0b944c685f78d3062b4b744b23a09ce6210f2"
     },
     {
       "id": "CONTRIB_MATH_01",
@@ -3803,7 +6295,20 @@
         "函数的概念及表示",
         "二次函数最值",
         "配方法"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(32字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:29df24dca039af4490a6dbe5dba2400507a3150a77e5b7e3cc5a489ddb0f1cd4"
     },
     {
       "id": "CONTRIB_MATH_02",
@@ -3825,7 +6330,20 @@
         "等差数列",
         "通项公式",
         "数列"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:2eb71b85a824d8ec55c00ded2edd1d8de1b373b38569b57bcb3164622f04c775"
     },
     {
       "id": "CONTRIB_MATH_03",
@@ -3846,7 +6364,20 @@
       "knowledgePoints": [
         "对数与对数运算",
         "对数的定义"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(19字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7b0720000ef67e0e5a3fac5ba63fccdf8c3711b94c04e518e463fe1065fcd58b"
     },
     {
       "id": "CONTRIB_MATH_04",
@@ -3867,7 +6398,20 @@
       "knowledgePoints": [
         "三角函数",
         "特殊角三角函数值"
-      ]
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:3ab3f4ce0d641f8d0d324e13aac2de2157bd1f8b0460cffda6a9be0c8afcc6c2"
     },
     {
       "id": "INT_OR_015",
@@ -3901,7 +6445,19 @@
         "恒成立问题",
         "分离参数法"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:116626950e7d9c5cbe90a61b2ce941cf9481e6ce673d9ba352187c42e31c69c3"
     },
     {
       "id": "INT_OR_016",
@@ -3935,7 +6491,19 @@
         "闭区间最值",
         "三次函数"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a12b10e47ed47f8d8417d061d77c649f53591e58aa0dba08b8c07a8a07b83c2b"
     },
     {
       "id": "INT_OR_017",
@@ -3969,7 +6537,19 @@
         "弦长公式",
         "直线与椭圆位置关系"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:e08ef9db9bc0abb2a946810e377be769250b6dc9e6ff47f431b18a6f12b6349c"
     },
     {
       "id": "INT_OR_018",
@@ -4003,7 +6583,19 @@
         "等比数列",
         "裂项相消求和"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:0bce98d29b1327cc612fa771709ce649a572de7bb48a3fdad8d99438dadcb7d5"
     },
     {
       "id": "INT_OR_035",
@@ -4037,7 +6629,19 @@
         "切线方程",
         "参数范围"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:1c8c769321b005c3d104fd3c471a0409b5e629c6f297a19fa4570726bf02490f"
     },
     {
       "id": "INT_OR_036",
@@ -4071,7 +6675,19 @@
         "数学期望",
         "方差"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:8d9f33c8f83824b5bcbea02adf24ec42eb0edc34c38ab67bac48734e532cf4c2"
     },
     {
       "id": "INT_OR_037",
@@ -4105,7 +6721,19 @@
         "空间向量",
         "点到面距离"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:37f5831ec5df4cfe694f9328b8f728af92560424905eaceb278b62ef592ce79b"
     },
     {
       "id": "INT_OR_038",
@@ -4139,7 +6767,19 @@
         "余弦定理",
         "基本不等式"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a3ac6852d7bdf4f79466ef2f9545b3311daefc02cab8b2c81fbcd93d39cbcd30"
     },
     {
       "id": "INT_OR_054",
@@ -4173,7 +6813,19 @@
         "构造法求通项",
         "等比数列"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7244b721387745feea67a0796a95c18b274ad25758507b0c954c4b2b20628a89"
     },
     {
       "id": "INT_OR_055",
@@ -4207,7 +6859,19 @@
         "空间向量",
         "点到面距离"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cab4e53634fc2ad0c481713a8e523f8203e8cdba3b61837740048420a171f0ef"
     },
     {
       "id": "INT_OR_056",
@@ -4241,7 +6905,19 @@
         "期望",
         "几何分布变体"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:43541f2da50d4a4c0e941263831294baba433d05a4f59cb563bdd240021370bc"
     },
     {
       "id": "INT_OR_057",
@@ -4275,7 +6951,19 @@
         "恒成立问题",
         "分离参数法"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6be0de1e8e379e87bdbbb2a7633007776efd87cb502cb5b63a50fd87c63ac679"
     },
     {
       "id": "INT_OR_058",
@@ -4309,7 +6997,19 @@
         "直线与抛物线",
         "定值问题"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:47805c3972eb1c2b3ca3af07d8847585c190aaf8af03b90a2879f29f77d2d8af"
     },
     {
       "id": "INT_OR_059",
@@ -4342,7 +7042,19 @@
         "绝对值不等式",
         "恒成立问题"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:465fc0f7f7d06017bee327c06eff281293987995fdab116bf336ae9112ab633b"
     },
     {
       "id": "INT_OR_060",
@@ -4376,7 +7088,475 @@
         "弦长",
         "中点"
       ],
-      "qType": "ordering"
+      "qType": "ordering",
+      "grade": "B",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:5d8a1cad11e0ce89c8d3fadbaa3231851dee6aff663f8e63f16e21fd291e98e2"
+    },
+    {
+      "id": "MATH_2026_301",
+      "year": 2026,
+      "question": "求函数 f(x) = x² - 4x + 3 的最小值。",
+      "answer": -1,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 1
+      },
+      "category": "函数与导数",
+      "type": "填空题",
+      "points": 4,
+      "difficulty": "easy",
+      "analysis": "配方得 f(x) = (x-2)² - 1，故当 x = 2 时取最小值 -1。",
+      "knowledgePoints": [
+        "二次函数",
+        "函数的最值"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(40字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a685d71ea7752ed0e659c3141ffff9a04f2b5496ee0d8a445c8526290ad9193f"
+    },
+    {
+      "id": "MATH_2026_302",
+      "year": 2026,
+      "question": "等比数列首项为 2、公比为 3，求第 4 项。",
+      "answer": 54,
+      "qType": "numeric",
+      "tolerance": {
+        "type": "percent",
+        "value": 1
+      },
+      "category": "数列",
+      "type": "填空题",
+      "points": 4,
+      "difficulty": "easy",
+      "analysis": "a4 = a1·q³ = 2 × 27 = 54。",
+      "knowledgePoints": [
+        "等比数列",
+        "数列的通项"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(25字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6b92c2882e8c9421ff16209af29d78c3c8a933849fcfbe37ee9df5f36f69645f"
+    },
+    {
+      "id": "MATH_2026_303",
+      "year": 2026,
+      "question": "化简：(x+1)² - 2x（结果写成关于 x 的多项式）。",
+      "answer": "x^2+1",
+      "accept": [
+        "x^2+1",
+        "1+x^2"
+      ],
+      "qType": "expression",
+      "category": "函数与导数",
+      "type": "填空题",
+      "points": 5,
+      "difficulty": "medium",
+      "analysis": "展开得 x² + 2x + 1，再减 2x，得 x² + 1。",
+      "knowledgePoints": [
+        "整式运算",
+        "完全平方公式"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(31字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:4957364939ac0c40e31776b0614333007ee7693f6ac4e6baa559bf2bf3c81c46"
+    },
+    {
+      "id": "MATH_2026_304",
+      "year": 2026,
+      "question": "因式分解：x² - 5x + 6。",
+      "answer": "(x-2)(x-3)",
+      "accept": [
+        "(x-2)(x-3)",
+        "(x-3)(x-2)"
+      ],
+      "qType": "expression",
+      "category": "函数与导数",
+      "type": "填空题",
+      "points": 5,
+      "difficulty": "medium",
+      "analysis": "找两个数积为 6、和为 5，即 2 与 3，故 x² - 5x + 6 = (x-2)(x-3)。",
+      "knowledgePoints": [
+        "因式分解",
+        "十字相乘法"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(49字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cf7906a6607610fbba215bece1967f5732e3cdc3d188bd9115548f5ba2f1a537"
+    },
+    {
+      "id": "MATH_2026_305",
+      "year": 2026,
+      "question": "化简：sin²x + cos²x。",
+      "answer": "1",
+      "accept": [
+        "1",
+        "sin(x)^2+cos(x)^2"
+      ],
+      "qType": "expression",
+      "category": "三角函数",
+      "type": "填空题",
+      "points": 4,
+      "difficulty": "easy",
+      "analysis": "同角三角函数基本关系：sin²x + cos²x = 1，对任意角 x 成立。",
+      "knowledgePoints": [
+        "同角三角函数关系"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:29d8702f218f811c25ac0cdfa88971564ec002e896702f29441c7b305b4f093f"
+    },
+    {
+      "id": "MATH_2026_306",
+      "year": 2026,
+      "question": "化简：(2x)² ÷ (4x)（x ≠ 0）。",
+      "answer": "x",
+      "accept": [
+        "x",
+        "(2x)^2/(4x)"
+      ],
+      "qType": "expression",
+      "category": "函数与导数",
+      "type": "填空题",
+      "points": 5,
+      "difficulty": "medium",
+      "analysis": "(2x)² = 4x²，除以 4x（x ≠ 0）得 x。",
+      "knowledgePoints": [
+        "整式运算",
+        "幂的运算"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(28字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:857e6118c499db4d6411781aad1d3f2b733d0c6e30b1c7f5623531f040952b5f"
+    },
+    {
+      "id": "MATH_2026_307",
+      "year": 2026,
+      "question": "解不等式 2x - 3 > 5，写出解集。",
+      "answer": "x>4",
+      "qType": "number_line",
+      "category": "不等式",
+      "type": "填空题",
+      "points": 4,
+      "difficulty": "easy",
+      "analysis": "移项得 2x > 8，两边除以 2 得 x > 4。",
+      "knowledgePoints": [
+        "一元一次不等式"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(26字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6144e65bc949168ae11e25e43e55f6b6080c116e54e769fff375d166a4f90065"
+    },
+    {
+      "id": "MATH_2026_308",
+      "year": 2026,
+      "question": "解不等式组 -3 ≤ 2x + 1 < 7，写出解集。",
+      "answer": "-2≤x<3",
+      "qType": "number_line",
+      "category": "不等式",
+      "type": "填空题",
+      "points": 5,
+      "difficulty": "medium",
+      "analysis": "三边同减 1 得 -4 ≤ 2x < 6，再同除以 2 得 -2 ≤ x < 3。",
+      "knowledgePoints": [
+        "一元一次不等式组"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(41字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:ebc39b3f86822c23a15ef76b78210eee3444f0b54feec3f8590a6c8644ad50c6"
+    },
+    {
+      "id": "MATH_2026_309",
+      "year": 2026,
+      "question": "解不等式 x² - x - 6 < 0，写出解集。",
+      "answer": "-2<x<3",
+      "qType": "number_line",
+      "category": "不等式",
+      "type": "填空题",
+      "points": 5,
+      "difficulty": "medium",
+      "analysis": "因式分解得 (x-3)(x+2) < 0，两根为 -2 与 3，开口向上，故解集为 -2 < x < 3。",
+      "knowledgePoints": [
+        "一元二次不等式"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(53字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:7814b4e430576a0f029a68b1640a15a4d5f4b0c2fa2c48efcf3c935eeeb6ee41"
+    },
+    {
+      "id": "MATH_2026_310",
+      "year": 2026,
+      "question": "解不等式 |x - 1| ≥ 2，写出解集。",
+      "answer": "x≤-1或x≥3",
+      "qType": "number_line",
+      "category": "不等式",
+      "type": "填空题",
+      "points": 5,
+      "difficulty": "medium",
+      "analysis": "绝对值不等式等价于 x - 1 ≤ -2 或 x - 1 ≥ 2，即 x ≤ -1 或 x ≥ 3。",
+      "knowledgePoints": [
+        "绝对值不等式"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(50字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:cbcf98598ad1d06480b4a5d93fb1077759f1229224d527835a082f0979f4d4dd"
+    },
+    {
+      "id": "MATH_2026_311",
+      "year": 2026,
+      "question": "在平面直角坐标系中标出点 A(2, -1)。",
+      "answer": [
+        {
+          "kind": "point",
+          "x": 2,
+          "y": -1
+        }
+      ],
+      "tolerance": 0.08,
+      "qType": "coordinate_graph",
+      "category": "解析几何",
+      "type": "解答题",
+      "points": 4,
+      "difficulty": "easy",
+      "analysis": "横坐标为 2、纵坐标为 -1，点在第四象限。",
+      "knowledgePoints": [
+        "点的坐标"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(22字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:9b101ad0176f245700bc97d7c4cc28a39b5d5f6031c547136f8f01fe153810d4"
+    },
+    {
+      "id": "MATH_2026_312",
+      "year": 2026,
+      "question": "求过点 (0, 2) 且斜率为 1 的直线方程，写成 ax + by + c = 0 后填出 a、b、c 三个系数。",
+      "answer": [
+        {
+          "kind": "line",
+          "a": 1,
+          "b": -1,
+          "c": 2
+        }
+      ],
+      "tolerance": 0.08,
+      "qType": "coordinate_graph",
+      "category": "解析几何",
+      "type": "解答题",
+      "points": 5,
+      "difficulty": "medium",
+      "analysis": "由点斜式 y - 2 = 1·(x - 0)，整理得 x - y + 2 = 0，即 a = 1、b = -1、c = 2。",
+      "knowledgePoints": [
+        "直线方程",
+        "点斜式"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:偏短(62字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:6f4f5ce8d9ba4179d6b40ad67a4cdd9d18dc1dcb5a9aaa39777434649f14d160"
+    },
+    {
+      "id": "MATH_2026_313",
+      "year": 2026,
+      "question": "标出抛物线 y = x² - 1 与 x 轴的两个交点。",
+      "answer": [
+        {
+          "kind": "point",
+          "x": -1,
+          "y": 0
+        },
+        {
+          "kind": "point",
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "tolerance": 0.08,
+      "qType": "coordinate_graph",
+      "category": "解析几何",
+      "type": "解答题",
+      "points": 6,
+      "difficulty": "medium",
+      "analysis": "令 y = 0 得 x² = 1，故交点为 (-1, 0) 与 (1, 0)。",
+      "knowledgePoints": [
+        "抛物线与坐标轴交点"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(39字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:a3d3a2b4476f12d07303dd0410860ca90c7862667e8832c542be1eef903105af"
+    },
+    {
+      "id": "MATH_2026_314",
+      "year": 2026,
+      "question": "标出直线 y = 2x - 1 与 y 轴的交点。",
+      "answer": [
+        {
+          "kind": "point",
+          "x": 0,
+          "y": -1
+        }
+      ],
+      "tolerance": 0.08,
+      "qType": "coordinate_graph",
+      "category": "解析几何",
+      "type": "解答题",
+      "points": 4,
+      "difficulty": "easy",
+      "analysis": "令 x = 0 得 y = -1，故交点为 (0, -1)。",
+      "knowledgePoints": [
+        "直线与坐标轴交点"
+      ],
+      "grade": "C",
+      "gradeSource": "rule-v1",
+      "gradeBasis": [
+        "analysis:过短(30字)",
+        "science:未核(需人工)",
+        "citation:未核(需登记)",
+        "rule:rule-v1(四维机检,未含科学正确/引用真实)"
+      ],
+      "source": {
+        "kind": "unverified",
+        "note": "出处与许可待逐题登记（docs/内容来源与授权清单.md）"
+      },
+      "contentHash": "sha256:30a11f68f7dc6205f038b068c02af786871224f9fdd8e74d2d7389d047fe56c9"
     }
   ]
 }

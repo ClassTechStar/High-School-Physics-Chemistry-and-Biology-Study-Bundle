@@ -40,3 +40,6 @@ android/debug.keystore
 *.apk
 *.keystore
 build-shots/
+
+# 助手工作文档与临时产物（不入库）
+.dumate/
