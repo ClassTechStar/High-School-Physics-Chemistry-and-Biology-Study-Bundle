@@ -12,7 +12,7 @@
  * 因此：
  *   · 只会输出 B（待人工复核）与 C（应重修），不会输出 S/A —— S/A 需要双人复核；
  *   · source.kind 统一写 unverified，表示「字段已就位、出处与许可待逐题登记」，
- *     不假装已核过版权；逐条登记流程见 docs/内容来源与授权清单.md。
+ *     不假装已核过版权；逐题登记表随发布物单独维护（仓库内不再保留清单文件）。
  * 这些口径同时写进 README 的宣称值，避免「已分级」被读成「已审校」。
  */
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
@@ -107,7 +107,7 @@ for (const subject of SUBJECTS) {
       q.grade = res.grade;
       q.gradeSource = 'rule-v1';
       q.gradeBasis = res.basis.concat(['rule:rule-v1(四维机检,未含科学正确/引用真实)']);
-      q.source = { kind: 'unverified', note: '出处与许可待逐题登记（docs/内容来源与授权清单.md）' };
+      q.source = { kind: 'unverified', note: '出处与许可待逐题登记（登记表随发布物单独维护）' };
       q.contentHash = hash;
       dist[res.grade] += 1;
     }
