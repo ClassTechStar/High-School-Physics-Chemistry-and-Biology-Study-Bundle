@@ -113,7 +113,7 @@ python -m http.server 8000     # 然后打开 http://localhost:8000
 android/                    原生安卓壳（Kotlin/Java，build-apk.sh 免 Gradle 构建）
 contrib/                    题库投稿（JSON Schema + 示例 + 合入脚本）
 e2e/                        Playwright 端到端测试
-scripts/                    数据校验等开发工具（npm run verify 的 30 道门禁 + 25 组单测 + 冒烟）
+scripts/                    数据校验等开发工具（npm run verify 的 31 道门禁 + 25 组单测 + 冒烟）
 ARCHITECTURE.md             脚本分层、全局命名空间、数据流与迁移约定
 SECURITY.md                 威胁模型：更新链、签名、CSP、WebDAV、插件
 COMPETITION.md              参赛评审维度映射、演示脚本与答辩 Q&A

@@ -1,8 +1,8 @@
 // sw.js — HSPCB Service Worker
-// 版本: hspcb-v43（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
+// 版本: hspcb-v44（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
 // 策略: 预缓存核心资源 + 运行时缓存数据文件 + 旧缓存自动清理
 
-var CACHE_NAME = 'hspcb-v43';
+var CACHE_NAME = 'hspcb-v44';
 
 // 预缓存的核心资源（HTML/CSS/核心JS）
 // icons/ 下 4 个真实图标文件纳入预缓存（PWA 安装与离线启动需要，
@@ -70,12 +70,21 @@ var CORE_ASSETS = [
     'js/modules/physics-anim.js',
     'js/modules/math-keyboard.js',
     'js/modules/graph-board.js',
+    'js/modules/math-expr.js',
     'js/modules/pdb.js',
     'js/lab.js',
     'css/lab.css',
     'vendor/3dmol/3Dmol-min.js',
     'lab.html',
     'play-to-learn.html',
+    'play-to-learn-en.html',
+    'games/registry.json',
+    'games/projectile-delivery/index.html',
+    'games/projectile-delivery/game.js',
+    'games/projectile-delivery/game.css',
+    'games/redox-race/index.html',
+    'games/redox-race/game.js',
+    'games/redox-race/game.css',
     'js/modules/judge.js',
     'js/judge-runtime.js',
     'js/modules/ai-protocol.js',

@@ -1,10 +1,10 @@
 {
-  "note": "知识点游戏注册表（方案 §12.2）。每个游戏是仓库内单页，不嵌第三方；digest 由 scripts/check-games.mjs --write 生成，防止游戏被悄悄改掉。",
+  "note": "知识点游戏注册表（方案 §12.2）。位于站点目录 games/ 下，前端可直接取用；path/files 相对站点根（1.12/）。digest 由 scripts/check-games.mjs --write 生成。",
   "games": [
     {
       "id": "projectile-delivery",
       "title": "力学快递（抛体投递）",
-      "path": "1.12/games/projectile-delivery/index.html",
+      "path": "games/projectile-delivery/index.html",
       "kpIds": [
         "projectile-incline",
         "curvilinear-motion"
@@ -23,7 +23,7 @@
     {
       "id": "redox-race",
       "title": "配平闯关（氧化还原）",
-      "path": "1.12/games/redox-race/index.html",
+      "path": "games/redox-race/index.html",
       "kpIds": [
         "electron-transfer",
         "redox-balancing"

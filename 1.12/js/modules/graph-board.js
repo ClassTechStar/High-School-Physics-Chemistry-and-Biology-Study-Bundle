@@ -454,7 +454,22 @@ export function mount(host, template, input) {
     return {
         redraw: draw,
         getItems: function () { return toAnswerItems(slots.map(function (s) { return s.item; }).filter(Boolean)); },
-        setItems: function () { return false; },
+        // 供测试/回填：接受 point/line(p1,p2)/function(expr)，按槽位顺序落位
+        setItems: function (list) {
+            slots.forEach(function (s) { s.item = null; });
+            (list || []).forEach(function (it, i) {
+                if (!it || !slots[i] || slots[i].kind !== it.kind) return;
+                if (it.kind === 'point') slots[i].item = { kind: 'point', x: Number(it.x), y: Number(it.y) };
+                if (it.kind === 'line' && it.p1 && it.p2) slots[i].item = { kind: 'line', p1: { x: Number(it.p1.x), y: Number(it.p1.y) }, p2: { x: Number(it.p2.x), y: Number(it.p2.y) } };
+                if (it.kind === 'function' && it.expr) {
+                    var c = compile(it.expr);
+                    if (c.ok) slots[i].item = { kind: 'function', expr: it.expr, compiled: c.fn };
+                }
+            });
+            fit();
+            sync();
+            return true;
+        },
         destroy: function () { host.textContent = ''; }
     };
 }

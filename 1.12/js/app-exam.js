@@ -921,7 +921,8 @@ const examPracticeSystem = {
     },
 
     // 第四轮：符号键盘 + 坐标图画板。动态 import，失败时静默退回纯文本作答。
-    _mountAnswerTools() {
+    // exam 由调用方传入：随机挑战不走 openExamDetail，this.currentExam 可能为空。
+    _mountAnswerTools(exam) {
         const box = document.querySelector('.subjective-box[data-kind]');
         const input = document.getElementById('exam-subjective-input');
         if (!box || !input) return;
@@ -932,7 +933,6 @@ const examPracticeSystem = {
             .catch(() => { /* 极旧浏览器：保持纯文本输入 */ });
         if (kind === 'coordinate_graph') {
             const host = document.getElementById('exam-graph-board');
-            const exam = this.currentExam;
             if (!host || !exam) return;
             import(new URL('js/modules/graph-board.js', document.baseURI).href)
                 .then((m) => { if (m && typeof m.mount === 'function') m.mount(host, exam.answer, input); })
@@ -942,7 +942,7 @@ const examPracticeSystem = {
 
     // 匹配/排序题的交互接线（不写内联事件属性，符合 CSP）
     _wireAnswerInteractions(exam, qKind) {
-        this._mountAnswerTools();
+        this._mountAnswerTools(exam || this.currentExam);
         if (qKind === 'ordering') {
             const list = document.getElementById('hspcb-order-list');
             if (!list) return;
