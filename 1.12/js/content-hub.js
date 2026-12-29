@@ -55,6 +55,7 @@ window.HSPCBContentHub = (function () {
     var fsrsCore = null;
     var preqCore = null;
     var judgeCore = null;
+    var layoutCore = null;
     var diag = null;
 
     function loadCores() {
@@ -67,6 +68,7 @@ window.HSPCBContentHub = (function () {
         load('fsrs.js', function (m) { fsrsCore = m; });
         load('prereq-graph.js', function (m) { preqCore = m; });
         load('judge.js', function (m) { judgeCore = m; });
+        load('graph-layout.js', function (m) { layoutCore = m; });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadCores);
     else loadCores();
@@ -791,15 +793,86 @@ window.HSPCBContentHub = (function () {
         return map;
     }
 
+    function currentGraphId(view, chapterId) {
+        return state.subject + ':' + view + (view === 'prereq' && chapterId ? ':' + chapterId : '');
+    }
+
+    function wireGraphDrag(root, graphId, onDoneClick) {
+        var svg = root.querySelector('svg[data-graph-id]');
+        if (!svg) return;
+        svg.querySelectorAll('.hub-node[data-map-topic]').forEach(function (circle) {
+            var startClientX = 0, startClientY = 0, startCx = 0, startCy = 0, dragging = false, moved = false;
+            var topicId = circle.getAttribute('data-map-topic');
+            function toSvgDelta(clientX, clientY) {
+                var rect = svg.getBoundingClientRect();
+                var vb = (svg.getAttribute('viewBox') || '0 0 640 440').split(/\s+/).map(Number);
+                var sx = rect.width ? (vb[2] / rect.width) : 1;
+                var sy = rect.height ? (vb[3] / rect.height) : 1;
+                return { dx: (clientX - startClientX) * sx, dy: (clientY - startClientY) * sy, vb: vb };
+            }
+            circle.addEventListener('pointerdown', function (ev) {
+                if (ev.button !== 0 && ev.pointerType === 'mouse') return;
+                dragging = true; moved = false;
+                startClientX = ev.clientX; startClientY = ev.clientY;
+                startCx = Number(circle.getAttribute('cx')) || 0;
+                startCy = Number(circle.getAttribute('cy')) || 0;
+                if (circle.setPointerCapture && ev.pointerId != null) { try { circle.setPointerCapture(ev.pointerId); } catch (e) {} }
+            });
+            circle.addEventListener('pointermove', function (ev) {
+                if (!dragging) return;
+                if (Math.hypot(ev.clientX - startClientX, ev.clientY - startClientY) >= 4) moved = true;
+                if (!moved) return;
+                var d = toSvgDelta(ev.clientX, ev.clientY);
+                var nx = Math.max(10, Math.min(d.vb[2] - 10, startCx + d.dx));
+                var ny = Math.max(10, Math.min(d.vb[3] - 10, startCy + d.dy));
+                circle.setAttribute('cx', nx.toFixed(1));
+                circle.setAttribute('cy', ny.toFixed(1));
+                var lbl = svg.querySelector('text[data-label-for="' + topicId + '"]');
+                if (lbl) { lbl.setAttribute('x', (nx + 9).toFixed(1)); lbl.setAttribute('y', (ny + 4).toFixed(1)); }
+                svg.querySelectorAll('line[data-edge-from="' + topicId + '"]').forEach(function (ln) { ln.setAttribute('x1', nx.toFixed(1)); ln.setAttribute('y1', ny.toFixed(1)); });
+                svg.querySelectorAll('line[data-edge-to="' + topicId + '"]').forEach(function (ln) { ln.setAttribute('x2', nx.toFixed(1)); ln.setAttribute('y2', ny.toFixed(1)); });
+            });
+            function finish() {
+                if (!dragging) return;
+                dragging = false;
+                if (moved) {
+                    var nx = Number(circle.getAttribute('cx')) || 0;
+                    var ny = Number(circle.getAttribute('cy')) || 0;
+                    if (layoutCore && window.HSPCBStore) layoutCore.saveNodePosition(window.HSPCBStore, graphId, topicId, nx, ny, 1);
+                } else if (typeof onDoneClick === 'function') {
+                    onDoneClick(topicId);
+                }
+            }
+            circle.addEventListener('pointerup', finish);
+            circle.addEventListener('pointercancel', finish);
+        });
+    }
+
+    function exportGraphWithLayout(data, graphId) {
+        var layout = (layoutCore && window.HSPCBStore) ? layoutCore.loadLayout(window.HSPCBStore, graphId) : null;
+        var exported = layoutCore ? layoutCore.attachLayoutToExport(data, layout) : data;
+        var blob = new Blob([JSON.stringify(exported, null, 2)], { type: 'application/json;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = graphId.replace(/[^a-zA-Z0-9_-]/g, '_') + '.json';
+        document.body.appendChild(a); a.click();
+        setTimeout(function () { if (a.parentNode) a.parentNode.removeChild(a); URL.revokeObjectURL(url); }, 0);
+    }
+
     function renderMap(root) {
         getKnowledge(state.subject).then(function (data) {
             if (!data) { root.innerHTML = '<p class="hub-empty">知识库加载失败。</p>'; return; }
             var chapters = data.chapters || [];
             var view = (state.mapView === 'prereq' && preqCore) ? 'prereq' : 'radial';
+            var activeChapterId = state.mapChapter || (chapters[0] && chapters[0].id) || '';
+            var graphId = currentGraphId(view, activeChapterId);
+            var savedLayout = (layoutCore && window.HSPCBStore) ? layoutCore.loadLayout(window.HSPCBStore, graphId) : { nodes: {} };
+            var savedNodes = (savedLayout && savedLayout.nodes) || {};
             var scores = masteryMap();
             var W = 640, H = 440, CX = 320, CY = 220;
             var innerR = 92, outerR = 168;
-            var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(SUBJECT_ZH[state.subject]) + '知识图谱" data-style="width:100%;height:auto;max-height:460px;background:linear-gradient(180deg,#f8fafc,#eef6ff);border-radius:12px;">';
+            var svg = '<svg data-graph-id="' + esc(graphId) + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(SUBJECT_ZH[state.subject]) + '知识图谱" data-style="width:100%;height:auto;max-height:460px;background:linear-gradient(180deg,#f8fafc,#eef6ff);border-radius:12px;">';
             svg += '<line x1="' + CX + '" y1="' + CY + '" x2="' + CX + '" y2="' + CY + '" stroke="none"></line>';
             var n = chapters.length || 1;
             chapters.forEach(function (ch, i) {
@@ -815,12 +888,13 @@ window.HSPCBContentHub = (function () {
                 topics.forEach(function (t, j) {
                     var spread = Math.min(0.42, 1.5 / Math.max(1, topics.length));
                     var ta = ang + (j - (topics.length - 1) / 2) * spread;
-                    var tx = CX + Math.cos(ta) * outerR;
-                    var ty = CY + Math.sin(ta) * outerR;
+                    var ov = savedNodes[t.id];
+                    var tx = (ov && isFinite(ov.x)) ? ov.x : (CX + Math.cos(ta) * outerR);
+                    var ty = (ov && isFinite(ov.y)) ? ov.y : (CY + Math.sin(ta) * outerR);
                     var sc = scores[t.name];
                     var color = (sc > 0 && sc < 0.4) ? '#ef4444' : (sc >= 0.6 ? '#10b981' : '#2d5a63');
-                    svg += '<line x1="' + cx.toFixed(1) + '" y1="' + cy.toFixed(1) + '" x2="' + tx.toFixed(1) + '" y2="' + ty.toFixed(1) + '" stroke="#e2e8f0" stroke-width="0.8"></line>';
-                    svg += '<circle class="hub-node" data-map-topic="' + esc(t.id) + '" cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="4" fill="' + color + '" data-style="cursor:pointer;"><title>' + esc(t.name) + (sc ? '（掌握度 ' + Math.round(sc * 100) + '%）' : '') + '</title></circle>';
+                    svg += '<line data-edge-to="' + esc(t.id) + '" x1="' + cx.toFixed(1) + '" y1="' + cy.toFixed(1) + '" x2="' + tx.toFixed(1) + '" y2="' + ty.toFixed(1) + '" stroke="#e2e8f0" stroke-width="0.8"></line>';
+                    svg += '<circle class="hub-node" data-map-topic="' + esc(t.id) + '" cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="4" fill="' + color + '" data-style="cursor:grab;"><title>' + esc(t.name) + (sc ? '（掌握度 ' + Math.round(sc * 100) + '%）' : '') + ' · 拖拽可保存位置</title></circle>';
                 });
             });
             svg += '<circle cx="' + CX + '" cy="' + CY + '" r="28" fill="#2d5a63"></circle>';
@@ -831,9 +905,11 @@ window.HSPCBContentHub = (function () {
             html += '<div data-style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0;">'
                 + '<button class="btn ' + (view === 'radial' ? 'btn-primary' : 'btn-secondary') + '" data-map-view="radial">目录视图</button>'
                 + '<button class="btn ' + (view === 'prereq' ? 'btn-primary' : 'btn-secondary') + '" data-map-view="prereq">先修视图</button>'
-                + '<span data-style="font-size:12px;color:#64748b;">先修视图：实线 = 硬先修（不会就学不了）· 虚线 = 软先修（有帮助）</span></div>';
+                + '<button class="btn btn-secondary" data-map-reset-layout="1">重置布局</button>'
+                + '<button class="btn btn-secondary" data-map-export-graph="1">导出图谱 JSON</button>'
+                + '<span data-style="font-size:12px;color:#64748b;">先修视图：实线 = 硬先修 · 虚线 = 软先修 · 拖拽节点自动保存布局</span></div>';
             if (view === 'prereq' && preqCore) {
-                html += prereqViewHtml(data);
+                html += prereqViewHtml(data, savedNodes, graphId);
             } else {
                 html += svg;
                 if (!preqCore) html += '<p data-style="font-size:12px;color:#94a3b8;margin-top:6px;">先修图模块未就绪，暂只显示目录视图。</p>';
@@ -861,14 +937,15 @@ window.HSPCBContentHub = (function () {
                     saveState(); renderTab();
                 });
             });
-            root.querySelectorAll('[data-map-topic]').forEach(function (c) {
-                c.addEventListener('click', function () {
-                    var id = c.getAttribute('data-map-topic');
-                    state.tab = 'tree';
-                    state.topicId = id;
-                    state.chapterId = null;
-                    saveState(); renderTab();
-                });
+            var resetBtn = root.querySelector('[data-map-reset-layout]');
+            if (resetBtn) resetBtn.addEventListener('click', function () { if (layoutCore && window.HSPCBStore) layoutCore.resetLayout(window.HSPCBStore, graphId); renderTab(); });
+            var exportBtn = root.querySelector('[data-map-export-graph]');
+            if (exportBtn) exportBtn.addEventListener('click', function () { exportGraphWithLayout(data, graphId); });
+            wireGraphDrag(root, graphId, function (id) {
+                state.tab = 'tree';
+                state.topicId = id;
+                state.chapterId = null;
+                saveState(); renderTab();
             });
         });
     }
@@ -884,7 +961,7 @@ window.HSPCBContentHub = (function () {
     }
 
     /** 当前章 + 其跨章先修，按先修层横向排布；hard 实线、soft 虚线，薄弱节点红标。 */
-    function prereqViewHtml(data) {
+    function prereqViewHtml(data, savedNodes, graphId) {
         var idx = preqCore.buildIndex(data);
         var chapters = data.chapters || [];
         var chapterId = state.mapChapter;
@@ -929,22 +1006,27 @@ window.HSPCBContentHub = (function () {
         byLayer.forEach(function (list, l) { if (l > maxLayer) maxLayer = l; if (list.length > maxCount) maxCount = list.length; });
         var W = PAD * 2 + (maxLayer + 1) * COL_W;
         var H = PAD * 2 + maxCount * ROW_H;
+        var overrides = savedNodes || {};
         var pos = new Map();
         byLayer.forEach(function (list, l) {
             list.forEach(function (id, i) {
-                pos.set(id, { x: PAD + l * COL_W + 26, y: PAD + 18 + i * ROW_H });
+                var ov = overrides[id];
+                var px = (ov && isFinite(ov.x)) ? ov.x : (PAD + l * COL_W + 26);
+                var py = (ov && isFinite(ov.y)) ? ov.y : (PAD + 18 + i * ROW_H);
+                pos.set(id, { x: px, y: py });
             });
         });
 
         var scores = masteryMap();
-        var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(SUBJECT_ZH[state.subject] + chapter.name + '先修图') + '" data-style="width:100%;height:auto;max-height:520px;background:linear-gradient(90deg,#f8fafc,#eef6ff);border-radius:12px;">';
+        var gid = graphId || currentGraphId('prereq', chapter.id);
+        var svg = '<svg data-graph-id="' + esc(gid) + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(SUBJECT_ZH[state.subject] + chapter.name + '先修图') + '" data-style="width:100%;height:auto;max-height:520px;background:linear-gradient(90deg,#f8fafc,#eef6ff);border-radius:12px;">';
         nodes.forEach(function (id) {
             var to = pos.get(id);
             (idx.parents.get(id) || []).forEach(function (e) {
                 if (!nodeSet.has(e.id)) return;
                 var from = pos.get(e.id);
                 if (!from || !to) return;
-                svg += '<line x1="' + from.x.toFixed(1) + '" y1="' + from.y.toFixed(1) + '" x2="' + to.x.toFixed(1) + '" y2="' + to.y.toFixed(1)
+                svg += '<line data-edge-from="' + esc(e.id) + '" data-edge-to="' + esc(id) + '" x1="' + from.x.toFixed(1) + '" y1="' + from.y.toFixed(1) + '" x2="' + to.x.toFixed(1) + '" y2="' + to.y.toFixed(1)
                     + '" stroke="' + (e.strength === 'hard' ? '#94a3b8' : '#cbd5e1') + '" stroke-width="' + (e.strength === 'hard' ? 1.4 : 1)
                     + '"' + (e.strength === 'hard' ? '' : ' stroke-dasharray="4 3"') + '></line>';
             });
@@ -956,8 +1038,8 @@ window.HSPCBContentHub = (function () {
             var nm = nameOf(data, id);
             var short = nm.length > 7 ? nm.slice(0, 7) + '…' : nm;
             svg += '<circle class="hub-node" data-map-topic="' + esc(id) + '" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1)
-                + '" r="5" fill="' + color + '" data-style="cursor:pointer;"><title>' + esc(nm) + (sc ? '（掌握度 ' + Math.round(sc * 100) + '%）' : '（未练）') + '</title></circle>';
-            svg += '<text x="' + (p.x + 9).toFixed(1) + '" y="' + (p.y + 4).toFixed(1) + '" font-size="10" fill="#334155">' + esc(short) + '</text>';
+                + '" r="5" fill="' + color + '" data-style="cursor:grab;"><title>' + esc(nm) + (sc ? '（掌握度 ' + Math.round(sc * 100) + '%）' : '（未练）') + ' · 拖拽可保存位置</title></circle>';
+            svg += '<text data-label-for="' + esc(id) + '" x="' + (p.x + 9).toFixed(1) + '" y="' + (p.y + 4).toFixed(1) + '" font-size="10" fill="#334155">' + esc(short) + '</text>';
         });
         svg += '</svg>';
 

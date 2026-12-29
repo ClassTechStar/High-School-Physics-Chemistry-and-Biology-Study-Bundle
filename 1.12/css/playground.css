@@ -1,0 +1,158 @@
+/* playground.css — 试炼场自检页公共样式（第三轮 S7，dev-only） */
+body.pg-body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg-primary, #f6f4ef);
+    color: var(--text-primary, #1c2733);
+    font-family: var(--font-sans, "Microsoft YaHei", system-ui, sans-serif);
+    line-height: 1.6;
+}
+
+.pg-wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+}
+
+.pg-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.pg-head h1 {
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.pg-head a {
+    color: var(--primary, #2d5a63);
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.pg-sub {
+    margin: 0 0 16px;
+    color: var(--text-secondary, #5b6669);
+    font-size: 0.9rem;
+}
+
+.pg-card {
+    background: var(--bg-card, #fdfcf8);
+    border: 1px solid var(--border-light, #ddd8cc);
+    border-radius: var(--radius-md, 8px);
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.pg-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.pg-btn {
+    padding: 6px 12px;
+    border: 1px solid var(--border-medium, #bdb6a6);
+    border-radius: var(--radius-sm, 4px);
+    background: var(--bg-secondary, #ebe7de);
+    color: var(--text-primary, #1c2733);
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.pg-btn-primary {
+    background: var(--primary, #2d5a63);
+    border-color: var(--primary, #2d5a63);
+    color: var(--text-white, #fff);
+}
+
+.pg-label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-secondary, #5b6669);
+    margin: 8px 0 4px;
+}
+
+.pg-textarea,
+.pg-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    border: 1px solid var(--border-light, #ddd8cc);
+    border-radius: var(--radius-sm, 4px);
+    background: var(--bg-primary, #f6f4ef);
+    color: var(--text-primary, #1c2733);
+    font-family: var(--font-mono, "Consolas", monospace);
+    font-size: 0.85rem;
+}
+
+.pg-out {
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: var(--radius-sm, 4px);
+    border: 1px solid var(--border-light, #ddd8cc);
+    background: var(--bg-secondary, #ebe7de);
+    white-space: pre-wrap;
+    font-family: var(--font-mono, "Consolas", monospace);
+    font-size: 0.82rem;
+}
+
+.pg-out.is-ok {
+    border-left: 4px solid var(--success, #10b981);
+}
+
+.pg-out.is-bad {
+    border-left: 4px solid var(--danger, #ef4444);
+}
+
+.pg-stages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px;
+}
+
+.pg-stage {
+    padding: 3px 10px;
+    border: 1px solid var(--border-light, #ddd8cc);
+    border-radius: 999px;
+    font-size: 0.78rem;
+    background: var(--bg-secondary, #ebe7de);
+}
+
+.pg-stage.is-done {
+    background: var(--success, #10b981);
+    border-color: var(--success, #10b981);
+    color: #fff;
+}
+
+.pg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.pg-low-conf {
+    color: var(--danger, #ef4444);
+    font-weight: 600;
+}
+
+.pg-corr-row {
+    border: 1px solid var(--border-light, #ddd8cc);
+    border-radius: 4px;
+    padding: 8px;
+    margin-bottom: 8px;
+    font-size: 0.82rem;
+    background: var(--bg-card, #fdfcf8);
+}
+
+.pg-foot {
+    font-size: 0.8rem;
+    color: var(--text-secondary, #5b6669);
+}

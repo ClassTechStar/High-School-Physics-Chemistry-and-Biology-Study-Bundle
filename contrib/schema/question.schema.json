@@ -56,6 +56,12 @@
       "items": { "type": "string", "minLength": 1 },
       "maxItems": 8
     },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "maxItems": 8,
+      "description": "闭集检索标签，须全部来自 1.12/data/tag-vocabulary.json"
+    },
     "difficulty": {
       "type": "string",
       "enum": ["easy", "medium", "hard"]

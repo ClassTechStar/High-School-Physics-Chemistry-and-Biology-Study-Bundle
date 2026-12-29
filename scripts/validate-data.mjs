@@ -19,6 +19,10 @@ import { APP_DIR } from './lib/app-dir.mjs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
 const DATA = join(ROOT, APP_DIR, 'data');
+const TAG_VOCAB_PATH = join(DATA, 'tag-vocabulary.json');
+const TAG_VOCAB_SET = existsSync(TAG_VOCAB_PATH)
+  ? new Set((JSON.parse(readFileSync(TAG_VOCAB_PATH, 'utf8')).tags || []).map((t) => String(t.name || '').trim()))
+  : null;
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
 const SUBJECT_LABEL = {
   physics: '物理', chemistry: '化学', biology: '生物',
@@ -287,7 +291,7 @@ const QUESTION_FIELDS = new Set([
   // v1.13 方案 §10：数值/表达式/数轴/坐标图新题型的判分参数
   'tolerance', 'unit', 'unitRequired', 'accept', 'vars',
   // v1.13 S3 题库治理（方案 §14）：分级 / 来源 / 内容寻址 / 答案审计
-  'grade', 'gradeSource', 'gradeBasis', 'source', 'contentHash', 'verify', 'audits', 'image',
+  'grade', 'gradeSource', 'gradeBasis', 'source', 'contentHash', 'verify', 'audits', 'image', 'tags',
 ]);
 
 /** 题库分级枚举（方案 §14.1：S 金标 / A 留 / B 待改 / C 重修 / D 删）。 */
@@ -583,6 +587,16 @@ function validateQuestion(q, subject, index, stats) {
 
   if (q.knowledgePoints != null && !Array.isArray(q.knowledgePoints)) {
     warn('exam/' + subject + '.json', `${tag}: knowledgePoints 应为数组`, id);
+  }
+  if (q.tags != null) {
+    if (!Array.isArray(q.tags) || !q.tags.every((t) => isNonEmptyString(t))) {
+      error('exam/' + subject + '.json', `${tag}: tags 应为非空字符串数组`, id);
+    } else if (TAG_VOCAB_SET) {
+      const unknownTags = q.tags.filter((t) => !TAG_VOCAB_SET.has(t.trim()));
+      if (unknownTags.length) {
+        error('exam/' + subject + '.json', `${tag}: tags 含不在词表闭集内的标签 ${unknownTags.join('/')}`, id);
+      }
+    }
   }
 
   stats.total += 1;

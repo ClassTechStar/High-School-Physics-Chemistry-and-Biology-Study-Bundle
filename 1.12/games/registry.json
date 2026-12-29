@@ -13,6 +13,7 @@
       "levels": 5,
       "license": "CC BY-NC-SA 4.0",
       "learningMode": "四步揭示",
+      "tags": ["抛体与圆周", "交互实验", "受力分析"],
       "files": [
         "index.html",
         "game.js",
@@ -32,6 +33,7 @@
       "levels": 6,
       "license": "CC BY-NC-SA 4.0",
       "learningMode": "限时闯关 + 元素原子数判分",
+      "tags": ["氧化还原", "交互实验", "计算技巧"],
       "files": [
         "index.html",
         "game.js",

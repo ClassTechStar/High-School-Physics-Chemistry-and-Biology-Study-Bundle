@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>判题试炼场 · dev-only</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/playground.css">
+</head>
+<body class="pg-body">
+<main class="pg-wrap">
+  <div class="pg-head">
+    <h1>判题试炼场（dev-only）</h1>
+    <a href="index.html">← 返回主页</a>
+    <a href="ai-stub.html">AI 拆题桩 →</a>
+  </div>
+  <p class="pg-sub">粘贴五类判分题型（numeric / expression / number_line / coordinate_graph / single_choice）的 JSON，即时运行确定性判分内核并查看规范化解释。不入主站导航、不写任何用户数据。</p>
+
+  <section class="pg-card">
+    <div class="pg-presets" id="pg-presets">
+      <button type="button" class="pg-btn" data-preset="numeric">示例：数值题</button>
+      <button type="button" class="pg-btn" data-preset="expression">示例：表达式题</button>
+      <button type="button" class="pg-btn" data-preset="number_line">示例：数轴题</button>
+      <button type="button" class="pg-btn" data-preset="coordinate_graph">示例：坐标图题</button>
+      <button type="button" class="pg-btn" data-preset="single_choice">示例：单选题</button>
+    </div>
+    <label class="pg-label" for="pg-question-json">题目 JSON</label>
+    <textarea id="pg-question-json" class="pg-textarea" rows="10" spellcheck="false"></textarea>
+    <label class="pg-label" for="pg-response">学生作答（JSON 数组/对象或纯文本）</label>
+    <input id="pg-response" class="pg-input" type="text" placeholder="如：3.00 / x^2-1 / (2,∞) / (1,2) / B">
+    <div class="pg-presets">
+      <button type="button" id="pg-run" class="pg-btn pg-btn-primary">即时判分</button>
+    </div>
+    <div id="pg-output" class="pg-out" role="status">等待运行…</div>
+  </section>
+
+  <p class="pg-foot">判题内核复用 <code>js/modules/judge.js</code>（与题库练习、单测单一来源）。</p>
+</main>
+<script type="module" src="js/judge-playground.js"></script>
+</body>
+</html>

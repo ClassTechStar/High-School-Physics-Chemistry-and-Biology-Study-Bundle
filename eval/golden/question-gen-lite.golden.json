@@ -1,0 +1,23 @@
+{
+  "template": "prompts/question-gen-lite.txt",
+  "promptVersion": "qgen-lite-v1",
+  "subject": "chemistry",
+  "sampleInput": {
+    "sourceText": "浓硫酸具有吸水性、脱水性和强氧化性，稀释浓硫酸时应将浓硫酸沿器壁慢慢注入水中并不断搅拌。",
+    "knowledgePoints": ["硫酸与含硫化合物"]
+  },
+  "goldenOutput": {
+    "questions": [
+      {
+        "qType": "single_choice",
+        "kp": "硫酸与含硫化合物",
+        "tags": ["实验设计", "易错概念"],
+        "question": "稀释浓硫酸的正确操作是？",
+        "options": ["把水倒入浓硫酸", "把浓硫酸沿器壁慢慢注入水中并搅拌", "一次性快速混合", "先加热水再倒浓硫酸"],
+        "answer": "B",
+        "analysis": "浓硫酸稀释会放出大量热且密度大于水，将浓硫酸慢慢注入水中并不断搅拌可防止局部沸腾飞溅。",
+        "difficulty": "easy"
+      }
+    ]
+  }
+}

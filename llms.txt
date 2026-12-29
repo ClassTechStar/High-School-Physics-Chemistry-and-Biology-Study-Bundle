@@ -13,9 +13,23 @@
 
 ## 关键命令
 
-- `npm run verify` — 全部 28 道门禁 + 22 组单测 + 冒烟
+- `npm run verify` — 全部 34 道门禁 + 26 组单测 + 冒烟
+- `npm run verify:quick` — 快速冒烟子集（check:data / check:claims / lint:qtype / check:registry / check:prompts / check:tag-vocab）
+- `npm run demo:reset` — 备份先行演示态安全重置（导出备份 JSON + 样例题包）
 - `node scripts/grade-questions.mjs` — 重算题库分级 / 来源 / contentHash
 - `npm run check:graph` — 先修图覆盖率与环检测
-- `npm run lint:qtype` — 四类新题型字段规则
+- `npm run lint:qtype` — 四类新题型字段规则 + 显式 tags 闭集校验
+- `npm run check:registry` — AI 多模态能力注册表（vision 位 / priceTier / fallbackTo）
+- `npm run check:prompts` — 外置 prompts/*.txt 模板与 eval/golden 金样校验
+- `npm run check:tag-vocab` — 闭集标签词表与 games/registry.json 校验
 - `npm run check:games` — 游戏注册表与内容摘要
-- `npm run test:e2e` — Playwright 端到端
+- `npm run test:e2e` — Playwright 端到端（含 ai-photo.spec.js 拍照拆题链路）
+
+## 第三轮新增入口
+
+- `1.12/prompts/` — 外置提示词模板（question-gen / question-gen-lite / ocr-correction / tag-suggest，含 `PROMPT_VERSION`）
+- `1.12/js/ai-providers.js` — 多模态厂商注册表（智谱/Qwen/自定义带 vision 模型；DeepSeek/Moonshot 纯文本；显式 `fallbackTo: 'local-ocr'`）
+- `1.12/js/modules/ai-pipeline.js` — 六段拍照拆题纯函数（流式 OCR / 双栏 diff 纠错 / SHA-256 缓存键 / 断点续跑 / 90% 去重）
+- `1.12/data/tag-vocabulary.json` + `1.12/js/modules/tag-vocab.js` — 60 词闭集标签词表与检索/建议内核
+- `1.12/js/modules/graph-layout.js` — 图谱节点拖拽坐标持久化与级联清理
+- `1.12/judge-playground.html` / `1.12/ai-stub.html` — dev-only 判题试炼场与拆题管线桩测试页（不进主站导航）

@@ -1,0 +1,23 @@
+{
+  "template": "prompts/ocr-correction.txt",
+  "promptVersion": "ocr-corr-v1",
+  "subject": "chemistry",
+  "sampleInput": {
+    "sourceText": "取适量稀 H2S04 加入试管，观察气泡产生情况。计算电玉 U 与电流 I 的关系，"
+  },
+  "goldenOutput": {
+    "correctedText": "取适量稀 H₂SO₄ 加入试管，观察气泡产生情况。计算电压 U 与电流 I 的关系，",
+    "corrections": [
+      {
+        "from": "H2S04",
+        "to": "H₂SO₄",
+        "reason": "化学式下标与数字 0/字母 O 误识"
+      },
+      {
+        "from": "电玉",
+        "to": "电压",
+        "reason": "形近字误识"
+      }
+    ]
+  }
+}

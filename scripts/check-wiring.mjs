@@ -153,7 +153,7 @@ if (existsSync(swPath)) {
 // 以目录结尾的字符串是「前缀 + 运行时拼文件名」（如 data/exam/ + subject + '.json'），跳过。
 for (const js of jsFiles) {
     const src = readFileSync(js, 'utf8');
-    for (const m of src.matchAll(/fetch\(\s*["']((?:data|games|vendor)\/[^"']+)["']/g)) {
+    for (const m of src.matchAll(/fetch\(\s*["']((?:data|games|vendor|prompts)\/[^"']+)["']/g)) {
         const p = m[1];
         if (p.endsWith('/')) continue;
         if (!existsSync(resolve(WEB, p))) add(js, 'fetch 目标不存在（相对站点根）：' + p);

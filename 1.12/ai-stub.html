@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 拆题管线桩测试页 · dev-only</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/playground.css">
+</head>
+<body class="pg-body">
+<main class="pg-wrap">
+  <div class="pg-head">
+    <h1>AI 拆题六段管线桩测试页（dev-only）</h1>
+    <a href="index.html">← 返回主页</a>
+    <a href="judge-playground.html">判题试炼场 →</a>
+  </div>
+  <p class="pg-sub">使用固定假 OCR 与假模型响应在纯本地跑完「输入 → OCR → 纠错 → 抽题 → 打标 → 预览」全流程，不花 API Key、不联网、不污染真实题包。</p>
+
+  <section class="pg-card">
+    <ol class="pg-stages" id="stub-stages"></ol>
+    <div class="pg-presets">
+      <button type="button" id="stub-run-ocr" class="pg-btn pg-btn-primary">①② 跑假流式 OCR</button>
+      <button type="button" id="stub-run-extract" class="pg-btn">④ 跑假抽题与去重</button>
+      <button type="button" id="stub-run-tag" class="pg-btn">⑤ 跑闭集打标建议</button>
+      <button type="button" id="stub-save-resume" class="pg-btn">模拟断点保存/恢复</button>
+      <button type="button" id="stub-reset" class="pg-btn">重置桩状态</button>
+    </div>
+    <div class="pg-grid">
+      <div>
+        <div class="pg-label">OCR 原文（低置信行标红，空页如实报告）</div>
+        <div id="stub-ocr-out" class="pg-out">尚未运行…</div>
+      </div>
+      <div>
+        <div class="pg-label">建议修正（逐处采纳 / 拒绝）</div>
+        <div id="stub-corr-out" class="pg-out">等待 OCR…</div>
+      </div>
+    </div>
+    <div class="pg-label">管线输出 / 断点日志</div>
+    <div id="stub-log" class="pg-out">就绪（零网络请求）</div>
+  </section>
+
+  <p class="pg-foot">复用 <code>js/modules/ai-pipeline.js</code>、<code>ai-protocol.js</code> 与 <code>tag-vocab.js</code> 真实纯函数，仅用桩替代 OCR 与模型调用。</p>
+</main>
+<script type="module" src="js/ai-stub.js"></script>
+</body>
+</html>

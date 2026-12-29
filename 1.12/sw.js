@@ -1,8 +1,8 @@
 // sw.js — HSPCB Service Worker
-// 版本: hspcb-v44（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
+// 版本: hspcb-v45（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
 // 策略: 预缓存核心资源 + 运行时缓存数据文件 + 旧缓存自动清理
 
-var CACHE_NAME = 'hspcb-v44';
+var CACHE_NAME = 'hspcb-v45';
 
 // 预缓存的核心资源（HTML/CSS/核心JS）
 // icons/ 下 4 个真实图标文件纳入预缓存（PWA 安装与离线启动需要，
@@ -89,6 +89,14 @@ var CORE_ASSETS = [
     'js/judge-runtime.js',
     'js/modules/ai-protocol.js',
     'js/modules/ai-crypto.js',
+    'js/modules/ai-pipeline.js',
+    'js/modules/tag-vocab.js',
+    'js/modules/graph-layout.js',
+    'prompts/question-gen.txt',
+    'prompts/question-gen-lite.txt',
+    'prompts/ocr-correction.txt',
+    'prompts/tag-suggest.txt',
+    'prompts/README.md',
     'js/ai-providers.js',
     'js/ai-ingest.js',
     'css/ai-ingest.css',
@@ -200,6 +208,7 @@ var DATA_ASSETS = [
     'data/cross-subject.json',
     'data/variation-bank.json',
     'data/knowledgePoints-thesaurus.json',
+    'data/tag-vocabulary.json',
     'data/physics/knowledge.json',
     'data/chemistry/knowledge.json',
     'data/biology/knowledge.json',

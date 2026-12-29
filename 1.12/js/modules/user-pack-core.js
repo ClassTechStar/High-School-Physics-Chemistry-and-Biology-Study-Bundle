@@ -13,6 +13,13 @@
 //   · 排序 answer 必须是 items 的完整排列（不越界、不重复、不缺项）；
 //   · 填空 answer 不能为空。
 import { countBlanks } from './judge.js';
+import { validateTags } from './tag-vocab.js';
+
+/** 公开题包门面字段长度上限（第三轮 S5）。 */
+export var PUBLIC_TITLE_MAX = 20;
+export var PUBLIC_DESC_MAX = 60;
+export var PUBLIC_TAGS_MAX = 3;
+export var SHARED_PACK_FORMAT = 'hspcb-pack-v1';
 
 /** 六科学科（与 contrib/schema/question.schema.json 的 subject 枚举一致）。 */
 export var SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
@@ -222,6 +229,7 @@ export function normalizeQuestion(input, defaults) {
         id: String(src.id || d.id || '').trim(),
         subject: subject,
         knowledgePoints: splitList(src.knowledgePoints),
+        tags: splitList(src.tags).slice(0, 8),
         qType: qType,
         question: String(src.question == null ? '' : src.question).trim(),
         options: options,
@@ -453,6 +461,9 @@ var CSV_HEADER_MAP = {
     '考点': 'knowledgePoints',
     'knowledgepoints': 'knowledgePoints',
     'kp': 'knowledgePoints',
+    '标签': 'tags',
+    'tags': 'tags',
+    'tag': 'tags',
     '题型': 'qType',
     'qtype': 'qType',
     'type': 'qType',
@@ -579,8 +590,8 @@ export function parseCsvImport(text, defaults) {
                 var cell = cells[map[key]] == null ? '' : String(cells[map[key]]).trim();
                 if (key.indexOf('option') === 0 && key.length === 7) {
                     if (cell !== '') opts.push(cell);
-                } else if (key === 'knowledgePoints') {
-                    raw.knowledgePoints = splitList(cell);
+                } else if (key === 'knowledgePoints' || key === 'tags') {
+                    raw[key] = splitList(cell);
                 } else {
                     raw[key] = cell;
                 }
@@ -736,6 +747,12 @@ export function buildContribPackage(questions, opts) {
             payload.items = rec.items.slice();
         }
         if (rec.qType) payload.qType = rec.qType;
+        if (Array.isArray(rec.tags) && rec.tags.length) {
+            payload.tags = splitList(rec.tags).slice(0, 8);
+        }
+        if (Array.isArray(rec.corrections) && rec.corrections.length) {
+            payload.corrections = rec.corrections;
+        }
         files.push({
             filename: id + '.json',
             json: JSON.stringify(payload, null, 2) + '\n',
@@ -743,4 +760,96 @@ export function buildContribPackage(questions, opts) {
         });
     }
     return { files: files, skipped: skipped };
+}
+
+/* ───────────────────────── 公开题包门面元数据（第三轮 S5） ───────────────────────── */
+
+/** 按字数截断（不劈开空串）。 */
+function clipChars(text, max) {
+    var s = String(text == null ? '' : text).replace(/\s+/g, ' ').trim();
+    if (!s) return '';
+    return s.length > max ? s.slice(0, max) : s;
+}
+
+/**
+ * 组装公开题包门面元数据：
+ *   · public_title ≤20 字（缺失时自动回退首题题干前 20 字）；
+ *   · public_description ≤60 字；
+ *   · public_tags ≤3 个（若提供词表则按闭集过滤）。
+ */
+export function buildPublicMeta(questions, meta, tagVocab) {
+    var list = Array.isArray(questions) ? questions : [];
+    var m = meta && typeof meta === 'object' ? meta : {};
+    var fallbackTitle = list.length ? clipChars(list[0].question, PUBLIC_TITLE_MAX) : '分享题包';
+    var title = clipChars(m.public_title || m.title, PUBLIC_TITLE_MAX) || fallbackTitle || '分享题包';
+    var desc = clipChars(m.public_description || m.description, PUBLIC_DESC_MAX);
+    var rawTags = splitList(m.public_tags || m.tags);
+    var tags = tagVocab ? validateTags(rawTags, tagVocab).valid : rawTags;
+    tags = tags.slice(0, PUBLIC_TAGS_MAX);
+
+    var subjects = [];
+    for (var i = 0; i < list.length; i++) {
+        var s = String((list[i] && list[i].subject) || '').trim();
+        if (s && SUBJECTS.indexOf(s) !== -1 && subjects.indexOf(s) === -1) subjects.push(s);
+    }
+    return {
+        public_title: title,
+        public_description: desc,
+        public_tags: tags,
+        questionCount: list.length,
+        subjects: subjects
+    };
+}
+
+/** 打包为带公共门面字段的可分享题包 JSON。 */
+export function buildSharedPack(questions, meta, tagVocab) {
+    var list = Array.isArray(questions) ? questions : [];
+    var normList = list.map(function (q) { return normalizeQuestion(q); });
+    var pub = buildPublicMeta(normList, meta, tagVocab);
+    return {
+        format: SHARED_PACK_FORMAT,
+        public_title: pub.public_title,
+        public_description: pub.public_description,
+        public_tags: pub.public_tags,
+        questionCount: pub.questionCount,
+        subjects: pub.subjects,
+        questions: normList
+    };
+}
+
+/**
+ * 解析分享接收侧的题包载荷（支持 hspcb-pack-v1 对象/JSON 或纯文本题包回退）。
+ * 只解析并返回门面卡预览数据，绝不自动入库。
+ */
+export function parseSharedPack(rawTextOrObj, tagVocab) {
+    var parsed = null;
+    if (typeof rawTextOrObj === 'string') {
+        var trimmed = rawTextOrObj.trim();
+        if (!trimmed) {
+            return { ok: false, meta: null, questions: [], errors: [{ line: 0, reason: '分享内容为空' }] };
+        }
+        if (trimmed.charAt(0) === '{' || trimmed.charAt(0) === '[') {
+            try {
+                parsed = JSON.parse(trimmed);
+            } catch (e) {
+                return { ok: false, meta: null, questions: [], errors: [{ line: 1, reason: 'JSON 解析失败：' + e.message }] };
+            }
+        } else {
+            var txtRes = parseTextImport(trimmed);
+            var txtMeta = buildPublicMeta(txtRes.questions, {}, tagVocab);
+            return { ok: txtRes.questions.length > 0, meta: txtMeta, questions: txtRes.questions, errors: txtRes.errors };
+        }
+    } else if (rawTextOrObj && typeof rawTextOrObj === 'object') {
+        parsed = rawTextOrObj;
+    } else {
+        return { ok: false, meta: null, questions: [], errors: [{ line: 0, reason: '无法识别分享数据' }] };
+    }
+
+    var rawList = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.questions) ? parsed.questions : []);
+    if (!rawList.length) {
+        return { ok: false, meta: null, questions: [], errors: [{ line: 0, reason: '分享包里没有可导入的题目' }] };
+    }
+    var questions = rawList.map(function (q) { return normalizeQuestion(q); });
+    var meta = buildPublicMeta(questions, parsed, tagVocab);
+    return { ok: true, meta: meta, questions: questions, errors: [] };
 }

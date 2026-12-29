@@ -23,6 +23,8 @@ window.HSPCBUserPack = (function () {
     'use strict';
 
     var core = null;          // js/modules/user-pack-core.js 的导出
+    var tagVocab = null;      // data/tag-vocabulary.json
+    var graphLayoutCore = null; // js/modules/graph-layout.js
     var ready = false;
     var readyFns = [];
     var root = null;          // 渲染容器（默认 #user-pack-app）
@@ -35,6 +37,8 @@ window.HSPCBUserPack = (function () {
         practice: null,
         fieldErrors: {},
         importDefaults: { subject: 'physics', qType: '' },
+        incomingShare: null,   // 第三轮 S5：分享接收侧「门面卡」待确认
+        showShareForm: false,
         busy: false,
         message: ''
     };
@@ -154,6 +158,8 @@ window.HSPCBUserPack = (function () {
             '<select class="up-input" id="up-subject">' + subjectOptions(d.subject) + '</select>');
         html += fieldHtml('knowledgePoints', '知识点（多个用顿号或逗号分隔）',
             '<input class="up-input" type="text" id="up-kp" value="' + esc(d.knowledgePoints || '') + '" placeholder="如：牛顿第二定律">');
+        html += fieldHtml('tags', '检索标签（可选，词表闭集，最多 3 个，顿号或逗号分隔）',
+            '<input class="up-input" type="text" id="up-tags" value="' + esc(d.tags || '') + '" placeholder="如：受力分析、计算技巧">');
         html += fieldHtml('qType', '题型',
             '<select class="up-input" id="up-qtype">' + qtypeOptions(d.qType, false) + '</select>');
         html += fieldHtml('question', '题干',
@@ -238,6 +244,9 @@ window.HSPCBUserPack = (function () {
             html += '<div class="up-field"><label class="up-label">解析</label>' +
                 '<textarea class="up-input up-preview-input" rows="2" data-preview="analysis" data-index="' + i + '">' +
                 esc(q.analysis) + '</textarea></div>';
+            html += '<div class="up-field"><label class="up-label">检索标签（词表闭集，顿号/逗号分隔）</label>' +
+                '<input class="up-input up-preview-input" type="text" data-preview="tags" data-index="' + i + '" value="' +
+                esc((q.tags || []).join('、')) + '"></div>';
             html += '<div class="up-item-errors" data-errors-for="' + i + '"></div>';
             html += '</li>';
         }
@@ -257,9 +266,25 @@ window.HSPCBUserPack = (function () {
         var html = '<div class="up-panel-body">';
         html += '<div class="up-preview-bar">' +
             '<span class="up-preview-count">题库存有 <strong>' + state.list.length + '</strong> 题</span>' +
+            '<button type="button" class="up-btn" data-act="up-toggle-share">分享题包</button>' +
             '<button type="button" class="up-btn" data-act="up-export">导出贡献包</button>' +
             '<button type="button" class="up-btn up-btn-danger" data-act="up-clear-all">清空题包</button>' +
             '</div>';
+        if (state.showShareForm) {
+            var fallbackTitle = state.list.length ? String(state.list[0].question || '').replace(/\s+/g, ' ').trim().slice(0, 20) : '';
+            html += '<div class="up-share-panel">'
+                + '<div class="up-share-title">公开题包元数据（全部可选，缺省自动回退首题干前 20 字）</div>'
+                + '<div class="up-field"><label class="up-label">公开标题（≤20 字）</label>'
+                + '<input class="up-input" type="text" id="up-share-title" maxlength="20" placeholder="' + esc(fallbackTitle || '如：高一物理力学错题集') + '"></div>'
+                + '<div class="up-field"><label class="up-label">公开描述（≤60 字）</label>'
+                + '<textarea class="up-input" id="up-share-desc" rows="2" maxlength="60" placeholder="简要说明适用阶段与重点"></textarea></div>'
+                + '<div class="up-field"><label class="up-label">公开标签（≤3 个，词表闭集，顿号/逗号分隔）</label>'
+                + '<input class="up-input" type="text" id="up-share-tags" placeholder="如：受力分析、易错概念"></div>'
+                + '<div class="up-hint">请勿分享整本教辅扫描，仅分享原创或已获许可的学习整理。</div>'
+                + '<div class="up-form-actions"><button type="button" class="up-btn up-btn-primary" data-act="up-do-share">生成并分享</button>'
+                + '<button type="button" class="up-btn" data-act="up-toggle-share">收起</button></div>'
+                + '</div>';
+        }
         if (!state.list.length) {
             html += '<p class="up-empty">题库还是空的。</p></div>';
             return html;
@@ -272,6 +297,7 @@ window.HSPCBUserPack = (function () {
                 '<div class="up-list-meta">' + esc(subjectLabel(q.subject)) + ' · ' + esc(typeLabel(q.qType)) +
                 ' · 来源 ' + esc(q.source || 'manual') +
                 (q.knowledgePoints && q.knowledgePoints.length ? ' · ' + esc(q.knowledgePoints.join('、')) : '') +
+                (q.tags && q.tags.length ? ' · 标签：' + esc(q.tags.join('、')) : '') +
                 '</div></div>';
             html += '<div class="up-list-actions">' +
                 '<button type="button" class="up-btn up-btn-mini" data-act="up-practice-one" data-id="' + esc(q.id) + '">练习</button>' +
@@ -403,6 +429,20 @@ window.HSPCBUserPack = (function () {
         }
         html += '</div>';
         if (state.message) html += '<div class="up-banner">' + esc(state.message) + '</div>';
+        if (state.incomingShare && state.incomingShare.meta) {
+            var sm = state.incomingShare.meta;
+            var subjNames = (sm.subjects || []).map(subjectLabel).join('、') || '综合';
+            var tagChips = (sm.public_tags || []).map(function (t) { return '<span class="up-tag-chip">' + esc(t) + '</span>'; }).join(' ');
+            html += '<div class="up-facade-card">'
+                + '<div class="up-facade-head">收到分享题包 · 门面卡预览（未导入）</div>'
+                + '<div class="up-facade-title">' + esc(sm.public_title) + '</div>'
+                + (sm.public_description ? '<div class="up-facade-desc">' + esc(sm.public_description) + '</div>' : '')
+                + '<div class="up-facade-meta">' + esc(String(sm.questionCount)) + ' 题 · 科目：' + esc(subjNames) + (tagChips ? ' · ' + tagChips : '') + '</div>'
+                + '<div class="up-form-actions">'
+                + '<button type="button" class="up-btn up-btn-primary" data-act="up-accept-share">进入预览页</button>'
+                + '<button type="button" class="up-btn" data-act="up-dismiss-share">暂不导入</button>'
+                + '</div></div>';
+        }
         var body = '';
         if (state.tab === 'build') body = buildPanelHtml();
         else if (state.tab === 'import') body = importPanelHtml();
@@ -487,6 +527,22 @@ window.HSPCBUserPack = (function () {
             moveOrder(Number(btn.getAttribute('data-index')), 1);
         } else if (act === 'up-export') {
             onExport();
+        } else if (act === 'up-toggle-share') {
+            state.showShareForm = !state.showShareForm;
+            render();
+        } else if (act === 'up-do-share') {
+            onSharePack();
+        } else if (act === 'up-accept-share') {
+            if (state.incomingShare && Array.isArray(state.incomingShare.questions)) {
+                state.preview = state.preview.concat(state.incomingShare.questions);
+                state.message = '已将分享题包的 ' + state.incomingShare.questions.length + ' 道题载入预览页，确认后点「全部收录」。';
+                state.incomingShare = null;
+                state.tab = 'preview';
+                render();
+            }
+        } else if (act === 'up-dismiss-share') {
+            state.incomingShare = null;
+            render();
         } else if (act === 'up-clear-all') {
             onClearAll();
         }
@@ -499,6 +555,7 @@ window.HSPCBUserPack = (function () {
         if (!core) return;
         var subject = (byId('up-subject') || {}).value || 'physics';
         var kp = (byId('up-kp') || {}).value || '';
+        var tagsRaw = (byId('up-tags') || {}).value || '';
         var qType = (byId('up-qtype') || {}).value || '';
         var question = (byId('up-question') || {}).value || '';
         var optionsRaw = (byId('up-options') || {}).value || '';
@@ -512,6 +569,7 @@ window.HSPCBUserPack = (function () {
             id: makeId(subject),
             subject: subject,
             knowledgePoints: kp,
+            tags: tagsRaw,
             qType: qType,
             question: question,
             options: options,
@@ -612,6 +670,8 @@ window.HSPCBUserPack = (function () {
                 state.preview[idx].answer = value;
             } else if (field === 'analysis') {
                 state.preview[idx].analysis = value;
+            } else if (field === 'tags') {
+                state.preview[idx].tags = core ? core.splitList(value).slice(0, 8) : [];
             }
         }
     }
@@ -697,10 +757,78 @@ window.HSPCBUserPack = (function () {
         if (!window.HSPCBPackStore) return;
         window.HSPCBPackStore.clear().then(function () {
             state.practice = null;
+            // 第三轮 S6：删题包时级联清理对应图谱布局（cascade delete-orphan）
+            if (graphLayoutCore && window.HSPCBStore) {
+                graphLayoutCore.deletePackLayouts(window.HSPCBStore, 'default');
+            }
             refreshList().then(function () {
-                state.message = '题包已清空';
+                state.message = '题包已清空（关联图谱布局已同步清理）';
                 render();
             });
+        });
+    }
+
+    /** 第三轮 S5：导出/分享带公开门面元数据的题包。 */
+    function onSharePack() {
+        if (!core || !state.list.length) {
+            notify('题库是空的，没有可分享的题目', true);
+            return;
+        }
+        var meta = {
+            public_title: (byId('up-share-title') || {}).value || '',
+            public_description: (byId('up-share-desc') || {}).value || '',
+            public_tags: (byId('up-share-tags') || {}).value || ''
+        };
+        var pack = core.buildSharedPack(state.list, meta, tagVocab);
+        var json = JSON.stringify(pack, null, 2);
+        var sharePayload = {
+            title: pack.public_title,
+            text: json
+        };
+        if (window.HSPCBShare && typeof window.HSPCBShare.shareOut === 'function') {
+            window.HSPCBShare.shareOut(sharePayload).then(function (res) {
+                state.showShareForm = false;
+                state.message = res && res.ok
+                    ? ('已分享「' + pack.public_title + '」（' + pack.questionCount + ' 题）')
+                    : '分享载荷已生成，请手动复制保存';
+                render();
+            });
+        } else {
+            downloadText('shared-pack.json', json);
+            state.showShareForm = false;
+            state.message = '已下载分享题包「' + pack.public_title + '」（' + pack.questionCount + ' 题）';
+            render();
+        }
+    }
+
+    /** 订阅 ai:questions 与 share:received（全部先进预览页/门面卡，绝不自动入库）。 */
+    function wireBusListeners() {
+        if (!window.HSPCBBus || typeof window.HSPCBBus.on !== 'function') return;
+        window.HSPCBBus.on('ai:questions', function (payload) {
+            var incoming = payload && Array.isArray(payload.questions) ? payload.questions : [];
+            if (!incoming.length) return;
+            var normalized = incoming.map(function (q) {
+                var rec = core ? core.normalizeQuestion(q, { source: 'ai' }) : q;
+                if (Array.isArray(q.corrections)) rec.corrections = q.corrections;
+                if (!rec.id) rec.id = makeId(rec.subject || 'physics');
+                return rec;
+            });
+            state.preview = state.preview.concat(normalized);
+            state.tab = 'preview';
+            state.message = '收到 AI 拆题结果 ' + normalized.length + ' 题，请核对后点击「全部收录」。';
+            if (root) render();
+        });
+        window.HSPCBBus.on('share:received', function (payload) {
+            if (!core || !payload) return;
+            var raw = payload.text || '';
+            if (!raw) return;
+            var parsed = core.parseSharedPack(raw, tagVocab);
+            if (!parsed || !parsed.ok) return;
+            if (!parsed.meta.public_title && payload.title) {
+                parsed.meta.public_title = String(payload.title).slice(0, 20);
+            }
+            state.incomingShare = parsed;
+            if (root) render();
         });
     }
 
@@ -933,6 +1061,11 @@ window.HSPCBUserPack = (function () {
             import(new URL('js/modules/user-pack-core.js', document.baseURI).href).then(function (m) {
                 core = m;
                 ready = true;
+                wireBusListeners();
+                try {
+                    fetch('data/tag-vocabulary.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (v) { tagVocab = v; }).catch(function () {});
+                    import(new URL('js/modules/graph-layout.js', document.baseURI).href).then(function (gm) { graphLayoutCore = gm; }).catch(function () {});
+                } catch (e) { /* optional */ }
                 var fns = readyFns;
                 readyFns = [];
                 for (var i = 0; i < fns.length; i++) {

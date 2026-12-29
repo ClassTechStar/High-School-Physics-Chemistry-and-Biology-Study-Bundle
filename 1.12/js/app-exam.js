@@ -235,6 +235,9 @@ const examPracticeSystem = {
             if (filters.type && filters.type !== 'all') {
                 exams = exams.filter(e => e.type === filters.type);
             }
+            if (Array.isArray(filters.tags) && filters.tags.length && this._tagCore && this._tagVocab) {
+                exams = this._tagCore.filterByTags(exams, filters.tags, this._tagVocab, filters.tagMode || 'all');
+            }
         }
 
         return exams;
@@ -524,7 +527,15 @@ const examPracticeSystem = {
                                 <option value="medium">中等</option>
                                 <option value="hard">困难</option>
                             </select>
-                            <button class="btn-random-exam" data-call=\"examPracticeSystem.startRandomQuiz\">🎲 随机出题</button>
+                            <button class="btn-random-exam" data-call="examPracticeSystem.startRandomQuiz">🎲 随机出题</button>
+                            <button type="button" class="btn-tag-toggle" id="exam-tag-toggle">🏷️ 热门标签</button>
+                        </div>
+                        <div class="exam-tag-panel" id="exam-tag-panel" hidden>
+                            <div class="exam-tag-head">
+                                <span>按标签筛选（可多选，与学科/年份/难度正交 · 仅本地频次统计，不作排行）：</span>
+                                <button type="button" class="btn-tag-clear" id="exam-tag-clear">清除标签</button>
+                            </div>
+                            <div class="exam-tag-chips" id="exam-tag-chips"></div>
                         </div>
 
                         <div class="exam-list" id="exam-list"></div>
@@ -550,6 +561,7 @@ const examPracticeSystem = {
 
         this.updateExamList();
         this.renderProgressChart();
+        this._initTagFilter();
 
         document.querySelectorAll('.subject-score-item').forEach(item => {
             item.addEventListener('click', () => {
@@ -618,22 +630,111 @@ const examPracticeSystem = {
         const ready = subject === 'all' ? this._hasAllQuestions() : this._hasQuestions(subject);
         if (ready) {
             this._renderExamPage();
+            this._renderTagChips();
             return;
         }
         const listEl = document.getElementById('exam-list');
         if (listEl) listEl.innerHTML = '<div class="no-results">📚 题目加载中，请稍候…</div>';
-        (subject === 'all' ? this.ensureLoaded() : this.ensureSubject(subject)).then(() => this._renderExamPage());
+        (subject === 'all' ? this.ensureLoaded() : this.ensureSubject(subject)).then(() => {
+            this._renderExamPage();
+            this._renderTagChips();
+        });
     },
 
     // v1.5：题库列表分页渲染（每页 50 条，避免一次性渲染全量题库）
     _EXAM_PAGE_SIZE: 50,
+
+    // ── 第三轮 S4：标签筛选与热门标签面板（本地频次检索，不作排行） ──
+    _tagCore: null,
+    _tagVocab: null,
+    _selectedTags: [],
+
+    _ensureTagSupport() {
+        if (this._tagCore && this._tagVocab) return Promise.resolve(true);
+        if (this._tagLoading) return this._tagLoading;
+        const base = (typeof document !== 'undefined' && document.baseURI) || '';
+        const modUrl = base ? new URL('js/modules/tag-vocab.js', base).href : 'js/modules/tag-vocab.js';
+        this._tagLoading = Promise.all([
+            import(modUrl).catch(() => null),
+            fetch('data/tag-vocabulary.json').then(r => (r.ok ? r.json() : null)).catch(() => null)
+        ]).then(([mod, vocab]) => {
+            if (mod) this._tagCore = mod;
+            if (vocab) this._tagVocab = vocab;
+            return !!(mod && vocab);
+        });
+        return this._tagLoading;
+    },
+
+    _initTagFilter() {
+        const toggleBtn = document.getElementById('exam-tag-toggle');
+        const panel = document.getElementById('exam-tag-panel');
+        const clearBtn = document.getElementById('exam-tag-clear');
+        if (!toggleBtn || !panel) return;
+        toggleBtn.addEventListener('click', () => {
+            const nextHidden = !panel.hidden;
+            panel.hidden = nextHidden;
+            if (!nextHidden) {
+                this._ensureTagSupport().then(() => this._renderTagChips());
+            }
+        });
+        if (clearBtn) {
+            clearBtn.addEventListener('click', () => {
+                this._selectedTags = [];
+                this._renderTagChips();
+                this.updateExamList();
+            });
+        }
+        this._ensureTagSupport().then(() => this._renderTagChips());
+    },
+
+    _renderTagChips() {
+        const box = document.getElementById('exam-tag-chips');
+        const toggleBtn = document.getElementById('exam-tag-toggle');
+        if (toggleBtn) {
+            toggleBtn.textContent = this._selectedTags.length
+                ? `🏷️ 热门标签（已选 ${this._selectedTags.length}）`
+                : '🏷️ 热门标签';
+        }
+        if (!box) return;
+        if (!this._tagCore || !this._tagVocab) {
+            box.textContent = '标签词表加载中…';
+            return;
+        }
+        const subjectEl = document.getElementById('exam-subject-filter');
+        const yearEl = document.getElementById('exam-year-filter');
+        const diffEl = document.getElementById('exam-difficulty-filter');
+        const pool = this.getAllExams(subjectEl ? subjectEl.value : 'all', {
+            year: yearEl ? yearEl.value : 'all',
+            difficulty: diffEl ? diffEl.value : 'all'
+        });
+        const freqs = this._tagCore.countTagFrequencies(pool, this._tagVocab).slice(0, 24);
+        if (!freqs.length) {
+            box.textContent = '当前筛选范围内暂无可展示标签（切换学科或加载题库后刷新）。';
+            return;
+        }
+        box.innerHTML = freqs.map(f => {
+            const active = this._selectedTags.includes(f.name);
+            return `<button type="button" class="exam-tag-chip${active ? ' is-active' : ''}" data-tag="${this._esc(f.name)}" aria-pressed="${active ? 'true' : 'false'}">${this._esc(f.name)} <span class="exam-tag-count">${f.count}</span></button>`;
+        }).join('');
+        box.querySelectorAll('.exam-tag-chip').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const name = btn.getAttribute('data-tag');
+                if (!name) return;
+                const idx = this._selectedTags.indexOf(name);
+                if (idx >= 0) this._selectedTags.splice(idx, 1);
+                else this._selectedTags.push(name);
+                this._renderTagChips();
+                this.updateExamList();
+            });
+        });
+    },
 
     _renderExamPage() {
         const subject = document.getElementById('exam-subject-filter').value;
         const year = document.getElementById('exam-year-filter').value;
         const difficulty = document.getElementById('exam-difficulty-filter').value;
 
-        const exams = this.getAllExams(subject, { year, difficulty });
+        const exams = this.getAllExams(subject, { year, difficulty, tags: this._selectedTags });
         const listEl = document.getElementById('exam-list');
         const shown = exams.slice(0, this._EXAM_PAGE_SIZE * (this._examPage || 1));
 
@@ -644,6 +745,7 @@ const examPracticeSystem = {
                     <span class="exam-year">${exam.year}年</span>
                     <span class="exam-type">${this._esc(exam.type)}</span>
                     <span class="exam-points">${exam.points}分</span>
+                    ${(Array.isArray(exam.tags) ? exam.tags : []).slice(0, 3).map(t => `<span class="exam-item-tag">${this._esc(t)}</span>`).join('')}
                 </div>
                 <div class="exam-question-preview">${this._esc(exam.question).substring(0, 60)}...</div>
                 <div class="exam-actions">

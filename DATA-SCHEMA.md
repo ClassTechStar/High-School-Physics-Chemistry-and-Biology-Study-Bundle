@@ -21,6 +21,8 @@
 | `1.12/data/chemistry/equations.json` | 化学方程式大全（类型/条件/现象） | 186 条 |
 | `1.12/data/cross-subject.json` | 跨学科关联 | — |
 | `1.12/data/knowledgePoints-thesaurus.json` | 考点同义词表（搜索/归因用） | — |
+| `1.12/data/tag-vocabulary.json` | **第三轮 S4**：闭集检索标签词表（带语义版本，60 词） | — |
+| `1.12/prompts/*.txt` | **第三轮 S3**：外置提示词模板与 `PROMPT_VERSION`（主/简/纠错/打标） | 4 份 + README |
 | `1.12/data/schedules/*.json` | 作息表（受 `check:schedule` 校验） | — |
 
 ## 2. 题库字段契约
@@ -54,6 +56,13 @@
 | `items` | ⭕ | string[] | **v2 字段**：排序题的可排序条目 |
 | `judgeMode` | ⭕ | string | **v2 字段**：填空判分模式，`exact`（默认）/ `corrections` |
 | `shuffle` | ⭕ | boolean | **v2 字段**：匹配题右列是否打乱显示 |
+| `tags` | ⭕ | string[] | **第三轮 S4**：闭集检索标签（须全部在 `data/tag-vocabulary.json` 内，仅作检索入口） |
+
+### 2.6 公开题包门面字段（第三轮 S5）与图谱布局（S6）
+
+- 分享导出题包格式 `hspcb-pack-v1` 支持可选 `public_title`（≤20 字，缺失时自动回退首题干前 20 字）、`public_description`（≤60 字）、`public_tags`（≤3 个，闭集词表）。接收侧先渲染门面卡再由用户决定是否载入预览页。
+- 图谱拖拽坐标按 `{ graphId, scale, nodes: { [nodeId]: { x, y } } }` 独立存在 `HSPCBStore` 的 `graph.layout.<graphId>` 键下，**不改写** `knowledge.json` 本体；导出图谱 JSON 时附加可选 `layout` 块；删题包时通过 `deletePackLayouts` 级联清理。
+- **迁移不可变纪律**：IndexedDB 与存储迁移版本只追加、不原地改写历史迁移；前台资源变动同步递增 `sw.js` 的 `CACHE_NAME`。
 
 **字段名是硬契约**。写中文键（如 `知识要点`）不会被 JSON 拒绝，但
 `knowledgePoints` 就变成 undefined：该题的考点关联、错题归因、搜索索引

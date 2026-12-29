@@ -1,0 +1,26 @@
+{
+  "template": "prompts/tag-suggest.txt",
+  "promptVersion": "tag-suggest-v1",
+  "subject": "physics",
+  "sampleInput": {
+    "questions": [
+      {
+        "index": 0,
+        "question": "根据 v-t 图像求物体在前 4 s 内的位移与加速度。",
+        "kp": "匀变速直线运动",
+        "qType": "single_choice"
+      }
+    ],
+    "knowledgePoints": ["匀变速直线运动", "受力分析"],
+    "tagVocabulary": ["图像法", "计算技巧", "受力分析"]
+  },
+  "goldenOutput": {
+    "suggestions": [
+      {
+        "index": 0,
+        "kp": "匀变速直线运动",
+        "tags": ["图像法", "计算技巧"]
+      }
+    ]
+  }
+}

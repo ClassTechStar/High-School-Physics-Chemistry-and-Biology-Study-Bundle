@@ -3819,3 +3819,66 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
 [data-theme="dark"] .math-kb-toggle,
 [data-theme="dark"] .graph-board-reset { background: #111a2b; color: #93c5fd; border-color: #334155; }
 [data-theme="dark"] .graph-board-note { color: #94a3b8; }
+
+/* ── 第三轮 S4：题库标签筛选与热门标签检索面板 ── */
+.btn-tag-toggle,
+.btn-tag-clear {
+    padding: var(--space-xs) var(--space-sm);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-sm);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+.exam-tag-panel {
+    margin: var(--space-sm) 0 var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+}
+.exam-tag-panel[hidden] { display: none; }
+.exam-tag-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-sm);
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+.exam-tag-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+}
+.exam-tag-chip {
+    padding: 3px var(--space-sm);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-full);
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+.exam-tag-chip.is-active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-white);
+}
+.exam-tag-count {
+    opacity: 0.72;
+    font-size: 0.75rem;
+}
+.exam-item-tag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: var(--radius-full);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-light);
+    color: var(--text-secondary);
+    font-size: 0.72rem;
+}
+

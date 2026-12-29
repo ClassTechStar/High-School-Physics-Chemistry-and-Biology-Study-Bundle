@@ -10,6 +10,8 @@ const PAGES = [
   '/play-to-learn-en.html',
   '/md3.html',
   '/showcase.html',
+  '/judge-playground.html',
+  '/ai-stub.html',
   '/games/projectile-delivery/index.html',
   '/games/redox-race/index.html'
 ];

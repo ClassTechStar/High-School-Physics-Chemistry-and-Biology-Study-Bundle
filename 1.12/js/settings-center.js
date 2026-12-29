@@ -308,7 +308,32 @@ window.HSPCBSettingsUI = (function () {
         demoCard.appendChild(demoRow);
         frag.appendChild(demoCard);
 
-        var about = el('div', 'hspcb-card hspcb-muted');
+        /* 通用 Tab 里加「清除 AI 缓存」（只清 ai.cache.*，不清题包与 Key） */
+    var aiCacheCard = el('div', 'hspcb-card');
+    aiCacheCard.appendChild(el('div', 'hspcb-row-label', 'AI 拆题缓存'));
+    aiCacheCard.appendChild(el('div', 'hspcb-row-hint', '仅清理本地 AI 拆题结果缓存（ai.cache.*），不影响「我的题包」、错题本或已加密保存的 API Key。'));
+    var aiCacheRow = el('div', 'hspcb-entry-row');
+    aiCacheRow.appendChild(btn('清除 AI 缓存', 'hspcb-btn', function () {
+        var count = 0;
+        if (window.HSPCBAIIngest && typeof HSPCBAIIngest.clearAiCache === 'function') {
+            HSPCBAIIngest.clearAiCache().then(function (n) {
+                count = n || 0;
+                window.HSPCBNotify && HSPCBNotify.notify({
+                    id: 'ai.cache.cleared', level: 'info', duration: 4000,
+                    title: '已清除 AI 缓存', message: '共清理 ' + count + ' 条缓存记录，题包未受影响。'
+                });
+            });
+            return;
+        }
+        window.HSPCBNotify && HSPCBNotify.notify({
+            id: 'ai.cache.empty', level: 'info', duration: 3000,
+            title: 'AI 模块未加载', message: '当前暂无可清理的 AI 缓存。'
+        });
+    }));
+    aiCacheCard.appendChild(aiCacheRow);
+    frag.appendChild(aiCacheCard);
+
+    var about = el('div', 'hspcb-card hspcb-muted');
         about.textContent = 'HSPCB ' + (document.documentElement.getAttribute('data-app-version') || '') + ' · 所有数据仅存于本浏览器。';
         frag.appendChild(about);
         return frag;

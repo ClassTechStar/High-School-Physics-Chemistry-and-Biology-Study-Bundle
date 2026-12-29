@@ -19,6 +19,8 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const APP = join(ROOT, APP_DIR);
 const SUBJECTS = ['physics', 'chemistry', 'biology', 'math', 'chinese', 'english'];
 const L = await import(pathToFileURL(join(APP, 'js', 'modules', 'judge-numberline.js')).href);
+const T = await import(pathToFileURL(join(APP, 'js', 'modules', 'tag-vocab.js')).href);
+const TAG_VOCAB = JSON.parse(readFileSync(join(APP, 'data', 'tag-vocabulary.json'), 'utf8'));
 
 let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) { pass++; console.log('  ✓', m); } else { fail++; console.error('  ✗', m); } };
@@ -29,6 +31,10 @@ const problems = [];
 for (const subject of SUBJECTS) {
   const bank = JSON.parse(readFileSync(join(APP, 'data', 'exam', subject + '.json'), 'utf8'));
   for (const q of bank.questions || []) {
+    if (q.tags != null) {
+      const tres = T.validateTags(q.tags, TAG_VOCAB);
+      if (!tres.ok) problems.push(subject + '/' + q.id + ': tags 含闭集外标签 ' + tres.invalid.join(','));
+    }
     const t = String(q.qType || '');
     if (!(t in counts)) continue;
     counts[t] += 1;

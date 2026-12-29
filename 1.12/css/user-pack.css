@@ -441,3 +441,57 @@
 .up-toast-error {
     background: var(--danger);
 }
+
+/* ── 第三轮 S5：公开题包分享表单与接收侧门面卡 ── */
+.up-share-panel,
+.up-facade-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+}
+
+.up-share-title,
+.up-facade-head {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.up-facade-card {
+    border-left: 4px solid var(--primary);
+}
+
+.up-facade-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.up-facade-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.up-facade-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+.up-tag-chip {
+    display: inline-block;
+    padding: 1px var(--space-sm);
+    border-radius: var(--radius-full);
+    border: 1px solid var(--border-light);
+    background: var(--bg-card);
+    color: var(--primary);
+    font-size: 0.78rem;
+}

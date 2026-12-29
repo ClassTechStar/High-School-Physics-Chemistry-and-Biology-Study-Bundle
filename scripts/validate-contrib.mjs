@@ -13,7 +13,7 @@
  */
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname, resolve, basename } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadExamBank, EXAM_SUBJECTS } from './lib/exam-bank.mjs';
 import { APP_DIR } from './lib/app-dir.mjs';
 
@@ -21,6 +21,10 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const APP = join(ROOT, APP_DIR);
 const CONTRIB = join(ROOT, 'contrib');
 const SCHEMA = JSON.parse(readFileSync(join(CONTRIB, 'schema', 'question.schema.json'), 'utf8'));
+const T = await import(pathToFileURL(join(APP, 'js', 'modules', 'tag-vocab.js')).href);
+const TAG_VOCAB = existsSync(join(APP, 'data', 'tag-vocabulary.json'))
+  ? JSON.parse(readFileSync(join(APP, 'data', 'tag-vocabulary.json'), 'utf8'))
+  : null;
 
 let pass = 0, fail = 0;
 function ok(cond, msg) {
@@ -159,6 +163,10 @@ for (const file of files) {
   if (q.subject && !EXAM_SUBJECTS.includes(q.subject)) {
     fail++;
     console.error(`  ✗ ${name}: subject "${q.subject}" 不在 ${EXAM_SUBJECTS.join('/')}`);
+  }
+  if (q.tags != null && TAG_VOCAB) {
+    const tres = T.validateTags(q.tags, TAG_VOCAB);
+    ok(tres.ok, `${name}: tags 均在闭集词表内${tres.ok ? '' : '（越界：' + tres.invalid.join('/') + '）'}`);
   }
 }
 

@@ -1,0 +1,32 @@
+{
+  "template": "prompts/question-gen.txt",
+  "promptVersion": "qgen-v1",
+  "subject": "physics",
+  "sampleInput": {
+    "sourceText": "牛顿第二定律指出：物体加速度的大小与所受合外力成正比，与物体的质量成反比，加速度的方向与合外力的方向相同，公式为 F=ma。在解答力学综合题时，先选定研究对象并画受力分析图，再建立直角坐标系做正交分解，最后列牛顿第二定律方程联立求解。物体在水平面上受到滑动摩擦力 f=μN，当撤去拉力后物体仅受摩擦力做匀减速直线运动，直到速度减为零。",
+    "knowledgePoints": ["牛顿运动定律", "受力分析", "摩擦力"]
+  },
+  "goldenOutput": {
+    "questions": [
+      {
+        "qType": "single_choice",
+        "kp": "牛顿运动定律",
+        "tags": ["受力分析", "计算技巧"],
+        "question": "质量为 2 kg 的物体在水平面上受 10 N 水平恒力作用，滑动摩擦力为 4 N，则物体的加速度大小为多少？",
+        "options": ["2 m/s²", "3 m/s²", "5 m/s²", "7 m/s²"],
+        "answer": "B",
+        "analysis": "物体所受合外力 F合 = 10 - 4 = 6 N，由牛顿第二定律 F合 = ma 得 a = 6 / 2 = 3 m/s²。",
+        "difficulty": "easy"
+      },
+      {
+        "qType": "true_false",
+        "kp": "摩擦力",
+        "tags": ["易错概念"],
+        "question": "撤去水平拉力后，仍在水平地面滑行的物体所受合外力方向与速度方向相反。",
+        "answer": true,
+        "analysis": "撤去拉力后物体仅受与相对运动方向相反的滑动摩擦力，故合外力与速度方向相反，物体做匀减速运动。",
+        "difficulty": "easy"
+      }
+    ]
+  }
+}
