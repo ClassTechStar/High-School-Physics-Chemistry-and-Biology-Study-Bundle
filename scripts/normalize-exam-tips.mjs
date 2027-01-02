@@ -1,10 +1,11 @@
 /**
  * normalize examTips string -> string[] for chinese/english knowledge
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { APP_DIR } from './lib/app-dir.mjs';
+import { writeFileAtomic } from './lib/atomic-write.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, APP_DIR, 'data');
@@ -22,6 +23,6 @@ for (const subject of ['chinese', 'english', 'math', 'physics', 'chemistry', 'bi
       }
     }
   }
-  writeFileSync(p, JSON.stringify(d, null, 2) + '\n', 'utf8');
+  writeFileAtomic(p, JSON.stringify(d, null, 2) + '\n', 'utf8'); // T7.1
   console.log(`${subject}: normalized ${n} examTips`);
 }

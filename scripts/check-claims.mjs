@@ -74,5 +74,38 @@ ok(mImg === img, '带图题 ' + img + ' 题（目标 ≥10% 未达成，README �
 ok(dupId === 0, '题库 id 无重复');
 ok(dupHash === 0, 'contentHash 无重复（同内容未重复入库）');
 
+// ── T8.3: 活文档口径对账 ─────────────────────────────────────────────
+// 门禁数/单测组数不手写：从 package.json 的 verify / test 链推导，
+// 与五份"活文档"中「N 道门禁」「N 组单测」的每一处出现比对。
+// 不校验 CHANGELOG 与 release-notes——它们是历史记录，数字冻结在发布当时。
+// 手工维护必然漂移（实测同一数字曾有 31/25、28/22、14 三种说法并存）。
+console.log('=== 活文档口径对账（T8.3） ===');
+import { readdirSync } from 'node:fs';
+const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
+const gateCount = pkg.scripts.verify.split('&&').length;
+const testCount = pkg.scripts.test.split('&&').length;
+const e2eCount = readdirSync(join(ROOT, 'e2e')).filter((f) => f.endsWith('.spec.js')).length;
+console.log(`  推导：verify ${gateCount} 道 · test ${testCount} 组 · E2E ${e2eCount} 个 spec`);
+
+const LIVE_DOCS = ['README.md', 'ARCHITECTURE.md', 'AGENTS.md', 'DEV-PLAN.md', 'DESIGN-MD3.md'];
+for (const doc of LIVE_DOCS) {
+  const text = readFileSync(join(ROOT, doc), 'utf8');
+  // 「N 道门禁」/「共 N 道」（+ 门禁）——每处出现都必须等于当前链长
+  for (const m of text.matchAll(/(\d+)\s*道(?=[^\n]{0,10}?门禁)|门禁[^\n]{0,10}?共\s*(\d+)\s*道/g)) {
+    const n = Number(m[1] ?? m[2]);
+    ok(n === gateCount, `${doc}: 门禁数 ${n} = verify 链 ${gateCount} 道`);
+  }
+  // 「N 组单测」/「单测 N 组」
+  for (const m of text.matchAll(/(\d+)\s*组单测|单测\s*(\d+)\s*组/g)) {
+    const n = Number(m[1] ?? m[2]);
+    ok(n === testCount, `${doc}: 单测组数 ${n} = test 链 ${testCount} 组`);
+  }
+  // 「N 个 spec」/「N 个 Playwright 规格」（有此说法才校验）
+  for (const m of text.matchAll(/(\d+)\s*(?:个|份)\s*(?:Playwright\s*)?(?:spec|规格|用例文件)/g)) {
+    const n = Number(m[1]);
+    ok(n === e2eCount, `${doc}: E2E spec 数 ${n} = e2e/ 实有 ${e2eCount} 个`);
+  }
+}
+
 console.log('\n结果: ' + (fail ? 'FAIL（' + fail + ' 项）' : 'PASS'));
 process.exit(fail ? 1 : 0);

@@ -34,7 +34,7 @@
   不要把「有 grade」说成「已审校」。
 - 改完题库必须重跑 `node scripts/grade-questions.mjs`（重算 contentHash 与分级）。
 
-## 4. 门禁（`npm run verify`，共 28 道 + 22 组单测 + 冒烟）
+## 4. 门禁（`npm run verify`，共 37 道 + 27 组单测 + 冒烟）
 
 | 门禁 | 守什么 |
 | --- | --- |
@@ -54,7 +54,7 @@
 ## 5. 同提交更新规则（漏一条就会红）
 
 - 新增 `js/modules/*.js` → 同步 `sw.js` 的 `CORE_ASSETS`。
-- 改任何前台资源 → `CACHE_NAME` 递增（当前 `hspcb-v41`）。
+- 改任何前台资源 → `CACHE_NAME` 递增（当前值见 sw.js 头部，不在此手写防漂移）。
 - 改版本号 → `package.json` 是唯一事实源，`1.12/manifest.json`、`index.html` 的
   `data-app-version`、安卓两处由 `check:version` 强制。
 - 改 README 里的数据宣称 → 必须与 `check:claims` 算出的数字一致（**不许改数字凑绿**）。

@@ -121,7 +121,19 @@ def cmd_checksums(apk_path, out_path=None):
     name = os.path.basename(apk_path.replace('\\', '/'))
     line = '%s  %s\n' % (digest, name)
     if out_path:
-        io.open(out_path, 'w', encoding='utf-8', newline='\n').write(line)
+        # T7.1: 原子写（tempfile 同目录落盘 + fsync + os.replace），中断不留半文件
+        fd, tmp_path = tempfile.mkstemp(
+            dir=os.path.dirname(os.path.abspath(out_path)) or '.', prefix='.checksums-', suffix='.tmp')
+        try:
+            with os.fdopen(fd, 'w', encoding='utf-8', newline='\n') as f:
+                f.write(line)
+                f.flush()
+                os.fsync(f.fileno())
+            os.replace(tmp_path, out_path)
+        except BaseException:
+            if os.path.exists(tmp_path):
+                os.unlink(tmp_path)
+            raise
         print('checksums written:', out_path)
     else:
         sys.stdout.write(line)

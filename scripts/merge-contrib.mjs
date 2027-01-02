@@ -8,11 +8,12 @@
  *      meta.totalQuestions → 投稿文件移入 contrib/merged/ 留档。
  * 合并后必须重跑 `npm run verify`（check:data 会三处交叉核对题量）。
  */
-import { readFileSync, writeFileSync, mkdirSync, renameSync, existsSync } from 'node:fs';
+import { readFileSync, mkdirSync, renameSync, existsSync } from 'node:fs';
 import { join, dirname, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { EXAM_SUBJECTS } from './lib/exam-bank.mjs';
 import { APP_DIR } from './lib/app-dir.mjs';
+import { writeManyAtomic, readJsonSafe } from './lib/atomic-write.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const APP = join(ROOT, APP_DIR);
@@ -48,7 +49,8 @@ for (const f of files) {
     console.log(`  - 跳过示例投稿: ${basename(src)}`);
     continue;
   }
-  const q = JSON.parse(readFileSync(src, 'utf8'));
+  // T7.1：坏 JSON 投稿留档为 .corrupt-* 再抛错，不静默继续
+  const q = readJsonSafe(src);
   const subject = q.subject;
   if (!EXAM_SUBJECTS.includes(subject)) {
     console.error(`  ✗ ${basename(src)}: subject "${subject}" 非法`);
@@ -76,15 +78,20 @@ if (!merged) {
 }
 
 let total = 0;
+// T7.1：7 个文件改为多文件原子写——先全部落盘临时文件，再逐个 rename。
+// 旧写法在"写到第 4 个文件"时中断，会留下科目已更新、index 未更新的半状态，
+// check:data 三处题量交叉核对直接红且无法自愈。
+const pending = [];
 for (const s of EXAM_SUBJECTS) {
   const n = bank[s].questions.length;
   bank[s].total = n;
   if (index[s]) index[s].total = n;
   total += n;
-  writeFileSync(join(EXAM_DIR, `${s}.json`), JSON.stringify(bank[s], null, 2) + '\n');
+  pending.push([join(EXAM_DIR, `${s}.json`), JSON.stringify(bank[s], null, 2) + '\n']);
 }
 index.meta.totalQuestions = total;
-writeFileSync(join(EXAM_DIR, 'index.json'), JSON.stringify(index, null, 2) + '\n');
+pending.push([join(EXAM_DIR, 'index.json'), JSON.stringify(index, null, 2) + '\n']);
+writeManyAtomic(pending);
 
 console.log(`\n已合并 ${merged} 题；题库总量 ${total}。`);
 console.log('下一步必须重跑：npm run verify（check:data 会交叉核对三处题量）');

@@ -6,7 +6,9 @@
         theme = localStorage.getItem(KEY);
         if (theme !== 'dark' && theme !== 'light') {
             var legacy = localStorage.getItem(LEGACY);
-            if (legacy === '1' || legacy === 'true') {
+            // T1.1：mode='auto' 表示跟随系统——legacy 标记（上次解析值）只对
+            // 完全没有 KEY 的老用户生效，不能盖过 auto 的系统解析
+            if (theme !== 'auto' && (legacy === '1' || legacy === 'true')) {
                 theme = 'dark';
             } else {
                 theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';

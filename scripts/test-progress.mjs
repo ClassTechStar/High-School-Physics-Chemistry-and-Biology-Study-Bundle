@@ -280,5 +280,36 @@ console.log('progress.js tests');
   assert(Progress.restoreSnapshot('backup.2').ok === false, '空槽位恢复被拒');
 }
 
+// 14. T1.1 三态主题：auto 默认 / 白名单放行 / 持久化不把 auto 写成 dark
+{
+  // a) 首装默认 auto（跟随系统）
+  {
+    const { Progress } = boot({});
+    assert(Progress.getSettings().theme === 'auto', 'T1.1 首装默认 theme=auto');
+  }
+  // b) updateSettings 写入 auto：入库且持久化原文是 auto（不解析成 dark/light）
+  {
+    const { Progress, localStorage } = boot({});
+    const okUpd = Progress.updateSettings(function (st) { st.theme = 'auto'; });
+    assert(okUpd === true, 'T1.1 updateSettings 接受 auto');
+    const persisted = JSON.parse(localStorage.getItem('hspcb.v2.progress') || '{}');
+    assert(persisted.settings && persisted.settings.theme === 'auto', 'T1.1 持久化原文 auto（未被解析值覆盖）');
+  }
+  // c) 导入清洗：auto 合法、非法值仍被拒；无 matchMedia 的环境（Node sandbox）不抛错
+  {
+    const { Progress } = boot({});
+    const r1 = Progress.importData({ theme: 'auto' }, 'merge');
+    assert(r1.ok === true && Progress.get('theme') === 'auto', 'T1.1 导入 auto 合法入库');
+    const r2 = Progress.importData({ theme: 'sepia' }, 'merge');
+    // sepia 净化后被丢弃 → 整包空载荷被拒（既有语义），theme 保持 auto 未被污染
+    assert(r2.ok === false && Progress.get('theme') === 'auto', 'T1.1 导入非法 theme 仍被拒（保留 auto）');
+  }
+  // d) 老用户已有值不被默认值覆盖
+  {
+    const { Progress } = boot({ 'hspcb.v2.progress': { settings: { theme: 'dark' } } });
+    assert(Progress.getSettings().theme === 'dark', 'T1.1 老用户 theme=dark 保留不被 auto 覆盖');
+  }
+}
+
 console.log(`\n${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

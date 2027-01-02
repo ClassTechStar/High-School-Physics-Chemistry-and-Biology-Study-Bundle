@@ -66,8 +66,12 @@ window.HSPCBSettingsUI = (function () {
         var frag = document.createDocumentFragment();
         var s = HSPCBProgress.getSettings();
 
-        var rTheme = row('界面主题', '与右下角 🌙 按钮等效');
-        rTheme.appendChild(select([{ value: 'light', name: '亮色' }, { value: 'dark', name: '暗色' }], s.theme || 'light', function (v) {
+        var rTheme = row('界面主题', '跟随系统时自动切换明暗（T1.1）');
+        rTheme.appendChild(select([
+            { value: 'auto', name: '跟随系统' },
+            { value: 'light', name: '亮色' },
+            { value: 'dark', name: '暗色' },
+        ], s.theme || 'auto', function (v) {
             try {
                 if (typeof window.setTheme === 'function') window.setTheme(v);
                 HSPCBProgress.updateSettings(function (st) { st.theme = v; });

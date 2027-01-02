@@ -23,10 +23,11 @@
  * node scripts/balance-answers.mjs # dry-run，只报告
  * node scripts/balance-answers.mjs --apply # 实际写入
  */
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { APP_DIR } from './lib/app-dir.mjs';
+import { writeFileAtomic } from './lib/atomic-write.mjs';
 
 const APPLY = process.argv.includes('--apply');
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -172,7 +173,7 @@ function main() {
         if (APPLY && changed) {
             // 换位后同步各科 total（题量未变，仅兜底）
             if (Number(data.total) !== list.length) data.total = list.length;
-            writeFileSync(file, JSON.stringify(data, null, 2), 'utf8');
+            writeFileAtomic(file, JSON.stringify(data, null, 2), 'utf8'); // T7.1
             console.log(`             ✓ 已写入 ${file}`);
         }
     }

@@ -16,9 +16,9 @@ window.HSPCBProgress = (function () {
     var SCHEMA_VERSION = 2;
     var MIGRATED_FLAG = NS + 'migratedFromV1';
 
- /** 默认结构 */
+    /** 默认结构 */
     var DEFAULTS = {
-        theme: 'light',
+        theme: 'auto', /* T1.1：首装跟随系统；已有用户保留现值 */
         wrongQuestions: [],
         notes: [],
         examHistory: [],
@@ -427,7 +427,7 @@ window.HSPCBProgress = (function () {
             if (key === 'meta') continue; // 元数据不接受外部值
             if (!(key in DEFAULTS)) continue; // 未知键直接丢弃
             if (key === 'theme') {
-                if (incoming[key] === 'light' || incoming[key] === 'dark') clean.theme = incoming[key];
+                if (incoming[key] === 'light' || incoming[key] === 'dark' || incoming[key] === 'auto') clean.theme = incoming[key];
                 continue;
             }
             if (key === 'sprintMode') {
@@ -699,7 +699,7 @@ window.HSPCBProgress = (function () {
                 if (legacyTheme === 'light' || legacyTheme === 'dark') {
                     updateSettings(function (s) { s.theme = legacyTheme; });
                 } else {
-                    updateSettings(function (s) { s.theme = 'light'; });
+                    updateSettings(function (s) { s.theme = 'auto' }); /* T1.1：首装跟随系统 */
                 }
             }
         } catch (e) { /* ignore */ }
