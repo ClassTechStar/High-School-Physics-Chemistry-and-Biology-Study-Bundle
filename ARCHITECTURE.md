@@ -32,7 +32,7 @@
 └── sw.js                 离线缓存（CACHE_NAME 发布期自动生成）
 android/                  原生壳（Java，UpdateManager 负责带校验的自动更新）
 contrib/                  题库投稿（JSON Schema + 示例）
-scripts/                  37 道门禁 + 27 组单测 + 构建/发布工具
+scripts/                  41 道门禁 + 33 组单测 + 构建/发布工具
 e2e/                      Playwright 端到端测试
 ```
 
@@ -163,7 +163,7 @@ e2e/                      Playwright 端到端测试
 | `test:ui-modules` | 键盘插入/退格、画板序列化往返、PDB 失败路径、12 模型帧与碰撞时间线 |
 | `check:wiring` | 全站接线：HTML 资源引用、ESM import 路径与导出符号、动态 import、sw 预缓存、fetch 数据、registry 落位 |
 | `check:asset-sync` | 安卓资产与站点一致 |
-| `test` | 27 组单测（进度/跨科/作息/SM-2/更新链/导入事务/数据同步/配平器/ESM×2/掌握度/内容数据/错题本链路 + 先修图/诊断/FSRS/错题闭环） |
+| `test` | 33 组单测（进度/跨科/作息/SM-2/更新链/导入事务/数据同步/配平器/ESM×2/掌握度/内容数据/错题本链路 + 先修图/诊断/FSRS/错题闭环） |
 | `test:smoke` | 假 DOM 冒烟（77 项） |
 | `test:e2e` | Playwright 41 用例（六科判分、错题本写入闭环、返回键、搜索、内容中心、键盘、模考计时） |
 

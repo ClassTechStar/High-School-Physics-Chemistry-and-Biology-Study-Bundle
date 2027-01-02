@@ -213,7 +213,7 @@ MD3 的交互反馈靠**叠加色**而非改底色，`.md3-btn` 已内置 `::bef
 
 ```bash
 npm run check:md3     # 令牌完整性 + 组件不硬编码 + 圆角不越界 + 组件族覆盖 + 页面结构
-npm run verify        # 全套 37 道门禁（含 check:md3）
+npm run verify        # 全套 41 道门禁（含 check:md3）
 ```
 
 门禁检查五件事：

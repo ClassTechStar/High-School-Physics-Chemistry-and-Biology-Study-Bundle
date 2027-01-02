@@ -1,5 +1,10 @@
 name: e2e
 
+# T8.2：同分支连续推送时取消仍在跑的旧 workflow
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   push:
   pull_request:

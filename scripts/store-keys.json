@@ -1,0 +1,41 @@
+{
+  "$comment": "T9.3 — localStorage / IndexedDB 存储键登记制（单一事实源）。新增持久化键必须在此登记：key + 存储通道 + 写入方 + 读取方 + 结构说明。check:store-keys 门禁扫描 js/*.js 里的 setItem/getItem/Store.set/Store.get 键名，未登记即红。",
+  "channels": {
+    "store": "HSPCBStore（hspcb.st.<key> 命名空间，经 common-utils 读写）",
+    "raw": "裸 localStorage（theme-bootstrap/theme-toggle 启动序依赖，见 lint-baseline L1 白名单）",
+    "indexeddb": "IndexedDB（storage-migration.js 管理）"
+  },
+  "keys": [
+    { "key": "hspcb_theme", "channel": "raw", "writers": ["theme-toggle.js"], "readers": ["theme-bootstrap.js", "theme-toggle.js"], "note": "主题模式 light/dark/auto（T1.1 三态）" },
+    { "key": "hspcb_dark_mode", "channel": "raw", "writers": ["theme-toggle.js"], "readers": ["theme-bootstrap.js", "theme-toggle.js", "progress.js"], "note": "v1 旧键：解析值 '1'/'0'，为老版本回退保留" },
+    { "key": "hspcb.v2.progress", "channel": "store", "writers": ["progress.js"], "readers": ["progress.js"], "note": "主进度快照（settings/wrongQuestions/examHistory 等，结构见 DATA-SCHEMA）" },
+    { "key": "hspcb.st.hspcb_error_notebook", "channel": "indexeddb", "writers": ["error-notebook.js"], "readers": ["error-notebook.js", "storage-migration.js"], "note": "错题本（已迁 IndexedDB，localStorage 副本保留可回退）" },
+    { "key": "hspcb.st.hspcb_spaced_repetition", "channel": "indexeddb", "writers": ["study-tools-enhanced.js"], "readers": ["study-tools-enhanced.js", "storage-migration.js"], "note": "SM-2 复习调度" },
+    { "key": "hspcb.st.hspcb_english_vocabulary", "channel": "indexeddb", "writers": ["english-tools.js"], "readers": ["english-tools.js", "storage-migration.js"], "note": "英语生词本" },
+    { "key": "nav.recent", "channel": "store", "writers": ["main-nav.js"], "readers": ["main-nav.js"], "note": "T4.2 最近使用工具页（≤7 条）" },
+    { "key": "nav.favorite", "channel": "store", "writers": ["main-nav.js"], "readers": ["main-nav.js"], "note": "T4.2 收藏工具页（预留，接线随目录页）" },
+    { "key": "deprecation.warned.*", "channel": "store", "writers": ["deprecation.js 经 caps-log-runtime"], "readers": ["deprecation.js"], "note": "T5.4 一次性弃用警告标记（通配前缀）" },
+    { "key": "hspcb_onboarding_complete", "channel": "store", "writers": ["onboarding.js"], "readers": ["onboarding.js"], "note": "新手引导完成标记" },
+    { "key": "wrongPhotosynthesis", "channel": "store", "writers": ["app-biology.js"], "readers": ["app-biology.js"], "note": "光合作用实验错题记录" },
+    { "key": "safety_history", "channel": "store", "writers": ["app-chemistry.js"], "readers": ["app-chemistry.js"], "note": "化学安全答题历史" },
+    { "key": "equationFavorites", "channel": "store", "writers": ["app-chemistry.js"], "readers": ["app-chemistry.js"], "note": "化学方程式收藏" },
+    { "key": "examPractice_stats", "channel": "store", "writers": ["app-exam.js"], "readers": ["app-exam.js"], "note": "真题练习统计" },
+    { "key": "automation.lastFired", "channel": "store", "writers": ["automation.js"], "readers": ["automation.js"], "note": "学习自动化提醒最近触发时间" },
+    { "key": "cn_sentence_correction_history", "channel": "store", "writers": ["chinese-sentence-correction.js"], "readers": ["chinese-sentence-correction.js"], "note": "语文病句纠错历史" },
+    { "key": "hspcb_error_notebook", "channel": "store", "writers": ["content-hub.js"], "readers": ["content-hub.js"], "note": "错题本（内容中枢视图缓存键，IndexedDB 为主存）" },
+    { "key": "content.focusMode", "channel": "store", "writers": ["content-hub.js"], "readers": ["content-hub.js"], "note": "内容中枢专注模式偏好" },
+    { "key": "genetics_history", "channel": "store", "writers": ["enhanced-tools.js"], "readers": ["enhanced-tools.js"], "note": "遗传题练习历史" },
+    { "key": "genetics_score", "channel": "store", "writers": ["enhanced-tools.js"], "readers": ["enhanced-tools.js"], "note": "遗传题最高分" },
+    { "key": "photo_wrong_answers", "channel": "store", "writers": ["enhanced-tools.js"], "readers": ["enhanced-tools.js"], "note": "拍照拆题错题记录" },
+    { "key": "photo_score", "channel": "store", "writers": ["enhanced-tools.js"], "readers": ["enhanced-tools.js"], "note": "拍照拆题得分" },
+    { "key": "hspcb_concept_game_best", "channel": "store", "writers": ["game-scratchpad.js"], "readers": ["game-scratchpad.js"], "note": "概念小游戏最高分" },
+    { "key": "hspcb_scratchpad_data", "channel": "store", "writers": ["game-scratchpad.js"], "readers": ["game-scratchpad.js"], "note": "草稿板内容" },
+    { "key": "hspcb_card_game_best", "channel": "store", "writers": ["game-scratchpad.js"], "readers": ["game-scratchpad.js"], "note": "卡片配对游戏最高分" },
+    { "key": "mastery.records", "channel": "store", "writers": ["learning-path-recommender.js"], "readers": ["learning-path-recommender.js"], "note": "知识点掌握度记录" },
+    { "key": "hspcb_daily_checkin", "channel": "store", "writers": ["learning-tools.js"], "readers": ["learning-tools.js"], "note": "每日打卡（schema 冲突见 T0-17）" },
+    { "key": "dailyLearningState", "channel": "store", "writers": ["missing-tools-part2.js"], "readers": ["missing-tools-part2.js"], "note": "每日学习状态" },
+    { "key": "mockExamHistory", "channel": "store", "writers": ["mock-exam.js"], "readers": ["mock-exam.js"], "note": "模拟考历史" },
+    { "key": "hspcb_open_answer_records", "channel": "store", "writers": ["open-answer-trainer.js"], "readers": ["open-answer-trainer.js"], "note": "主观题作答记录" },
+    { "key": "schedule.custom", "channel": "store", "writers": ["settings-center.js"], "readers": ["settings-center.js"], "note": "自定义作息时间表" }
+  ]
+}

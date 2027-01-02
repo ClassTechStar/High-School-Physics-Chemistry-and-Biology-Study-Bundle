@@ -1,5 +1,10 @@
 name: apk-release
 
+# T8.2：同 ref 重复触发时取消旧构建（release 触发场景 group 唯一，实际是防御性）
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
 # v1.8 起 APK 不再入库（二进制只经 GitHub Release 分发）：
 # 发布 Release 时自动构建 APK 并挂到 Release 附件；手动触发则仅产出构建产物。
 # 签名密钥经仓库 Secrets 注入（APK_KEYSTORE_BASE64），未配置时生成一次性
@@ -55,6 +60,16 @@ jobs:
           # 断言：清单非空且每个 APK 都有一行
           test -s checksums.sha256
           for f in *.apk; do grep -q "  $f$" checksums.sha256 || { echo "::error::checksums 缺少 $f"; exit 1; }; done
+
+      # T8.1：构建溯源证明（attestation）——GitHub 记录「这个 APK 由本仓库
+      # 此次 workflow 构建」的签名证明，供 npm run doctor / 供应链审计核对。
+      # 失败不阻断发布（attest 是增量信任层，不是更新链的信任根——SHA-256 才是）。
+      - name: 生成构建溯源证明（attest-build-provenance）
+        if: github.event_name == 'release'
+        uses: actions/attest-build-provenance@v1
+        with:
+          subject-path: android/releases/*.apk
+        continue-on-error: true
 
       - name: 上传 Release 附件（APK + 校验清单）
         if: github.event_name == 'release'

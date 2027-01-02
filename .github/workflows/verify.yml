@@ -1,5 +1,10 @@
 name: verify
 
+# T8.2：同分支连续推送时取消仍在跑的旧 workflow（ref 为分支名或 PR 号）
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   push:
     branches: [main]

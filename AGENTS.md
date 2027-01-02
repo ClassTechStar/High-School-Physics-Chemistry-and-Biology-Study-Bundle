@@ -34,7 +34,7 @@
   不要把「有 grade」说成「已审校」。
 - 改完题库必须重跑 `node scripts/grade-questions.mjs`（重算 contentHash 与分级）。
 
-## 4. 门禁（`npm run verify`，共 37 道 + 27 组单测 + 冒烟）
+## 4. 门禁（`npm run verify`，共 41 道 + 33 组单测 + 冒烟）
 
 | 门禁 | 守什么 |
 | --- | --- |
