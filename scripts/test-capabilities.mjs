@@ -9,7 +9,8 @@ function fakeEnv(over = {}) {
         indexedDB: { open() {} },
         crypto: { subtle: { encrypt() {} } },
         speechSynthesis: { speak() {} },
-        document: { createElement: () => ({ getContext: () => ({}) }) },
+        // GL stub：探测路径会调 getExtension('WEBGL_lose_context') 释放上下文
+        document: { createElement: () => ({ getContext: () => ({ getExtension: () => ({ loseContext() {} }) }) }) },
         localStorage: {
             _m: new Map(),
             setItem(k, v) { this._m.set(k, String(v)); },
