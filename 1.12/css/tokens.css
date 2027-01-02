@@ -140,6 +140,23 @@
     }
 }
 
+
+/* ── 阴影与字阶层（T1.4）：自研层别名，映射到 MD3 elevation/type 令牌 ──
+   自研组件只用这五个语义名，数值随 MD3 层统一调整 */
+:root {
+    --shadow-rest: var(--md3-elevation-rest-shadow-light);
+    --shadow-low: var(--md3-elevation-low-shadow-light);
+    --shadow-raised: var(--md3-elevation-raised-shadow-light);
+    --shadow-floating: var(--md3-elevation-lifted-shadow-light);
+}
+
+[data-theme='dark'] {
+    --shadow-rest: var(--md3-elevation-rest-shadow-dark);
+    --shadow-low: var(--md3-elevation-low-shadow-dark);
+    --shadow-raised: var(--md3-elevation-raised-shadow-dark);
+    --shadow-floating: var(--md3-elevation-lifted-shadow-dark);
+}
+
 /* 暗黑模式变量覆盖 */
 [data-theme="dark"] {
     --bg-primary: #0f172a;

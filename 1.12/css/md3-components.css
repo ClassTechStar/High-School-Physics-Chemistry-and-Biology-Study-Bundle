@@ -666,3 +666,53 @@ textarea.md3-field { min-height: 120px; resize: vertical; }
     .md3-card--interactive,
     .md3-list__item { transition: none; }
 }
+
+/* ── T6.1 设置卡片 / 展开式设置卡 ─────────────────────────── */
+.md3-setting-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 16px;
+    border-radius: var(--md3-shape-medium);
+    background: var(--md3-surface-container-low);
+    min-height: 56px;
+}
+.md3-setting-card__text { min-width: 0; }
+.md3-setting-card__label { color: var(--md3-on-surface); }
+.md3-setting-card__hint {
+    color: var(--md3-on-surface-variant);
+    margin-top: 2px;
+    font-size: var(--md3-type-body-medium-size);
+}
+.md3-setting-expander__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 16px;
+    padding: 14px 16px;
+    border: none;
+    border-radius: var(--md3-shape-medium);
+    background: var(--md3-surface-container-low);
+    cursor: pointer;
+    text-align: left;
+    font: inherit;
+    transition: background-color var(--md3-motion-short4-duration) var(--md3-motion-standard-curve);
+}
+.md3-setting-expander__head:hover {
+    background: var(--md3-surface-container);
+}
+.md3-setting-expander__chevron {
+    color: var(--md3-on-surface-variant);
+    transition: transform var(--md3-motion-short4-duration) var(--md3-motion-standard-curve);
+}
+.md3-setting-expander--open .md3-setting-expander__chevron { transform: rotate(180deg); }
+.md3-setting-expander__body {
+    padding: 12px 16px 16px;
+    color: var(--md3-on-surface);
+}
+@media (prefers-reduced-motion: reduce) {
+    .md3-setting-expander__chevron,
+    .md3-setting-expander__head { transition: none; }
+}

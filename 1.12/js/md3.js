@@ -132,6 +132,49 @@ window.MD3 = (function () {
         return c;
     }
 
+
+    /** T6.1 设置卡片：label + 控件 + hint 一行式（设置中心通用行）
+     *  opts: { label, hint, control (DOM), onChange } */
+    function settingCard(opts) {
+        var o = opts || {};
+        var cardEl = el('div', 'md3-setting-card');
+        var textWrap = el('div', 'md3-setting-card__text');
+        textWrap.appendChild(el('div', 'md3-setting-card__label md3-body-large', o.label || ''));
+        if (o.hint) textWrap.appendChild(el('div', 'md3-setting-card__hint md3-body-medium', o.hint));
+        cardEl.appendChild(textWrap);
+        if (o.control) cardEl.appendChild(o.control);
+        cardEl.setAttribute('role', 'group');
+        cardEl.setAttribute('aria-label', o.label || '');
+        return cardEl;
+    }
+
+    /** T6.1 展开式设置卡：点击头部展开/收起正文（aria-expanded）
+     *  opts: { label, hint, body (DOM), expanded } */
+    function settingExpander(opts) {
+        var o = opts || {};
+        var wrap = el('div', 'md3-setting-expander');
+        var head = el('button', 'md3-setting-expander__head');
+        head.type = 'button';
+        var textWrap = el('div', 'md3-setting-card__text');
+        textWrap.appendChild(el('div', 'md3-setting-card__label md3-body-large', o.label || ''));
+        if (o.hint) textWrap.appendChild(el('div', 'md3-setting-card__hint md3-body-medium', o.hint));
+        head.appendChild(textWrap);
+        head.appendChild(el('span', 'md3-setting-expander__chevron', '▾'));
+        var body = el('div', 'md3-setting-expander__body');
+        if (o.body) body.appendChild(o.body);
+        var expanded = !!o.expanded;
+        function apply() {
+            wrap.classList.toggle('md3-setting-expander--open', expanded);
+            head.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+            body.hidden = !expanded;
+        }
+        head.addEventListener('click', function () { expanded = !expanded; apply(); });
+        apply();
+        wrap.appendChild(head);
+        wrap.appendChild(body);
+        return wrap;
+    }
+
     /** 输入框：variant = outlined | filled */
     function field(opts) {
         var o = opts || {};
@@ -332,6 +375,8 @@ window.MD3 = (function () {
         iconButton: iconButton,
         fab: fab,
         card: card,
+        settingCard: settingCard,
+        settingExpander: settingExpander,
         field: field,
         chip: chip,
         toggle: toggle,

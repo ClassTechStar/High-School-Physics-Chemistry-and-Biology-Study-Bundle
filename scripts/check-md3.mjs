@@ -150,6 +150,8 @@ const REQUIRED = [
   ['.md3-navbar', '标签栏'],
   ['.md3-fab', 'FAB'],
   ['.md3-icon-btn', '图标按钮'],
+  ['.md3-setting-card', '设置卡片（T6.1）'],
+  ['.md3-setting-expander', '展开式设置卡（T6.1）'],
 ];
 for (const [sel, name] of REQUIRED) {
   if (!compCss.includes(sel)) fail(`组件缺失：${name}（${sel}）`);

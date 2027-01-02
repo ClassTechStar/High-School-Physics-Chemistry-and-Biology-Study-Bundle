@@ -233,3 +233,14 @@
         }
     });
 })();
+
+  // T6.1 设置卡片 / 展开式设置卡
+  (function () {
+    var g = document.getElementById('settingGrid');
+    if (!g || !window.MD3) return;
+    var sw = MD3.toggle({ checked: true, label: '通知开关', onChange: function () {} });
+    g.appendChild(MD3.settingCard({ label: '通知', hint: '接收学习提醒', control: sw }));
+    var body = document.createElement('div');
+    body.textContent = '展开后的正文内容区域，可放任意控件。';
+    g.appendChild(MD3.settingExpander({ label: '高级选项', hint: '点击展开', body: body }));
+  })();
