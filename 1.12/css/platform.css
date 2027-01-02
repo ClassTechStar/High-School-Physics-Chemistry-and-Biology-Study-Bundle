@@ -259,3 +259,25 @@ body.hspcb-locked .btn-reset-stats { display: none !important; }
     outline: 2px solid var(--primary, #4f6ef6);
     outline-offset: 2px;
 }
+
+/* T4.3 工具页面包屑（main-nav 动态注入；textContent 安全渲染） */
+.tool-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: var(--text-secondary, #64748b);
+}
+.tool-breadcrumb a {
+    color: var(--primary, #4f6ef6);
+    text-decoration: none;
+    transition: color var(--anim-fast) var(--ease-standard);
+}
+.tool-breadcrumb a:hover { text-decoration: underline; }
+.tool-breadcrumb .trail-sep { opacity: .55; }
+.tool-breadcrumb .trail-current {
+    color: var(--text-primary, #0f172a);
+    font-weight: 600;
+}

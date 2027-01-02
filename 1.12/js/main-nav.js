@@ -103,6 +103,36 @@
             var targetSection = document.getElementById(sectionId);
             if (!targetSection) { console.warn('Section not found:', sectionId); return; }
 
+            // T4.2：记录最近使用（动态 import 纯函数 + HSPCBStore 持久化；失败静默）
+            try {
+                import('./modules/recents.js').then(function (R) {
+                    var cur = [];
+                    try { cur = window.HSPCBStore ? (HSPCBStore.get('nav.recent') || []) : []; } catch (e) { cur = []; }
+                    if (!Array.isArray(cur)) cur = [];
+                    var next = R.pushRecent(cur, tool);
+                    try { window.HSPCBStore && HSPCBStore.set('nav.recent', next); } catch (e) { /* ignore */ }
+                }).catch(function () { /* 模块缺失不阻断导航 */ });
+            } catch (e) { /* ignore */ }
+
+            // T4.3：面包屑（目标区顶部 .tool-breadcrumb 容器；textContent 注入安全）
+            try {
+                import('./modules/breadcrumb.js').then(function (B) {
+                    var host = targetSection.querySelector('.tool-breadcrumb');
+                    if (!host) {
+                        host = document.createElement('nav');
+                        host.className = 'tool-breadcrumb';
+                        host.setAttribute('aria-label', '面包屑');
+                        targetSection.insertBefore(host, targetSection.firstChild);
+                    }
+                    var titleEl = targetSection.querySelector('h2, h3');
+                    var registry = {};
+                    registry[tool] = { name: titleEl ? titleEl.textContent.trim().slice(0, 40) : tool, subject: null };
+                    var trail = B.buildTrail(tool, registry, {});
+                    host.textContent = '';
+                    host.appendChild(B.renderTrail(trail, document));
+                }).catch(function () { /* 模块缺失不阻断导航 */ });
+            } catch (e) { /* ignore */ }
+
             showSection(sectionId, { fromHistory: true });
             if (!opts || !opts.fromHistory) pushNavState(sectionId, tool);
 
