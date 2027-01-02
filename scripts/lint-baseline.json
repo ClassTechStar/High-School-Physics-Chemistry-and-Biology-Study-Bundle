@@ -1,5 +1,11 @@
 {
   "_comment": "已知违规基线 —— check-lint.mjs / check-content.mjs 的白名单。每条必须带 issue 号，禁止无脑扩容。新增违规会使门禁失败。",
+  "emoji": {
+    "_comment": "T3.3：emoji 基线，当前值即上限，只许随替换批次下调、不许上调。scope: 1.12/js/*.js（除 ui-icons.js）+ 1.12/index.html。★/☆ 星标是难度评级功能符号，计入基线（换 SVG 时同步下调）。口径=EMOJI_RE（emoji 主区+变体符+2B00 区，不含 2190 箭头）。",
+    "recordedAt": "2027-01-02",
+    "js": 2283,
+    "indexHtml": 218
+  },
   "lint": {
     "L1-bare-localStorage": [
       {
