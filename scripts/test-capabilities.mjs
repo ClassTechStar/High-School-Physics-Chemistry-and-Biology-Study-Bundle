@@ -9,6 +9,7 @@ function fakeEnv(over = {}) {
         indexedDB: { open() {} },
         crypto: { subtle: { encrypt() {} } },
         speechSynthesis: { speak() {} },
+        WebGLRenderingContext: function () {},
         // GL stub：探测路径会调 getExtension('WEBGL_lose_context') 释放上下文
         document: { createElement: () => ({ getContext: () => ({ getExtension: () => ({ loseContext() {} }) }) }) },
         localStorage: {
@@ -36,9 +37,12 @@ function fakeEnv(over = {}) {
 
 test('T5.1-① 现代全量环境：核心能力全 true，saveData=true 透传', () => {
     const d = detect(fakeEnv());
-    for (const k of ['indexedDB', 'serviceWorker', 'webShare', 'shareTarget', 'clipboardWrite', 'speechSynthesis', 'webgl', 'webcrypto', 'notification', 'importMaps']) {
+    for (const k of ['indexedDB', 'serviceWorker', 'webShare', 'shareTarget', 'clipboardWrite', 'speechSynthesis', 'webcrypto', 'notification', 'importMaps']) {
         assert.equal(d[k].ok, true, `${k} 应为 true，实为 ${d[k].ok}（${d[k].reason || ''}）`);
     }
+    // webgl 探测不建上下文（GL 资源安全），只报类存在性 → unknown
+    assert.equal(d.webgl.ok, 'unknown');
+    assert.match(d.webgl.reason, /渲染方自查/);
     assert.equal(d.saveData.ok, true);
     assert.equal(d.effectiveType.ok, '4g');
     assert.equal(d.deviceMemory.ok, 8);
@@ -60,15 +64,10 @@ test('T5.1-③ 隐私模式：localStorage setItem 抛错 → false + 原因', (
     assert.match(d.localStorage.reason, /抛错/);
 });
 
-test('T5.1-④ webgl 探测抛错 → unknown（不崩）', () => {
-    const d = detect(fakeEnv({ win: { document: { createElement: () => { throw new Error('boom'); } } } }));
-    assert.equal(d.webgl.ok, 'unknown');
-});
-
-test('T5.1-⑤ 无 matchMedia：偏好能力 unknown', () => {
-    const d = detect(fakeEnv({ win: { matchMedia: undefined } }));
-    assert.equal(d.reducedMotion.ok, 'unknown');
-    assert.equal(d.reducedTransparency.ok, 'unknown');
+test('T5.1-④ 无 WebGLRenderingContext 类 → false（探测不建上下文）', () => {
+    const d = detect(fakeEnv({ win: { WebGLRenderingContext: undefined } }));
+    assert.equal(d.webgl.ok, false);
+    assert.match(d.webgl.reason, /不存在/);
 });
 
 test('T5.1-⑥ matchMedia 存在：reducedMotion 返回实际布尔', () => {

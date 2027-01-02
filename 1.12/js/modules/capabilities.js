@@ -58,17 +58,12 @@ export function detect(env) {
         ? { ok: true }
         : { ok: false, reason: 'speechSynthesis 不存在' };
     out.webgl = (() => {
+        // T5.1 修正案：探测**不创建** GL 上下文——CI 无 GPU 环境软件渲染下，
+        // 探测上下文即使 loseContext 也与真实渲染方（chem3d）竞争 GL 资源，
+        // firefox/webkit CI 实测两次翻车。类存在性 + 渲染方自查才是安全口径。
         try {
-            const c = win.document && win.document.createElement('canvas');
-            if (!c || typeof c.getContext !== 'function') return { ok: 'unknown', reason: '无 canvas 探测面' };
-            const gl = c.getContext('webgl');
-            if (!gl) return { ok: false, reason: 'webgl 上下文获取失败' };
-            // 探测上下文必须立即释放：webkit 上 GL 上下文数有限（约 16），
-            // 占位会让后续真正渲染（chem3d 分子 3D）建上下文失败——
-            // lab.spec.js webkit E2E 真实翻车案例
-            const ext = gl.getExtension('WEBGL_lose_context');
-            if (ext && typeof ext.loseContext === 'function') ext.loseContext();
-            return { ok: true };
+            if (!win.WebGLRenderingContext) return { ok: false, reason: 'WebGLRenderingContext 不存在' };
+            return { ok: 'unknown', reason: '实际可用性由渲染方自查（探测不建上下文）' };
         } catch (e) {
             return { ok: 'unknown', reason: String(e && e.message || e).slice(0, 80) };
         }

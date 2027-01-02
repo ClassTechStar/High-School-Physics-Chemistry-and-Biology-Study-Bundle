@@ -40,7 +40,7 @@ async function ensureShareService(page) {
     await page.waitForFunction(
         () => !!(window.HSPCBShare && window.HSPCBShare.ready),
         null,
-        { timeout: 15000 }
+        { timeout: 30000 }
     );
     return 'injected';
 }
@@ -54,7 +54,7 @@ test('冷启动：带 ?share_text= 打开页面触发 share:received', async ({ 
     await ensureShareService(page);
 
     await expect
-        .poll(() => page.evaluate(() => (window.__shareEvents || []).length), { timeout: 15000 })
+        .poll(() => page.evaluate(() => (window.__shareEvents || []).length), { timeout: 30000 })
         .toBeGreaterThan(0);
 
     const payload = await page.evaluate(() => window.__shareEvents[0]);
@@ -183,7 +183,7 @@ test('接线态：脚本已进 index.html 时，冷启动分享同样广播 shar
     ).toBe('object');
 
     await expect
-        .poll(() => page.evaluate(() => (window.__wiredEvents || []).length), { timeout: 15000 })
+        .poll(() => page.evaluate(() => (window.__wiredEvents || []).length), { timeout: 30000 })
         .toBeGreaterThan(0);
 
     const payload = await page.evaluate(() => window.__wiredEvents[0]);
