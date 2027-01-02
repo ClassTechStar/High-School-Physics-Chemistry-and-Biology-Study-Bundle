@@ -61,7 +61,14 @@ export function detect(env) {
         try {
             const c = win.document && win.document.createElement('canvas');
             if (!c || typeof c.getContext !== 'function') return { ok: 'unknown', reason: '无 canvas 探测面' };
-            return c.getContext('webgl') ? { ok: true } : { ok: false, reason: 'webgl 上下文获取失败' };
+            const gl = c.getContext('webgl');
+            if (!gl) return { ok: false, reason: 'webgl 上下文获取失败' };
+            // 探测上下文必须立即释放：webkit 上 GL 上下文数有限（约 16），
+            // 占位会让后续真正渲染（chem3d 分子 3D）建上下文失败——
+            // lab.spec.js webkit E2E 真实翻车案例
+            const ext = gl.getExtension('WEBGL_lose_context');
+            if (ext && typeof ext.loseContext === 'function') ext.loseContext();
+            return { ok: true };
         } catch (e) {
             return { ok: 'unknown', reason: String(e && e.message || e).slice(0, 80) };
         }
