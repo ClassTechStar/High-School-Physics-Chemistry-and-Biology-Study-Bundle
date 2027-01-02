@@ -109,10 +109,10 @@
 
     /* 过渡 */
     /* 过渡 — 优化响应速度 */
-    --transition-fast: 100ms cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-base: 160ms cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-slow: 240ms cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-spring: 200ms cubic-bezier(0.34, 1.56, 0.64, 1);
+    --transition-fast: var(--anim-fast) var(--ease-standard);
+    --transition-base: var(--anim-control) var(--ease-standard);
+    --transition-slow: var(--anim-surface) var(--ease-standard);
+    --transition-spring: var(--anim-control) var(--ease-spring);
 
     /* GPU 加速提示 */
     --gpu-layer: transform 0.1ms, opacity 0.1ms;
@@ -627,7 +627,7 @@ main {
     content: '▾';
     font-size: 0.65em;
     color: var(--text-secondary);
-    transition: transform 0.2s ease;
+    transition: transform var(--anim-surface) ease;
     display: inline-block;
     margin-right: var(--space-2);
 }
@@ -694,7 +694,7 @@ main {
     width: 100%;
     height: 100%;
     background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
-    transition: left 0.3s;
+    transition: left var(--anim-surface);
     pointer-events: none;
     z-index: 0;
 }
@@ -942,7 +942,7 @@ main {
 
 .exp-card-body {
     max-height: 0; overflow: hidden;
-    transition: max-height 0.35s ease, padding 0.35s ease;
+    transition: max-height var(--anim-expand) var(--ease-standard), padding var(--anim-expand) ease;
     padding: 0 var(--space-4);
 }
 .exp-card.exp-open .exp-card-body { max-height: 3000px; padding: var(--space-3) var(--space-4) var(--space-4); }
@@ -1537,7 +1537,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     width: 60px;
     background: var(--primary);
     border-radius: var(--radius-xs) var(--radius-xs) 0 0;
-    transition: height 0.25s ease;
+    transition: height var(--anim-surface) ease;
 }
 
 .bar.aa {
@@ -1702,7 +1702,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     height: 100%;
     background: var(--primary);
     border-radius: var(--radius-full);
-    transition: width 0.3s ease;
+    transition: width var(--anim-surface) ease;
 }
 .score-text { font-size: var(--text-xs); font-weight: 700; color: var(--primary); min-width: 36px; }
 
@@ -2038,7 +2038,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     flex-direction: column;
     justify-content: flex-end;
 }
-.bar-fill-v { border-radius: var(--radius-xs) var(--radius-xs) 0 0; transition: height 0.3s ease; }
+.bar-fill-v { border-radius: var(--radius-xs) var(--radius-xs) 0 0; transition: height var(--anim-surface) ease; }
 .bar-fill-v.total { background: rgba(79,110,246,0.25); }
 .bar-fill-v.correct { background: var(--primary); }
 .bar-stats-v { display: flex; flex-direction: column; align-items: center; gap: 2px; }
@@ -2190,7 +2190,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     height: 100%;
     background: var(--biology);
     border-radius: var(--radius-full);
-    transition: width 100ms linear;
+    transition: width var(--anim-fast) linear;
 }
 .ep-progress-fill {
     background: #3b82f6;
@@ -2379,7 +2379,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     cursor: pointer;
     font-size: 0.9rem;
     font-weight: 600;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
 }
 
 .btn-oc.btn-primary {
@@ -2422,7 +2422,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     font-size: 0.9rem;
     font-weight: 600;
     white-space: nowrap;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
     -webkit-tap-highlight-color: transparent;
 }
 .preset-tab:hover {
@@ -2468,7 +2468,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     border-radius: var(--radius-md);
     font-size: 0.9rem;
     outline: none;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
 }
 .search-input:focus {
     border-color: #667eea;
@@ -2505,7 +2505,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     display: flex;
     justify-content: space-between;
     align-items: center;
-    transition: background 0.2s;
+    transition: background var(--anim-surface);
 }
 .cat-title:hover {
     background: #f1f5f9;
@@ -2534,7 +2534,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     cursor: pointer;
     text-align: left;
     font-size: 0.88rem;
-    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
     margin-bottom: 4px;
     -webkit-tap-highlight-color: transparent;
 }
@@ -2609,7 +2609,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     font-size: 0.88rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
 }
 .view-switch button.active {
     background: white;
@@ -2642,7 +2642,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     font-size: 0.82rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
 }
 .type-chip:hover {
     background: var(--chip-color, #667eea);
@@ -2722,7 +2722,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     font-size: 0.92rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
 }
 .quick-presets button:hover {
     border-color: #667eea;
@@ -2763,7 +2763,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     border: 1px solid #e8ecf1;
     border-radius: var(--radius-md);
     overflow: hidden;
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
 }
 .connection-card:hover {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
@@ -2858,7 +2858,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     background: #f8fafc;
     border: 1px solid #e8ecf1;
     border-radius: var(--radius-md);
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
     opacity: 0.6;
 }
 .reaction-card.available {
@@ -3010,7 +3010,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     font-size: 0.88rem;
     font-weight: 700;
     cursor: pointer;
-    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease, box-shadow 0.25s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -3090,7 +3090,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     margin-bottom: 12px;
     border: 1px solid #e8f5e9;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
-    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
 }
 .eco-species-card:hover {
     transform: translateY(-2px);
@@ -3169,7 +3169,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
 .eco-sp-bar-fill {
     height: 100%;
     border-radius: var(--radius-md);
-    transition: width 0.5s ease;
+    transition: width var(--anim-emphasis) ease;
     min-width: 2px;
 }
 
@@ -3286,7 +3286,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     border: 3px solid white;
     box-shadow: 0 2px 6px rgba(16, 185, 129, 0.4);
     cursor: pointer;
-    transition: transform 0.2s;
+    transition: transform var(--anim-surface);
 }
 .eco-range::-webkit-slider-thumb:hover {
     transform: scale(1.15);
@@ -3331,7 +3331,7 @@ input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.1); }
     border-radius: var(--radius-lg);
     background: white;
     cursor: pointer;
-    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease, box-shadow 0.25s ease;
+    transition: background-color var(--anim-surface) var(--ease-standard), color var(--anim-surface) var(--ease-standard), border-color var(--anim-surface) var(--ease-standard), transform var(--anim-surface) var(--ease-standard), opacity var(--anim-surface) var(--ease-standard), box-shadow var(--anim-surface) ease;
     text-align: center;
     -webkit-tap-highlight-color: transparent;
 }

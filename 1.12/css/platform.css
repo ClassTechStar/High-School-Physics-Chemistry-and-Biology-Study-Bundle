@@ -58,7 +58,7 @@
     background: var(--bg-card, #fff);
     border: 1px solid var(--hspcb-border);
     box-shadow: var(--hspcb-toast-shadow);
-    animation: hspcb-toast-in .28s ease-out;
+    animation: hspcb-toast-in var(--anim-surface) var(--ease-standard);
 }
 @keyframes hspcb-toast-in {
     from { opacity: 0; transform: translateY(-8px); }
@@ -231,7 +231,7 @@ body.hspcb-locked .btn-reset-stats { display: none !important; }
     font-weight: 600;
     cursor: pointer;
     text-decoration: none;
-    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+    transition: transform var(--anim-surface) cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow var(--anim-surface) var(--ease-standard);
 }
 .hero-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(79, 110, 246, 0.35); }
 .hero-btn:active { transform: translateY(0); }

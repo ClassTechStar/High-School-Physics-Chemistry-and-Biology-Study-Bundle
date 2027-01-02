@@ -111,6 +111,35 @@
     --panel-english-title: #8b5cf6;
 }
 
+/* ── 动效令牌（T1.2，借鉴 Rin-UI appearanceSpeed 令牌集） ─────────────
+   数量刻意少于 MD3 层的 8 档弹簧：自研页面只有「快/控/面/展/重」五档语义。
+   style.css 的 --transition-* 四档是派生别名（保持既有 var() 引用不动），
+   全部落到这套数字上，改一处全局变。 */
+:root {
+    --anim-instant: 0ms;       /* 禁用动效回退 */
+    --anim-fast: 120ms;        /* 透明度淡入淡出 */
+    --anim-control: 180ms;     /* 按钮/开关/链接 */
+    --anim-surface: 250ms;     /* 卡片/面板颜色与位移 */
+    --anim-expand: 333ms;      /* 折叠/展开高度 */
+    --anim-emphasis: 420ms;    /* 页面级位移 */
+    /* 曲线（名称即用途） */
+    --ease-decel: cubic-bezier(0, 0, 0, 1);         /* 入场：急停 */
+    --ease-accel: cubic-bezier(1, 0, 1, 1);         /* 出场：缓起 */
+    --ease-standard: cubic-bezier(0.2, 0, 0, 1);    /* 常规位移 */
+    --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* 弹性（原 spring 值） */
+}
+
+/* reduced-motion：时长全部归零（曲线保留无害，时长 0 即无动画） */
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --anim-fast: 0ms;
+        --anim-control: 0ms;
+        --anim-surface: 0ms;
+        --anim-expand: 0ms;
+        --anim-emphasis: 0ms;
+    }
+}
+
 /* 暗黑模式变量覆盖 */
 [data-theme="dark"] {
     --bg-primary: #0f172a;

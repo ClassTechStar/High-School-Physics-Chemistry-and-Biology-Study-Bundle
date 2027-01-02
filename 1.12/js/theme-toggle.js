@@ -48,39 +48,63 @@
         } catch (e) { /* 总线缺失不阻断主题 */ }
     }
 
-    /* setTheme 入口：写模式（含 auto）+ 存储同步 + settings 同步 */
-    function apply(mode) {
-        var resolved = resolvedOf(mode);
+    /* T1.3：切换瞬间挂 .theme-transitioning，颜色属性在 --anim-surface 内
+       平滑过渡而不是闪变。300ms 后摘除（transitionend 在隐藏元素上不可靠，
+       固定窗口更稳）；prefers-reduced-motion 下 CSS 层直接禁用，挂类无害。 */
+    var TRANSITION_CLASS = 'theme-transitioning';
+    var transitionTimer = null;
+    function withTransition(fn) {
         var root = document.documentElement;
-        root.setAttribute('data-theme', resolved);
-        root.style.colorScheme = resolved;
-        updateChrome(resolved);
+        try { root.classList.add(TRANSITION_CLASS); } catch (e) { /* ignore */ }
+        if (transitionTimer) clearTimeout(transitionTimer);
+        try { fn(); } finally {
+            transitionTimer = setTimeout(function () {
+                root.classList.remove(TRANSITION_CLASS);
+                transitionTimer = null;
+            }, 300);
+        }
+    }
 
-        try {
-            localStorage.setItem(KEY, mode); /* 存模式本身；auto 就是 auto */
-            localStorage.setItem(LEGACY, resolved === 'dark' ? '1' : '0'); /* 旧 key 存解析值 */
-        } catch (e) { /* ignore */ }
+    /* setTheme 入口：写模式（含 auto）+ 存储同步 + settings 同步。
+       animate=false 用于初始化路径（无切换语义，不挂过渡类）。 */
+    function apply(mode, animate) {
+        var dom = function () {
+            var resolved = resolvedOf(mode);
+            var root = document.documentElement;
+            root.setAttribute('data-theme', resolved);
+            root.style.colorScheme = resolved;
+            updateChrome(resolved);
 
-        // v1.5：同步设置中心的主题偏好，避免 🌙 切换后设置下拉显示旧值
-        try {
-            if (window.HSPCBProgress && typeof HSPCBProgress.updateSettings === 'function'
-                && HSPCBProgress.getSettings().theme !== mode) {
-                HSPCBProgress.updateSettings(function (s) { s.theme = mode; });
-            }
-        } catch (e) { /* ignore */ }
+            try {
+                localStorage.setItem(KEY, mode); /* 存模式本身；auto 就是 auto */
+                localStorage.setItem(LEGACY, resolved === 'dark' ? '1' : '0'); /* 旧 key 存解析值 */
+            } catch (e) { /* ignore */ }
 
-        emitResolved(resolved);
+            // v1.5：同步设置中心的主题偏好，避免 🌙 切换后设置下拉显示旧值
+            try {
+                if (window.HSPCBProgress && typeof HSPCBProgress.updateSettings === 'function'
+                    && HSPCBProgress.getSettings().theme !== mode) {
+                    HSPCBProgress.updateSettings(function (s) { s.theme = mode; });
+                }
+            } catch (e) { /* ignore */ }
+
+            emitResolved(resolved);
+        };
+        if (animate === false) dom();
+        else withTransition(dom);
     }
 
     /* auto 跟随：只刷 DOM 与 legacy 标记，不回写模式（保持 auto） */
     function applyResolvedOnly() {
-        var resolved = resolvedOf('auto');
-        var root = document.documentElement;
-        root.setAttribute('data-theme', resolved);
-        root.style.colorScheme = resolved;
-        updateChrome(resolved);
-        try { localStorage.setItem(LEGACY, resolved === 'dark' ? '1' : '0'); } catch (e) { /* ignore */ }
-        emitResolved(resolved);
+        withTransition(function () {
+            var resolved = resolvedOf('auto');
+            var root = document.documentElement;
+            root.setAttribute('data-theme', resolved);
+            root.style.colorScheme = resolved;
+            updateChrome(resolved);
+            try { localStorage.setItem(LEGACY, resolved === 'dark' ? '1' : '0'); } catch (e) { /* ignore */ }
+            emitResolved(resolved);
+        });
     }
 
     function onSystemChange() {
@@ -99,7 +123,7 @@
 
     /* 手动 toggle：写「解析值取反」作为明确选择，脱离 auto */
     window.toggleTheme = function () { apply(current() === 'dark' ? 'light' : 'dark'); };
-    window.setTheme = apply;
+    window.setTheme = function (mode) { return apply(mode); };
     window.getTheme = current;
     /* T1.1：暴露当前模式（设置中心显示用） */
     window.getThemeMode = storedMode;
@@ -114,5 +138,5 @@
         window.toggleTheme();
     });
 
-    apply(storedMode());
+    apply(storedMode(), false); /* 初始化：不挂过渡类 */
 })();

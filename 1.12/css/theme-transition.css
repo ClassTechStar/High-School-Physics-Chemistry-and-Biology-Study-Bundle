@@ -1,0 +1,29 @@
+/* theme-transition.css — 主题切换平滑过渡（T1.3，借鉴 Rin-UI Behavior on color）
+ *
+ * 机制：theme-toggle.js 在切换前给 <html> 挂 .theme-transitioning，
+ * 300ms 后（或 transitionend）移除。挂类期间所有元素的颜色类属性
+ * 走 --anim-surface 过渡，切主题不再"闪变"。
+ *
+ * !important 受控例外（T1.3）：必须压过页面里大量 transition 声明
+ * （约 40 处 var(--transition-*) 引用），否则过渡类不生效——
+ * 该类仅在切换的 300ms 窗口内存在于 <html>，不影响稳态样式。
+ * prefers-reduced-motion 下时长归零（令牌层已归零）+ 显式禁用双保险。
+ */
+html.theme-transitioning body *,
+html.theme-transitioning body *::before,
+html.theme-transitioning body *::after,
+html.theme-transitioning body {
+    transition:
+        background-color var(--anim-surface) var(--ease-standard),
+        color var(--anim-surface) var(--ease-standard),
+        border-color var(--anim-surface) var(--ease-standard) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html.theme-transitioning body *,
+    html.theme-transitioning body *::before,
+    html.theme-transitioning body *::after,
+    html.theme-transitioning body {
+        transition: none !important;
+    }
+}

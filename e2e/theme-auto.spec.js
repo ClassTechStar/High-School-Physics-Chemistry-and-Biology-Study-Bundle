@@ -53,6 +53,42 @@ test('theme:resolved 事件在解析值变化时发出（Bus 订阅可见）', a
     expect(seen).toContain('light');
 });
 
+test('T1.3 切换时挂 .theme-transitioning，300ms 内摘除；挂类期间过渡生效', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'light' });
+    await page.goto('/');
+    const result = await page.evaluate(() => new Promise((resolve) => {
+        const root = document.documentElement;
+        window.setTheme('dark');
+        const during = root.classList.contains('theme-transitioning');
+        // 过渡生效证据：挂类期间 body 的 transition-duration 是 --anim-surface（0.25s）
+        // （250ms 过渡刚开始，backgroundColor 的 computed 值仍在起点，不能拿它断言）
+        const tdDuring = getComputedStyle(document.body).transitionDuration;
+        setTimeout(() => {
+            resolve({
+                during,
+                tdDuring,
+                themeNow: root.getAttribute('data-theme'),
+                afterRemoved: !root.classList.contains('theme-transitioning'),
+            });
+        }, 500);
+    }));
+    expect(result.during).toBe(true);          // 切换瞬间过渡类在
+    expect(result.themeNow).toBe('dark');      // data-theme 已切换
+    expect(result.afterRemoved).toBe(true);    // 500ms 后已摘除
+    expect(result.tdDuring.split(',').every((v) => v.trim() === '0.25s')).toBe(true); // 挂类期间颜色过渡走 --anim-surface
+});
+
+test('T1.3 prefers-reduced-motion 下过渡为 none（双保险）', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
+    await page.goto('/');
+    const t = await page.evaluate(() => {
+        window.setTheme('dark');
+        return getComputedStyle(document.body).transitionDuration;
+    });
+    // 过渡类被 reduced-motion 分支压成 none；或令牌归零 → 0s
+    expect(['0s', '0.000001s', 'none']).toContain(t);
+});
+
 test('无 matchMedia 环境（老机房浏览器）不抛错，回退 light', async ({ page }) => {
     await page.addInitScript(() => {
         // 模拟极老浏览器：删掉 matchMedia
