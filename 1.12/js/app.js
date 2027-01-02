@@ -1244,6 +1244,13 @@ function navigateTo(section) {
     });
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
 
+    // T5.3：离开 section 时广播，动画帧守卫（HSPCBRafGuard）借此暂停旧页动画
+    try {
+        if (window.HSPCBBus && typeof HSPCBBus.emit === 'function') {
+            HSPCBBus.emit('section:hidden', { id: resolved });
+        }
+    } catch (e) { /* 总线缺失不阻断切页 */ }
+
     targetSection.classList.add('active');
     if (resolved === 'exam') {
         const examContainer = document.getElementById('exam-content');

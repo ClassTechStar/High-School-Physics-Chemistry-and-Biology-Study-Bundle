@@ -112,6 +112,24 @@
         },
     };
 
+    /* ── HSPCBRafGuard：动画帧守卫（T5.3）——
+       visibilitychange 与 section:hidden 时暂停动画循环，恢复自动续跑。
+       加载失败时 window.HSPCBRafGuard 为 null，接入点回退原生 RAF（已兜底）。 */
+    var guardCore = null;
+    try {
+        import('./modules/raf-guard.js').then(function (m) {
+            guardCore = m;
+            var domGuard = m.createSectionAwareRafGuard(document, window.HSPCBBus);
+            window.HSPCBRafGuard = {
+                ready: true,
+                schedule: function (fn) { return domGuard.schedule(fn); },
+                stop: function () { domGuard.stop(); },
+                hasPending: function () { return domGuard.hasPending(); },
+                isPausedByGuard: function () { return domGuard.isPausedByGuard(); },
+            };
+        }).catch(function () { /* 接入点已兜底回退原生 RAF */ });
+    } catch (e) { /* 接入点已兜底回退原生 RAF */ }
+
     try {
         import('./modules/log-ring.js').then(function (m) {
             logCore = m;

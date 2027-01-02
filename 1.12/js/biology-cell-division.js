@@ -523,7 +523,12 @@ window.biologyCellDivision = (function() {
             }
             drawCurrentStep();
             if (animProgress < 1) {
-                animId = requestAnimationFrame(animate);
+                // T5.3：经帧守卫调度——tab 隐藏或离开 section 时暂停，恢复自动续跑
+                if (window.HSPCBRafGuard && typeof HSPCBRafGuard.schedule === 'function') {
+                    animId = HSPCBRafGuard.schedule(animate);
+                } else {
+                    animId = requestAnimationFrame(animate);
+                }
             } else {
                 animId = null;
             }
