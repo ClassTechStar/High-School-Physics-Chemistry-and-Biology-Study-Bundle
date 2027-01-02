@@ -137,6 +137,54 @@ window.HSPCBSettingsUI = (function () {
         updCard.appendChild(el('div', 'hspcb-muted', '默认只走 GitHub（含 jsDelivr 镜像）。Gitee 镜像存在整仓投毒风险，仅在网络受限时开启；APK 下载始终校验 SHA-256。'));
         frag.appendChild(updCard);
 
+        // T5.1/T5.2：诊断导出（能力矩阵 + 环形日志），报问题时把这份文件发出来
+        var diagCard = el('div', 'hspcb-card');
+        diagCard.appendChild(el('div', 'hspcb-row-label', '诊断导出'));
+        diagCard.appendChild(el('div', 'hspcb-row-hint', '导出浏览器能力矩阵与最近错误日志（最多 100 条，密钥类内容已打码）。反馈问题时附上此文件可大幅加快定位。'));
+        var diagBtn = btn('导出诊断信息', 'hspcb-btn-secondary', function () {
+            try {
+                var lines = [];
+                lines.push('HSPCB 诊断信息 ' + new Date().toISOString());
+                lines.push('版本: ' + (window.HSPCBUpdate ? HSPCBUpdate.currentVersion() : '?') + ' · UA: ' + navigator.userAgent);
+                lines.push('');
+                if (window.HSPCBCaps) {
+                    lines.push('== 能力矩阵 ==');
+                    HSPCBCaps.get(function (caps) {
+                        if (window.__hspcbCapsDiagLines) lines = lines.concat(window.__hspcbCapsDiagLines(caps));
+                        lines.push('');
+                        lines.push('== 最近日志 ==');
+                        lines.push(window.HSPCBLog ? (HSPCBLog.exportText() || '（无记录）') : '（日志模块未加载）');
+                        var blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+                        var url = URL.createObjectURL(blob);
+                        var a = document.createElement('a');
+                        a.href = url;
+                        a.download = 'hspcb-diagnosis-' + Date.now() + '.txt';
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                        setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+                    });
+                } else {
+                    lines.push('== 能力矩阵 ==（模块未加载）');
+                    lines.push('');
+                    lines.push('== 最近日志 ==');
+                    lines.push(window.HSPCBLog ? (HSPCBLog.exportText() || '（无记录）') : '（日志模块未加载）');
+                    var blob2 = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+                    var url2 = URL.createObjectURL(blob2);
+                    var a2 = document.createElement('a');
+                    a2.href = url2;
+                    a2.download = 'hspcb-diagnosis-' + Date.now() + '.txt';
+                    document.body.appendChild(a2);
+                    a2.click();
+                    document.body.removeChild(a2);
+                    setTimeout(function () { URL.revokeObjectURL(url2); }, 2000);
+                }
+            } catch (e) { /* 导出失败静默 */ }
+        });
+        diagBtn.type = 'button';
+        diagCard.appendChild(diagBtn);
+        frag.appendChild(diagCard);
+
         // v1.9 §3.3 数据同步（实验）：换设备不丢数据 —— 文件导出/导入 + WebDAV
         if (window.HSPCBDatasync) {
             var syncCard = el('div', 'hspcb-card');

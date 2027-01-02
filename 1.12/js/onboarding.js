@@ -195,6 +195,8 @@ window.onboarding = (function() {
         spotlightEl.style.height = rect.height + 'px';
     }
 
+    var tipToken = 0; // T2.3：popup-position 异步定位的代际守卫
+
     function positionTooltip(spotlightRect, position) {
         var tipW = 420;
         var tipH = 240;
@@ -220,8 +222,25 @@ window.onboarding = (function() {
         top = Math.max(10, Math.min(top, vh - tipH - 10));
         left = Math.max(10, Math.min(left, vw - tipW - 10));
 
+        // T2.3：先按手写定位赋值保底（file:// 或老浏览器动态 import 失败时即此值），
+        // popup-position 纯函数加载成功后用「翻转 + 可见面积择优」结果覆盖。
         tooltipEl.style.top = top + 'px';
         tooltipEl.style.left = left + 'px';
+        if (spotlightRect && (position === 'top' || position === 'bottom')) {
+            try {
+                import('./modules/popup-position.js').then(function (PP) {
+                    var resolved = PP.resolve(
+                        spotlightRect,
+                        tipW, tipH,
+                        PP.boundsFromViewport(vw, vh),
+                        position === 'top' ? PP.Position.Top : PP.Position.Bottom,
+                        16, 10
+                    );
+                    tooltipEl.style.top = resolved.y + 'px';
+                    tooltipEl.style.left = resolved.x + 'px';
+                }).catch(function () { /* 保底值已在上面赋过 */ });
+            } catch (e) { /* 保底值已在上面赋过 */ }
+        }
     }
 
  // STEP RENDERING

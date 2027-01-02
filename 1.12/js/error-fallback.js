@@ -34,10 +34,23 @@
         if (key && shown[key]) return; // 同一错误只提示一次
         shown[key] = true;
         console.error('[HSPCB] 脚本错误:', ev && ev.message, ev && ev.filename, 'line', ev && ev.lineno);
+        // T5.2：进环形日志（安卓 WebView 无控制台，打包现场靠诊断导出还原）
+        try {
+            if (window.HSPCBLog) HSPCBLog.error(
+                (ev && ev.message || 'unknown') + ' @ ' + (ev && ev.filename || '?') + ':' + (ev && ev.lineno || '?'),
+                'window.error'
+            );
+        } catch (e) { /* 日志失败不影响兜底 */ }
         toast('⚠️ 页面脚本出现异常：' + short(ev && ev.message) + '（功能可能受影响，建议刷新页面）');
     });
     window.addEventListener('unhandledrejection', function (ev) {
         console.error('[HSPCB] 未处理的 Promise 拒绝:', ev && ev.reason);
+        try {
+            if (window.HSPCBLog) HSPCBLog.error(
+                String(ev && ev.reason && ev.reason.message || ev && ev.reason || 'unknown-rejection'),
+                'unhandledrejection'
+            );
+        } catch (e) { /* 日志失败不影响兜底 */ }
         toast('⚠️ 数据加载出现异常：' + short(ev && ev.reason && ev.reason.message || ev && ev.reason) + '（请检查本地服务器后刷新）');
     });
 })();

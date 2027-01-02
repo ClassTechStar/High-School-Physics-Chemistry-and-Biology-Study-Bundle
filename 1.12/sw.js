@@ -1,8 +1,8 @@
 // sw.js — HSPCB Service Worker
-// 版本: hspcb-v47（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
+// 版本: hspcb-v48（发布时必须递增，旧缓存随 CACHE_NAME 变更自动清理）
 // 策略: 预缓存核心资源 + 运行时缓存数据文件 + 旧缓存自动清理
 
-var CACHE_NAME = 'hspcb-v47';
+var CACHE_NAME = 'hspcb-v48';
 
 // 预缓存的核心资源（HTML/CSS/核心JS）
 // icons/ 下 4 个真实图标文件纳入预缓存（PWA 安装与离线启动需要，
@@ -38,6 +38,7 @@ var CORE_ASSETS = [
     'js/importmap.json',
     'js/modules/time-format.js',
     'js/error-fallback.js',
+    'js/caps-log-runtime.js',
     'js/theme-bootstrap.js',
     'js/common-utils.js',
     'js/progress.js',
@@ -55,6 +56,9 @@ var CORE_ASSETS = [
     'js/modules/mastery.js',
     'js/modules/text.js',
     'js/modules/sm2.js',
+    'js/modules/popup-position.js',
+    'js/modules/log-ring.js',
+    'js/modules/capabilities.js',
     'js/modules/fsrs.js',
     'js/modules/prereq-graph.js',
     'js/modules/diagnosis.js',
